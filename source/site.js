@@ -48,7 +48,7 @@ if(!matchMedia('(prefers-reduced-motion:reduce)').matches){const H=document.docu
 // 表紙の文字が、画面に入るとのびる
 if('IntersectionObserver'in window){H.classList.add('js');const io=new IntersectionObserver(l=>l.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in1');io.unobserve(x.target)}}),{rootMargin:'0px 0px -8% 0px'});all('.ec',e=>io.observe(e))}
 // トップの1行目が入れかわる
-all('.r1',r=>{const l=[...r.children];let n=0;if(l.length>1)setInterval(()=>{if(document.hidden||!r.offsetParent)return;const o=l[n];l.forEach(x=>x.classList.remove('out'));o.classList.replace('on','out');n=(n+1)%l.length;setTimeout(()=>l[n].classList.add('on'),260)},2600)});
+all('.r1',r=>{const l=[...r.children];let n=0;if(l.length>1)setInterval(()=>{if(document.hidden||!r.offsetParent)return;const o=l[n];l.forEach(x=>x.classList.remove('out'));o.classList.replace('on','out');n=(n+1)%l.length;setTimeout(()=>l[n].classList.add('on'),40)},2600)});
 // 道の白い線が、読み進めるのに合わせて流れる
 let w=0;addEventListener('scroll',()=>w||(w=requestAnimationFrame(()=>{w=0;H.style.setProperty('--s',-scrollY*.6+'px')})),{passive:true})}
 // 言語のメニュー（外を押すか Esc で閉じる）
