@@ -241,7 +241,7 @@ AIに自社の名前が出るか確かめる質問|Câu hỏi để xem AI có n
 結果を見る|Xem kết quả
 最初に直す所|Chỗ cần sửa đầu tiên
 今の状態|Tình trạng hiện tại
-赤いマスは「はい」の数です。「いいえ」と「不明」は同じに数えます。|Ô đỏ là số câu trả lời "Có". "Không" và "Không rõ" được tính như nhau.
+オレンジのマスは「はい」の数です。「いいえ」と「不明」は同じに数えます。|Ô màu cam là số câu trả lời "Có". "Không" và "Không rõ" được tính như nhau.
 まず小さく試すこと|Việc nên thử nhỏ trước
 次に読む|Đọc tiếp
 使うひな形|Mẫu nên dùng
@@ -1177,4 +1177,53 @@ AI|AI
 費用|chi phí
 外部CMO|CMO
 採用|tuyển
-代理店|đại lý
+代理店|công ty quảng cáo
+
+# 路面の文字（2026-12-27）
+広告を;SNSを;集客を;AIを/道順で/学ぶ|HỌC ADS;HỌC SEO;HỌC AI/TỪNG CHẶNG/MỘT
+〔どこに/頼む？〕|THUÊ/BÊN NÀO?
+〔3回/連絡〕|LIÊN HỆ/3 LẦN
+〔30日〕|30/NGÀY
+〔1か月〕|THÁNG/ĐẦU
+〔5問〕|5/CÂU HỎI
+〔線引き〕|RANH/GIỚI
+〔3つ/決める〕|CHỐT/3 ĐIỀU
+〔AIに/出る？〕|AI CÓ/BIẾT BẠN?
+〔売れる？〕|BÁN/ĐƯỢC?
+〔残す〕|GIỮ/LẠI
+〔投稿の/あと〕|SAU/BÀI ĐĂNG
+〔27本〕|27/BÀI
+〔10問〕|HỎI/10 CÂU
+〔費用/10社〕|CHI PHÍ/10 BÊN
+〔8社〕|8/CÔNG TY
+〔早く/返す〕|TRẢ LỜI/NHANH
+〔引き継ぐ〕|BÀN/GIAO
+〔リフォーム〕|SỬA/NHÀ
+〔直接/受注〕|ĐƠN/TRỰC TIẾP
+〔3日〕|3/NGÀY
+〔動画〕|VIDEO
+〔町工場〕|XƯỞNG
+〔直接/予約〕|ĐẶT/TRỰC TIẾP
+〔空き家〕|NHÀ/TRỐNG
+〔車検〕|KIỂM/ĐỊNH
+〔1枚に〕|MỘT/TRANG
+〔広告〕|QUẢNG/CÁO
+〔SNS〕|MẠNG/XÃ HỘI
+〔3か月〕|3/THÁNG
+〔育てる〕|ĐÀO/TẠO
+〔数字/5つ〕|5/CON SỐ
+〔原因/7つ〕|7/LÝ DO
+〔減らす〕|BỚT/VIỆC
+〔5手順〕|5/BƯỚC
+〔採用？/外注？〕|TUYỂN HAY/THUÊ?
+〔ちがい〕|KHÁC/GÌ?
+〔集客/点検〕|KIỂM TRA/MARKETING
+〔FDM/資料〕|TÀI LIỆU/FDM
+〔戦略〕|CHIẾN/LƯỢC
+〔サイト/点検〕|KIỂM TRA/WEBSITE
+〔書き出す〕|VIẾT/RA
+〔早見表〕|TRA/NHANH
+〔AI/検索〕|TÌM KIẾM/AI
+〔日本/進出〕|VÀO/NHẬT BẢN
+まずはこの6本。上から順に進め。|Bắt đầu với 6 bài này. Đi lần lượt.
+この記事を読む|Đọc bài này

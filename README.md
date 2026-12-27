@@ -10,7 +10,7 @@
 
 ## 直す場所
 - 記事と診断の文 `content.py` / コラム・資料・ひな形・施策の一覧 `data.json`
-- 見た目 `style.css`（道路標識と路線図をもとにした型。色は先頭の1か所） / 表紙の絵 `ec.py`（文字と絵の一覧。記事の分は `content.py` の th と ic） / 動き `site.js` / ページの組み立て `build.py`
+- 見た目 `style.css`（「路面の文字」の型。オレンジと黒。色は先頭の1か所） / 表紙の大きな文字 `ec.py`（言葉の一覧つき。「行/行」で書く。訳は `lang/*.txt` の 〔 〕 の行） / 動き `site.js` / ページの組み立て `build.py`
 - 確認用の1枚版は `python3 build.py single` → `single/`
 - 写真は `photos.py`（出どころの一覧つき）。取り込んだものが `photo/` に入る
 

@@ -241,7 +241,7 @@ AIに自社の名前が出るか確かめる質問|Questions to check if AI name
 結果を見る|See the result
 最初に直す所|Fix this first
 今の状態|Where you are now
-赤いマスは「はい」の数です。「いいえ」と「不明」は同じに数えます。|Red squares are “yes” answers. “No” and “Not sure” count the same.
+オレンジのマスは「はい」の数です。「いいえ」と「不明」は同じに数えます。|Orange squares are “yes” answers. “No” and “Not sure” count the same.
 まず小さく試すこと|A small first test
 次に読む|Read next
 使うひな形|Template to use
@@ -1096,3 +1096,52 @@ AI|AI
 外部CMO|CMO
 採用|hiring
 代理店|agency
+
+# 路面の文字（2026-12-27）
+広告を;SNSを;集客を;AIを/道順で/学ぶ|LEARN ADS;LEARN SEO;LEARN AI/ONE STEP/AT A TIME
+〔どこに/頼む？〕|WHO/TO ASK?
+〔3回/連絡〕|FOLLOW UP/3 TIMES
+〔30日〕|30/DAYS
+〔1か月〕|MONTH/ONE
+〔5問〕|5/QUESTIONS
+〔線引き〕|DRAW/THE LINE
+〔3つ/決める〕|DECIDE/3 THINGS
+〔AIに/出る？〕|DOES AI/KNOW YOU?
+〔売れる？〕|WILL IT/SELL?
+〔残す〕|KEEP IT/IN-HOUSE
+〔投稿の/あと〕|AFTER/THE POST
+〔27本〕|27/COLUMNS
+〔10問〕|ASK/10
+〔費用/10社〕|10 FIRMS/COST
+〔8社〕|8/FIRMS
+〔早く/返す〕|REPLY/FAST
+〔引き継ぐ〕|HAND/OVER
+〔リフォーム〕|HOME/REFORM
+〔直接/受注〕|DIRECT/ORDERS
+〔3日〕|3/DAYS
+〔動画〕|VIDEO
+〔町工場〕|FACTORY
+〔直接/予約〕|BOOK/DIRECT
+〔空き家〕|EMPTY/HOMES
+〔車検〕|CAR/CHECK
+〔1枚に〕|ON ONE/PAGE
+〔広告〕|ADS
+〔SNS〕|SOCIAL
+〔3か月〕|3/MONTHS
+〔育てる〕|GROW/YOUR TEAM
+〔数字/5つ〕|5/NUMBERS
+〔原因/7つ〕|7/CAUSES
+〔減らす〕|WORK/LESS
+〔5手順〕|5/STEPS
+〔採用？/外注？〕|HIRE OR/OUTSOURCE?
+〔ちがい〕|WHAT IS THE/DIFFERENCE?
+〔集客/点検〕|GROWTH/CHECK
+〔FDM/資料〕|FDM/GUIDE
+〔戦略〕|STRATEGY
+〔サイト/点検〕|WEBSITE/CHECK
+〔書き出す〕|WRITE IT/DOWN
+〔早見表〕|QUICK/GUIDE
+〔AI/検索〕|AI/SEARCH
+〔日本/進出〕|ENTER/JAPAN
+まずはこの6本。上から順に進め。|Start with these six. Take them in order.
+この記事を読む|Read this article
