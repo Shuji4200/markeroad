@@ -205,6 +205,7 @@ if S:
     desc='集客と受注の手順を伝えるWebメディアの確認用サイト。記事、比較、ひな形、60秒診断を、目的、業種、言葉から探せる。青い標識と黄色の線、記事ごとの表紙絵が並ぶ、道路の標識のような見た目。'
     open(OUT+'/index.html','w').write(f'<!DOCTYPE html>\n<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{E(NAME)}</title><meta name="claude:search" content="{desc}">{font(*L_.ALL)}<style>\n{css}</style></head><body data-single="1">\n<div class="pv"><div class="in">公開前の確認用です。Preview before launch.</div></div>{w(head,"")}\n<main>{secs}</main>{w(foot)}\n<script>{js}</script>{snap}</body></html>')
 else:
+    import hashlib;VER=hashlib.md5((css+js).encode()).hexdigest()[:8]
     open(OUT+'/style.css','w').write(css);open(OUT+'/site.js','w').write(js)
     for i,(t,d,h,n,l) in P.items():
         f='index.html' if i=='top' else i+'.html';u=f'{BASE}/{"" if i=="top" else f}';l=L_.BY[l];b=L_.base(i);ti=t if b=='top' else f'{t}｜{NAME}' if l.ja else f'{t} | {NAME_EN}'
@@ -212,7 +213,7 @@ else:
         seo=f'<link rel="canonical" href="{u}"><meta property="og:url" content="{u}"><meta property="og:image" content="{BASE}/{ogi}">' if BASE else '<meta name="robots" content="noindex">'
         if BASE: seo+=J(f'<link rel="alternate" hreflang="{g}" href="{BASE}/{"" if x=="top" else x+".html"}">' for g,x in [(y.tag,y.id(b)) for y in L_.ALL]+[('x-default',b)])
         ld=J(f'<script type="application/ld+json">{json.dumps(x,ensure_ascii=False)}</script>' for x in LD.get(i,[]))
-        open(f'{OUT}/{f}','w').write(f'<!DOCTYPE html>\n<html lang="{l.tag}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{E(ti)}</title><meta name="description" content="{E(d)}"><meta property="og:title" content="{E(t)}"><meta property="og:description" content="{E(d)}"><meta property="og:type" content="{"article" if i in LD else "website"}"><meta property="og:site_name" content="{E(l.media)}"><meta name="twitter:card" content="summary_large_image">{seo}{font(l)}<link rel="stylesheet" href="style.css">{ld}</head><body>\n{fix(frame(head,l,i,n),i)}\n<main>{fix(h,i)}</main>\n{fix(frame(foot,l,i),i)}\n<script src="site.js"></script></body></html>')
+        open(f'{OUT}/{f}','w').write(f'<!DOCTYPE html>\n<html lang="{l.tag}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{E(ti)}</title><meta name="description" content="{E(d)}"><meta property="og:title" content="{E(t)}"><meta property="og:description" content="{E(d)}"><meta property="og:type" content="{"article" if i in LD else "website"}"><meta property="og:site_name" content="{E(l.media)}"><meta name="twitter:card" content="summary_large_image">{seo}{font(l)}<link rel="stylesheet" href="style.css?v={VER}">{ld}</head><body>\n{fix(frame(head,l,i,n),i)}\n<main>{fix(h,i)}</main>\n{fix(frame(foot,l,i),i)}\n<script src="site.js?v={VER}"></script></body></html>')
     open(OUT+'/robots.txt','w').write(f'User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n' if BASE else 'User-agent: *\nDisallow: /\n')
     if BASE: open(OUT+'/sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+J(f'<url><loc>{BASE}/{"" if i=="top" else i+".html"}</loc><lastmod>{ISO}</lastmod></url>' for i in P)+'</urlset>')
 L_.report()
