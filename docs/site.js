@@ -43,14 +43,6 @@ const r=a.getBoundingClientRect();bar.style.width=Math.min(100,Math.max(0,(inner
 let c='';a.querySelectorAll('h2[id]').forEach(h=>{if(h.getBoundingClientRect().top<160)c=h.id});all('.side .toc a',x=>x.classList.toggle('on',x.dataset.go===c))};
 const q=()=>t||(t=requestAnimationFrame(f));addEventListener('scroll',q,{passive:true});addEventListener('resize',q);addEventListener('hashchange',()=>setTimeout(q,50));q()}
 all('[data-up]',a=>a.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();scrollTo({top:0})}));
-// 路面の文字の動き（動きを減らす設定の人には出さない）
-if(!matchMedia('(prefers-reduced-motion:reduce)').matches){const H=document.documentElement;
-// 表紙の文字が、画面に入るとのびる
-if('IntersectionObserver'in window){H.classList.add('js');const io=new IntersectionObserver(l=>l.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in1');io.unobserve(x.target)}}),{rootMargin:'0px 0px -8% 0px'});all('.ec',e=>io.observe(e))}
-// トップの1行目が入れかわる
-all('.r1',r=>{const l=[...r.children];let n=0;if(l.length>1)setInterval(()=>{if(document.hidden||!r.offsetParent)return;const o=l[n];l.forEach(x=>x.classList.remove('out'));o.classList.replace('on','out');n=(n+1)%l.length;setTimeout(()=>l[n].classList.add('on'),40)},2600)});
-// 道の白い線が、読み進めるのに合わせて流れる
-let w=0;addEventListener('scroll',()=>w||(w=requestAnimationFrame(()=>{w=0;H.style.setProperty('--s',-scrollY*.6+'px')})),{passive:true})}
 // 言語のメニュー（外を押すか Esc で閉じる）
 const shut=t=>all('details.lg[open]',d=>{if(!t||!d.contains(t)||t.closest('a'))d.open=false});document.addEventListener('click',e=>shut(e.target));document.addEventListener('keydown',e=>{if(e.key==='Escape')all('details.lg[open]',d=>{d.open=false;d.firstElementChild.focus()})});
 // 1ファイル版だけの画面の切りかえ

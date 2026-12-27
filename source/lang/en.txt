@@ -241,7 +241,6 @@ AIに自社の名前が出るか確かめる質問|Questions to check if AI name
 結果を見る|See the result
 最初に直す所|Fix this first
 今の状態|Where you are now
-オレンジのマスは「はい」の数です。「いいえ」と「不明」は同じに数えます。|Orange squares are “yes” answers. “No” and “Not sure” count the same.
 まず小さく試すこと|A small first test
 次に読む|Read next
 使うひな形|Template to use
@@ -1145,3 +1144,7 @@ AI|AI
 〔日本/進出〕|ENTER/JAPAN
 まずはこの6本。上から順に進め。|Start with these six. Take them in order.
 この記事を読む|Read this article
+
+# 銀の道（2026-12-27）
+道筋を、つくる。|Build your road.
+黒いマスは「はい」の数です。「いいえ」と「不明」は同じに数えます。|Black squares are “yes” answers. “No” and “Not sure” count the same.
