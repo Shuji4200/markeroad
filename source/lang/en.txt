@@ -1006,3 +1006,93 @@ MICHINARI（日本語）|MICHINARI (Japanese)
 大きく止まっている所は見つかりませんでした|We didn’t find a place where you are badly stuck
 次に人を増やす準備ができています。見つけてもらう所を広げます。|You are ready to bring in more people. Work on getting found.
 2問中{n}問が「はい」|“Yes” to {n} of 2
+
+# 新しい見た目で増えた文（2026-12-27）
+代理店、制作会社、<br>顧問、FDM。<br>どこに頼む？|Agency, studio,<br>adviser or FDM:<br>who to ask?
+見積もりのあと、<br>いつ、何を<br>連絡する？|After the quote:<br>when and what<br>to follow up
+急に集客の<br>担当になったら、<br>最初の30日|Suddenly in<br>charge of marketing?<br>Your first 30 days
+FDMは最初の<br>1か月で<br>何を見る？|FDM:<br>what we look at<br>in month one
+社長への<br>5つの質問|5 questions<br>for the owner
+AIに返信を<br>任せる前の<br>3つの線引き|Before AI<br>writes your replies:<br>3 rules
+インフルエンサーに<br>頼む前に決める<br>3つのこと|Before you pay<br>an influencer:<br>3 decisions
+ChatGPTに<br>自社の名前は<br>出る？|Does ChatGPT<br>mention<br>your company?
+日本で売れるか、<br>会社をつくる前に<br>確かめる|Will it sell<br>in Japan?<br>Test it first
+外注したのに、<br>社内に何も<br>残らない理由|You outsourced it.<br>Why does nothing<br>stay in-house?
+投稿が終わったら、<br>見る数字と<br>残すもの|After the post:<br>numbers to check,<br>things to keep
+コラム27本、<br>最初の月の<br>検索結果|27 columns:<br>search results<br>after one month
+海外の商品を<br>扱う前に<br>聞く10のこと|Before you carry<br>a foreign product:<br>10 questions
+AIO・AEO・<br>LLMOって何？|What are AIO,<br>AEO and LLMO?
+FDMの費用、<br>10社を比べる|FDM prices:<br>10 firms compared
+FDMの会社<br>8社を比べる|8 FDM firms<br>compared
+問い合わせ返信を<br>早くする|Reply faster<br>to enquiries
+外注から<br>社内へ引き継ぐ|From outsourced<br>to in-house
+リフォームの集客は<br>見積もりのあと|Renovation leads:<br>after the quote
+建設会社の<br>直接受注|Direct orders for<br>construction firms
+応募から<br>3日間の動き方|The 3 days after<br>an application
+動画制作会社の<br>受注|Winning work for<br>video studios
+町工場の<br>新しい取引先|New clients for<br>small factories
+旅館・ホテルの<br>直接予約|Direct bookings<br>for hotels
+空き家の<br>相談を増やす|More enquiries on<br>empty homes
+車検の<br>入庫を増やす|More vehicle<br>inspections
+FDMは<br>何をする人？|What does<br>an FDM do?
+PMFとABM、<br>どちらから？|PMF or ABM:<br>which first?
+BtoB戦略を<br>1枚にまとめる|B2B strategy<br>on one page
+Web広告の<br>種類と選び方|Online ads:<br>types and choices
+SNSの<br>選び方|Choosing your<br>social media
+最初の3か月で<br>やること|What to do in<br>your first 3 months
+担当を育てる<br>6か月|Train a marketer<br>in 6 months
+代理店に聞く<br>5つの数字|5 numbers to ask<br>your agency
+問い合わせが<br>来ない7つの原因|7 reasons for<br>no enquiries
+AIで減らせる<br>業務|Work AI can<br>take off you
+新サービスを<br>つくる5手順|New service<br>in 5 steps
+採用か、<br>外注か|Hire<br>or outsource?
+外部CMOって<br>何？|What is an<br>outside CMO?
+CMO、顧問、<br>代理店の違い|CMO, adviser,<br>agency: compared
+集客とAIの<br>チェックリスト|Marketing and AI<br>checklist
+FDM<br>サービス資料|FDM<br>service guide
+BtoB<br>戦略シート|B2B<br>strategy sheet
+ホームページ<br>チェックリスト|Website<br>checklist
+最初の3か月<br>ガイド|Your first<br>3 months: a guide
+AIで減らす業務<br>書き出しシート|Work for AI:<br>worksheet
+Web広告・SNS<br>早見表 2026|Ads and social<br>at a glance 2026
+AI検索の<br>基本|AI search:<br>the basics
+日本進出<br>サービス資料|Entering Japan:<br>service guide
+マーケティングを、<br>道順で学ぶ。|Learn marketing,<br>one stop at a time.
+学びたい人のためのマーケメディア|A marketing magazine for people who want to learn
+何から始めるか迷わないように、マーケの手順を一本の道に並べました。記事もひな形も、会員登録なしで読めます。|Not sure where to start? We put the steps of marketing in order, like stops on a road. Read every article and template without signing up.
+探す|Search
+学びたいことを入れる|What do you want to learn?
+集客から受注までの道|The road from first visit to first order
+検索、AI、SNS、広告|Search, AI, social media, ads
+ホームページ、フォーム、応募|Websites, forms, applications
+返信、見積もり、そのあとの連絡|Replies, quotes, follow-ups
+引き継ぎ、AIのルール、育て方|Handover, AI rules, training
+費用、会社の選び方、始める順番|Costs, choosing a firm, where to start
+海外の商品と、日本の協力先|Foreign products and partners in Japan
+はじめての人は、この6本を順番に|New here? Read these six in order
+1本ずつ進むと、最初の30日から引き継ぎまで、ひと通り分かります。|Go one by one and you will see the whole route, from your first 30 days to handing the work over.
+学びたいことから探す|Find what you want to learn
+言葉を押すと、その記事だけが並びます。|Press a word to see only those articles.
+3つの入り口|Three ways in
+FDMって何？|What is an FDM?
+会社の現場に入り、集客の仕組みを一緒につくる。新しいマーケターの働き方です。|A new way for marketers to work: join the company on site and build its marketing together.
+施策を知る|Get to know the tactics
+AI検索、広告、SNS、インフルエンサー。それぞれの始め方と、見る数字が分かります。|AI search, ads, social media, influencers: how to start each one and which numbers to watch.
+日本で売ってみる|Try selling in Japan
+会社をつくる前に、小さく試す。海外の商品を日本に届けるときの順番です。|Test small before you set up a company. The steps for bringing a foreign product to Japan.
+記事の数|Articles
+上へもどる|Back to top
+マーケティングを学びたい人のための、手順・比較・ひな形のメディア。|Steps, comparisons and templates for people who want to learn marketing.
+マーケティングやFDMを学びたい人のためのメディア。集客から受注までの手順、頼み先の比較、そのまま使えるひな形を、学びたいことや業種から探せます。|For people who want to learn marketing and FDM. Find steps, comparisons and ready-to-use templates by topic or industry.
+マーケティングやFDM、いろいろな施策を学びたい人。はじめて集客の担当になった人、会社の社長、日本で売りたい海外の会社にも役立ちます。|People who want to learn marketing, FDM and different tactics. It also helps first-time marketers, business owners and overseas companies that want to sell in Japan.
+AI検索|AI search
+SNS|social
+インフルエンサー|influencer
+ホームページ|website
+返信|reply
+引き継ぎ|handover
+AI|AI
+費用|cost
+外部CMO|CMO
+採用|hiring
+代理店|agency

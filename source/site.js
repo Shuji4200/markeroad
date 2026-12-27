@@ -25,14 +25,8 @@ if(mm){$('mo').addEventListener('click',()=>menu(1));$('mo-s').addEventListener(
 mm.addEventListener('keydown',e=>{if(e.key==='Escape'){menu(0);$('mo').focus()}if(e.key==='Tab'){const l=[...mm.querySelectorAll('a,button,input,summary')].filter(x=>x.offsetParent),a=l[0],z=l[l.length-1];if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}}});
 mm.addEventListener('click',e=>{if(e.target.closest('a'))menu(0)});
 const st=$('strip');$('stn').addEventListener('click',()=>{const end=st.scrollLeft+st.clientWidth>=st.scrollWidth-4;st.scrollTo({left:end?0:st.scrollLeft+st.clientWidth*.7})})}
-// トップの大きな写真（6秒ごとに切りかえ。止めるボタンつき）
-if($('hero')){const h=$('hero'),ss=[...h.querySelectorAll('article')],bs=[...h.querySelectorAll('.sln button:not(.hp)')];let n=0,x0=0;
-const show=i=>{n=(i+ss.length)%ss.length;ss.forEach((x,k)=>x.classList.toggle('on',k===n));bs.forEach((x,k)=>{x.classList.toggle('on',k===n);x.setAttribute('aria-pressed',k===n)})},
-play=o=>{h.classList.toggle('run',o);$('hp').setAttribute('aria-label',o?W(5):W(6));$('hp').querySelector('path').setAttribute('d',o?'M9 6v12M15 6v12':'M8 5l11 7-11 7z')};
-bs.forEach((b,i)=>b.addEventListener('click',()=>{show(i);play(false)}));h.addEventListener('animationend',e=>{if(e.animationName==='pg')show(n+1)});$('hp').addEventListener('click',()=>play(!h.classList.contains('run')));
-h.addEventListener('touchstart',e=>x0=e.touches[0].clientX,{passive:true});h.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>50){show(n+(d<0?1:-1));play(false)}},{passive:true});
-show(0);play(!matchMedia('(prefers-reduced-motion:reduce)').matches)}
-if($('hf'))$('hf').addEventListener('submit',e=>{e.preventDefault();const f='q:'+$('hq').value.trim();if(SINGLE){setF(f);menu(0);if(location.hash==='#'+ART)scrollTo(0,0);location.hash=ART}else location.href=ART+'.html?f='+encodeURIComponent(f)});
+// 言葉で探す（トップと全画面メニュー）
+for(const [fm,inp] of [['hf','hq'],['sf','sq']])if($(fm))$(fm).addEventListener('submit',e=>{e.preventDefault();const f='q:'+$(inp).value.trim();if(SINGLE){setF(f);if(mm)menu(0);if(location.hash==='#'+ART)scrollTo(0,0);location.hash=ART}else location.href=ART+'.html?f='+encodeURIComponent(f)});
 // 60秒診断：受注に近い所から順に見て、最初に止まっている所を1つ出す
 if($('dz')){const R=JSON.parse($('dzr').textContent),names=[11,12,13,14].map(k=>W(k));
 $('dz').addEventListener('submit',e=>{e.preventDefault();const v=[...Array(8)].map((_,i)=>$('dz').querySelector(`[name=q${i}]:checked`)?.value);const miss=v.findIndex(x=>!x);
@@ -42,6 +36,13 @@ $('dzt').textContent=s===undefined?W(8):r.t;$('dzp').textContent=s===undefined?W
 $('dzb').replaceChildren(...names.map((n,i)=>{const d=document.createElement('div');d.className='br';const l=document.createElement('span'),b=document.createElement('i');l.textContent=n;b.setAttribute('role','img');b.setAttribute('aria-label',W(10,ok[i].filter(Boolean).length));ok[i].slice().sort((a,b)=>b-a).forEach(y=>{const x=document.createElement('span');if(!y)x.className='n';b.append(x)});d.append(l,b);return d}));
 $('dzo').querySelectorAll('[data-r]').forEach(c=>c.hidden=+c.dataset.r!==(s??0));$('dzo').hidden=false;$('dzo').scrollIntoView({block:'start'});$('dzt').focus({preventScroll:true})});
 $('dza').addEventListener('click',()=>{$('dz').reset();$('dzo').hidden=true;$('q0-0').focus()});$('dzo').querySelectorAll('.ag').forEach(b=>b.addEventListener('click',()=>$('dza').click()))}}
+// 読んでいる所を、目次と上の線で知らせる
+{const bar=document.createElement('i');bar.id='pg';document.body.append(bar);let t=0;
+const f=()=>{t=0;const a=[...document.querySelectorAll('article.body')].find(x=>x.offsetParent);if(!a){bar.style.width=0;return}
+const r=a.getBoundingClientRect();bar.style.width=Math.min(100,Math.max(0,(innerHeight*.5-r.top)/r.height*100))+'%';
+let c='';a.querySelectorAll('h2[id]').forEach(h=>{if(h.getBoundingClientRect().top<160)c=h.id});all('.side .toc a',x=>x.classList.toggle('on',x.dataset.go===c))};
+const q=()=>t||(t=requestAnimationFrame(f));addEventListener('scroll',q,{passive:true});addEventListener('resize',q);addEventListener('hashchange',()=>setTimeout(q,50));q()}
+all('[data-up]',a=>a.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();scrollTo({top:0})}));
 // 言語のメニュー（外を押すか Esc で閉じる）
 const shut=t=>all('details.lg[open]',d=>{if(!t||!d.contains(t)||t.closest('a'))d.open=false});document.addEventListener('click',e=>shut(e.target));document.addEventListener('keydown',e=>{if(e.key==='Escape')all('details.lg[open]',d=>{d.open=false;d.firstElementChild.focus()})});
 // 1ファイル版だけの画面の切りかえ

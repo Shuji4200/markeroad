@@ -1088,3 +1088,93 @@ MICHINARI（日本語）|MICHINARI (tiếng Nhật)
 大きく止まっている所は見つかりませんでした|Không thấy chỗ nào bị tắc nhiều
 次に人を増やす準備ができています。見つけてもらう所を広げます。|Bạn đã sẵn sàng đón thêm người. Hãy mở rộng những nơi giúp bạn được tìm thấy.
 2問中{n}問が「はい」|{n} trên 2 câu trả lời "Có"
+
+# 新しい見た目で増えた文（2026-12-27）
+代理店、制作会社、<br>顧問、FDM。<br>どこに頼む？|Đại lý, studio,<br>cố vấn hay FDM:<br>nên chọn ai?
+見積もりのあと、<br>いつ、何を<br>連絡する？|Sau báo giá:<br>liên hệ khi nào,<br>nói gì?
+急に集客の<br>担当になったら、<br>最初の30日|Bỗng phụ trách<br>marketing?<br>30 ngày đầu tiên
+FDMは最初の<br>1か月で<br>何を見る？|FDM xem gì<br>trong tháng<br>đầu tiên?
+社長への<br>5つの質問|5 câu hỏi<br>cho giám đốc
+AIに返信を<br>任せる前の<br>3つの線引き|Trước khi để AI<br>trả lời khách:<br>3 ranh giới
+インフルエンサーに<br>頼む前に決める<br>3つのこと|Trước khi thuê<br>influencer:<br>3 điều cần chốt
+ChatGPTに<br>自社の名前は<br>出る？|ChatGPT có<br>nhắc tên<br>công ty bạn?
+日本で売れるか、<br>会社をつくる前に<br>確かめる|Bán được ở Nhật?<br>Hãy thử trước khi<br>lập công ty
+外注したのに、<br>社内に何も<br>残らない理由|Đã thuê ngoài,<br>sao nội bộ<br>không giữ lại gì?
+投稿が終わったら、<br>見る数字と<br>残すもの|Sau bài đăng:<br>số cần xem,<br>thứ cần giữ
+コラム27本、<br>最初の月の<br>検索結果|27 bài viết:<br>kết quả tìm kiếm<br>tháng đầu
+海外の商品を<br>扱う前に<br>聞く10のこと|Trước khi nhận<br>hàng nước ngoài:<br>10 câu cần hỏi
+AIO・AEO・<br>LLMOって何？|AIO, AEO,<br>LLMO là gì?
+FDMの費用、<br>10社を比べる|Chi phí FDM:<br>so sánh 10 công ty
+FDMの会社<br>8社を比べる|So sánh<br>8 công ty FDM
+問い合わせ返信を<br>早くする|Trả lời khách<br>nhanh hơn
+外注から<br>社内へ引き継ぐ|Bàn giao từ<br>thuê ngoài về nội bộ
+リフォームの集客は<br>見積もりのあと|Ngành sửa nhà:<br>sau khi báo giá
+建設会社の<br>直接受注|Đơn trực tiếp cho<br>công ty xây dựng
+応募から<br>3日間の動き方|3 ngày sau khi<br>có người ứng tuyển
+動画制作会社の<br>受注|Tìm đơn cho<br>studio video
+町工場の<br>新しい取引先|Khách mới cho<br>xưởng nhỏ
+旅館・ホテルの<br>直接予約|Đặt phòng trực tiếp<br>cho khách sạn
+空き家の<br>相談を増やす|Thêm khách hỏi<br>về nhà bỏ trống
+車検の<br>入庫を増やす|Thêm xe đến<br>kiểm định
+FDMは<br>何をする人？|FDM<br>làm những gì?
+PMFとABM、<br>どちらから？|PMF hay ABM,<br>làm gì trước?
+BtoB戦略を<br>1枚にまとめる|Chiến lược B2B<br>trên một trang
+Web広告の<br>種類と選び方|Quảng cáo online:<br>loại và cách chọn
+SNSの<br>選び方|Chọn mạng xã hội<br>phù hợp
+最初の3か月で<br>やること|Việc cần làm trong<br>3 tháng đầu
+担当を育てる<br>6か月|6 tháng đào tạo<br>người phụ trách
+代理店に聞く<br>5つの数字|5 con số cần<br>hỏi đại lý
+問い合わせが<br>来ない7つの原因|7 lý do<br>không có khách hỏi
+AIで減らせる<br>業務|Việc AI có thể<br>làm bớt
+新サービスを<br>つくる5手順|5 bước tạo<br>dịch vụ mới
+採用か、<br>外注か|Tuyển người<br>hay thuê ngoài?
+外部CMOって<br>何？|CMO thuê ngoài<br>là gì?
+CMO、顧問、<br>代理店の違い|CMO, cố vấn,<br>đại lý khác gì?
+集客とAIの<br>チェックリスト|Marketing và AI:<br>danh sách kiểm tra
+FDM<br>サービス資料|FDM:<br>tài liệu dịch vụ
+BtoB<br>戦略シート|B2B:<br>bảng chiến lược
+ホームページ<br>チェックリスト|Website:<br>danh sách kiểm tra
+最初の3か月<br>ガイド|3 tháng đầu:<br>hướng dẫn
+AIで減らす業務<br>書き出しシート|Việc giao cho AI:<br>bảng liệt kê
+Web広告・SNS<br>早見表 2026|Quảng cáo, mạng xã hội<br>tra nhanh 2026
+AI検索の<br>基本|AI search:<br>kiến thức cơ bản
+日本進出<br>サービス資料|Vào thị trường Nhật:<br>tài liệu dịch vụ
+マーケティングを、<br>道順で学ぶ。|Học marketing,<br>đi từng chặng.
+学びたい人のためのマーケメディア|Kênh marketing cho người muốn học
+何から始めるか迷わないように、マーケの手順を一本の道に並べました。記事もひな形も、会員登録なしで読めます。|Để bạn không phân vân nên bắt đầu từ đâu, chúng tôi xếp các bước marketing thành một con đường. Đọc mọi bài và mẫu mà không cần đăng ký.
+探す|Tìm
+学びたいことを入れる|Bạn muốn học gì?
+集客から受注までの道|Con đường từ khách biết đến tới đơn hàng
+検索、AI、SNS、広告|Tìm kiếm, AI, mạng xã hội, quảng cáo
+ホームページ、フォーム、応募|Website, biểu mẫu, ứng tuyển
+返信、見積もり、そのあとの連絡|Trả lời, báo giá, liên hệ sau đó
+引き継ぎ、AIのルール、育て方|Bàn giao, quy tắc AI, đào tạo
+費用、会社の選び方、始める順番|Chi phí, chọn công ty, thứ tự bắt đầu
+海外の商品と、日本の協力先|Hàng nước ngoài và đối tác Nhật
+はじめての人は、この6本を順番に|Mới bắt đầu? Đọc 6 bài này theo thứ tự
+1本ずつ進むと、最初の30日から引き継ぎまで、ひと通り分かります。|Đọc lần lượt, bạn sẽ nắm cả chặng đường từ 30 ngày đầu đến lúc bàn giao.
+学びたいことから探す|Tìm theo điều muốn học
+言葉を押すと、その記事だけが並びます。|Bấm vào một từ để chỉ xem các bài đó.
+3つの入り口|Ba lối vào
+FDMって何？|FDM là gì?
+会社の現場に入り、集客の仕組みを一緒につくる。新しいマーケターの働き方です。|Cách làm việc mới của marketer: vào tận nơi và cùng công ty xây dựng cách tìm khách.
+施策を知る|Tìm hiểu các cách làm
+AI検索、広告、SNS、インフルエンサー。それぞれの始め方と、見る数字が分かります。|AI search, quảng cáo, mạng xã hội, influencer: cách bắt đầu và con số cần xem.
+日本で売ってみる|Thử bán ở Nhật
+会社をつくる前に、小さく試す。海外の商品を日本に届けるときの順番です。|Thử nhỏ trước khi lập công ty. Đây là thứ tự đưa hàng nước ngoài vào Nhật.
+記事の数|Bài viết
+上へもどる|Lên đầu trang
+マーケティングを学びたい人のための、手順・比較・ひな形のメディア。|Các bước, so sánh và mẫu cho người muốn học marketing.
+マーケティングやFDMを学びたい人のためのメディア。集客から受注までの手順、頼み先の比較、そのまま使えるひな形を、学びたいことや業種から探せます。|Dành cho người muốn học marketing và FDM. Tìm các bước, so sánh và mẫu dùng ngay theo chủ đề hoặc ngành.
+マーケティングやFDM、いろいろな施策を学びたい人。はじめて集客の担当になった人、会社の社長、日本で売りたい海外の会社にも役立ちます。|Người muốn học marketing, FDM và nhiều cách làm khác. Cũng hữu ích cho người mới phụ trách marketing, chủ doanh nghiệp và công ty nước ngoài muốn bán ở Nhật.
+AI検索|AI
+SNS|mạng xã hội
+インフルエンサー|influencer
+ホームページ|website
+返信|trả lời
+引き継ぎ|bàn giao
+AI|AI
+費用|chi phí
+外部CMO|CMO
+採用|tuyển
+代理店|đại lý
