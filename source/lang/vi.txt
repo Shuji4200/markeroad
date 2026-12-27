@@ -241,6 +241,7 @@ AIに自社の名前が出るか確かめる質問|Câu hỏi để xem AI có n
 結果を見る|Xem kết quả
 最初に直す所|Chỗ cần sửa đầu tiên
 今の状態|Tình trạng hiện tại
+オレンジのマスは「はい」の数です。「いいえ」と「不明」は同じに数えます。|Ô màu cam là số câu trả lời "Có". "Không" và "Không rõ" được tính như nhau.
 まず小さく試すこと|Việc nên thử nhỏ trước
 次に読む|Đọc tiếp
 使うひな形|Mẫu nên dùng
@@ -1226,7 +1227,3 @@ AI|AI
 〔日本/進出〕|VÀO/NHẬT BẢN
 まずはこの6本。上から順に進め。|Bắt đầu với 6 bài này. Đi lần lượt.
 この記事を読む|Đọc bài này
-
-# 銀の道（2026-12-27）
-道筋を、つくる。|Mở lối đi riêng.
-黒いマスは「はい」の数です。「いいえ」と「不明」は同じに数えます。|Ô màu đen là số câu trả lời "Có". "Không" và "Không rõ" được tính như nhau.

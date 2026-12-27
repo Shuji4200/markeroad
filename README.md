@@ -1,22 +1,28 @@
 # マーケの道筋 サイト一式
 
-- `site/` … 公開用。中身をそのままサーバーに置く。
+- `docs/` … 公開用のページ。GitHub Pagesでは、このフォルダを公開元に選ぶ。
 - `source/` … 作り直すための元。
 
 ## 公開前にすること
 1. `source/config.json` の `name`（媒体名）、`name_en`（英語の媒体名）、 `base_url`（例 https://example.jp/）を入れる。
-2. `source/` で `python3 build.py` を実行すると `site/` ができる。
+2. `source/` で `python3 build.py` を実行すると `docs/` が作り直される。
 `base_url` が空の間は、検索に出ない設定（noindex）のまま。入れると外れ、サイトマップも出る。
 
 ## 直す場所
 - 記事と診断の文 `content.py` / コラム・資料・ひな形・施策の一覧 `data.json`
-- 見た目 `style.css`（銀の道。色は先頭の1か所）/ 表紙 `ec.py`（言葉と絵の一覧）/ 表紙の絵 `covers.mjs`（`node covers.mjs` で `img/road-*.webp` を作り直す。playwright-core と Chrome がいる）/ 回る立体 `road.js`（three.js 0.170、MIT。`three-LICENSE.txt`）/ 動き `site.js` / ページの組み立て `build.py`
+- 見た目 `style.css`（「路面の文字」の型。オレンジと黒。色は先頭の1か所） / 表紙の大きな文字 `ec.py`（言葉の一覧つき。「行/行」で書く。訳は `lang/*.txt` の 〔 〕 の行） / 動き `site.js` / ページの組み立て `build.py`
 - 確認用の1枚版は `python3 build.py single` → `single/`
 - 写真は `photos.py`（出どころの一覧つき）。取り込んだものが `photo/` に入る
 
-## 英語版
-- 日本語のページと同じ形で、`en-〇〇.html`（トップは `en.html`）が自動でできる。右上のボタンで、同じページの日本語と英語を行き来する。
-- 英文は `en/pages.txt` と `en/menu.txt` に「日本語|英語」で入っている。改行は `⏎`、前後の空白は `_`。
-- 日本語の文を直したら、同じ行の左側と英文も直す。英文がない文は、`python3 build.py` のときに一覧で出る。
-- インフルエンサー、日本でのテスト、AI検索の3記事は、海外の会社向けに書いた英語記事（`data.json`）を使う。
-- 英語の媒体名は `config.json` の `name_en`。
+## 7つの言語
+- 日本語、英語、繁体字（香港）、繁体字（台湾）、韓国語、簡体字、ベトナム語。ページ名の頭は `en` `hk` `tw` `ko` `zh` `vi`（例 `ko-check.html`、トップは `ko.html`）。日本語には付かない。
+- 文は `lang/〇〇.txt` に「もとの文|訳」で入っている。改行は `⏎`、前後の空白は `_`。
+- 日本語の文を直したら、6つの `lang/*.txt` の同じ行も直す。訳がない文は、`python3 build.py` のときに一覧で出る。
+- 言語を足すとき: `langs.py` の `LANGS` に1行足し、`lang/〇〇.txt` を作る。切りかえメニューと検索向けの言語の印は自動で付く。
+- 言語を外すとき: `LANGS` の1行を消す。
+- インフルエンサー、日本でのテスト、AI検索の3記事は、外国語では海外の会社向けに書いた版（もとは英語、`data.json`）を使う。
+- 外国語のトップは、日本市場参入を先に見せる。
+- 訳はClaudeが作った。公開前に、その言語を母語にする人の確認がいる。
+
+## 名前の親子関係
+株式会社MICHINARI → 事業部「道筋」 → メディア「マーケの道筋」（外国語では MarkeRoad）。事業部の名前は `config.json` の `division`。外国語の表記は `lang/*.txt` の「道筋事業部」の行。
