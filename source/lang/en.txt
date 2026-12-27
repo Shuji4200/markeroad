@@ -1,3 +1,6 @@
+# 英語の文。「もとの文|訳」。改行は ⏎、はしの _ は空白、{name} は媒体名。
+
+# ページとメニュー
 {name}｜Webマーケティングの手順・比較・ひな形|{name} | Web marketing steps, comparisons and templates
 マーケティングの担当がいない会社のためのメディア。集客から受注までの手順、頼み先の比較、そのまま使えるひな形を、目的や業種から探せます。|For companies in Japan with no marketing staff. Find step-by-step guides, comparisons of who to hire, and templates you can copy, by goal or by industry.
 {name} Webマーケティングの手順・比較・ひな形|{name}: web marketing steps, comparisons and templates
@@ -565,7 +568,7 @@ FDM、営業の進め方に強い会社|FDM, or a company strong in sales proces
 公開されている10社の月額|published monthly fees from ten companies
 、社外の責任者を置く形とのちがいは|_and_
 外部CMO・顧問・代理店の違い|outsourced CMOs, advisers and agencies
-にまとめています。|_(both in Japanese).
+にまとめています。| (in Japanese).
 小さく試す|Try it small
 今いちばん止まっている所を1つ書き、同じ5つの質問を2社に聞く。|Write down the one place you are most stuck, and ask two companies the same five questions.
 社内に残す|Keep in-house
@@ -671,7 +674,7 @@ SNSのアカウントを新しく増やすこと|Opening more social media accou
 広告費を増やすこと|Spending more on ads
 どれも、数字を見てから決めても遅くありません。先の3か月の進め方は、|You can decide on all of these after you’ve seen the numbers. For the next three months, read_
 最初の3か月でやること|what to do in the first three months
-で読めます。|_(in Japanese).
+で読めます。|.
 1週目の「持ち主の確認」だけを、今日30分でやる。|Spend 30 minutes today on week 1 only: check who owns what.
 4週間分の1枚の記録。次の担当にそのまま渡せる。|One page covering four weeks, ready to hand to the next person.
 ほかの仕事と兼ねています。何時間いりますか？|I have other work too. How many hours do I need?
@@ -954,3 +957,52 @@ MICHINARIは、海外の会社との面談に同席し、日本語と英語の�
 出典（2026年12月27日に確認）|Sources, checked on 27 December 2026
 名前の由来|Why the name
 今までマーケティングをしてこなかった会社が、マーケティングの力で売上を上げていく。そこまでの「道筋」を、順番に示すメディアです。|MarkeRoad is short for “marketing road”. We show companies that have never done marketing the way to higher sales, one step at a time.
+記事|Articles
+ひな形|Templates
+相談する|Contact
+すべての記事|All articles
+おもなメニュー|Main menu
+メニューを開く|Open menu
+記事の分け方|Topics
+右へ送る|Scroll right
+メニュー|Menu
+メニューを閉じる|Close menu
+検索：見積もり、AI、代理店|Search: quote, AI, agency
+すべてのメニュー|All pages
+マーケティングの担当がいない会社のための、手順・比較・ひな形のメディア。|Steps, comparisons and templates for companies with no marketing staff.
+運営：|Published by_
+このメディアについて|About this site
+プライバシーポリシー|Privacy policy (Japanese)
+使う|Use
+読む|Read
+「見つけてもらう」から直す|Start with getting found
+問い合わせのあとは、大きく止まっていないようです。まだ知らない人に見つけてもらう所から始めます。|What happens after an enquiry seems to be working. Start by reaching people who don’t know you yet.
+お客さまが聞きそうな質問を5つ作り、AIと検索で自社が出るかを見る。|Write five questions a customer might ask, and see if your company appears in AI answers and search.
+「問い合わせにつなげる」から直す|Start with getting enquiries
+来た人が、頼む前に迷って帰っているかもしれません。人を増やす前に、入口を直します。|Visitors may be getting confused and leaving before they ask. Fix the way in before you bring more people.
+自分のスマホで、サイトから問い合わせを最後まで送ってみる。|Send an enquiry through your own site on your phone, all the way to the end.
+「受注につなげる」から直す|Start with winning the order
+届いた相談を取りこぼしているかもしれません。広告費をかけずに、いちばん早く試せる所です。|You may be losing enquiries you already have. This is the quickest thing to test, with no ad spend.
+直近の問い合わせを3件書き出し、返信と見積もりの日付を並べる。|List your last three enquiries, with the dates of the reply and the quote side by side.
+「社内で続ける」から直す|Start with keeping it in-house
+今は回っていても、人が変わると止まるおそれがあります。やり方を残す所から始めます。|It works now, but it could stop when people change. Start by writing down how it’s done.
+くり返している作業を1つ選び、1ページの手順書にする。|Pick one task you repeat and turn it into a one-page manual.
+<br>東京都渋谷区恵比寿南3-1-1 いちご恵比寿グリーングラス6F|<br>6F Ichigo Ebisu Green Glass, 3-1-1 Ebisu-Minami, Shibuya-ku, Tokyo 150-0022, Japan
+
+# 画面の短い文
+運営：株式会社MICHINARI 道筋事業部|By Michisuji, a division of MICHINARI
+道筋事業部|Michisuji division
+株式会社MICHINARIの中に事業部「道筋」があり、その中にあるメディアが「マーケの道筋」です。|MarkeRoad is a publication of Michisuji, a division of MICHINARI Inc. “Michisuji” (道筋) is Japanese for the route that leads you somewhere.
+MICHINARI（日本語）|MICHINARI (Japanese)
+言語|Language
+言語を選ぶ|Choose a language
+コピーしました|Copied
+文を選んでコピーしてください|Select the text to copy
+{n}件|{n} results
+1件|1 result
+合うものがありません。言葉か条件を変えてください。|No results. Try another word or filter.
+自動の切りかえを始める|Start the slideshow
+{n}問目がまだです。分からないときは「不明」を選んでください。|Question {n} is not answered yet. If you don’t know, choose “Not sure”.
+大きく止まっている所は見つかりませんでした|We didn’t find a place where you are badly stuck
+次に人を増やす準備ができています。見つけてもらう所を広げます。|You are ready to bring in more people. Work on getting found.
+2問中{n}問が「はい」|“Yes” to {n} of 2
