@@ -1,0 +1,956 @@
+{name}｜Webマーケティングの手順・比較・ひな形|{name} | Web marketing steps, comparisons and templates
+マーケティングの担当がいない会社のためのメディア。集客から受注までの手順、頼み先の比較、そのまま使えるひな形を、目的や業種から探せます。|For companies in Japan with no marketing staff. Find step-by-step guides, comparisons of who to hire, and templates you can copy, by goal or by industry.
+{name} Webマーケティングの手順・比較・ひな形|{name}: web marketing steps, comparisons and templates
+マーケティング|Marketing
+インフルエンサーに頼む前に決める3つのこと|Three things to decide before you pay an influencer in Japan
+記事を読む|Read the article
+FDMは、最初の1か月で何を見る？|What does an FDM look at in the first month?
+代理店、制作会社、顧問、FDM。集客はどこに頼む？困りごと別の選び方|Agency, web studio, adviser or FDM: who should you ask for help with marketing?
+日本市場参入|Entering Japan
+海外の商品が日本で売れるか、会社をつくる前に確かめる方法|How to test demand in Japan before you set up a company
+どこで止まっていますか|Where are you stuck?
+見つけてもらう|Get found
+問い合わせにつなげる|Get enquiries
+受注につなげる|Win the order
+社内で続ける|Keep it in-house
+新着記事|New articles
+見積もりのあと、いつ、何を連絡する？返事をもらう3回の型|What to send after a quote, and when: three messages that get a reply
+当日、3日後、10日後の連絡文つき|With messages for the same day, day 3 and day 10
+手順|How-to
+急に集客の担当になったら？最初の30日でやること|Suddenly in charge of marketing? What to do in the first 30 days
+ChatGPTに自社の名前が出るか、確かめる方法|Does AI search recommend you when people ask in Japanese?
+AIに返信を任せる前に決める、3つの線引き|Three lines to draw before you let AI write your replies
+コラムを27本出した最初の月、検索で何が起きたか|We published 27 columns. Here is what happened in search in the first month
+記事をすべて見る|See all articles
+どこから直すかを、60秒で決める|Find out what to fix first in 60 seconds
+8つの質問に答えると、最初に直す所と読む記事が出ます。|Answer eight questions to see what to fix first and which article to read.
+診断を始める|Start the check
+はじめての方は、この順番で|New here? Read these in order
+急に担当になった方と、社長が自分で見直すときのための6本です。|Six articles for people who have just been put in charge of marketing, and for owners who want to review it themselves.
+4週間の予定表つき|With a four-week plan
+ガイド|Guide
+問い合わせのあとを見直す、社長への5つの質問|Five questions for owners about what happens after an enquiry
+5分で答えられる質問表つき|With a question sheet you can fill in in five minutes
+問い合わせ10件を書き出す表つき|With a sheet for listing ten enquiries
+そのまま使える指示文つき|With a prompt you can copy
+外注しているのに、社内に何も残らないのはなぜ？|Why does nothing stay in your company when you outsource?
+契約前に決める、受け取るもの|What to agree to receive before you sign
+解説|Explainer
+業種別のコラム|Columns by industry (in Japanese)
+コラム|Column
+旅館・ホテルが公式サイトの直接予約を増やす4つの手順｜予約の入り方の平均つき|Four steps to more direct bookings for ryokan and hotels, with average booking channels
+旅館や小さなホテルが直接予約を増やすには、公式で予約する理由を1つ決め、公式サイトの迷う所をなくし、泊まった方に次の理由を届けます。予約経路の全国平均と、お礼のひな形をまとめました。|To win more direct bookings, a small inn picks one reason to book direct, removes the confusing parts of its website, and gives past guests a reason to return. Includes national averages by booking channel and a thank-you message template.
+町工場・部品加工の会社が新しい取引先からの問い合わせを増やす4つの手順｜加工事例のひな形つき|Four steps to more enquiries from new clients for machine shops and parts makers, with a case study template
+自動車整備工場が車検の入庫を増やす方法｜案内の時期とはがき・LINEの文面つき|How car repair shops can bring in more vehicle inspections, with reminder timing and postcard and LINE messages
+建設会社が紹介・元請け以外の受注を増やす4つの手順｜施工実績のひな形つき|Four steps for construction firms to win orders beyond referrals and main contractors, with a project page template
+不動産会社が空き家の売却相談を増やす方法｜返信と査定説明書のひな形つき|How estate agents can get more enquiries about selling empty houses, with reply and valuation templates
+コラムをすべて見る（27本）|See all 27 columns
+よく読まれているコラム|Most read columns (in Japanese)
+外部CMOとは？役割・費用相場・社員を採用する場合との比較【中小企業向け】|What is an outsourced CMO? Role, typical fees and how it compares with hiring, for smaller companies
+FDM（現場に入るマーケター）の会社を比較｜国内8社の得意な相手・料金と選び方【2026年12月】|FDM companies compared: eight firms in Japan, who they suit, fees and how to choose (December 2026)
+ホームページから問い合わせが来ない理由と直す順番｜7つの原因とチェック方法|Why your website gets no enquiries, and what to fix first: seven causes and how to check them
+Web広告の種類と選び方：検索広告・SNS広告・動画広告のちがい【図解】|Types of web advertising and how to choose: search, social and video ads, with diagrams
+マーケティングの担当がいない中小企業が、最初の3か月でやること|No marketing staff? What a smaller company should do in the first three months
+2026年11月27日〜12月26日に、運営会社MICHINARIのサイトで見られた回数の順です。|Ranked by views on the website of our publisher, MICHINARI, from 27 November to 26 December 2026.
+業種から探す|Browse by industry
+建設・リフォーム|Construction and renovation
+旅館・ホテル|Ryokan and hotels
+製造業|Manufacturing
+飲食店|Restaurants
+人材派遣|Staffing
+動画制作|Video production
+不動産|Real estate
+自動車整備|Car repair
+そのまま使えるひな形|Templates you can copy
+会員登録も入力もいりません。コピーして、自社の言葉に直して使えます。|No sign-up and no form. Copy one and change it into your own words.
+進め方・頼み方を決める|Choose how to start
+契約の前に聞く5つの質問|Five questions to ask before you sign
+1. 最初の1か月で、具体的に何をしますか⏎2. 毎月、だれが何時間くらい動きますか⏎3. 広告やアクセス解析の管理画面は、当社の持ち物になりますか⏎4. 契約が終わったとき、何を受け取れますか⏎5. うまくいかなかったとき、いつ、どう見直しますか|1. What exactly will you do in the first month?⏎2. Who will work on this, and for how many hours a month?⏎3. Will the ad and analytics accounts belong to us?⏎4. What will we receive when the contract ends?⏎5. If it isn’t working, when and how will we review it?
+コピー|Copy
+使い方を読む|How to use it
+見積もり後の連絡文（3回分）|Messages after a quote (three)
+【当日】⏎〇〇様⏎先ほど、お見積もりをメールでお送りしました。届いていますでしょうか。⏎金額のうち、いちばん大きいのは〇〇の部分です。減らす方法もありますので、気になる所があればお知らせください。⏎⏎【3日後】⏎〇〇様⏎お見積もりについて、よくいただく質問を1つお伝えします。⏎「〇〇は含まれていますか」という点です。今回のお見積もりには（含まれています／含まれていません）。⏎ほかに、分かりにくい所はありましたか。⏎⏎【10日後】⏎〇〇様⏎ご検討の状況をうかがいたく、ご連絡しました。次のうち、近いものの番号だけお返事いただけますか。⏎1. 進めたい　2. 迷っている　3. 時期を先にしたい　4. 今回は見送る⏎4の場合は、理由をひとことだけ教えていただけると助かります。|[Same day]⏎Dear ____,⏎I have just emailed you our quote. Did it reach you?⏎The largest part of the cost is ____. There are ways to bring it down, so tell me if anything concerns you.⏎⏎[Day 3]⏎Dear ____,⏎Here is one question we often get about our quotes:⏎“Is ____ included?” In this quote, it is (included / not included).⏎Was anything else unclear?⏎⏎[Day 10]⏎Dear ____,⏎I’m writing to ask where things stand. Could you reply with just the number closest to your situation?⏎1. We want to go ahead  2. We’re undecided  3. We want to do it later  4. Not this time⏎If it’s 4, a few words about the reason would help us.
+返信の下書きを頼むAIへの指示文|Prompt for drafting a reply with AI
+あなたは〇〇（業種）の問い合わせ担当です。⏎下の問い合わせに返す文の下書きを書いてください。⏎⏎・200字くらいで、ていねいに書く⏎・相手の質問に、最初の1文で答える⏎・分からないことは書かず、「確認して〇日までにご連絡します」とする⏎・値段と納期は約束しない⏎・最後に、こちらから聞きたいことを2つまで書く⏎⏎問い合わせ：⏎（名前、住所、電話番号を消してから貼る）|You handle enquiries for a ____ (type of business).⏎Write a draft reply to the enquiry below.⏎⏎- About 100 words, polite⏎- Answer their question in the first sentence⏎- If you don’t know something, don’t guess. Write “We will check and get back to you by ____”⏎- Don’t promise a price or a delivery date⏎- End with up to two questions we need to ask them⏎⏎Enquiry:⏎(Remove names, addresses and phone numbers before you paste)
+ひな形をすべて見る（13点）|See all 13 templates
+進む、直す、やめるを決める表つき|With a go, change or stop template
+海外の商品を扱う前に、相手の会社に聞く10のこと|Ten things to ask an overseas company before you sell its product in Japan
+最初の面談で使える質問つき|With questions for the first meeting
+もっと見る|See more
+社長の話|Owners’ stories
+広島、福岡、東京の会社に、問い合わせのあとの工夫を聞く取材シリーズです。最初に出てくれる会社を探しています。|An interview series that asks companies in Hiroshima, Fukuoka and Tokyo what they do after an enquiry comes in. We are looking for the first companies to take part.
+広島・町工場|Hiroshima, machine shop
+見積もりの返信は、だれが、どのくらいで返していますか？|Who replies about quotes, and how quickly?
+取材を受ける|Take part
+福岡・飲食店|Fukuoka, restaurant
+地元の発信者に頼んで、来店は変わりましたか？|Did working with a local creator bring more people in?
+広島・旅館・ホテル|Hiroshima, ryokan or hotel
+公式サイトの予約を増やすために、何をしましたか？|What did you do to get more bookings on your own website?
+東京・担当が辞めた会社|Tokyo, company whose marketer left
+引き継ぎがない所から、何を最初に直しましたか？|With no handover, what did you fix first?
+どれも募集中の枠です。写真はイメージで、取材先の会社ではありません。|All of these places are still open. The photos are for illustration and don’t show the companies we interview.
+取材の進め方を見る|See how the interviews work
+無料の資料|Free resources
+資料|Resource
+売上につながる 集客・AI活用 チェックリスト|Marketing and AI checklist for more sales
+集客・ホームページ・問い合わせ対応・AIの30問で、売上への道がどこで止まっているかを確かめられます。|Thirty questions on marketing, your website, enquiries and AI that show where the path to a sale is blocked.
+無料|Free, in Japanese
+集客・AI|Marketing and AI
+問い合わせが来る ホームページ チェックリスト|Checklist for a website that gets enquiries
+30の質問で、今のホームページのどこを直せば問い合わせが増えるかが分かります。|Thirty questions that show what to fix on your website to get more enquiries.
+HP改善|Website
+マーケ担当がいない会社の 最初の3か月ガイド|The first three months: a guide for companies with no marketing staff
+専任がいなくても週2時間で回る形に。何から始めて何をやらないか、3か月の順番をまとめました。|A plan that works on two hours a week: what to do first, what to leave out, and the order for three months.
+進め方|Getting started
+資料をすべて見る|See all resources
+運営会社に相談できること|What our publisher can help with
+記事の内容を、自社で一緒に進めてほしい会社へ。|For companies that want to put an article into practice with someone.
+できること|Services
+現場に入り、返信や見積もりの仕組みをつくって、社内に渡します。|We work on site, set up how you reply and quote, then hand it over to your team.
+見つけてもらう所から受注まで、数字を見ながらつなげます。|We connect every step from getting found to winning the order, checking the numbers as we go.
+海外企業が、会社をつくる前に日本で試すのを支えます。|We help overseas companies test Japan before they set up a company here.
+できることをすべて見る|See all services
+うちなら何から始める？|Where should your company start?
+頼むことが決まっていなくても大丈夫です。相談は無料で、株式会社MICHINARIがお答えします。|You don’t need to know what to ask for. A first talk is free, and MICHINARI Inc. will answer you.
+無料で相談する|Talk to us for free
+LINEで聞く|Ask on LINE
+おすすめの記事|Featured articles
+自動の切りかえを止める|Stop the slideshow
+記事を探す|Find an article
+記事、コラム、資料を、種類、柱、目的、業種、言葉から探せます。|Search articles, columns and resources by type, topic, goal, industry or keyword.
+トップ|Home
+「コラム」と「資料」は、運営会社MICHINARIのサイトで開きます。|Columns and resources open on the website of our publisher, MICHINARI. They are in Japanese.
+しぼり込む|Filter
+種類|Type
+比較|Comparison
+実験の記録|Our own test
+柱|Topic
+目的|Goal
+日本で売り始める|Start selling in Japan
+業種|Industry
+条件を消す|Clear filters
+6つの頼み先の比較表と、契約の前に聞く質問つき|With a table comparing six options, and questions to ask before you sign
+費用の目安と、そのまま使える依頼文つき|With a request you can send in Japanese
+そのまま使える質問5つつき|With questions you can copy
+インフルエンサーの投稿が終わったら、見る数字と残すもの|After an influencer’s post: which numbers to check and what to keep
+次も頼むかを決める表つき|With a sheet for deciding whether to work together again
+自社サイトの数字と、記録の表つき|With figures from our own site and a record sheet
+AIO・AEO・LLMOとは？違いとSEOとの関係、今日からできる対策をわかりやすく解説|What are AIO, AEO and LLMO? How they differ, how they relate to SEO, and what you can do today
+AIO・AEO・LLMOは、AIの答えの中で自社の情報が使われ、紹介されるようにする取り組みです。3つの言葉のちがい、SEOとの関係、Googleの考え方、今日からできる10のチェックと結果の確かめ方を、図と表でまとめました。|AIO, AEO and LLMO are all about having your information used in AI answers. This column covers the three terms, how they relate to SEO, Google’s position, and ten checks you can do today, with diagrams and tables.
+FDMの費用相場と選び方｜公開されている10社の月額を比較【2026年12月】|What FDM support costs and how to choose: published monthly fees from ten companies (December 2026)
+FDM・FDEの支援は、公開されている料金では月20万〜66万円からが目安です。料金を公開している10社の月額と時間を一覧にし、1時間あたりで比べる方法、社員を採用する場合との比較、頼む前に聞きたい7つのことをまとめました。|Published fees for FDM and FDE support start at around 200,000 to 660,000 yen a month. This column lists monthly fees and hours for ten companies, shows how to compare them by the hour and against hiring, and gives seven things to ask first.
+FDM（Forward Deployed Marketer）を名乗る、または同じ考え方の国内8社を、得意な相手・特徴・公開料金で比べました。4つのタイプ別の合う会社、名前だけのFDMを見分ける3つの質問、頼まないほうがよい場合もまとめています。|We compared eight companies in Japan that offer FDM (Forward Deployed Marketer) support or work the same way, by who they suit, what they do and published fees. Includes four company types, three questions that reveal an FDM in name only, and when not to hire one.
+問い合わせ対応を早くする仕組みの作り方｜返信のひな形3つとAIへの指示文つき|How to reply to enquiries faster, with three reply templates and an AI prompt
+問い合わせへの返信が遅れる原因の見つけ方と、管理表、返信のひな形3つ、AIへの指示文、返信のあとの連絡の決め方をまとめました。マーケティングや営業の担当がいない会社でも、2週間で始められる手順です。|How to find out why replies are slow, with a tracking sheet, three reply templates, an AI prompt and a follow-up plan. You can start in two weeks, even with no marketing or sales staff.
+外注を「社内に渡して終わる」ための引き継ぎ5つの条件｜1ページ手順書のひな形つき|Five conditions for a handover that really ends outsourcing, with a one-page manual template
+外部のマーケティング支援やAIの仕組みを、社内だけで回せるようにするための5つの条件と確かめ方をまとめました。そのまま使える1ページ手順書のひな形、3か月の進め方、契約の前に確かめることも紹介します。|Five conditions, and how to check them, for running outside marketing support or AI tools with your own team. Includes a one-page manual template, a three-month plan and what to check before you sign.
+リフォーム会社・工務店の集客は「見積もりのあと」から直す｜返信・見積もり・連絡のひな形つき|Marketing for renovation firms and builders starts after the quote, with reply, quote and follow-up templates
+リフォームで会社を選んだ理由の1位は「担当者の対応・人柄」でした。問い合わせから現地調査、見積もり、その後の連絡まで、止まりやすい所の見つけ方と直し方を、ひな形3つと一緒にまとめました。|The top reason people chose a renovation company was how the staff treated them. This column shows where things tend to stall, from enquiry to site visit, quote and follow-up, and how to fix it, with three templates.
+建設会社が直接の受注を増やすには、受けたい工事を1つ決め、施工実績を発注する側の言葉で見せ、見積もり依頼に早く答えることが大切です。担当者がいない会社でも進められる3か月の手順をまとめました。|To win more direct orders, a construction firm picks one type of job it wants, describes past work in the client’s words, and answers quote requests quickly. A three-month plan that works even without dedicated staff.
+人材派遣会社の応募対応｜応募から3日間の動き方と連絡文のひな形で登録を増やす|Handling applicants at staffing agencies: what to do in the first three days, with message templates
+派遣で働く人の74%は複数の派遣会社に登録しています。求人広告を増やす前に、応募が届いてから登録が終わるまでを見直す手順、連絡文のひな形、毎週見る数字をまとめました。|In Japan, 74% of agency workers are registered with more than one agency. Before you buy more job ads, review what happens between application and registration. Includes message templates and numbers to check each week.
+動画制作会社が直接の受注を増やす方法｜納品のあとの提案と、提案書のひな形|How video production companies can win more direct work, with a proposal template for after delivery
+動画制作会社が直接の受注を増やすには、納品したお客さまへの次の提案と、動画の使い方まで入れた見積もりが近道です。納品のあとの動き方、提案書や返信のひな形、組む相手との決めごとをまとめました。|The short way to more direct work is a next proposal to clients you have delivered to, and a quote that includes how the video will be used. Covers what to do after delivery, proposal and reply templates, and what to agree with partners.
+町工場が新しい取引先を増やすには、得意な加工を1文で伝え、加工事例を5件載せ、図面が届いた日に返事をすることが大切です。発注担当者への調査をもとに、ひな形と3か月の進め方をまとめました。|To win new clients, a machine shop describes its best process in one sentence, shows five examples, and replies the day a drawing arrives. Based on surveys of buyers, with templates and a three-month plan.
+空き家の持ち主の約4割は「空き家のまま持つ」と考えています。売ると決める前の相談の入り口をつくり、査定の理由を伝え、半年ごとに連絡する進め方を、国の調査とひな形つきでまとめました。|About 40% of people who own an empty house plan to keep it as it is. This column shows how to offer advice before they decide to sell, explain the valuation and get in touch every six months, using a government survey and templates.
+自動車整備工場が車検を増やすには、新しいお客さまを値引きで集める前に、一度来た方へ3か月前・2か月前・1か月前に案内を届けます。2か月前から受けられる新しい決まりに合わせた文面をまとめました。|Before discounting to attract new customers, contact past ones three, two and one months before their inspection is due. The messages reflect the new rule that allows inspections from two months ahead.
+FDMは具体的に何をする？1か月の作業と、つくるものの実物を公開|What does an FDM actually do? One month of work and the real documents
+FDM（現場に入るマーケター）が実際にすることを、リフォーム会社の例で公開します。問い合わせ10件の表、一緒に試す日の4時間、連絡文、AIへの指示文、手順書の実物と、8業種で最初の1か月にすることをまとめました。|What an FDM (Forward Deployed Marketer) does, using a renovation company as the example: a sheet of ten enquiries, a four-hour working day, messages, an AI prompt and a manual, plus first-month tasks for eight industries.
+PMFとABMのちがいと使い分け｜中小企業はどちらから始める？2つの質問で決める方法【図解】|PMF or ABM: which should a smaller company start with? Two questions to decide, with diagrams
+PMFは商品が必要とされ続けている状態、ABMは取引したい会社を決めて深く関わる進め方です。中小企業がどちらから始めるかを2つの質問で決める方法と、狙う会社の点数表、1社1枚シートのひな形をまとめました。|PMF means people keep needing your product. ABM means choosing the companies you want and building a relationship with them. Two questions tell you where to start, with a scoring sheet and a one-page plan for each company.
+BtoBマーケティングの戦略の立て方｜施策の前に決める4つと、1枚で書けるひな形|How to plan a B2B marketing strategy: four decisions to make first, with a one-page template
+BtoBマーケティングの戦略は、だれに・どんな価値を・どう届けるか・どの数字を見るかの4つを決めることです。担当がいない会社でも半日で書ける手順を、記入例、逆算の式、コピーして使える戦略シートつきで紹介します。|A B2B marketing strategy decides four things: who, what value, how to reach them and which numbers to watch. Steps you can finish in half a day, with examples, the maths and a sheet to copy.
+Web広告は検索広告・SNS広告・動画広告の3つに分けると選びやすくなります。媒体ごとの利用者数とよく使う年代、6つの課金パターン、アプリ広告（Apple Ads・Googleアプリキャンペーン）とAppsFlyer・Adjustでの計測、BtoB・BtoCでの選び方を、図と公表データでまとめました。|Choosing web ads is easier if you split them into search, social and video. Covers users and age groups for each platform, six ways you are charged, app ads (Apple Ads, Google App campaigns), tracking with AppsFlyer and Adjust, and how B2B and B2C differ.
+SNSマーケティングとは？会社に合うSNSの選び方（Instagram・X・TikTok・LinkedIn・Threads）|What is social media marketing? How to choose between Instagram, X, TikTok, LinkedIn and Threads
+SNSマーケティングは、SNSで会社を知ってもらい、お客さまとの関係を続けるための取り組みです。LINE・YouTube・X・Instagram・TikTok・Facebook・Threads・LinkedInの利用者数と年代、使われ方を比べ、会社に合うSNSの選び方を図でまとめました。|Social media marketing helps people get to know your company and stay in touch. Compares users, ages and use of LINE, YouTube, X, Instagram, TikTok, Facebook, Threads and LinkedIn in Japan, with a diagram for choosing.
+マーケティングの担当がいない中小企業が最初の3か月でやるべきことは「目標を数字にする」「今を計る」「ひとつに絞って試す」の3つです。1か月ごとにやることと、手元に残るもの、誰が進めるかの決め方をまとめました。|With no marketing staff, a smaller company should do three things in the first three months: turn the goal into a number, measure where it is now, and test one thing. Covers each month’s tasks, what you end up with and who leads.
+マーケティング担当を社内で育てる6か月の進め方｜外注との分け方と内製化のロードマップ|How to train an in-house marketer in six months: what to outsource and what to keep
+マーケティングの内製化は、判断と大事な作業を社内に残し、手間のかかる作業を外に任せる状態をつくることです。社内に残す仕事と任せる仕事の分け方、担当者1人を育てる6か月のロードマップをまとめました。|Bringing marketing in-house means keeping decisions and key work, and handing out the time-consuming tasks. How to divide the work, and a six-month plan for training one person.
+広告代理店に任せきりの会社が確かめたい5つの数字｜売上が伸びないときの見直し方|Five numbers to check if you leave everything to an ad agency and sales aren’t growing
+広告代理店に任せているのに売上が伸びないときは、代理店を変える前に「受注数」「問い合わせ率」「商談になった割合」「受注1件の費用」「前月から変えたこと」の5つの数字を確かめましょう。見方と、どこで止まっているかの見分け方をまとめました。|Before you change agencies, check five numbers: orders, enquiry rate, share that became sales talks, cost per order, and what changed since last month. How to read them and see where things stall.
+ホームページから問い合わせが来ない原因は「見られていない」「伝わっていない」「問い合わせしにくい」の3つの段階に分かれます。よくある7つの原因と、GA4・Search Consoleで確かめる方法、直す順番をまとめました。|A website gets no enquiries for one of three reasons: nobody sees it, it isn’t clear, or it’s hard to get in touch. Covers seven common causes, how to check them with GA4 and Search Console, and what to fix first.
+中小企業がAIで減らせる業務｜資料作成・議事録・問い合わせ対応・顧客管理から始める|Work a smaller company can cut with AI: documents, minutes, enquiries and customer records
+中小企業がAIで最初に減らしやすいのは、資料作成、議事録、問い合わせへの返信、顧客情報の整理の4つです。それぞれの減らし方と、始める前に決めておく3つのこと、浮いた時間の使い方をまとめました。|The four easiest things to cut with AI are documents, meeting minutes, replies to enquiries and customer records. How to do each one, three things to decide first, and how to use the time you save.
+今の事業に一本足す｜Web・AIで新しいサービスをつくる5つの手順|Add a new line to your business: five steps to a new service using the web and AI
+今の事業に新しいサービスを足すときは、今のお客さま・強み・実績を棚卸しし、Web・AIと組み合わせて案を出すのが近道です。案の出し方から、LP1枚と少額の広告で小さく試し、続けるか決めるまでの5つの手順をまとめました。|List your current customers, strengths and track record, then combine them with the web and AI. Five steps from ideas to a small test with one landing page and a little advertising, and deciding whether to continue.
+マーケティングの担当がいない会社が、採用か外注かを決める前に確かめたい5つのこと|No marketing staff? Five things to check before you choose between hiring and outsourcing
+マーケティングの担当がいない会社が人を採用する前に、「何を任せたいか」「判断の材料が社内にあるか」「採用以外の方法と比べたか」などを確かめておくと、採用の失敗を減らせます。5つの確認ポイントと、採用か外注かの判断の目安をまとめました。|Knowing what you want to hand over, whether you have the facts to decide, and whether you have compared other options makes a bad hire less likely. Five checks and a guide to choosing between hiring and outsourcing.
+外部CMOは、社外のマーケティング責任者が月額で戦略づくりから実行・進行管理までを担う形です。役割、費用の決まり方、社員を採用する場合との年間コストの比較、選び方を、中小企業の支援の現場からまとめました。|An outsourced CMO is an outside head of marketing on a monthly fee, covering strategy, execution and progress. Role, how fees are set, yearly cost against hiring, and how to choose, from our work with smaller companies.
+外部CMO・マーケ顧問・広告代理店の違いと選び方｜向いている会社・向いていない会社|Outsourced CMO, marketing adviser or ad agency: how they differ and which companies they suit
+外部CMO・マーケティング顧問・広告代理店は、どこからどこまでを持つかが違います。役割・費用・社内に残るものを比較し、自社に合う選び方を3つの質問で整理しました。|They differ in how much of the work they own. Compares role, cost and what stays in your company, with three questions to find the right fit.
+FDM（現場に入るマーケター） サービス資料|FDM (Forward Deployed Marketer) service guide
+FDMとは何か、代理店や顧問とのちがい、最初の3か月の進め方、業種ごとにすること、支援の段階と費用を21ページにまとめました。|Twenty-one pages on what an FDM is, how it differs from agencies and advisers, the first three months, work by industry, and support levels and fees.
+サービス資料|Service guide
+狙う会社を決める BtoB戦略シート|B2B strategy sheets: decide which companies to approach
+今のお客さまから、次に声をかける20社と伝えることを決める、書き込み式のシート6枚です。記入例と90日の計画表つき。|Six fill-in sheets for choosing the next 20 companies to approach and what to say, based on your current clients. With examples and a 90-day plan.
+戦略づくり|Strategy
+AIで減らせる業務 書き出しシート|Worksheet: tasks you can cut with AI
+社内の業務を書き出して仕分けるだけで、AIに任せられる業務と減らせる時間が見えてきます。|List and sort your tasks to see which ones AI can take on and how much time you could save.
+AI活用|Using AI
+Web広告・SNS 媒体ユーザー早見表 2026|Web ads and social media: users at a glance, 2026
+LINE・YouTube・Instagram・X・TikTokなどの利用者数、よく使う年代、広告のお金のかかり方を1冊にまとめました。|Users, main age groups and how ads are charged for LINE, YouTube, Instagram, X, TikTok and more, in one booklet.
+広告・SNS|Ads and social
+AIO・AEO・LLMOとは？ AI検索時代の見つけてもらい方|AIO, AEO and LLMO: how to be found in the age of AI search
+よく聞く3つの言葉のちがい、SEOとの関係、Googleの考え方、今日からできる10のチェックを12ページにまとめました。|Twelve pages on how the three terms differ, how they relate to SEO, Google’s position and ten checks you can do today.
+集客の基本|Marketing basics
+海外企業の 日本進出支援 サービス資料|Entering Japan: service guide for overseas companies
+会社をつくる前に日本で試す6週間のテスト、協力先探し、設立の段取り、日本での集客までを14ページにまとめました。|Fourteen pages on a six-week test before you set up a company, finding partners, planning the set-up and marketing in Japan.
+言葉で探す|Search by keyword
+例：見積もり、AI、代理店|e.g. quote, AI, agency
+返信、見積もり後の連絡、AIへの指示文、契約前の質問など、コピーして使えるひな形の一覧です。|All our templates to copy: replies, follow-ups after a quote, AI prompts, questions to ask before you sign and more.
+会員登録も入力もいりません。社内の資料に入れて使ってもかまいません。ほかのサイトや本にのせるときは、媒体名とページのURLを書いてください。|No sign-up and no form. You can use them in your own company documents. If you republish one on another site or in a book, please include our name and the page URL.
+すべて|All
+最初の30日の予定表|Plan for the first 30 days
+【1週目】持ち主を確かめる⏎・ホームページ、広告、SNS、Googleマップ、アクセス解析の管理画面：⏎・それぞれの持ち主と、ログインできる人：⏎⏎【2週目】数える⏎・先月の問い合わせの数（電話、メール、LINE、紹介）：⏎・そのうち受注になった数：⏎⏎【3週目】1つだけ直す⏎・いちばん日数があいている所：⏎・直すこと：⏎・始めた日：⏎⏎【4週目】残す⏎・変わったこと：⏎・やめたこと：⏎・来月すること（1つ）：|[Week 1] Check who owns what⏎- Website, ads, social media, Google Maps, analytics:⏎- The owner of each, and who can log in:⏎⏎[Week 2] Count⏎- Enquiries last month (phone, email, LINE, referral):⏎- How many became orders:⏎⏎[Week 3] Fix one thing⏎- Where the longest wait is:⏎- What to fix:⏎- Date started:⏎⏎[Week 4] Write it down⏎- What changed:⏎- What we stopped:⏎- One thing to do next month:
+問い合わせのあとを見直す質問表|Question sheet: what happens after an enquiry
+1. 問い合わせは、月に何件ありますか：⏎   （電話、メール、LINE、紹介を分けて）⏎2. 最初の返信まで、どのくらいかかりますか：⏎   （平日と休みの日を分けて）⏎3. 見積もりのあと、いつ、だれが連絡しますか：⏎4. 見積もり10件のうち、何件が受注になりますか：⏎5. この1年で、やめてよかったことは何ですか：⏎⏎すぐ答えられなかった番号：⏎来週までに数えること（1つだけ）：|1. How many enquiries do you get a month?⏎   (Phone, email, LINE and referrals separately)⏎2. How long does the first reply take?⏎   (Weekdays and days off separately)⏎3. After a quote, who follows up and when?⏎4. Out of ten quotes, how many become orders?⏎5. What are you glad you stopped doing this year?⏎⏎Questions we couldn’t answer right away:⏎One thing to count by next week:
+問い合わせ10件の書き出し表|Sheet for listing ten enquiries
+・問い合わせが届いた日と時間⏎・どこで知ってくれたか⏎・最初に返信した日と時間⏎・見積もりを出した日⏎・見積もりの後に連絡した日⏎・結果（受注、お断り、返事なし）⏎・返事がない理由の予想|- Date and time the enquiry arrived⏎- How they found us⏎- Date and time of the first reply⏎- Date the quote was sent⏎- Date of the follow-up after the quote⏎- Result (order, declined, no reply)⏎- Our guess at why there was no reply
+インフルエンサーへの依頼文|Request to an influencer
+〇〇様⏎⏎広島市で〇〇を営む、△△の□□です。⏎〇月〇日の投稿を拝見し、当店のお客さまに近い方が見ていると感じて、ご連絡しました。⏎⏎・お願いしたいこと：〇〇を食べて、投稿1本と短い動画1本⏎・来てほしいお客さま：平日の夜に来られる、市内の30代の方⏎・日にち：〇月〇日から〇日のあいだ⏎・お支払い：〇〇円（税込）と交通費。投稿の〇日後に振り込みます⏎・お願い：投稿に「PR」と入れてください。感想は、感じたとおりに書いてください⏎⏎ご興味があれば、見ている方の地域と年代が分かる画面を送っていただけますか。|Dear ____,⏎⏎I’m ____ from ____, a ____ in Hiroshima.⏎I saw your post of ____ and felt your followers are close to our customers, so I’m getting in touch.⏎⏎- What we’d like: try our ____ and make one post and one short video⏎- Who we want to reach: people in their 30s in the city who can visit on weekday evenings⏎- Dates: between ____ and ____⏎- Payment: ____ yen (tax included) plus travel, by bank transfer ____ days after the post⏎- Please add “PR” to the post, and write your honest opinion⏎⏎If you’re interested, could you send a screenshot showing where your viewers live and their ages?
+投稿のふり返りの表|Review sheet for a post
+・払った合計（謝礼、交通費、料理や部屋の代金）：　　　円⏎・投稿を見て来た予約：　　　件⏎・1件あたり（合計 ÷ 予約の数）：　　　円⏎・1組のお客さまから残る利益：　　　円⏎・次も頼むか：はい／条件を変えて頼む／いいえ⏎・理由を1文で：|- Total paid (fee, travel, cost of food or room): ____ yen⏎- Bookings that came from the post: ____⏎- Cost per booking (total ÷ bookings): ____ yen⏎- Profit from one group of customers: ____ yen⏎- Work together again: yes / yes, on different terms / no⏎- Reason, in one sentence:
+AIに自社の名前が出るか確かめる質問|Questions to check if AI names your company
+・広島市で、小さな会社のホームページを直してくれる会社は？⏎・福岡で、家族の集まりに使える個室のある店は？⏎・〇〇（地域）で、〇〇（困りごと）を相談できる会社を3つ教えて⏎・〇〇と〇〇のちがいは？　費用はいくらくらい？⏎・〇〇を頼む前に、確かめておくことは？|- Which companies in Hiroshima can fix a small company’s website?⏎- Which restaurants in Fukuoka have a private room for a family gathering?⏎- Name three companies in ____ (area) that can help with ____ (problem)⏎- What’s the difference between ____ and ____? How much do they cost?⏎- What should I check before I hire someone for ____?
+検索の数字の記録表|Record sheet for search figures
+・見た期間：⏎・記事の数と、出した日：⏎・検索に出た記事の数：⏎・表示の合計：⏎・クリックの合計：⏎・10位の近くにいる記事：⏎・次に直す記事（1本だけ）：⏎・もう一度数える日：|- Period:⏎- Number of articles, and dates published:⏎- Articles that appeared in search:⏎- Total impressions:⏎- Total clicks:⏎- Articles close to 10th place:⏎- The one article to fix next:⏎- Date to count again:
+今の外注契約を確かめる質問|Questions to check your current contract
+・管理画面の持ち主は、当社ですか⏎・契約が終わったら、何を受け取れますか⏎・来月から社内でやるとしたら、何が足りませんか|- Do we own the accounts?⏎- What will we receive when the contract ends?⏎- If we did this ourselves from next month, what would be missing?
+日本で売れるかの判断の表|Decision sheet: will it sell in Japan?
+・日本のだれに売りたいか：⏎・広告に使う上限の金額：⏎・見る期間：〇週間⏎・進む条件：問い合わせが〇件以上⏎・直す条件：見た人は多いが、問い合わせが〇件より少ない⏎・やめる条件：直しても〇件に届かない|- Who we want to reach in Japan:⏎- Most we will spend on ads:⏎- How long we will run it: ____ weeks⏎- Go if: ____ enquiries or more⏎- Change if: many visits, but fewer than ____ enquiries⏎- Stop if: still fewer than ____ after a change
+海外の会社に聞く10の質問|Ten questions for an overseas company
+1. 日本で、ほかに扱っている会社はありますか⏎2. うちだけが扱える期間や地域を決められますか⏎3. 日本で売るための許可や検査は、済んでいますか⏎4. 日本語の表示と説明書は、どちらが作りますか⏎5. 最低の注文数と、届くまでの日数は⏎6. 値段は、どの通貨で、いつまで変わりませんか⏎7. 送料、関税、保険は、どちらが払いますか⏎8. こわれた、届かないとき、だれがどう対応しますか⏎9. 写真や動画、お客さまの声を日本で使えますか⏎10. 契約を終えるとき、残った在庫はどうしますか|1. Does any other company in Japan sell your product?⏎2. Can we agree a period or area where only we sell it?⏎3. Are the permits and tests for selling in Japan complete?⏎4. Who prepares the Japanese label and manual?⏎5. What is the minimum order, and how long is delivery?⏎6. What currency are prices in, and how long are they fixed?⏎7. Who pays for shipping, duty and insurance?⏎8. If an item is broken or doesn’t arrive, who does what?⏎9. Can we use your photos, videos and customer reviews in Japan?⏎10. When the contract ends, what happens to leftover stock?
+60秒診断 どこから直す？|60-second check: what should you fix first?
+8つの質問に答えると、集客から受注までのどこから直すかと、読む記事、使うひな形が分かります。|Answer eight questions to see what to fix first between getting found and winning the order, which article to read and which template to use.
+どこから直すかを決める60秒診断|The 60-second check: decide what to fix first
+8つの質問に答えると、最初に直す所が1つ出ます。答えはこの画面の中だけで使い、どこにも送信しません。|Answer eight questions and get one thing to fix first. Your answers stay on this screen and are not sent anywhere.
+1. 問い合わせや予約が、月に5件より多く来ていますか|1. Do you get more than five enquiries or bookings a month?
+はい|Yes
+いいえ|No
+不明|Not sure
+2. 社名を知らない人が、検索やSNSから来ていますか|2. Do people who don’t know your company name find you through search or social media?
+3. サイトを見た人が、何を頼めるかを1分で分かりますか|3. Can a visitor to your website tell what you offer within a minute?
+4. この3か月で、自分のスマホから問い合わせを最後まで試しましたか|4. In the last three months, have you sent an enquiry from your own phone, all the way to the end?
+5. 最初の返信を、次の営業日までに返せていますか|5. Do you send the first reply by the next working day?
+6. 見積もりのあと、連絡する日と人が決まっていますか|6. After a quote, is it decided who follows up and when?
+7. 先月の問い合わせの数を、今すぐ言えますか|7. Can you say right now how many enquiries you had last month?
+8. 担当の人が休んでも、だれかが代われますか|8. If the person in charge is away, can someone else take over?
+結果を見る|See the result
+最初に直す所|Fix this first
+今の状態|Where you are now
+赤いマスは「はい」の数です。「いいえ」と「不明」は同じに数えます。|Red squares are “yes” answers. “No” and “Not sure” count the same.
+まず小さく試すこと|A small first test
+次に読む|Read next
+使うひな形|Template to use
+一緒に進めてほしいとき|If you’d like help
+結果を持って、そのまま相談できます。|You can bring this result straight to a talk with us.
+もう一度答える|Answer again
+この診断は、見直す順番を決めるための目安です。業種や商品によって、合わないことがあります。|This check is a guide to what to review first. It may not fit every industry or product.
+社長の話 取材を受けてくれる会社を募集|Owners’ stories: we are looking for companies to interview
+問い合わせのあとの工夫を社長に聞く取材シリーズ。広島、福岡、東京で最初の会社を募集しています。|An interview series about what companies do after an enquiry. We are looking for the first companies in Hiroshima, Fukuoka and Tokyo.
+問い合わせが来てから受注になるまでを、数字と実際の工夫で聞く取材シリーズです。最初の会社を探しているところで、公開した取材記事はまだありません。|An interview series on how an enquiry becomes an order, with real numbers and real practice. We are looking for the first companies, so there are no published interviews yet.
+話を聞きたい会社|Who we want to talk to
+どれも募集中の枠です。ほかの業種の会社も歓迎します。|All of these places are open. Other industries are welcome too.
+聞いてから公開するまで|From interview to publication
+聞く|Talk
+1時間ほど、会社かオンラインで話を聞きます。費用はかかりません。|We talk for about an hour, at your company or online. It costs nothing.
+渡す|Share
+気づいたことを1枚にまとめて、お渡しします。|We give you a one-page summary of what we noticed.
+確かめる|Check
+原稿をお見せします。出したくない数字と名前は消します。|You see the draft. We remove any numbers or names you don’t want published.
+のせる|Publish
+許可をもらった内容だけを公開します。|We publish only what you have approved.
+取材の席で、サービスの売り込みはしません。|We won’t try to sell you anything during the interview.
+取材記事にのせること|What an interview article includes
+記事の型です。実際の会社の話ではありません。|This is the outline, not a real company’s story.
+会社の紹介|The company
+地域、業種、人数、だれが集客をしているか|Area, industry, size and who does the marketing
+最初の3行|First three lines
+何に困り、何を変え、どうなったか|What was wrong, what changed and what happened
+やったこと|What they did
+順番、使った道具、かかった時間とお金|The order, the tools, and the time and money it took
+結果|Results
+前と後の数字と、測った期間|Numbers before and after, and the period measured
+うまくいかなかったこと|What didn’t work
+やめたこと、やり直したこと|What they stopped or did again
+まねできるもの|What you can copy
+返信の文や当番表など、ひな形を1つ|One template, such as a reply or a rota
+取材を受けたいと伝える|Tell us you’d like to take part
+先に5つの質問に答えてみる|Try the five questions first
+FDMとは 現場に入るマーケター|What is an FDM? A marketer who works inside your company
+FDM（Forward Deployed Marketer）の意味、代理店や顧問とのちがい、最初の1か月にすることを解説します。|What FDM (Forward Deployed Marketer) means, how it differs from agencies and advisers, and what happens in the first month.
+FDMは、現場に入るマーケター|An FDM is a marketer who works inside your company
+Forward Deployed Marketerの略です。会社の現場に入り、集客と営業まわりの仕組みを一緒につくり、社内の人だけで回せる形にして渡します。|It stands for Forward Deployed Marketer. An FDM comes into your company, builds your marketing and sales routines with you, and hands them over so your own team can run them.
+3つがそろうと、FDM|Three things make an FDM
+現場に入る|Work on site
+担当の方と同じ画面で、同じ数字を見ます。|We look at the same screen and the same numbers as your team.
+一緒につくる|Build together
+返信のひな形やAIへの指示文を、使いながら直します。|We improve reply templates and AI prompts while using them.
+社内に渡す|Hand over
+担当の方が一人で続けられるまで付き添います。|We stay until your team can carry on alone.
+1つ欠けると、別の頼み方になる|If one is missing, it’s a different service
+欠けていること|What’s missing
+近い頼み方|Closest service
+起きやすいこと|What tends to happen
+コンサル・顧問|Consultant or adviser
+計画は届くが、社内で動く人がいない|You get a plan, but nobody in the company to act on it
+アドバイザー|Adviser
+方向は決まるが、形にならない|You get a direction, but nothing gets built
+運用代行|Outsourced operations
+契約が終わると、元に戻る|When the contract ends, you’re back where you started
+FDMは新しい呼び名で、決まった定義はまだありません。ここではMICHINARIの考え方で説明しています。作業だけを任せたい会社には、代理店や制作会社の方が合います。|FDM is a new term with no fixed definition yet. This is how MICHINARI uses it. If you only want to hand out tasks, an agency or studio is a better fit.
+あわせて読みたいコラム|Related columns (in Japanese)
+MICHINARIのFDM支援を見る|See MICHINARI’s FDM support
+資料を無料で受け取る|Get the free guide
+マーケティング 見つけてもらい、受注までつなげる|Marketing: from getting found to winning the order
+AI検索、広告、SNS、インフルエンサーの始め方と、代理店の提案を判断するための数字の見方を伝えます。|How to start with AI search, ads, social media and influencers, and how to read the numbers to judge an agency’s proposal.
+見つけてもらい、受注までつなげる|From getting found to winning the order
+AI検索、広告、SNS、インフルエンサーの始め方と、提案が良いのかを自分で判断するための数字の見方を伝えます。|How to start with AI search, ads, social media and influencers, and how to read the numbers so you can judge a proposal yourself.
+インフルエンサーに頼むときの5つの段階|Five stages of working with an influencer
+投稿を頼んで終わりにせず、来店や問い合わせにつながったかまで見ます。|Don’t stop at the post. Check whether it brought visits or enquiries.
+目的を決める|Set the goal
+認知、来店、通販、採用のどれか|Awareness, visits, online sales or hiring
+人を選ぶ|Choose the person
+人数より、見ている人が合うか|Look at who follows them, not how many
+頼む|Make the request
+条件、投稿内容、PR表記をすり合わせる|Agree the terms, the content and the “PR” label
+受け止める|Be ready
+予約ページや返信の型を先に準備|Prepare the booking page and reply templates first
+次に生かす|Use what you learn
+結果を確かめ、手順書にして残す|Check the results and write them into a manual
+MICHINARIのマーケティング支援を見る|See MICHINARI’s marketing support
+日本市場参入 会社をつくる前に、売れるかを確かめる|Entering Japan: find out if it sells before you set up a company
+海外企業の日本市場参入を、小さなテスト、協力先探し、日本での集客の順に伝えます。|How overseas companies can enter Japan, in order: a small test, finding partners, then marketing in Japan.
+日本で売れるかを、会社をつくる前に確かめる|Find out if Japan will buy, before you set up a company
+海外企業の日本市場参入を、小さなテスト、協力先探し、日本での集客の順に伝えます。海外の商品を扱いたい日本の会社にも役立ちます。|How overseas companies can enter Japan, in order: a small test, finding partners, then marketing in Japan. Also useful for companies in Japan that want to sell overseas products.
+6週間で試す流れ|A six-week test
+1週目|Week 1
+だれに、何を約束するかを決める|Choose who to reach and what to promise
+2〜3週目|Weeks 2 to 3
+日本語のページを1枚つくる|Build one page in Japanese
+4〜5週目|Weeks 4 to 5
+少ない広告費で反応を見る|Run small ads and watch the response
+6週目|Week 6
+進む、直す、やめるを決める|Go, change or stop
+許可や表示の確認がいる商品は、準備にもっと時間がかかります。|Products that need permits or label checks take longer to prepare.
+MICHINARIの日本市場参入支援を見る|See how MICHINARI helps you enter Japan
+できること 集客の施策一覧|Services: what we can help with
+インフルエンサー起用、AI検索対策、返信の仕組みづくりなど、運営会社MICHINARIに相談できる施策の一覧です。|What you can ask our publisher, MICHINARI, to help with, including influencers, AI search and better replies.
+集客のことで、相談できること|What we can help with
+運営会社の株式会社MICHINARIが提供する支援の、短い一覧です。今受けられるのは29施策、準備中が11施策です。一部だけでも、まとめてでも相談できます。|A short list of the support our publisher, MICHINARI Inc., provides. 29 services are available now and 11 are in preparation. You can ask about one or several.
+広めてもらう|Spread the word
+SNSと人の力で知ってもらう|Get known through social media and people
+インフルエンサー起用|Influencer campaigns
+人選、依頼、投稿内容、結果の確認まで|Choosing people, requests, content and checking results
+地元の発信者の育成|Training local creators
+発信したい人を見つけ、仕事を通じて育てる|Finding people who want to create, and training them on real jobs
+準備中|In preparation
+ショート動画|Short videos
+企画、撮影、編集、投稿まで|Planning, filming, editing and posting
+SNSアカウント運用|Running social accounts
+Instagram、TikTokなどを毎月ふり返る|Monthly reviews of Instagram, TikTok and more
+PR・プレスリリース|PR and press releases
+記者に届く形にまとめて配信する|Written for journalists and sent out
+話題になる企画|Campaigns people talk about
+保存や共有をしたくなる企画を考える|Ideas people want to save and share
+招待・体験イベント|Invitation and trial events
+発信者やお客さまを招いて体験してもらう|Inviting creators and customers to try it
+投稿の広告活用|Using posts in ads
+許可を得た投稿を、広告や自社サイトで使う|Using posts, with permission, in ads and on your site
+探している人の候補に入る|Be on the shortlist
+AI検索対策（AIO）|AI search (AIO)
+ChatGPTなどの答えに名前が出る準備|Preparing for your name to appear in ChatGPT and other answers
+SEO記事|SEO articles
+検索される言葉を選び、記事にする|Choosing search terms and writing for them
+今ある記事の改善|Improving existing articles
+あと少しで上位の記事を直す|Fixing articles that are close to the top
+自社メディアの立ち上げ|Starting your own media site
+目的、記事の型、続け方まで決める|Purpose, article formats and how to keep going
+地図検索と口コミ|Map search and reviews
+Googleマップの情報と口コミを整える|Improving your Google Maps details and reviews
+Web広告|Web ads
+受注1件あたりの費用で判断する|Judged by the cost of each order
+サイトの技術点検|Technical site checks
+表示の速さや、検索への登録を直す|Fixing speed and search indexing
+比較記事への掲載依頼|Getting into comparison articles
+候補として紹介される場所を増やす|More places that name you as an option
+来た人が迷わず相談できる|Easy to ask, with no confusion
+ホームページ制作|Website design
+比べている人が決められるページにする|Pages that help people who are comparing to decide
+LP制作と改善|Landing pages
+広告から来た人の受け皿をつくる|A page for people who come from your ads
+フォームの見直し|Form review
+入力の項目とボタンの位置を直す|Better fields and button positions
+公式LINE|LINE official account
+友だち集めから相談までの流れをつくる|From adding friends to asking for advice
+診断コンテンツ|Quiz content
+質問に答えると合うプランが分かる|Answer questions and see which plan fits
+相談の前に受け取れる資料をつくる|Something to read before they talk to you
+オンラインセミナー|Online seminars
+企画、集客、終わったあとの連絡まで|Planning, promotion and follow-up
+ページの比較テスト|Page comparison tests
+動きを調べ、2つの案を比べて選ぶ|Studying behaviour and testing two versions
+届いた相談を取りこぼさない|Don’t lose the enquiries you get
+最初の返信|First reply
+AIの下書きで、返信までの時間を短く|Faster replies with AI drafts
+見積もり・提案書の型|Quote and proposal templates
+毎回ゼロからつくらない|No more starting from zero
+見積もり後の連絡|Follow-up after a quote
+送る日と文章を先に決める|Dates and wording decided in advance
+事例と営業資料|Case studies and sales material
+お客さまの声を1ページにまとめる|Customer voices on one page
+狙う会社への提案|Proposals to target companies
+次に声をかける20社を決める|Choosing the next 20 companies to approach
+2回目の提案|Second proposals
+今のお客さまに次の提案をする|A next offer for current customers
+メール配信|Email
+相手の関心に合わせて送り分ける|Different messages for different interests
+展示会のあとの連絡|Follow-up after trade shows
+名刺をその週のうちに商談へつなぐ|From business card to sales talk within the week
+数字とAIの仕組みを残す|Keep the numbers and AI tools in-house
+問い合わせの一覧表|Enquiry list
+電話もLINEも1か所に集める|Phone and LINE in one place
+計測の設定|Tracking set-up
+どこから問い合わせが来たかを数える|Counting where enquiries come from
+毎月の1枚レポート|One-page monthly report
+見る数字を5つほどにしぼる|About five numbers to watch
+AIで業務を楽に|Less work with AI
+くり返しの仕事を下書きまで任せる|Drafts for tasks you repeat
+AIのルールづくり|Rules for using AI
+入れてはいけない情報を決める|Deciding what must not be entered
+手順書と指示文|Manuals and prompts
+担当の方がそのまま使える形で渡す|Ready for your team to use as they are
+担当者の練習|Staff practice
+一人で回せるまで横で見る|We watch alongside until you can do it alone
+採用の応募対応|Handling job applicants
+応募から最初の電話までを早くする|Faster from application to first call
+くわしい内容をMICHINARIのサイトで見る|See the details on MICHINARI’s site
+合う会社|A good fit if
+マーケティングの担当がいない|You have no marketing staff
+問い合わせは来るのに、返信や見積もりが追いつかない|Enquiries come in, but replies and quotes can’t keep up
+外注をやめても続けられる形にしたい|You want to keep going after outsourcing ends
+ほかの会社の方が合う場合|Another company is a better fit if
+広告の運用や投稿の作業だけを任せたい|You only want to hand over ad operations or posting
+基幹システムやアプリを開発したい|You want a core business system or an app built
+毎日の常駐が必要|You need someone on site every day
+頼み先の比較を読む|Compare your options
+お役立ち資料|Free resources
+チェックリスト、戦略シート、媒体の早見表など、無料で受け取れる資料の一覧です。|All our free resources, including checklists, strategy sheets and a guide to ad platforms.
+MICHINARIのサイトで、会社名とご連絡先を入力すると受け取れます。すべて無料です。|Enter your company name and contact details on MICHINARI’s site to receive them. All are free and in Japanese.
+勉強会|Workshops
+集客の悩みをその場で直す、少人数の勉強会を準備しています。|We are preparing small workshops where you fix a marketing problem on the spot.
+集客の悩みを、その場で直す会|Workshops where you fix a marketing problem on the spot
+広島、福岡、オンラインで、少人数の会を準備しています。日にちと会場は、決まりしだいのせます。|We are preparing small groups in Hiroshima, in Fukuoka and online. Dates and venues will be posted once they are set.
+広島|Hiroshima
+インフルエンサーに頼む前の準備を、一緒に終わらせる|Finish your preparation before hiring an influencer, together
+飲食店と宿の方へ|For restaurants and inns
+福岡|Fukuoka
+Instagramから予約までの道を、参加者で直す|Fix the path from Instagram to booking, as a group
+飲食店とお店の方へ|For restaurants and shops
+オンライン|Online
+海外の商品を日本で売る前に、確かめることをそろえる|Get everything checked before you sell an overseas product in Japan
+海外の会社と、組みたい日本の会社へ|For overseas companies and the Japanese companies that want to work with them
+案内がほしい方は、LINEか相談ページで「会の案内希望」と、参加したい地域を送ってください。|To hear from us, send “workshop news” and the area you’d like to join, on LINE or through the contact page.
+LINEで送る|Send on LINE
+相談ページから送る|Send from the contact page
+運営と記事の約束|About us and our promises
+{name}の運営会社、読んでほしい人、数字や広告の書き方の約束です。|Who publishes {name}, who it’s for, and our rules on numbers and advertising.
+集客の仕事のやり方を、だれでも使える形にするためのメディアです。|We turn marketing work into methods anyone can use.
+運営|Publisher
+株式会社MICHINARI|MICHINARI Inc.
+読んでほしい人|Who it’s for
+マーケティングの担当がいない会社の社長と担当の方、日本で売りたい海外の会社|Owners and staff of companies with no marketing team, and overseas companies that want to sell in Japan
+取り上げること|What we cover
+FDM、マーケティング、日本市場参入の3つ|Three topics: FDM, marketing and entering Japan
+記事の約束|Our promises
+数字と出典|Numbers and sources
+公的な情報は、もとのページを確かめて、確かめた日と一緒にのせます。自分たちの数字には、測った期間を書きます。|We check public information at its source and give the date we checked it. For our own numbers, we state the period measured.
+やめたことや、やり直したことも書きます。|We also write about what we stopped or did again.
+取材先の許可|Interview approval
+会社名、写真、数字は、公開前に取材先に確認してもらいます。|Companies approve their name, photos and numbers before we publish.
+広告の表示|Advertising
+お金や商品を受け取った記事には、題名の近くに「PR」と書きます。|If we received money or goods for an article, it says “PR” near the title.
+自社のサービス|Our own services
+MICHINARIのサービスが出てくる比較には、運営会社であることを書きます。合わない場合も書きます。|When a comparison includes MICHINARI’s services, we say that it is our publisher. We also say when it’s not a good fit.
+AIの使い方|How we use AI
+構成と下書き、言いすぎの洗い出しに使います。事実を確かめ、公開を決めるのは人です。|We use it for outlines and drafts, and to spot overstatement. People check the facts and decide what to publish.
+まちがいの連絡|Corrections
+内容がちがうと気づいたら、|If you find a mistake, please_
+問い合わせ|contact us
+から教えてください。確かめて直し、直した日を書きます。|. We will check it, correct it and give the date.
+写真の出どころ|Photo credits
+記事の写真は、自由に使える条件で公開されているものです。撮影者ともとのページは次のとおりです。|The photos in our articles are published under terms that allow free use. The photographers and source pages are listed below.
+相談と問い合わせ|Contact
+集客の相談、取材、協賛、記事のまちがいの連絡を受けつけています。|For marketing questions, interviews, sponsorship and corrections.
+うちなら何から？を相談する|Ask where your company should start
+頼むことが決まっていなくても大丈夫です。相談には株式会社MICHINARIがお答えします。ご提案とお見積もりまでは無料です。|You don’t need to know what to ask for. MICHINARI Inc. will answer you. Everything up to a proposal and quote is free.
+フォームで相談する|Use the form
+MICHINARIの相談ページに進みます。取材、協賛、記事のまちがいの連絡もここで受けます。|This opens MICHINARI’s contact page in English. Interviews, sponsorship and corrections are welcome there too.
+相談ページへ|Go to the contact page
+LINEで相談する|Ask on LINE
+短い質問だけでも大丈夫です。|A short question is fine.
+LINEを開く|Open LINE
+先に書いておくと早いこと|Helpful to include
+今、いちばん困っていること（|Your biggest problem right now (your_
+60秒診断|60-second check
+の結果でも大丈夫です）|_result is fine)
+問い合わせや注文が、月に何件くらいか|Roughly how many enquiries or orders you get a month
+集客をしている人と、使える時間|Who does the marketing, and how much time they have
+2026.12.27 更新|Updated 27 December 2026
+テキスト|By
+このメディアの運営会社|The publisher of this site
+{name}|{name}
+答え|Short answer
+「今どこで止まっているか」と「社内に手を動かせる人がいるか」の2つで決めます。作業が足りないなら代理店や制作会社、判断が足りないなら顧問、どちらも足りず社内に残したいならFDMが合います。|Decide on two things: where you are stuck, and whether anyone in your company can do the work. If you lack hands, choose an agency or studio. If you lack judgement, choose an adviser. If you lack both and want the skills to stay, an FDM fits.
+困りごと別の答え|Answers by problem
+広告の運用だけを任せたい|I only want to hand over ad operations
+広告代理店|Ad agency
+ホームページを新しくしたい|I want a new website
+制作会社|Web studio
+計画はあるが、判断に自信がない|We have a plan, but aren’t sure of our decisions
+顧問・コンサル|Adviser or consultant
+決まった作業を少しだけ頼みたい|I want a little help with set tasks
+フリーランス|Freelancer
+返信や見積もりから直し、社内でやれるようにしたい|I want to fix replies and quotes, and do it ourselves
+この記事で分かること|What you’ll learn
+6つの頼み先の、得意なことと社内に残るもの|What six options are good at, and what stays in your company
+困りごと別の、合う頼み先|Which option fits which problem
+目次|Contents
+6つの頼み先を比べる|Compare six options
+止まっている所から選ぶ|Choose by where you are stuck
+契約の前に、同じ5つを聞く|Ask the same five questions before you sign
+FDMが合わない会社もある|FDM isn’t right for every company
+よくある質問|Common questions
+料金は、範囲や会社によって大きく変わるので、この表には入れていません。まず、得意なことと、契約が終わったあとに残るものを見ます。|Fees aren’t in this table because they vary so much by scope and company. Look first at what each is good at, and what remains after the contract ends.
+頼み先|Option
+得意なこと|Good at
+社内に残るもの|What stays with you
+合わない場合|Not a fit if
+広告の配信と調整|Running and adjusting ads
+結果のレポート|Reports on results
+返信や見積もりで止まっている|You are stuck at replies or quotes
+ホームページやLPをつくる|Building websites and landing pages
+つくったページ|The finished pages
+公開したあとに直す人がいない|Nobody can update it after launch
+計画と判断の相談|Advice on plans and decisions
+計画と考え方|A plan and a way of thinking
+社内に動く人がいない|Nobody in the company can act on it
+決まった作業を小さく頼む|Small, defined tasks
+つくったもの|What was made
+何を頼むかが決まっていない|You haven’t decided what to ask for
+社員の採用|Hiring staff
+会社のことを分かって長く続ける|Knowing your company and staying long term
+人と経験|People and experience
+教えられる人が社内にいない|Nobody in the company can train them
+現場に入り、一緒につくって渡す|Working on site, building together, handing over
+仕組みと手順書|Working routines and a manual
+作業だけを任せたい、大きなシステムをつくりたい|You only want tasks done, or need a large system built
+このメディアを運営する|This site’s publisher,_
+は、FDMを提供しています。この表は、契約の形ごとの一般的なちがいをまとめたもので、特定の会社の評価ではありません。|, provides FDM services. This table shows general differences between types of contract and doesn’t rate any particular company.
+頼み先を先に決めると、相手の得意なことに話が寄ります。先に、今止まっている所を書きます。|If you choose who to hire first, the talk drifts to what they are good at. Write down where you are stuck first.
+止まっている所|Where you are stuck
+最初に相談する先|Who to ask first
+そもそも知られていない|People don’t know us at all
+広告代理店、PRやSNSに強い会社|Ad agency, or a company strong in PR or social media
+サイトは見られるが、問い合わせがない|People see the site but don’t enquire
+制作会社、サイトの改善に強い会社|Web studio, or a company strong in improving sites
+問い合わせは来るが、受注が少ない|Enquiries come in but few become orders
+FDM、営業の進め方に強い会社|FDM, or a company strong in sales process
+何が悪いのか分からない|I don’t know what’s wrong
+数字を一緒に見てくれる会社|A company that will look at the numbers with you
+2社以上に、同じ言葉で聞きます。答えの良し悪しより、具体的に答えられるかを見ます。|Ask at least two companies in the same words. Look at how specific the answers are, more than how good they sound.
+質問をコピー|Copy the questions
+毎月の広告運用や投稿の作業だけを任せたいなら、代理店や制作会社の方が合います。基幹システムの開発や、毎日の常駐が必要な場合も、別の会社を探した方が早く進みます。|If you only want monthly ad operations or posting done, an agency or studio is a better fit. If you need a core system built or someone on site every day, looking elsewhere will also be quicker.
+費用の比べ方は|To compare costs, see our columns on_
+公開されている10社の月額|published monthly fees from ten companies
+、社外の責任者を置く形とのちがいは|_and_
+外部CMO・顧問・代理店の違い|outsourced CMOs, advisers and agencies
+にまとめています。|_(both in Japanese).
+小さく試す|Try it small
+今いちばん止まっている所を1つ書き、同じ5つの質問を2社に聞く。|Write down the one place you are most stuck, and ask two companies the same five questions.
+社内に残す|Keep in-house
+2社の答えを並べた表。次に頼むときの物差しになる。|A table with both companies’ answers. It becomes your yardstick next time.
+2つの会社に同時に頼んでもいいですか？|Can I hire two companies at once?
+はい。ただし、数字を見て順番を決める人を社内に1人決めます。決める人がいないと、それぞれが別の方向に進みます。|Yes, but choose one person in your company who reads the numbers and sets the order. Without that, each will go its own way.
+最初から長く契約した方がいいですか？|Is it better to sign a long contract from the start?
+まず短い期間と小さい範囲で始め、続けるかを決める日を先に入れておくと安心です。最低の契約期間は会社によってちがうので、契約の前に聞きます。|Start with a short period and a small scope, and set the date when you’ll decide whether to continue. Minimum terms differ by company, so ask before you sign.
+社員を採用するのとは、どうちがいますか？|How is this different from hiring someone?
+採用は長く続けられますが、育つまでに時間がかかります。教える人が社内にいないなら、外の人と一緒に型をつくってから採用する順番もあります。|A hire can stay for years but takes time to grow. If nobody can train them, you can build the method with an outside person first and hire afterwards.
+記事の内容を自社に当てはめて、最初の1つを一緒に決めます。相談は無料です。|We’ll apply the article to your company and choose the first step with you. A first talk is free.
+先に資料を読む|Read the guide first
+あわせて読みたい|Read next
+目次（横）|Contents (side)
+送った当日、3日後、10日後の3回です。当日は「届いたか」、3日後は「分からない所はないか」、10日後は「どうするか」を聞きます。1回の連絡で聞くことは1つだけにします。|Three times: the day you send it, day 3 and day 10. On the first day ask if it arrived, on day 3 ask if anything is unclear, and on day 10 ask what they’d like to do. Ask only one thing each time.
+見積もりを送ったまま待っている|We send the quote and wait
+当日の連絡から始める|Start with the same-day message
+連絡はするが、返事がない|We follow up but get no reply
+3日後の文を、質問1つに変える|Cut the day 3 message to one question
+断られて終わっている|They decline, and that’s the end
+理由を1つだけ聞く|Ask for just one reason
+連絡する3回の日と、それぞれの目的|The three days to follow up, and the purpose of each
+そのまま使える連絡文3つ|Three messages you can copy
+続けるかを決める数え方|How to count, so you can decide whether to continue
+返事が来ないのは、断られたからとは限らない|No reply doesn’t always mean no
+3回の型|The three-message plan
+そのまま使える連絡文|Messages you can copy
+だれが送るかを、名前で決める|Name the person who sends them
+10件送ったら、数える|After ten quotes, count
+見積もりを受け取った人は、金額の理由が分からない、社内で説明できない、ほかの仕事で忘れている、のどれかで止まっていることがあります。待っているだけでは、どれなのかが分かりません。|People who receive a quote often stop for one of three reasons: they don’t understand the price, they can’t explain it to others, or they’ve been busy and forgot. If you only wait, you won’t know which.
+いつ|When
+聞くこと|What to ask
+入れるもの|What to include
+当日|Same day
+届いたか|Did it arrive?
+金額がいちばん大きい所と、その理由|The largest cost and the reason for it
+3日後|Day 3
+分かりにくい所はないか|Is anything unclear?
+よく聞かれる質問と答えを1つ|One common question and its answer
+10日後|Day 10
+どうするか|What would you like to do?
+番号で答えられる4つの選択肢|Four choices they can answer by number
+日数は目安です。その日のうちに決まる修理と、家族で何か月も相談する工事ではちがいます。過去に受注した10件で、見積もりから返事までの日数を見て、自社の日数に直してください。|These days are a guide. A repair decided the same day is different from building work a family discusses for months. Look at ten past orders, see how long people took to answer, and adjust to that.
+3回分をコピー|Copy all three
+「気づいた人が送る」と決めると、だれも送らなくなります。見積もりを出した日に、3回分の日と送る人の名前をカレンダーに入れます。休みの日の代わりの人も1人決めておきます。|“Whoever notices will send it” means nobody does. On the day you send the quote, put all three dates and the sender’s name in the calendar. Choose a stand-in for days off too.
+3回とも予定の日に送れた件数|How many quotes got all three messages on time
+返事が来た件数と、何回目で来たか|How many replied, and after which message
+見送りの理由で、いちばん多かったもの|The most common reason for declining
+予定どおりに送れていないなら、文章を直す前に、担当と日の決め方を直します。見送りの理由が金額ばかりなら、見積もりの中身の見せ方を見直します。|If messages aren’t going out on time, fix who sends them and when before you fix the wording. If price is the main reason for declining, look again at how the quote explains it.
+リフォーム会社や工務店の方は、|Renovation companies and builders can also read_
+見積もりのあとから直す集客|marketing that starts after the quote
+もご覧ください。|_(in Japanese).
+次に出す見積もり1件だけ、3回の日をカレンダーに入れる。|Put three dates in the calendar for just the next quote you send.
+連絡文3つと、送る日と担当の表。|Three messages, and a table of dates and senders.
+しつこいと思われませんか？|Won’t they find it pushy?
+毎回、相手の役に立つことを1つ入れます。「ご検討いかがですか」だけの連絡をくり返すより、答えやすくなります。|Include one useful thing each time. That is easier to answer than repeating “Have you decided yet?”
+電話とメール、どちらがいいですか？|Phone or email?
+問い合わせのときに相手が使った方法に合わせます。電話で来た方には電話、LINEで来た方にはLINEです。|Use whatever they used to contact you. Phone for people who phoned, LINE for people who used LINE.
+3回送っても返事がないときは？|What if there’s no reply after three?
+いったん止めます。相手が動きそうな時期が分かっていれば、その前に1回だけ連絡します。|Stop for now. If you know when they’re likely to act, get in touch once more before then.
+1週目は管理画面の持ち主を確かめ、2週目は問い合わせを数え、3週目に1つだけ直し、4週目に1枚で残します。新しい施策や広告は、そのあとで考えます。|In week 1, check who owns each account. In week 2, count enquiries. In week 3, fix one thing. In week 4, put it on one page. Think about new campaigns and ads after that.
+前の担当が辞めたばかり|The last person has just left
+1週目の「持ち主の確認」から|Start with week 1, checking who owns what
+問い合わせの数が分からない|I don’t know how many enquiries we get
+2週目の「数える」から|Start with week 2, counting
+やることが多すぎる|There’s too much to do
+3週目の「1つだけ直す」まで絞る|Cut it down to week 3, fixing one thing
+4週間の順番と、毎週残すもの|The order for four weeks, and what to keep each week
+最初に手をつけなくてよいこと|What you can leave alone at first
+社長に報告する1枚の書き方|How to write a one-page report for the owner
+4週間の順番|The four weeks in order
+1週目：持ち主を確かめる|Week 1: check who owns what
+2週目：先月の問い合わせを数える|Week 2: count last month’s enquiries
+3週目：1つだけ直す|Week 3: fix one thing
+4週目：1枚で残す|Week 4: put it on one page
+最初の30日でやらなくてよいこと|What you don’t need to do in the first 30 days
+週|Week
+すること|What to do
+残るもの|What you keep
+管理画面の持ち主を確かめる|Check who owns each account
+画面と持ち主の一覧|A list of accounts and owners
+2週目|Week 2
+先月の問い合わせを数える|Count last month’s enquiries
+件数と受注の数|Number of enquiries and orders
+3週目|Week 3
+止まっている所を1つだけ直す|Fix one place where things stall
+直した文章か手順|The improved message or steps
+4週目|Week 4
+変わったことを1枚にまとめる|Sum up what changed on one page
+社長への報告と、次の1か月|A report to the owner and next month’s plan
+前の担当が個人のアカウントで作っていると、あとで入れなくなることがあります。ホームページ、広告、SNS、Googleマップ、アクセス解析の5つについて、だれの名前で作られ、だれが入れるかを書きます。パスワードそのものは一覧に書かず、会社で決めた安全な場所に置きます。|If the last person used personal accounts, you may be locked out later. For your website, ads, social media, Google Maps and analytics, write down whose name each is in and who can log in. Don’t put passwords on the list. Keep them in a safe place your company has agreed on.
+電話、メール、LINE、紹介を分けて数えます。分からないものは「不明」と書いて進みます。数え方に迷ったら、|Count phone, email, LINE and referrals separately. If you don’t know, write “unknown” and move on. If you’re not sure how to count, use the_
+社長への5つの質問|five questions for owners
+を使ってください。|.
+問い合わせが届いてから受注になるまでで、いちばん日数があいている所を選びます。返信が遅いなら|Between the enquiry and the order, find the longest gap. If replies are slow, start with_
+返信の下書き|drafting replies
+、見積もりのあとが止まっているなら|. If things stop after the quote, start with_
+3回の連絡の型|the three-message plan
+から始めます。|.
+予定表をコピー|Copy the plan
+ホームページを全部つくり直すこと|Rebuilding the whole website
+SNSのアカウントを新しく増やすこと|Opening more social media accounts
+広告費を増やすこと|Spending more on ads
+どれも、数字を見てから決めても遅くありません。先の3か月の進め方は、|You can decide on all of these after you’ve seen the numbers. For the next three months, read_
+最初の3か月でやること|what to do in the first three months
+で読めます。|_(in Japanese).
+1週目の「持ち主の確認」だけを、今日30分でやる。|Spend 30 minutes today on week 1 only: check who owns what.
+4週間分の1枚の記録。次の担当にそのまま渡せる。|One page covering four weeks, ready to hand to the next person.
+ほかの仕事と兼ねています。何時間いりますか？|I have other work too. How many hours do I need?
+会社によります。まず週に2時間と決めてカレンダーに入れ、その中でできる分だけ進めます。|It depends on the company. Put two hours a week in your calendar and do what fits.
+SNSは毎日投稿した方がいいですか？|Should we post on social media every day?
+最初の30日では決めなくて大丈夫です。どこから問い合わせが来ているかを数えてから考えます。|You don’t need to decide in the first 30 days. Count where enquiries come from first.
+広告はいつから始めますか？|When should we start ads?
+返信と見積もりが止まっていないことを確かめてからです。止まったまま広告を出すと、のがす数も増えます。|Once you’ve checked that replies and quotes aren’t stalling. If they are, ads only increase the number you lose.
+広告より先に、すでに届いている問い合わせを10件、表にします。返信、見積もり、その後の連絡のどこで止まっているかを見て、直す所を1つだけ選びます。|Before ads, list ten enquiries you have already received. See whether things stall at the reply, the quote or the follow-up, then choose one place to fix.
+返信が翌日より遅い|We reply later than the next day
+返信のひな形から|Start with a reply template
+見積もりのあと連絡していない|We don’t follow up after quotes
+送る日と担当の決定から|Start by deciding the dates and the person
+問い合わせが月に数件しかない|We only get a few enquiries a month
+ホームページか広告から|Start with your website or ads
+広告より先に、問い合わせのあとを見る理由|Why to look at what follows an enquiry before ads
+10件を書き出す表の項目|What to list for the ten enquiries
+業種ごとの、最初に見る所|Where to look first in each industry
+なぜ、問い合わせの後から見るのか|Why start after the enquiry?
+10件を、この表に書く|Put ten enquiries in this sheet
+業種で、最初に見る所は変わる|Where to look first depends on your industry
+直す所を1つにしぼる|Choose one place to fix
+返信が遅れて受注をのがしているなら、広告で問い合わせを増やしても、のがす数が増えるだけです。届いている問い合わせへの対応なら、広告費をかけずに直せます。|If slow replies lose you orders, more enquiries from ads only means losing more. You can improve how you handle the enquiries you already have without spending on ads.
+項目をコピー|Copy the list
+最初に見るもの|Look at first
+つくるもの|What to make
+工務店|Builder
+見積もりを出した10件の、その後|What happened after ten quotes
+見積もり後の連絡文と、送る日の表|Follow-up messages and a table of dates
+町工場|Machine shop
+図面が届いてから返事までの日数|Days from receiving a drawing to replying
+受け取った日の返信と、加工事例5件|A same-day reply and five examples of work
+宿|Inn
+予約サイトと公式サイトの人数|Guests from booking sites and from your own site
+公式で予約する理由と、お礼の文|A reason to book direct, and a thank-you message
+応募から最初の電話までの時間|Time from application to first call
+自動返信と、電話の当番表|An automatic reply and a phone rota
+表の中で、いちばん日数があいている所を選びます。最初の返信が翌日になっているなら、返信のひな形から作ります。2つ同時に始めると、どちらが効いたのか分からなくなります。|Choose the longest gap in the sheet. If the first reply goes out the next day, make a reply template first. If you start two things at once, you won’t know which one worked.
+問い合わせそのものが月に数件しかないなら、この順番は合いません。その場合は、ホームページや広告から見ます。|If you only get a few enquiries a month, this order isn’t for you. Look at your website or ads first.
+くわしい作業は、|For details of the work, read_
+MICHINARIのFDMの解説|MICHINARI’s guide to FDM
+で読めます。リフォーム会社の例は、|. For a renovation company example, see_
+1か月の作業と、つくるものの実物|one month of work and the real documents
+にあります。|_(both in Japanese).
+直近の問い合わせを、まず3件だけ書き出す。|List just your three most recent enquiries.
+問い合わせの表。来月も同じ形で書けば比べられる。|The enquiry sheet. Fill in the same one next month and you can compare.
+10件もありません。|We don’t have ten.
+ある分だけで大丈夫です。3件でも、日付を並べると止まっている所が見えます。|Use what you have. Even with three, putting the dates side by side shows where things stall.
+だれが書き出しますか？|Who should fill it in?
+返信をしている人が書き、社長と一緒に見ます。責めるためではなく、直す所を1つ選ぶための表です。|The person who sends the replies, then review it with the owner. It’s for choosing one thing to fix, not for blaming anyone.
+問い合わせが電話ばかりです。|Most of our enquiries are phone calls.
+電話も同じ表に書きます。日付と用件だけでも、あとで役に立ちます。|Put calls in the same sheet. Even the date and the subject will help later.
+件数、返信、見積もり後の連絡、受注の数、やめたことの5つに答えます。すぐ答えられない質問が、最初に見直す所の候補です。|Answer five things: how many, how fast you reply, follow-up after quotes, orders, and what you’ve stopped. The question you can’t answer right away is where to look first.
+すぐ答えられない質問がある|There’s one I can’t answer right away
+その質問を今週数える|Count that one this week
+全部答えられた|I answered them all
+去年の同じ月と比べる|Compare with the same month last year
+社長と担当で答えがちがう|The owner and staff gave different answers
+ちがった質問から話す|Talk about those questions first
+問い合わせのあとを見直す5つの質問|Five questions about what happens after an enquiry
+答えごとの、次に見る所|Where to look next for each answer
+ほかの会社と比べるときの注意|What to watch for when comparing with other companies
+5分で、メモだけで答える|Five minutes, from memory
+答えによって、次に見る所が変わる|Your answers show where to look next
+資料を見ずに答えます。数字が出てこないことも、大事な答えです。社長と、返信をしている人が別々に答えると、思いこみの違いも見つかります。|Answer without checking any records. Not having a number is an important answer too. If the owner and the person who replies answer separately, you’ll also see where your assumptions differ.
+出てきた答え|Your answer
+次に見ること|Look at next
+件数が分からない|I don’t know how many
+電話とLINEも、1つの表に書く|Put phone and LINE in the same sheet
+受け取ったことだけを先に伝える文を作る|Write a message that simply says you received it
+見積もりのあとは待っている|After a quote, we wait
+連絡する日と、送る人を決める|Decide the date and the person to follow up
+受注の数が分からない|I don’t know how many orders
+直近の見積もり10件の結果を書き出す|List the results of your last ten quotes
+やめたことがない|We haven’t stopped anything
+続ける理由を言えない作業を1つ探す|Find one task nobody can give a reason for
+受注の割合は、業種や、見積もりを出す前にどこまで話を聞くかで変わります。高い会社が良い、とは限りません。まず、自分の会社の先月と今月を比べます。|The share of quotes that become orders depends on your industry and how much you discuss before quoting. Higher isn’t always better. Compare your own last month with this month first.
+書き出した10件をくわしく見る方法は、|To look closely at ten enquiries, see_
+にあります。このメディアでは、同じ5つを社長に聞いていきます。|. We will ask owners these same five questions on this site._
+取材の進め方|How the interviews work
+資料を見ずに、5分で5つに答える。|Answer the five questions in five minutes, without records.
+答えられなかった番号と、来週までに数えること。|The numbers you couldn’t answer, and what to count by next week.
+数字が正確に分かりません。|I don’t know the exact numbers.
+だいたいの数で始めます。「月に5件くらい」と書いておけば、次に数えたときに比べられます。|Start with rough ones. Write “about five a month” and you can compare next time.
+5つを毎月答えるのですか？|Do I answer all five every month?
+最初の3つだけ毎月見れば十分です。残りは半年に1回で大丈夫です。|The first three each month are enough. Twice a year is fine for the rest.
+社員に答えさせてもいいですか？|Can I ask my staff to answer?
+はい。社長と別々に答えると、思いこみの違いが見つかります。|Yes. If you answer separately, you’ll see where your assumptions differ.
+「AIに書かせてよい内容」「AIに入れてはいけない情報」「だれが確かめて送るか」の3つを決めます。下書きはAI、送るのは人、から始めます。|Decide three things: what AI may write, what must not be entered into it, and who checks and sends. Start with AI writing the draft and a person sending it.
+同じ返信をくり返している|We send the same reply again and again
+下書きをAIに任せる|Let AI draft it
+苦情への返事に困っている|We struggle to answer complaints
+AIは使わず、人が書く|Don’t use AI. A person writes
+使う人が決まっていない|Nobody is assigned to it
+送る担当を先に決める|Choose who sends first
+AIに書かせる返信と、人が書く返信|Which replies AI can draft and which people write
+AIに入れない情報|What not to enter into AI
+そのまま使える指示文|A prompt you can copy
+AIに書かせてよい内容を決める|Decide what AI may write
+だれが確かめて送るかを決める|Decide who checks and sends
+2週間たったら見ること|What to look at after two weeks
+毎回ほとんど同じ返信から任せます。値段の約束や、苦情への返事は、人が最初から書きます。|Start with replies that are almost the same every time. For price promises and complaints, a person writes from the beginning.
+返信の種類|Type of reply
+AIの役割|What AI does
+人の役割|What people do
+受け取りのお礼|Thanks for your enquiry
+下書き|Draft
+名前と用件を確かめて送る|Check the name and subject, then send
+自社の決まりと合うかを見る|Check it matches company rules
+見積もり|Quote
+聞き忘れを見つける|Spot missing questions
+金額と条件を決めて書く|Decide the price and terms and write it
+苦情|Complaint
+使わない|Not used
+電話か、自分の言葉で返す|Phone, or reply in your own words
+お客さまの名前、住所、電話番号は消してから使います。取引先から預かった図面や、公開前の値段も入れません。使うAIの設定で、入れた文章が学習に使われるかも確かめておきます。|Remove customers’ names, addresses and phone numbers first. Don’t enter drawings from clients or unpublished prices either. Check in the settings whether what you type is used for training.
+「みんなで見る」と決めると、だれも見なくなります。平日の担当を1人、休みの日の代わりを1人決めます。|“Everyone checks” means nobody does. Choose one person for weekdays and one stand-in for days off.
+指示文をコピー|Copy the prompt
+最初の返信までの時間と、下書きを直した回数を数えます。直す所がいつも同じなら、指示文にその決まりを1行足します。返信のひな形は、|Count the time to first reply and how often you had to correct the draft. If you always correct the same thing, add that rule to the prompt. You’ll find more reply templates in_
+問い合わせ対応を早くする仕組みの作り方|how to reply to enquiries faster
+にもあります。|_(in Japanese).
+「受け取りのお礼」だけ、AIに下書きさせてみる。|Let AI draft only the “thanks for your enquiry” message.
+指示文と、直した所のメモ。|The prompt, and notes on what you corrected.
+無料のAIでもいいですか？|Is a free AI tool all right?
+入れた文章が学習に使われるかを、設定と規約で確かめてから決めます。お客さまの名前や連絡先は、どのAIでも入れません。|Decide after checking the settings and terms for whether your text is used for training. Never enter customers’ names or contact details in any AI tool.
+自動で送ってもいいですか？|Can we send replies automatically?
+最初は送りません。人が見て直した回数を2週間数え、直す所がなくなった種類から考えます。|Not at first. For two weeks, count how often people correct drafts. Then consider the types that no longer need correcting.
+AIが書いたと伝えるべきですか？|Should we say AI wrote it?
+人が確かめて送るなら、会社としての返信です。会社の決まりとして、どう案内するかを先に決めておくと迷いません。|If a person checks and sends it, it’s your company’s reply. Deciding in advance what your company will say about this avoids confusion.
+「作業」だけを頼み、「やり方を渡すこと」を頼んでいないからです。契約の前に、終わったときに受け取るものを決めておくと変わります。|Because you paid for the work, not for being shown how to do it. Agreeing before you sign what you’ll receive at the end changes that.
+これから外注する|We’re about to outsource
+受け取るものを契約に書く|Put what you’ll receive in the contract
+もう外注している|We already outsource
+3つの質問を今月聞く|Ask the three questions this month
+もうすぐ契約が終わる|Our contract is about to end
+管理画面の持ち主を先に確かめる|Check who owns the accounts first
+やり方が残らない会社で起きていること|What happens in companies where nothing stays
+契約の前に決める、受け取るもの|What to agree to receive before signing
+今の契約を確かめる3つの質問|Three questions to check your current contract
+残らない会社で起きていること|What happens in companies where nothing stays
+頼む前に決める、受け取るもの|What to agree on before you hire
+FDMという頼み方|Another way: an FDM
+広告やアクセス解析の管理画面を、社内のだれも開けない|Nobody in the company can open the ad or analytics accounts
+毎月の報告は届くが、次に何をするかは相手が決めている|A report arrives each month, but the other side decides what happens next
+なぜその方法を選んだかが、文章で残っていない|There’s no written record of why a method was chosen
+管理画面の持ち主を自社にする。相手には使う権利だけを渡す|Own the accounts yourself, and give the other side only the right to use them
+毎週の作業を、1ページの手順書にする|Turn weekly tasks into a one-page manual
+最後の1か月は社内の担当者が作業し、相手は横で見る|In the last month, your staff do the work while the other side watches
+FDMは「Forward Deployed Marketer」の略で、会社の現場に入って一緒に進めるマーケターのことです。問い合わせの返信や見積もりのような、広告の後の仕事から直し、担当者だけで回せるようになったら引き継ぎます。|FDM stands for Forward Deployed Marketer, a marketer who works inside your company with you. They start with what comes after the ads, such as replies and quotes, and hand over once your staff can run it alone.
+毎月の広告運用や制作だけを任せたいなら、代理店や制作会社の方が合います。社内にやり方を残したいなら、FDMが候補になります。|If you only want monthly ads or production done, an agency or studio is a better fit. If you want the know-how to stay, an FDM is an option.
+この記事を運営する|The publisher of this article,_
+は、FDMのサービスを提供しています。引き継ぎの条件は、|, provides FDM services. For what makes a good handover, see_
+引き継ぎ5つの条件|five conditions for a handover
+今の外注先に、3つの質問を送る。|Send the three questions to a company you outsource to now.
+管理画面の一覧と持ち主の名前。|A list of accounts and the names of their owners.
+管理画面を渡してもらえません。|They won’t hand over the accounts.
+まず契約書で、だれの持ち物になっているかを確かめます。書かれていなければ、次の更新のときに条件に入れる相談をします。|First check the contract to see who owns them. If it doesn’t say, ask to add it as a condition at the next renewal.
+手順書はだれが書きますか？|Who writes the manual?
+作業をしている人が書き、受け取る人が読みながら1回やってみます。止まった所を書き足すと使える手順書になります。|The person doing the work writes it, and the person taking over tries it while reading. Add whatever was missing where they got stuck, and it becomes a manual you can use.
+引き継ぎにはどのくらいかかりますか？|How long does a handover take?
+仕事の量によります。最後の1か月を、社内の担当が作業して相手が横で見る期間にすると、質問が残りにくくなります。|It depends on the amount of work. If your staff do the work in the last month while the other side watches, fewer questions are left over.
+見るのは「保存とプロフィールを見た数」「予約や来店の数」「1件あたりの費用」の3つです。次も頼むかは、再生数ではなく3つ目で決めます。|Look at three things: saves and profile visits, bookings or visits, and the cost of each one. Decide whether to work together again on the third, not on views.
+予約が増えた|Bookings went up
+同じ人に、時期を変えて頼む|Ask the same person again at another time
+見られたが、予約がない|People saw it, but didn’t book
+予約までの道を直してから頼む|Fix the path to booking, then ask again
+見られていない|Few people saw it
+見ている人が合う、別の人を探す|Find someone whose followers fit you better
+見る数字3つと、もらうタイミング|Three numbers to check, and when to get them
+予約や来店を店の側で数える方法|How to count bookings and visits yourself
+次も頼むかを決める表|A sheet for deciding whether to work together again
+投稿から1週間で、画面をもらう|Get the figures one week after the post
+予約や来店を、店の側で数える|Count bookings and visits yourself
+1件あたりの費用を出す|Work out the cost per booking
+次のために残すもの|What to keep for next time
+投稿の細かい数字は、投稿した本人の画面でしか見られないものがあります。頼むときに「投稿の7日後に、数字の画面を送ってください」と伝えておきます。|Some figures can only be seen on the creator’s own screen. When you make the request, ask them to send a screenshot of the figures seven days after the post.
+見た人の数と、住んでいる地域|How many people saw it, and where they live
+保存された数|How many saved it
+投稿から店のプロフィールを開いた数|How many opened your profile from the post
+予約のときに「何で知りましたか」と聞き、紙でも表でもよいので書きとめます。投稿の前の2週間と、後の2週間をくらべます。近くの行事や天気でも来店は変わるので、気づいたことも横に書きます。|When people book, ask “How did you hear about us?” and note it on paper or in a sheet. Compare the two weeks before the post with the two weeks after. Local events and weather also change visits, so note those too.
+ふり返りの表をコピー|Copy the review sheet
+たとえば合計が60,000円で、予約が12件なら、1件あたり5,000円です。1組から残る利益がそれより少なくても、くり返し来てくれるお客さまなら続ける理由になります。|For example, if the total is 60,000 yen and you got 12 bookings, each one cost 5,000 yen. Even if the profit from one group is less than that, regular customers can be a reason to continue.
+依頼文と、やり取りで決めた条件|The request, and the terms you agreed
+反応がよかった写真と、最初の一言|The photos and opening line that worked well
+お客さまから聞かれた質問|Questions customers asked
+投稿の写真を自社のサイトや広告で使いたいときは、使う場所と期間を伝えて、許可をもらいます。|To use the photos on your own site or in ads, tell the creator where and for how long, and get permission.
+頼む前の準備は、|To prepare before you hire someone, read_
+今日から、予約のときに「何で知りましたか」と聞く。|From today, ask “How did you hear about us?” with every booking.
+1件あたりの費用の表と、反応がよかった写真。|A sheet showing the cost per booking, and the photos that worked.
+投稿のあと、いつまで数えますか？|How long should I count after a post?
+まず2週間です。宿のように予約が先の日になる業種は、1か月見ます。|Two weeks to begin with. Count for a month if people book well ahead, as with inns.
+数字を送ってもらえませんでした。|They didn’t send me the figures.
+次から、頼むときの条件に入れます。今回は、店の側で数えた予約の数だけで判断します。|Make it a condition next time. This time, decide using only the bookings you counted yourself.
+写真を店のサイトで使っていいですか？|Can I use the photos on our website?
+投稿した人の許可がいります。使う場所と期間を伝えて、文章で残します。|You need the creator’s permission. Tell them where and for how long, and keep it in writing.
+検索に出たのは27本のうち16本、表示は合計114回、クリックは0回でした。ただし15本は、数え終わる3日前に出したばかりです。良い悪いは、まだ決められません。|Of 27 columns, 16 appeared in search, with 114 impressions and no clicks. But 15 of them were published just three days before we stopped counting, so it’s too early to call it good or bad.
+10位の近くに記事がある|An article is close to 10th place
+題名と最初の3行を直す|Fix the title and first three lines
+表示はあるが順位が低い|It appears, but ranks low
+検索した人の質問に答えているか見直す|Check that it answers what people searched for
+まだ表示がない|It doesn’t appear yet
+1か月待ってから数える|Wait a month, then count
+27本のうち、検索に出た数|How many of the 27 appeared in search
+表示が多かった4本と平均の順位|The four with the most impressions, and their average position
+次に直す1本の選び方|How to choose the one to fix next
+調べたもの|What we checked
+表示が多かった4本|The four with the most impressions
+読み取れること、まだ言えないこと|What we can say, and what we can’t yet
+次にすること|What we’ll do next
+自分のサイトで数えるとき|To count on your own site
+MICHINARIのサイトにあるコラム27本です。GoogleのSearch Consoleで、2026年11月27日から12月26日までを見ました。|The 27 columns on MICHINARI’s site. We used Google Search Console for 27 November to 26 December 2026.
+公開した日|Published
+本数|Columns
+12月3日|3 December
+2本|2
+12月12日|12 December
+7本|7
+12月22日|22 December
+12月23日|23 December
+15本|15
+12月25日|25 December
+1本|1
+表示|Impressions
+平均の順位|Average position
+外部CMOとは|What is an outsourced CMO?
+40回|40
+41.5位|41.5
+担当を社内で育てる6か月|Training an in-house marketer in six months
+19回|19
+61位|61
+採用か外注かを決める前に|Before you choose between hiring and outsourcing
+14回|14
+10.2位|10.2
+11回|11
+31位|31
+表示が多い4本は、どれも12月12日までに出した記事です。|All four were published by 12 December.
+「採用か外注か」の記事は、平均で10位の近くです。4本の中では、クリックにいちばん近い位置にいます。ただし、表示は14回しかありません。|“Before you choose between hiring and outsourcing” averages close to 10th place, so of the four it is nearest to getting clicks. But it only had 14 impressions.
+27本を出したから検索が伸びた、とも、失敗した、とも言えません。|We can’t say that publishing 27 columns made search grow, or that it failed.
+新しい記事を急いで増やさず、順位が近い「採用か外注か」の題名と最初の3行を見直します。2027年1月の終わりに、同じ27本を同じ方法で数えます。|We won’t rush to add more. We’ll rework the title and first three lines of the column on hiring and outsourcing, which ranks closest. At the end of January 2027 we’ll count the same 27 in the same way.
+記録の表をコピー|Copy the record sheet
+自社サイトの、先月の表示とクリックを書き出す。|Write down last month’s impressions and clicks for your own site.
+同じ項目で書ける記録の表。|A record sheet you can fill in the same way each time.
+記事は何本出せばいいですか？|How many articles should we publish?
+本数では決められません。今回も、27本のうち表示が多かったのは早く出した4本でした。まず1本を直す方が、理由が分かります。|The number alone doesn’t decide it. Here too, the four of 27 with the most impressions were ones published early. Fixing one article first makes the reasons easier to see.
+クリック0回は失敗ですか？|Are zero clicks a failure?
+まだ判断できません。15本は数え終わる3日前に出したばかりです。1月の終わりに同じ方法で数えます。|It’s too early to say. Fifteen were published just three days before we stopped counting. We’ll count the same way at the end of January.
+どの道具で数えていますか？|What tool do you use to count?
+GoogleのSearch Consoleです。無料で使えます。|Google Search Console. It’s free.
+値段より先に、「日本で売る権利」「許可や表示の担当」「こわれたときの対応」を聞きます。ここが決まらないまま仕入れると、売り始めてから止まります。|Before price, ask about the right to sell in Japan, who handles permits and labels, and what happens when something breaks. If you buy stock before settling these, sales can stop after you start.
+はじめて海外の商品を扱う|It’s our first overseas product
+10の質問をそのまま送る|Send the ten questions as they are
+化粧品や食品を扱う|We want to sell cosmetics or food
+手続きの担当を先に決める|Decide who handles the paperwork first
+売れるか分からない|We don’t know if it will sell
+今のお客さま10社に見せる|Show it to ten current customers
+最初の面談で聞く10の質問|Ten questions for the first meeting
+止まりやすい許可と表示|Permits and labels that often cause delays
+仕入れる前に小さく確かめる方法|How to test on a small scale before you buy
+いちばん止まりやすいのは、許可と表示|Permits and labels cause the most delays
+大きく仕入れる前に、小さく聞く|Ask a few people before you buy a lot
+面談の後に送るもの|What to send after the meeting
+海外で売れている商品でも、日本でそのまま売れるとは限りません。たとえば|A product that sells overseas can’t always be sold as it is in Japan. For example,_
+化粧品を輸入して売るには許可|importing and selling cosmetics requires a licence
+がいり、|, and_
+食品を売るために輸入するときは届出|importing food for sale requires a notification
+がいります。どちらの会社が手続きをするかで、費用も責任も変わります。商品ごとに、専門家へ確認してください。|. Cost and responsibility change depending on which company handles it. Check each product with a professional.
+今のお客さま10社に、写真1枚と説明3行を見せます。「いくらなら試しますか」と「買わないとしたら、なぜですか」の2つを聞きます。10社の答えは、相手の会社と値段を話すときの材料にもなります。|Show ten current customers one photo and three lines of description. Ask “At what price would you try it?” and “If you wouldn’t buy it, why not?” Their answers also help when you discuss price with the supplier.
+話したことを、決まったことと決まっていないことに分けて、その日のうちに英語で送ります。契約書は、結ぶ前に弁護士に見てもらいます。|Sort what you discussed into agreed and not yet agreed, and send it in English the same day. Have a lawyer read the contract before you sign.
+MICHINARIは、海外の会社との面談に同席し、日本語と英語のやり取りを手伝っています。くわしくは|MICHINARI joins meetings with overseas companies and helps with Japanese and English. For details, see_
+日本企業の方へ|the page for Japanese companies
+をご覧ください。|_(in Japanese).
+今のお客さま3社に、写真1枚と説明3行を見せる。|Show three current customers one photo and three lines of description.
+10の質問への答えと、決まっていないことの一覧。|Answers to the ten questions, and a list of what isn’t settled.
+英語が苦手です。|My English isn’t strong.
+質問を先に文章で送り、答えも文章でもらうと、あとで確かめられます。大事な条件は、通訳か専門家と一緒に確かめます。|Send questions in writing first and get written answers, so you can check them later. Confirm important terms with an interpreter or a professional.
+独占の契約は結んだ方がいいですか？|Should we sign an exclusive contract?
+最低の仕入れ量とセットになることがあります。期間と量を小さく始められるかを聞いてから考えます。|It may come with a minimum purchase. Ask whether you can start with a short period and a small amount, then decide.
+サンプルだけなら届出はいりませんか？|Do samples need a notification?
+食品では、国内で販売や営業に使わないことがはっきりしている場合などに届出がいらないとされています。大勢に無料で配る場合は届出がいります。くわしくはジェトロのページで確かめてください。|For food, a notification isn’t needed in cases such as when it’s clear the items won’t be sold or used for business in Japan. Giving them away free to many people does need one. Check JETRO’s page for details.
+出典（2026年12月27日に確認）|Sources, checked on 27 December 2026
+名前の由来|Why the name
+今までマーケティングをしてこなかった会社が、マーケティングの力で売上を上げていく。そこまでの「道筋」を、順番に示すメディアです。|MarkeRoad is short for “marketing road”. We show companies that have never done marketing the way to higher sales, one step at a time.

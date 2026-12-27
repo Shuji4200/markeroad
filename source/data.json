@@ -1,0 +1,908 @@
+{
+ "C": [
+  {
+   "u": "column/aio-aeo-llmo/",
+   "k": "コラム",
+   "g": 0,
+   "h": "AIO・AEO・LLMOとは？違いとSEOとの関係、今日からできる対策をわかりやすく解説",
+   "p": "AIO・AEO・LLMOは、AIの答えの中で自社の情報が使われ、紹介されるようにする取り組みです。3つの言葉のちがい、SEOとの関係、Googleの考え方、今日からできる10のチェックと結果の確かめ方を、図と表でまとめました。",
+   "i": "head-news",
+   "d": "2026.12.25",
+   "c": [],
+   "n": ""
+  },
+  {
+   "u": "column/fdm-cost/",
+   "k": "コラム",
+   "g": 4,
+   "h": "FDMの費用相場と選び方｜公開されている10社の月額を比較【2026年12月】",
+   "p": "FDM・FDEの支援は、公開されている料金では月20万〜66万円からが目安です。料金を公開している10社の月額と時間を一覧にし、1時間あたりで比べる方法、社員を採用する場合との比較、頼む前に聞きたい7つのことをまとめました。",
+   "i": "v2-promo",
+   "d": "2026.12.23",
+   "c": [],
+   "n": ""
+  },
+  {
+   "u": "column/fdm-companies/",
+   "k": "コラム",
+   "g": 4,
+   "h": "FDM（現場に入るマーケター）の会社を比較｜国内8社の得意な相手・料金と選び方【2026年12月】",
+   "p": "FDM（Forward Deployed Marketer）を名乗る、または同じ考え方の国内8社を、得意な相手・特徴・公開料金で比べました。4つのタイプ別の合う会社、名前だけのFDMを見分ける3つの質問、頼まないほうがよい場合もまとめています。",
+   "i": "biz-cmo",
+   "d": "2026.12.23",
+   "c": [],
+   "n": ""
+  },
+  {
+   "u": "column/inquiry-response/",
+   "k": "コラム",
+   "g": 2,
+   "h": "問い合わせ対応を早くする仕組みの作り方｜返信のひな形3つとAIへの指示文つき",
+   "p": "問い合わせへの返信が遅れる原因の見つけ方と、管理表、返信のひな形3つ、AIへの指示文、返信のあとの連絡の決め方をまとめました。マーケティングや営業の担当がいない会社でも、2週間で始められる手順です。",
+   "i": "v2-dx",
+   "d": "2026.12.23",
+   "c": [],
+   "n": ""
+  },
+  {
+   "u": "column/fdm-handover/",
+   "k": "コラム",
+   "g": 3,
+   "h": "外注を「社内に渡して終わる」ための引き継ぎ5つの条件｜1ページ手順書のひな形つき",
+   "p": "外部のマーケティング支援やAIの仕組みを、社内だけで回せるようにするための5つの条件と確かめ方をまとめました。そのまま使える1ページ手順書のひな形、3か月の進め方、契約の前に確かめることも紹介します。",
+   "i": "v2-inhouse",
+   "d": "2026.12.23",
+   "c": [],
+   "n": ""
+  },
+  {
+   "u": "column/reform-followup/",
+   "k": "コラム",
+   "g": 2,
+   "h": "リフォーム会社・工務店の集客は「見積もりのあと」から直す｜返信・見積もり・連絡のひな形つき",
+   "p": "リフォームで会社を選んだ理由の1位は「担当者の対応・人柄」でした。問い合わせから現地調査、見積もり、その後の連絡まで、止まりやすい所の見つけ方と直し方を、ひな形3つと一緒にまとめました。",
+   "i": "v2-cta",
+   "d": "2026.12.23",
+   "c": [],
+   "n": "建設・リフォーム"
+  },
+  {
+   "u": "column/construction-direct-orders/",
+   "k": "コラム",
+   "g": 0,
+   "h": "建設会社が紹介・元請け以外の受注を増やす4つの手順｜施工実績のひな形つき",
+   "p": "建設会社が直接の受注を増やすには、受けたい工事を1つ決め、施工実績を発注する側の言葉で見せ、見積もり依頼に早く答えることが大切です。担当者がいない会社でも進められる3か月の手順をまとめました。",
+   "i": "hero-city",
+   "d": "2026.12.23",
+   "c": [],
+   "n": "建設・リフォーム"
+  },
+  {
+   "u": "column/staffing-application-response/",
+   "k": "コラム",
+   "g": 1,
+   "h": "人材派遣会社の応募対応｜応募から3日間の動き方と連絡文のひな形で登録を増やす",
+   "p": "派遣で働く人の74%は複数の派遣会社に登録しています。求人広告を増やす前に、応募が届いてから登録が終わるまでを見直す手順、連絡文のひな形、毎週見る数字をまとめました。",
+   "i": "biz-dx",
+   "d": "2026.12.23",
+   "c": [],
+   "n": "人材派遣"
+  },
+  {
+   "u": "column/video-production-orders/",
+   "k": "コラム",
+   "g": 2,
+   "h": "動画制作会社が直接の受注を増やす方法｜納品のあとの提案と、提案書のひな形",
+   "p": "動画制作会社が直接の受注を増やすには、納品したお客さまへの次の提案と、動画の使い方まで入れた見積もりが近道です。納品のあとの動き方、提案書や返信のひな形、組む相手との決めごとをまとめました。",
+   "i": "v2-promo",
+   "d": "2026.12.23",
+   "c": [],
+   "n": "動画制作"
+  },
+  {
+   "u": "column/factory-inquiry/",
+   "k": "コラム",
+   "g": 0,
+   "h": "町工場・部品加工の会社が新しい取引先からの問い合わせを増やす4つの手順｜加工事例のひな形つき",
+   "p": "町工場が新しい取引先を増やすには、得意な加工を1文で伝え、加工事例を5件載せ、図面が届いた日に返事をすることが大切です。発注担当者への調査をもとに、ひな形と3か月の進め方をまとめました。",
+   "i": "biz-web",
+   "d": "2026.12.23",
+   "c": [],
+   "n": "製造業"
+  },
+  {
+   "u": "column/ryokan-direct-booking/",
+   "k": "コラム",
+   "g": 1,
+   "h": "旅館・ホテルが公式サイトの直接予約を増やす4つの手順｜予約の入り方の平均つき",
+   "p": "旅館や小さなホテルが直接予約を増やすには、公式で予約する理由を1つ決め、公式サイトの迷う所をなくし、泊まった方に次の理由を届けます。予約経路の全国平均と、お礼のひな形をまとめました。",
+   "i": "head-philosophy",
+   "d": "2026.12.23",
+   "c": [],
+   "n": "旅館・ホテル"
+  },
+  {
+   "u": "column/vacant-house-consultation/",
+   "k": "コラム",
+   "g": 1,
+   "h": "不動産会社が空き家の売却相談を増やす方法｜返信と査定説明書のひな形つき",
+   "p": "空き家の持ち主の約4割は「空き家のまま持つ」と考えています。売ると決める前の相談の入り口をつくり、査定の理由を伝え、半年ごとに連絡する進め方を、国の調査とひな形つきでまとめました。",
+   "i": "head-works",
+   "d": "2026.12.23",
+   "c": [],
+   "n": "不動産"
+  },
+  {
+   "u": "column/car-inspection-repeat/",
+   "k": "コラム",
+   "g": 2,
+   "h": "自動車整備工場が車検の入庫を増やす方法｜案内の時期とはがき・LINEの文面つき",
+   "p": "自動車整備工場が車検を増やすには、新しいお客さまを値引きで集める前に、一度来た方へ3か月前・2か月前・1か月前に案内を届けます。2か月前から受けられる新しい決まりに合わせた文面をまとめました。",
+   "i": "about-street",
+   "d": "2026.12.23",
+   "c": [],
+   "n": "自動車整備"
+  },
+  {
+   "u": "column/fdm-work-example/",
+   "k": "コラム",
+   "g": 4,
+   "h": "FDMは具体的に何をする？1か月の作業と、つくるものの実物を公開",
+   "p": "FDM（現場に入るマーケター）が実際にすることを、リフォーム会社の例で公開します。問い合わせ10件の表、一緒に試す日の4時間、連絡文、AIへの指示文、手順書の実物と、8業種で最初の1か月にすることをまとめました。",
+   "i": "head-services",
+   "d": "2026.12.23",
+   "c": [],
+   "n": ""
+  },
+  {
+   "u": "column/abm-pmf/",
+   "k": "コラム",
+   "g": 4,
+   "h": "PMFとABMのちがいと使い分け｜中小企業はどちらから始める？2つの質問で決める方法【図解】",
+   "p": "PMFは商品が必要とされ続けている状態、ABMは取引したい会社を決めて深く関わる進め方です。中小企業がどちらから始めるかを2つの質問で決める方法と、狙う会社の点数表、1社1枚シートのひな形をまとめました。",
+   "i": "head-services",
+   "d": "2026.12.23",
+   "c": [],
+   "n": ""
+  },
+  {
+   "u": "column/btob-strategy/",
+   "k": "コラム",
+   "g": 4,
+   "h": "BtoBマーケティングの戦略の立て方｜施策の前に決める4つと、1枚で書けるひな形",
+   "p": "BtoBマーケティングの戦略は、だれに・どんな価値を・どう届けるか・どの数字を見るかの4つを決めることです。担当がいない会社でも半日で書ける手順を、記入例、逆算の式、コピーして使える戦略シートつきで紹介します。",
+   "i": "v2-cmo",
+   "d": "2026.12.23",
+   "c": [],
+   "n": ""
+  },
+  {
+   "u": "column/web-ad-types/",
+   "k": "コラム",
+   "g": 0,
+   "h": "Web広告の種類と選び方：検索広告・SNS広告・動画広告のちがい【図解】",
+   "p": "Web広告は検索広告・SNS広告・動画広告の3つに分けると選びやすくなります。媒体ごとの利用者数とよく使う年代、6つの課金パターン、アプリ広告（Apple Ads・Googleアプリキャンペーン）とAppsFlyer・Adjustでの計測、BtoB・BtoCでの選び方を、図と公表データでまとめました。",
+   "i": "web-ad-types",
+   "d": "2026.12.22",
+   "c": [],
+   "n": ""
+  },
+  {
+   "u": "column/sns-marketing/",
+   "k": "コラム",
+   "g": 0,
+   "h": "SNSマーケティングとは？会社に合うSNSの選び方（Instagram・X・TikTok・LinkedIn・Threads）",
+   "p": "SNSマーケティングは、SNSで会社を知ってもらい、お客さまとの関係を続けるための取り組みです。LINE・YouTube・X・Instagram・TikTok・Facebook・Threads・LinkedInの利用者数と年代、使われ方を比べ、会社に合うSNSの選び方を図でまとめました。",
+   "i": "sns-marketing",
+   "d": "2026.12.22",
+   "c": [],
+   "n": ""
+  },
+  {
+   "u": "column/first-3-months/",
+   "k": "コラム",
+   "g": 4,
+   "h": "マーケティングの担当がいない中小企業が、最初の3か月でやること",
+   "p": "マーケティングの担当がいない中小企業が最初の3か月でやるべきことは「目標を数字にする」「今を計る」「ひとつに絞って試す」の3つです。1か月ごとにやることと、手元に残るもの、誰が進めるかの決め方をまとめました。",
+   "i": "biz-inhouse",
+   "d": "2026.12.12",
+   "c": [],
+   "n": ""
+  },
+  {
+   "u": "column/inhouse-marketing/",
+   "k": "コラム",
+   "g": 3,
+   "h": "マーケティング担当を社内で育てる6か月の進め方｜外注との分け方と内製化のロードマップ",
+   "p": "マーケティングの内製化は、判断と大事な作業を社内に残し、手間のかかる作業を外に任せる状態をつくることです。社内に残す仕事と任せる仕事の分け方、担当者1人を育てる6か月のロードマップをまとめました。",
+   "i": "v2-inhouse",
+   "d": "2026.12.12",
+   "c": [],
+   "n": ""
+  },
+  {
+   "u": "column/agency-not-working/",
+   "k": "コラム",
+   "g": 4,
+   "h": "広告代理店に任せきりの会社が確かめたい5つの数字｜売上が伸びないときの見直し方",
+   "p": "広告代理店に任せているのに売上が伸びないときは、代理店を変える前に「受注数」「問い合わせ率」「商談になった割合」「受注1件の費用」「前月から変えたこと」の5つの数字を確かめましょう。見方と、どこで止まっているかの見分け方をまとめました。",
+   "i": "biz-promo",
+   "d": "2026.12.12",
+   "c": [],
+   "n": ""
+  },
+  {
+   "u": "column/hp-no-inquiry/",
+   "k": "コラム",
+   "g": 1,
+   "h": "ホームページから問い合わせが来ない理由と直す順番｜7つの原因とチェック方法",
+   "p": "ホームページから問い合わせが来ない原因は「見られていない」「伝わっていない」「問い合わせしにくい」の3つの段階に分かれます。よくある7つの原因と、GA4・Search Consoleで確かめる方法、直す順番をまとめました。",
+   "i": "v2-subsidy",
+   "d": "2026.12.12",
+   "c": [],
+   "n": ""
+  },
+  {
+   "u": "column/ai-gyomu/",
+   "k": "コラム",
+   "g": 3,
+   "h": "中小企業がAIで減らせる業務｜資料作成・議事録・問い合わせ対応・顧客管理から始める",
+   "p": "中小企業がAIで最初に減らしやすいのは、資料作成、議事録、問い合わせへの返信、顧客情報の整理の4つです。それぞれの減らし方と、始める前に決めておく3つのこと、浮いた時間の使い方をまとめました。",
+   "i": "v2-dx",
+   "d": "2026.12.12",
+   "c": [],
+   "n": ""
+  },
+  {
+   "u": "column/new-service/",
+   "k": "コラム",
+   "g": 4,
+   "h": "今の事業に一本足す｜Web・AIで新しいサービスをつくる5つの手順",
+   "p": "今の事業に新しいサービスを足すときは、今のお客さま・強み・実績を棚卸しし、Web・AIと組み合わせて案を出すのが近道です。案の出し方から、LP1枚と少額の広告で小さく試し、続けるか決めるまでの5つの手順をまとめました。",
+   "i": "v2-promo",
+   "d": "2026.12.12",
+   "c": [],
+   "n": ""
+  },
+  {
+   "u": "column/before-hiring-marketer/",
+   "k": "コラム",
+   "g": 4,
+   "h": "マーケティングの担当がいない会社が、採用か外注かを決める前に確かめたい5つのこと",
+   "p": "マーケティングの担当がいない会社が人を採用する前に、「何を任せたいか」「判断の材料が社内にあるか」「採用以外の方法と比べたか」などを確かめておくと、採用の失敗を減らせます。5つの確認ポイントと、採用か外注かの判断の目安をまとめました。",
+   "i": "head-services",
+   "d": "2026.12.12",
+   "c": [],
+   "n": ""
+  },
+  {
+   "u": "column/external-cmo/",
+   "k": "コラム",
+   "g": 4,
+   "h": "外部CMOとは？役割・費用相場・社員を採用する場合との比較【中小企業向け】",
+   "p": "外部CMOは、社外のマーケティング責任者が月額で戦略づくりから実行・進行管理までを担う形です。役割、費用の決まり方、社員を採用する場合との年間コストの比較、選び方を、中小企業の支援の現場からまとめました。",
+   "i": "v2-cmo",
+   "d": "2026.12.03",
+   "c": [],
+   "n": ""
+  },
+  {
+   "u": "column/cmo-vs-agency/",
+   "k": "コラム",
+   "g": 4,
+   "h": "外部CMO・マーケ顧問・広告代理店の違いと選び方｜向いている会社・向いていない会社",
+   "p": "外部CMO・マーケティング顧問・広告代理店は、どこからどこまでを持つかが違います。役割・費用・社内に残るものを比較し、自社に合う選び方を3つの質問で整理しました。",
+   "i": "biz-cmo",
+   "d": "2026.12.03",
+   "c": [],
+   "n": ""
+  }
+ ],
+ "D": [
+  {
+   "u": "document/growth-checklist/",
+   "k": "資料",
+   "g": 4,
+   "h": "売上につながる 集客・AI活用 チェックリスト",
+   "p": "集客・ホームページ・問い合わせ対応・AIの30問で、売上への道がどこで止まっているかを確かめられます。",
+   "i": "doc-growth-checklist",
+   "c": [],
+   "n": "",
+   "t": "集客・AI"
+  },
+  {
+   "u": "document/fdm-guide/",
+   "k": "資料",
+   "g": 4,
+   "h": "FDM（現場に入るマーケター） サービス資料",
+   "p": "FDMとは何か、代理店や顧問とのちがい、最初の3か月の進め方、業種ごとにすること、支援の段階と費用を21ページにまとめました。",
+   "i": "doc-fdm-guide",
+   "c": [],
+   "n": "",
+   "t": "サービス資料"
+  },
+  {
+   "u": "document/btob-strategy-sheet/",
+   "k": "資料",
+   "g": 4,
+   "h": "狙う会社を決める BtoB戦略シート",
+   "p": "今のお客さまから、次に声をかける20社と伝えることを決める、書き込み式のシート6枚です。記入例と90日の計画表つき。",
+   "i": "doc-btob-strategy-sheet",
+   "c": [],
+   "n": "",
+   "t": "戦略づくり"
+  },
+  {
+   "u": "document/hp-checklist/",
+   "k": "資料",
+   "g": 1,
+   "h": "問い合わせが来る ホームページ チェックリスト",
+   "p": "30の質問で、今のホームページのどこを直せば問い合わせが増えるかが分かります。",
+   "i": "doc-hp-checklist",
+   "c": [],
+   "n": "",
+   "t": "HP改善"
+  },
+  {
+   "u": "document/marketing-3months/",
+   "k": "資料",
+   "g": 4,
+   "h": "マーケ担当がいない会社の 最初の3か月ガイド",
+   "p": "専任がいなくても週2時間で回る形に。何から始めて何をやらないか、3か月の順番をまとめました。",
+   "i": "doc-marketing-3months",
+   "c": [],
+   "n": "",
+   "t": "進め方"
+  },
+  {
+   "u": "document/ai-task-sheet/",
+   "k": "資料",
+   "g": 3,
+   "h": "AIで減らせる業務 書き出しシート",
+   "p": "社内の業務を書き出して仕分けるだけで、AIに任せられる業務と減らせる時間が見えてきます。",
+   "i": "doc-ai-task-sheet",
+   "c": [],
+   "n": "",
+   "t": "AI活用"
+  },
+  {
+   "u": "document/media-guide/",
+   "k": "資料",
+   "g": 0,
+   "h": "Web広告・SNS 媒体ユーザー早見表 2026",
+   "p": "LINE・YouTube・Instagram・X・TikTokなどの利用者数、よく使う年代、広告のお金のかかり方を1冊にまとめました。",
+   "i": "doc-media-guide",
+   "c": [],
+   "n": "",
+   "t": "広告・SNS"
+  },
+  {
+   "u": "document/ai-search-guide/",
+   "k": "資料",
+   "g": 0,
+   "h": "AIO・AEO・LLMOとは？ AI検索時代の見つけてもらい方",
+   "p": "よく聞く3つの言葉のちがい、SEOとの関係、Googleの考え方、今日からできる10のチェックを12ページにまとめました。",
+   "i": "doc-ai-search-guide",
+   "c": [],
+   "n": "",
+   "t": "集客の基本"
+  },
+  {
+   "u": "document/japan-entry-guide/",
+   "k": "資料",
+   "g": 5,
+   "h": "海外企業の 日本進出支援 サービス資料",
+   "p": "会社をつくる前に日本で試す6週間のテスト、協力先探し、設立の段取り、日本での集客までを14ページにまとめました。",
+   "i": "doc-japan-entry-guide",
+   "c": [],
+   "n": "",
+   "t": "サービス資料"
+  }
+ ],
+ "TT": [
+  {
+   "a": "five-questions",
+   "n": "問い合わせのあとを見直す質問表",
+   "g": 2,
+   "x": "1. 問い合わせは、月に何件ありますか：\n   （電話、メール、LINE、紹介を分けて）\n2. 最初の返信まで、どのくらいかかりますか：\n   （平日と休みの日を分けて）\n3. 見積もりのあと、いつ、だれが連絡しますか：\n4. 見積もり10件のうち、何件が受注になりますか：\n5. この1年で、やめてよかったことは何ですか：\n\nすぐ答えられなかった番号：\n来週までに数えること（1つだけ）："
+  },
+  {
+   "a": "first-month",
+   "n": "問い合わせ10件の書き出し表",
+   "g": 2,
+   "x": "・問い合わせが届いた日と時間\n・どこで知ってくれたか\n・最初に返信した日と時間\n・見積もりを出した日\n・見積もりの後に連絡した日\n・結果（受注、お断り、返事なし）\n・返事がない理由の予想"
+  },
+  {
+   "a": "ai-reply",
+   "n": "返信の下書きを頼むAIへの指示文",
+   "g": 2,
+   "x": "あなたは〇〇（業種）の問い合わせ担当です。\n下の問い合わせに返す文の下書きを書いてください。\n\n・200字くらいで、ていねいに書く\n・相手の質問に、最初の1文で答える\n・分からないことは書かず、「確認して〇日までにご連絡します」とする\n・値段と納期は約束しない\n・最後に、こちらから聞きたいことを2つまで書く\n\n問い合わせ：\n（名前、住所、電話番号を消してから貼る）"
+  },
+  {
+   "a": "influencer",
+   "n": "インフルエンサーへの依頼文",
+   "g": 0,
+   "x": "〇〇様\n\n広島市で〇〇を営む、△△の□□です。\n〇月〇日の投稿を拝見し、当店のお客さまに近い方が見ていると感じて、ご連絡しました。\n\n・お願いしたいこと：〇〇を食べて、投稿1本と短い動画1本\n・来てほしいお客さま：平日の夜に来られる、市内の30代の方\n・日にち：〇月〇日から〇日のあいだ\n・お支払い：〇〇円（税込）と交通費。投稿の〇日後に振り込みます\n・お願い：投稿に「PR」と入れてください。感想は、感じたとおりに書いてください\n\nご興味があれば、見ている方の地域と年代が分かる画面を送っていただけますか。"
+  },
+  {
+   "a": "after-influencer",
+   "n": "投稿のふり返りの表",
+   "g": 0,
+   "x": "・払った合計（謝礼、交通費、料理や部屋の代金）：　　　円\n・投稿を見て来た予約：　　　件\n・1件あたり（合計 ÷ 予約の数）：　　　円\n・1組のお客さまから残る利益：　　　円\n・次も頼むか：はい／条件を変えて頼む／いいえ\n・理由を1文で："
+  },
+  {
+   "a": "ai-search",
+   "n": "AIに自社の名前が出るか確かめる質問",
+   "g": 0,
+   "x": "・広島市で、小さな会社のホームページを直してくれる会社は？\n・福岡で、家族の集まりに使える個室のある店は？\n・〇〇（地域）で、〇〇（困りごと）を相談できる会社を3つ教えて\n・〇〇と〇〇のちがいは？　費用はいくらくらい？\n・〇〇を頼む前に、確かめておくことは？"
+  },
+  {
+   "a": "search-record",
+   "n": "検索の数字の記録表",
+   "g": 0,
+   "x": "・見た期間：\n・記事の数と、出した日：\n・検索に出た記事の数：\n・表示の合計：\n・クリックの合計：\n・10位の近くにいる記事：\n・次に直す記事（1本だけ）：\n・もう一度数える日："
+  },
+  {
+   "a": "handover",
+   "n": "今の外注契約を確かめる質問",
+   "g": 3,
+   "x": "・管理画面の持ち主は、当社ですか\n・契約が終わったら、何を受け取れますか\n・来月から社内でやるとしたら、何が足りませんか"
+  },
+  {
+   "a": "japan-test",
+   "n": "日本で売れるかの判断の表",
+   "g": 5,
+   "x": "・日本のだれに売りたいか：\n・広告に使う上限の金額：\n・見る期間：〇週間\n・進む条件：問い合わせが〇件以上\n・直す条件：見た人は多いが、問い合わせが〇件より少ない\n・やめる条件：直しても〇件に届かない"
+  },
+  {
+   "a": "distributor-questions",
+   "n": "海外の会社に聞く10の質問",
+   "g": 5,
+   "x": "1. 日本で、ほかに扱っている会社はありますか\n2. うちだけが扱える期間や地域を決められますか\n3. 日本で売るための許可や検査は、済んでいますか\n4. 日本語の表示と説明書は、どちらが作りますか\n5. 最低の注文数と、届くまでの日数は\n6. 値段は、どの通貨で、いつまで変わりませんか\n7. 送料、関税、保険は、どちらが払いますか\n8. こわれた、届かないとき、だれがどう対応しますか\n9. 写真や動画、お客さまの声を日本で使えますか\n10. 契約を終えるとき、残った在庫はどうしますか"
+  }
+ ],
+ "S": [
+  [
+   "広めてもらう",
+   "SNSと人の力で知ってもらう",
+   [
+    [
+     "インフルエンサー起用",
+     "人選、依頼、投稿内容、結果の確認まで"
+    ],
+    [
+     "地元の発信者の育成",
+     "発信したい人を見つけ、仕事を通じて育てる",
+     1
+    ],
+    [
+     "ショート動画",
+     "企画、撮影、編集、投稿まで"
+    ],
+    [
+     "SNSアカウント運用",
+     "Instagram、TikTokなどを毎月ふり返る"
+    ],
+    [
+     "PR・プレスリリース",
+     "記者に届く形にまとめて配信する"
+    ],
+    [
+     "話題になる企画",
+     "保存や共有をしたくなる企画を考える",
+     1
+    ],
+    [
+     "招待・体験イベント",
+     "発信者やお客さまを招いて体験してもらう",
+     1
+    ],
+    [
+     "投稿の広告活用",
+     "許可を得た投稿を、広告や自社サイトで使う",
+     1
+    ]
+   ]
+  ],
+  [
+   "見つけてもらう",
+   "探している人の候補に入る",
+   [
+    [
+     "AI検索対策（AIO）",
+     "ChatGPTなどの答えに名前が出る準備"
+    ],
+    [
+     "SEO記事",
+     "検索される言葉を選び、記事にする"
+    ],
+    [
+     "今ある記事の改善",
+     "あと少しで上位の記事を直す"
+    ],
+    [
+     "自社メディアの立ち上げ",
+     "目的、記事の型、続け方まで決める"
+    ],
+    [
+     "地図検索と口コミ",
+     "Googleマップの情報と口コミを整える"
+    ],
+    [
+     "Web広告",
+     "受注1件あたりの費用で判断する"
+    ],
+    [
+     "サイトの技術点検",
+     "表示の速さや、検索への登録を直す",
+     1
+    ],
+    [
+     "比較記事への掲載依頼",
+     "候補として紹介される場所を増やす",
+     1
+    ]
+   ]
+  ],
+  [
+   "問い合わせにつなげる",
+   "来た人が迷わず相談できる",
+   [
+    [
+     "ホームページ制作",
+     "比べている人が決められるページにする"
+    ],
+    [
+     "LP制作と改善",
+     "広告から来た人の受け皿をつくる"
+    ],
+    [
+     "フォームの見直し",
+     "入力の項目とボタンの位置を直す"
+    ],
+    [
+     "公式LINE",
+     "友だち集めから相談までの流れをつくる"
+    ],
+    [
+     "診断コンテンツ",
+     "質問に答えると合うプランが分かる"
+    ],
+    [
+     "無料の資料",
+     "相談の前に受け取れる資料をつくる"
+    ],
+    [
+     "オンラインセミナー",
+     "企画、集客、終わったあとの連絡まで",
+     1
+    ],
+    [
+     "ページの比較テスト",
+     "動きを調べ、2つの案を比べて選ぶ",
+     1
+    ]
+   ]
+  ],
+  [
+   "受注につなげる",
+   "届いた相談を取りこぼさない",
+   [
+    [
+     "最初の返信",
+     "AIの下書きで、返信までの時間を短く"
+    ],
+    [
+     "見積もり・提案書の型",
+     "毎回ゼロからつくらない"
+    ],
+    [
+     "見積もり後の連絡",
+     "送る日と文章を先に決める"
+    ],
+    [
+     "事例と営業資料",
+     "お客さまの声を1ページにまとめる"
+    ],
+    [
+     "狙う会社への提案",
+     "次に声をかける20社を決める"
+    ],
+    [
+     "2回目の提案",
+     "今のお客さまに次の提案をする"
+    ],
+    [
+     "メール配信",
+     "相手の関心に合わせて送り分ける",
+     1
+    ],
+    [
+     "展示会のあとの連絡",
+     "名刺をその週のうちに商談へつなぐ",
+     1
+    ]
+   ]
+  ],
+  [
+   "社内で続ける",
+   "数字とAIの仕組みを残す",
+   [
+    [
+     "問い合わせの一覧表",
+     "電話もLINEも1か所に集める"
+    ],
+    [
+     "計測の設定",
+     "どこから問い合わせが来たかを数える"
+    ],
+    [
+     "毎月の1枚レポート",
+     "見る数字を5つほどにしぼる"
+    ],
+    [
+     "AIで業務を楽に",
+     "くり返しの仕事を下書きまで任せる"
+    ],
+    [
+     "AIのルールづくり",
+     "入れてはいけない情報を決める"
+    ],
+    [
+     "手順書と指示文",
+     "担当の方がそのまま使える形で渡す"
+    ],
+    [
+     "担当者の練習",
+     "一人で回せるまで横で見る"
+    ],
+    [
+     "採用の応募対応",
+     "応募から最初の電話までを早くする",
+     1
+    ]
+   ]
+  ]
+ ],
+ "SL": [
+  [
+   "広島",
+   "町工場",
+   "見積もりの返信は、だれが、どのくらいで返していますか？",
+   "fac"
+  ],
+  [
+   "福岡",
+   "飲食店",
+   "地元の発信者に頼んで、来店は変わりましたか？",
+   "yatai"
+  ],
+  [
+   "広島",
+   "旅館・ホテル",
+   "公式サイトの予約を増やすために、何をしましたか？",
+   "inn"
+  ],
+  [
+   "東京",
+   "担当が辞めた会社",
+   "引き継ぎがない所から、何を最初に直しましたか？",
+   "bld"
+  ]
+ ],
+ "E": [
+  [
+   "広島",
+   "インフルエンサーに頼む前の準備を、一緒に終わらせる",
+   "飲食店と宿の方へ",
+   "biz-promo"
+  ],
+  [
+   "福岡",
+   "Instagramから予約までの道を、参加者で直す",
+   "飲食店とお店の方へ",
+   "v2-promo"
+  ],
+  [
+   "オンライン",
+   "海外の商品を日本で売る前に、確かめることをそろえる",
+   "海外の会社と、組みたい日本の会社へ",
+   "biz-inhouse"
+  ]
+ ],
+ "A": [
+  {
+   "id": "five-questions",
+   "k": "質問表",
+   "g": 2,
+   "h": "問い合わせのあとを見直す、社長への5つの質問",
+   "p": "5分で答えられる質問表つき",
+   "i": "biz-cmo",
+   "c": [],
+   "n": "",
+   "b": "talk"
+  },
+  {
+   "id": "search-record",
+   "k": "調べた記録",
+   "g": 0,
+   "h": "コラムを27本出した最初の月、検索で何が起きたか",
+   "p": "自社サイトの数字と、記録の表つき",
+   "i": "head-news",
+   "c": [],
+   "n": "",
+   "b": "talk"
+  },
+  {
+   "id": "first-month",
+   "k": "記事",
+   "g": 2,
+   "h": "FDMは、最初の1か月で何を見る？",
+   "p": "問い合わせ10件を書き出す表つき",
+   "i": "head-services",
+   "c": [],
+   "n": "",
+   "b": "fdm"
+  },
+  {
+   "id": "influencer",
+   "k": "記事",
+   "g": 0,
+   "h": "インフルエンサーに頼む前に決める3つのこと",
+   "p": "費用の目安と、そのまま使える依頼文つき",
+   "i": "biz-promo",
+   "c": [
+    "広島",
+    "福岡"
+   ],
+   "n": "飲食店,旅館・ホテル",
+   "b": "marketing"
+  },
+  {
+   "id": "japan-test",
+   "k": "記事",
+   "g": 5,
+   "h": "海外の商品が日本で売れるか、会社をつくる前に確かめる方法",
+   "p": "進む、直す、やめるを決める表つき",
+   "i": "hero-city",
+   "c": [],
+   "n": "",
+   "b": "japan"
+  },
+  {
+   "id": "handover",
+   "k": "記事",
+   "g": 3,
+   "h": "外注しているのに、社内に何も残らないのはなぜ？",
+   "p": "契約前に決める、受け取るもの",
+   "i": "biz-inhouse",
+   "c": [],
+   "n": "",
+   "b": "fdm"
+  },
+  {
+   "id": "ai-search",
+   "k": "記事",
+   "g": 0,
+   "h": "ChatGPTに自社の名前が出るか、確かめる方法",
+   "p": "そのまま使える質問5つつき",
+   "i": "v2-dx",
+   "c": [],
+   "n": "",
+   "b": "marketing"
+  },
+  {
+   "id": "ai-reply",
+   "k": "記事",
+   "g": 2,
+   "h": "AIに返信を任せる前に決める、3つの線引き",
+   "p": "そのまま使える指示文つき",
+   "i": "biz-dx",
+   "c": [],
+   "n": "",
+   "b": "fdm"
+  },
+  {
+   "id": "after-influencer",
+   "k": "記事",
+   "g": 0,
+   "h": "インフルエンサーの投稿が終わったら、見る数字と残すもの",
+   "p": "次も頼むかを決める表つき",
+   "i": "v2-promo",
+   "c": [
+    "広島",
+    "福岡"
+   ],
+   "n": "飲食店,旅館・ホテル",
+   "b": "marketing"
+  },
+  {
+   "id": "distributor-questions",
+   "k": "記事",
+   "g": 5,
+   "h": "海外の商品を扱う前に、相手の会社に聞く10のこと",
+   "p": "最初の面談で使える質問つき",
+   "i": "head-works",
+   "c": [],
+   "n": "",
+   "b": "japan"
+  }
+ ],
+ "EN": [
+  {
+   "id": "en-japan-test",
+   "h": "How to test demand in Japan before you set up a company",
+   "p": "With a go, change or stop template",
+   "i": "hero-city",
+   "k": "Entering Japan"
+  },
+  {
+   "id": "en-influencer",
+   "h": "Three things to decide before you pay an influencer in Japan",
+   "p": "With a request you can send in Japanese",
+   "i": "biz-promo",
+   "k": "Marketing in Japan"
+  },
+  {
+   "id": "en-ai-search",
+   "h": "Does AI search recommend you when people ask in Japanese?",
+   "p": "With questions you can copy",
+   "i": "v2-dx",
+   "k": "Marketing in Japan"
+  }
+ ],
+ "body": {
+  "five-questions": {
+   "mid": "growth-checklist",
+   "h": "<h1>問い合わせのあとを見直す、社長への5つの質問</h1>\n<div class=\"ans\"><b>答え</b>件数、返信、見積もり後の連絡、受注の数、やめたことの5つに答えます。すぐ答えられない質問が、最初に見直す所の候補です。</div>\n<h2>5分で、メモだけで答える</h2><p>資料を見ずに答えます。数字が出てこないことも、大事な答えです。社長と、返信をしている人が別々に答えると、思いこみの違いも見つかります。</p>\n<pre id=\"tpl12\">1. 問い合わせは、月に何件ありますか：\n   （電話、メール、LINE、紹介を分けて）\n2. 最初の返信まで、どのくらいかかりますか：\n   （平日と休みの日を分けて）\n3. 見積もりのあと、いつ、だれが連絡しますか：\n4. 見積もり10件のうち、何件が受注になりますか：\n5. この1年で、やめてよかったことは何ですか：\n\nすぐ答えられなかった番号：\n来週までに数えること（1つだけ）：</pre><button data-copy=\"tpl12\">質問をコピー</button>\n<h2>答えによって、次に見る所が変わる</h2><table class=\"stack\"><thead><tr><th>出てきた答え</th><th>次に見ること</th></tr></thead><tbody><tr><td>件数が分からない</td><td>電話とLINEも、1つの表に書く</td></tr><tr><td>返信が翌日より遅い</td><td>受け取ったことだけを先に伝える文を作る</td></tr><tr><td>見積もりのあとは待っている</td><td>連絡する日と、送る人を決める</td></tr><tr><td>受注の数が分からない</td><td>直近の見積もり10件の結果を書き出す</td></tr><tr><td>やめたことがない</td><td>続ける理由を言えない作業を1つ探す</td></tr></tbody></table>\n<h2>ほかの会社と比べるときの注意</h2><p>受注の割合は、業種や、見積もりを出す前にどこまで話を聞くかで変わります。高い会社が良い、とは限りません。まず、自分の会社の先月と今月を比べます。</p>\n<p>書き出した10件をくわしく見る方法は、<a href=\"#first-month\">FDMは、最初の1か月で何を見る？</a>にあります。このメディアでは、同じ5つを社長に聞いていきます。<a href=\"#talk\">取材の進め方</a>もご覧ください。</p>"
+  },
+  "search-record": {
+   "mid": "ai-search-guide",
+   "h": "<h1>コラムを27本出した最初の月、検索で何が起きたか</h1>\n<div class=\"ans\"><b>答え</b>検索に出たのは27本のうち16本、表示は合計114回、クリックは0回でした。ただし15本は、数え終わる3日前に出したばかりです。良い悪いは、まだ決められません。</div>\n<h2>調べたもの</h2><p>MICHINARIのサイトにあるコラム27本です。GoogleのSearch Consoleで、2026年11月27日から12月26日までを見ました。</p>\n<table><thead><tr><th>公開した日</th><th>本数</th></tr></thead><tbody><tr><td>12月3日</td><td>2本</td></tr><tr><td>12月12日</td><td>7本</td></tr><tr><td>12月22日</td><td>2本</td></tr><tr><td>12月23日</td><td>15本</td></tr><tr><td>12月25日</td><td>1本</td></tr></tbody></table>\n<h2>表示が多かった4本</h2><table class=\"stack\"><thead><tr><th>コラム</th><th>表示</th><th>平均の順位</th></tr></thead><tbody><tr><td><a href=\"https://michinari-inc.jp/column/external-cmo/\">外部CMOとは</a></td><td>40回</td><td>41.5位</td></tr><tr><td><a href=\"https://michinari-inc.jp/column/inhouse-marketing/\">担当を社内で育てる6か月</a></td><td>19回</td><td>61位</td></tr><tr><td><a href=\"https://michinari-inc.jp/column/before-hiring-marketer/\">採用か外注かを決める前に</a></td><td>14回</td><td>10.2位</td></tr><tr><td><a href=\"https://michinari-inc.jp/column/cmo-vs-agency/\">外部CMO・顧問・代理店の違い</a></td><td>11回</td><td>31位</td></tr></tbody></table>\n<h2>読み取れること、まだ言えないこと</h2><ul><li>表示が多い4本は、どれも12月12日までに出した記事です。</li><li>「採用か外注か」の記事は、平均で10位の近くです。4本の中では、クリックにいちばん近い位置にいます。ただし、表示は14回しかありません。</li><li>27本を出したから検索が伸びた、とも、失敗した、とも言えません。</li></ul>\n<h2>次にすること</h2><p>新しい記事を急いで増やさず、順位が近い「採用か外注か」の題名と最初の3行を見直します。2027年1月の終わりに、同じ27本を同じ方法で数えます。</p>\n<h2>自分のサイトで数えるとき</h2><pre id=\"tpl13\">・見た期間：\n・記事の数と、出した日：\n・検索に出た記事の数：\n・表示の合計：\n・クリックの合計：\n・10位の近くにいる記事：\n・次に直す記事（1本だけ）：\n・もう一度数える日：</pre><button data-copy=\"tpl13\">記録の表をコピー</button>"
+  },
+  "first-month": {
+   "mid": "fdm-guide",
+   "h": "<h1>FDMは、最初の1か月で何を見る？</h1>\n<div class=\"ans\"><b>答え</b>広告より先に、すでに届いている問い合わせを10件、表にします。返信、見積もり、その後の連絡のどこで止まっているかを見て、直す所を1つだけ選びます。</div>\n<h2>なぜ、問い合わせの後から見るのか</h2><p>返信が遅れて受注をのがしているなら、広告で問い合わせを増やしても、のがす数が増えるだけです。届いている問い合わせへの対応なら、広告費をかけずに直せます。</p>\n<h2>10件を、この表に書く</h2><pre id=\"tpl4\">・問い合わせが届いた日と時間\n・どこで知ってくれたか\n・最初に返信した日と時間\n・見積もりを出した日\n・見積もりの後に連絡した日\n・結果（受注、お断り、返事なし）\n・返事がない理由の予想</pre><button data-copy=\"tpl4\">項目をコピー</button>\n<h2>業種で、最初に見る所は変わる</h2><table class=\"stack\"><thead><tr><th>業種</th><th>最初に見るもの</th><th>つくるもの</th></tr></thead><tbody><tr><td>工務店</td><td>見積もりを出した10件の、その後</td><td>見積もり後の連絡文と、送る日の表</td></tr><tr><td>町工場</td><td>図面が届いてから返事までの日数</td><td>受け取った日の返信と、加工事例5件</td></tr><tr><td>宿</td><td>予約サイトと公式サイトの人数</td><td>公式で予約する理由と、お礼の文</td></tr><tr><td>人材派遣</td><td>応募から最初の電話までの時間</td><td>自動返信と、電話の当番表</td></tr></tbody></table>\n<h2>直す所を1つにしぼる</h2><p>表の中で、いちばん日数があいている所を選びます。最初の返信が翌日になっているなら、返信のひな形から作ります。2つ同時に始めると、どちらが効いたのか分からなくなります。</p><p>問い合わせそのものが月に数件しかないなら、この順番は合いません。その場合は、ホームページや広告から見ます。</p>\n<p>くわしい作業は、<a href=\"https://michinari-inc.jp/fdm/\">MICHINARIのFDMの解説</a>で読めます。リフォーム会社の例は、<a href=\"https://michinari-inc.jp/column/fdm-work-example/\">1か月の作業と、つくるものの実物</a>にあります。</p>"
+  },
+  "influencer": {
+   "mid": "media-guide",
+   "h": "<h1>インフルエンサーに頼む前に決める3つのこと</h1>\n<div class=\"ans\"><b>答え</b>「だれに来てほしいか」「見た人にどこへ進んでほしいか」「何が増えたら成功か」の3つです。先に決めると、フォロワーの数に迷わず人を選べます。</div>\n<h2>だれに来てほしいか</h2><p>「若い人に知ってほしい」では、人を選べません。「平日の夜に来られる、市内の30代」「週末に県外から来る夫婦」のように、来てほしい日と住んでいる場所まで決めます。</p><p>市内のお客さまを増やしたい店なら、全国に10万人のフォロワーがいる人より、地元の人が多く見ている1万人の人が合うことがあります。頼む前に、見ている人の地域と年代の画面を見せてもらいましょう。</p>\n<h2>見た人に、どこへ進んでほしいか</h2><p>投稿を見た人は、店の名前を検索するか、プロフィールを開きます。その先に予約の方法がないと、そこで終わります。投稿の日までに、次を確かめます。</p><ul><li>Googleマップの営業時間、写真、電話番号が正しい</li><li>InstagramのプロフィールかLINEから、2回押せば予約できる</li><li>投稿で紹介する料理や部屋が、予約の画面でも同じ名前になっている</li></ul>\n<h2>何が増えたら成功か</h2><p>再生数だけでは、次も頼むかを決められません。飲食店なら「投稿を見たと言った予約の数」、宿なら「公式サイトからの予約の数」のように、数えるものを1つ選びます。予約のときに「何で知りましたか」と聞くだけでも数えられます。</p>\n<h2>費用の目安</h2><p>料金の決め方は会社によってちがいます。広島で起用を手がける明宣社は、<a href=\"https://www.meisensha.co.jp/influencer/\">フォロワー数×1.5円（税別）</a>を基本料金として公開しています。5万人なら75,000円です（最低料金は問い合わせ）。撮影、交通費、写真を広告に使う費用が別にかかるかも、見積もりの前に聞きましょう。</p>\n<h2>頼むときに守ること</h2><p>お金を払って頼んだ投稿は、内容を指定していなくても、<a href=\"https://www.caa.go.jp/policies/policy/representation/fair_labeling/faq/stealth_marketing/\">店側の広告とみなされる可能性が高い</a>とされています。「PR」と、見た人が気づく場所に書いてもらいます。</p><p>個人に頼むときは、仕事の内容、金額、支払う日を文章で渡します。支払いは、投稿を受け取った日から<a href=\"https://www.meti.go.jp/policy/kyoso_seisaku/20250909003.pdf\">60日以内</a>のできるだけ早い日に決めます。</p>\n<h2>そのまま使える依頼文</h2><pre id=\"tpl\">〇〇様\n\n広島市で〇〇を営む、△△の□□です。\n〇月〇日の投稿を拝見し、当店のお客さまに近い方が見ていると感じて、ご連絡しました。\n\n・お願いしたいこと：〇〇を食べて、投稿1本と短い動画1本\n・来てほしいお客さま：平日の夜に来られる、市内の30代の方\n・日にち：〇月〇日から〇日のあいだ\n・お支払い：〇〇円（税込）と交通費。投稿の〇日後に振り込みます\n・お願い：投稿に「PR」と入れてください。感想は、感じたとおりに書いてください\n\nご興味があれば、見ている方の地域と年代が分かる画面を送っていただけますか。</pre><button data-copy=\"tpl\">依頼文をコピー</button>"
+  },
+  "japan-test": {
+   "mid": "japan-entry-guide",
+   "h": "<h1>海外の商品が日本で売れるか、会社をつくる前に確かめる方法</h1>\n<div class=\"ans\"><b>答え</b>日本語のページを1枚つくり、少ない広告費で見てもらい、問い合わせの数と質問の中身を見ます。始める前に「何件なら進むか」を決めておきます。</div>\n<div class=\"ans\" lang=\"en\"><b>In English</b>Build one page in Japanese, run a small ad budget, and count the enquiries. Decide what number means “go” before you start. Check permits before you sell anything.</div>\n<h2>先に、売るための手続きを確かめる</h2><p>反応を見るだけのページと、実際に売ることは別です。商品によっては、日本で売る前に許可や届出がいります。</p><ul><li>化粧品を輸入して売るには、<a href=\"https://www.jetro.go.jp/world/qa/04M-010768.html\">化粧品製造販売業の許可</a>がいります。</li><li>食品を売るために輸入するときは、<a href=\"https://www.jetro.go.jp/world/qa/04A-010155.html\">食品等輸入届出書</a>を検疫所に出します。</li></ul><p>自社の商品に何がいるかは、始める前に専門家に確認してください。</p>\n<h2>翻訳ではなく、日本の人に向けて書き直す</h2><p>自国のページをそのまま訳すと、日本の人が知りたいことが抜けがちです。次の質問に答えているかを確かめます。</p><ul><li>だれの、どんな困りごとを解決するか</li><li>今使っているものと、何がちがうか</li><li>日本語で問い合わせできるか</li><li>届くまでの日数、返品、保証はどうなるか</li></ul>\n<h2>進む、直す、やめるを先に決める</h2><pre id=\"tpl5\">・日本のだれに売りたいか：\n・広告に使う上限の金額：\n・見る期間：〇週間\n・進む条件：問い合わせが〇件以上\n・直す条件：見た人は多いが、問い合わせが〇件より少ない\n・やめる条件：直しても〇件に届かない</pre><button data-copy=\"tpl5\">判断の表をコピー</button><p>件数といっしょに、質問の中身も残します。「どこで買えますか」が多いのか、「何に使うものですか」が多いのかで、次に直す所が変わります。</p>\n<h2>会社をつくるのは、その後でも考えられる</h2><p>市場の調査や情報収集だけなら、<a href=\"https://www.jetro.go.jp/invest/setting_up/section1/reference.html\">駐在員事務所を登記なしで置けます</a>（金融機関などは別の届出がいります）。ただし、駐在員事務所では営業活動ができません。売ると決めたら、会社の形を専門家と相談します。</p>"
+  },
+  "handover": {
+   "mid": "fdm-guide",
+   "h": "<h1>外注しているのに、社内に何も残らないのはなぜ？</h1>\n<div class=\"ans\"><b>答え</b>「作業」だけを頼み、「やり方を渡すこと」を頼んでいないからです。契約の前に、終わったときに受け取るものを決めておくと変わります。</div>\n<h2>残らない会社で起きていること</h2><ul><li>広告やアクセス解析の管理画面を、社内のだれも開けない</li><li>毎月の報告は届くが、次に何をするかは相手が決めている</li><li>なぜその方法を選んだかが、文章で残っていない</li></ul>\n<h2>頼む前に決める、受け取るもの</h2><ul><li>管理画面の持ち主を自社にする。相手には使う権利だけを渡す</li><li>毎週の作業を、1ページの手順書にする</li><li>最後の1か月は社内の担当者が作業し、相手は横で見る</li></ul>\n<h2>FDMという頼み方</h2><p>FDMは「Forward Deployed Marketer」の略で、会社の現場に入って一緒に進めるマーケターのことです。問い合わせの返信や見積もりのような、広告の後の仕事から直し、担当者だけで回せるようになったら引き継ぎます。</p><p>毎月の広告運用や制作だけを任せたいなら、代理店や制作会社の方が合います。社内にやり方を残したいなら、FDMが候補になります。</p><p>この記事を運営する<span data-s=\"op\"></span>は、FDMのサービスを提供しています。引き継ぎの条件は、<a href=\"https://michinari-inc.jp/column/fdm-handover/\">引き継ぎ5つの条件</a>にまとめています。</p>\n<h2>今の契約を確かめる3つの質問</h2><pre id=\"tpl3\">・管理画面の持ち主は、当社ですか\n・契約が終わったら、何を受け取れますか\n・来月から社内でやるとしたら、何が足りませんか</pre><button data-copy=\"tpl3\">質問をコピー</button>"
+  },
+  "ai-search": {
+   "mid": "ai-search-guide",
+   "h": "<h1>ChatGPTに自社の名前が出るか、確かめる方法</h1>\n<div class=\"ans\"><b>答え</b>お客さまが聞きそうな質問を5つ作り、社名を入れずにAIへ聞きます。名前が出ないときは、答えに使われたページを見て、足りない情報を自社サイトに足します。</div>\n<h2>社名を入れずに聞く</h2><p>「〇〇社ってどんな会社？」と聞けば、名前が出るのは当たり前です。知りたいのは、まだ自社を知らない人が聞いたときに候補に入るかです。質問は、地域、業種、困りごとを組み合わせて作ります。</p><pre id=\"tpl2\">・広島市で、小さな会社のホームページを直してくれる会社は？\n・福岡で、家族の集まりに使える個室のある店は？\n・〇〇（地域）で、〇〇（困りごと）を相談できる会社を3つ教えて\n・〇〇と〇〇のちがいは？　費用はいくらくらい？\n・〇〇を頼む前に、確かめておくことは？</pre><button data-copy=\"tpl2\">質問をコピー</button>\n<h2>出た名前と、使われたページを書きとめる</h2><p>AIの答えは、同じ質問でも毎回少し変わります。1回で決めつけず、同じ質問を日を変えて3回聞き、何回名前が出たかを表に残します。検索しながら答えるAIなら、参考にしたページも見られます。</p>\n<h2>名前が出ないときに、最初に直すこと</h2><ul><li>会社名、住所、電話番号、営業時間を、サイトとGoogleマップで同じにする</li><li>対応できる地域と業種を、文章で書く</li><li>料金の目安と、頼んだあとの流れをのせる</li><li>よくある質問に、最初の1文で答える</li></ul><p>どれも、サイトを見に来た人にも役立つ直し方です。直せば必ずAIに名前が出る、というものではありません。1か月後に同じ質問をして、変化を見ます。</p>"
+  },
+  "ai-reply": {
+   "mid": "ai-task-sheet",
+   "h": "<h1>AIに返信を任せる前に決める、3つの線引き</h1>\n<div class=\"ans\"><b>答え</b>「AIに書かせてよい内容」「AIに入れてはいけない情報」「だれが確かめて送るか」の3つを決めます。下書きはAI、送るのは人、から始めます。</div>\n<h2>AIに書かせてよい内容を決める</h2><p>毎回ほとんど同じ返信から任せます。値段の約束や、苦情への返事は、人が最初から書きます。</p><table class=\"stack\"><thead><tr><th>返信の種類</th><th>AIの役割</th><th>人の役割</th></tr></thead><tbody><tr><td>受け取りのお礼</td><td>下書き</td><td>名前と用件を確かめて送る</td></tr><tr><td>よくある質問</td><td>下書き</td><td>自社の決まりと合うかを見る</td></tr><tr><td>見積もり</td><td>聞き忘れを見つける</td><td>金額と条件を決めて書く</td></tr><tr><td>苦情</td><td>使わない</td><td>電話か、自分の言葉で返す</td></tr></tbody></table>\n<h2>入れてはいけない情報を決める</h2><p>お客さまの名前、住所、電話番号は消してから使います。取引先から預かった図面や、公開前の値段も入れません。使うAIの設定で、入れた文章が学習に使われるかも確かめておきます。</p>\n<h2>だれが確かめて送るかを決める</h2><p>「みんなで見る」と決めると、だれも見なくなります。平日の担当を1人、休みの日の代わりを1人決めます。</p>\n<h2>そのまま使える指示文</h2><pre id=\"tpl6\">あなたは〇〇（業種）の問い合わせ担当です。\n下の問い合わせに返す文の下書きを書いてください。\n\n・200字くらいで、ていねいに書く\n・相手の質問に、最初の1文で答える\n・分からないことは書かず、「確認して〇日までにご連絡します」とする\n・値段と納期は約束しない\n・最後に、こちらから聞きたいことを2つまで書く\n\n問い合わせ：\n（名前、住所、電話番号を消してから貼る）</pre><button data-copy=\"tpl6\">指示文をコピー</button>\n<h2>2週間たったら見ること</h2><p>最初の返信までの時間と、下書きを直した回数を数えます。直す所がいつも同じなら、指示文にその決まりを1行足します。返信のひな形は、<a href=\"https://michinari-inc.jp/column/inquiry-response/\">問い合わせ対応を早くする仕組みの作り方</a>にもあります。</p>"
+  },
+  "after-influencer": {
+   "mid": "media-guide",
+   "h": "<h1>インフルエンサーの投稿が終わったら、見る数字と残すもの</h1>\n<div class=\"ans\"><b>答え</b>見るのは「保存とプロフィールを見た数」「予約や来店の数」「1件あたりの費用」の3つです。次も頼むかは、再生数ではなく3つ目で決めます。</div>\n<h2>投稿から1週間で、画面をもらう</h2><p>投稿の細かい数字は、投稿した本人の画面でしか見られないものがあります。頼むときに「投稿の7日後に、数字の画面を送ってください」と伝えておきます。</p><ul><li>見た人の数と、住んでいる地域</li><li>保存された数</li><li>投稿から店のプロフィールを開いた数</li></ul>\n<h2>予約や来店を、店の側で数える</h2><p>予約のときに「何で知りましたか」と聞き、紙でも表でもよいので書きとめます。投稿の前の2週間と、後の2週間をくらべます。近くの行事や天気でも来店は変わるので、気づいたことも横に書きます。</p>\n<h2>1件あたりの費用を出す</h2><pre id=\"tpl7\">・払った合計（謝礼、交通費、料理や部屋の代金）：　　　円\n・投稿を見て来た予約：　　　件\n・1件あたり（合計 ÷ 予約の数）：　　　円\n・1組のお客さまから残る利益：　　　円\n・次も頼むか：はい／条件を変えて頼む／いいえ\n・理由を1文で：</pre><button data-copy=\"tpl7\">ふり返りの表をコピー</button><p>たとえば合計が60,000円で、予約が12件なら、1件あたり5,000円です。1組から残る利益がそれより少なくても、くり返し来てくれるお客さまなら続ける理由になります。</p>\n<h2>次のために残すもの</h2><ul><li>依頼文と、やり取りで決めた条件</li><li>反応がよかった写真と、最初の一言</li><li>お客さまから聞かれた質問</li></ul><p>投稿の写真を自社のサイトや広告で使いたいときは、使う場所と期間を伝えて、許可をもらいます。</p><p>頼む前の準備は、<a href=\"#influencer\">インフルエンサーに頼む前に決める3つのこと</a>で読めます。</p>"
+  },
+  "distributor-questions": {
+   "mid": "japan-entry-guide",
+   "h": "<h1>海外の商品を扱う前に、相手の会社に聞く10のこと</h1>\n<div class=\"ans\"><b>答え</b>値段より先に、「日本で売る権利」「許可や表示の担当」「こわれたときの対応」を聞きます。ここが決まらないまま仕入れると、売り始めてから止まります。</div>\n<h2>最初の面談で聞く10の質問</h2><pre id=\"tpl8\">1. 日本で、ほかに扱っている会社はありますか\n2. うちだけが扱える期間や地域を決められますか\n3. 日本で売るための許可や検査は、済んでいますか\n4. 日本語の表示と説明書は、どちらが作りますか\n5. 最低の注文数と、届くまでの日数は\n6. 値段は、どの通貨で、いつまで変わりませんか\n7. 送料、関税、保険は、どちらが払いますか\n8. こわれた、届かないとき、だれがどう対応しますか\n9. 写真や動画、お客さまの声を日本で使えますか\n10. 契約を終えるとき、残った在庫はどうしますか</pre><button data-copy=\"tpl8\">質問をコピー</button>\n<h2>いちばん止まりやすいのは、許可と表示</h2><p>海外で売れている商品でも、日本でそのまま売れるとは限りません。たとえば<a href=\"https://www.jetro.go.jp/world/qa/04M-010768.html\">化粧品を輸入して売るには許可</a>がいり、<a href=\"https://www.jetro.go.jp/world/qa/04A-010155.html\">食品を売るために輸入するときは届出</a>がいります。どちらの会社が手続きをするかで、費用も責任も変わります。商品ごとに、専門家へ確認してください。</p>\n<h2>大きく仕入れる前に、小さく聞く</h2><p>今のお客さま10社に、写真1枚と説明3行を見せます。「いくらなら試しますか」と「買わないとしたら、なぜですか」の2つを聞きます。10社の答えは、相手の会社と値段を話すときの材料にもなります。</p>\n<h2>面談の後に送るもの</h2><p>話したことを、決まったことと決まっていないことに分けて、その日のうちに英語で送ります。契約書は、結ぶ前に弁護士に見てもらいます。</p><p>MICHINARIは、海外の会社との面談に同席し、日本語と英語のやり取りを手伝っています。くわしくは<a href=\"https://michinari-inc.jp/japan/ja.html\">日本企業の方へ</a>をご覧ください。</p>"
+  },
+  "en-japan-test": {
+   "mid": "",
+   "h": "<h1>How to test demand in Japan before you set up a company</h1>\n<div class=\"ans\"><b>Short answer</b>Build one page in Japanese, show it to people with a small ad budget, and count the enquiries. Decide what number means “go” before you start.</div>\n<h2>Check what you need before you sell</h2><p>A page that measures interest is different from an actual sale. Some products need a licence or a filing first.</p><ul><li>Importing and selling cosmetics requires a <a href=\"https://www.jetro.go.jp/world/qa/04M-010768.html\">cosmetics marketing licence</a> (JETRO, in Japanese).</li><li>Importing food for sale requires an <a href=\"https://www.jetro.go.jp/world/qa/04A-010155.html\">import notification</a> to the quarantine station (JETRO, in Japanese).</li></ul><p>Ask a licensed professional what applies to your product before you take any orders.</p>\n<h2>Rewrite the page, don’t translate it</h2><p>A translated page often leaves out what Japanese buyers want to know. Check that yours answers these questions.</p><ul><li>Whose problem does it solve?</li><li>How is it different from what they use now?</li><li>Can they ask questions in Japanese?</li><li>How long is delivery, and what about returns and warranty?</li></ul>\n<h2>Set your go, change and stop lines first</h2><pre id=\"tpl9\">Who we want to reach in Japan:\nMost we will spend on ads:\nHow long we will run it: __ weeks\nGo if: __ enquiries or more\nChange if: many visits, but fewer than __ enquiries\nStop if: still fewer than __ after one change</pre><button data-copy=\"tpl9\">Copy the template</button><p>Keep the questions people send, not only the count. “Where can I buy it?” and “What is it for?” call for different next steps.</p>\n<h2>The company can come later</h2><p>If you only gather information, you can <a href=\"https://www.jetro.go.jp/invest/setting_up/section1/reference.html\">open a representative office without registering it</a> (JETRO, in Japanese). Banks, insurers and securities firms must notify the regulator first. A representative office can’t do sales activity, so once you decide to sell, choose the right structure with a professional.</p>"
+  },
+  "en-influencer": {
+   "mid": "",
+   "h": "<h1>Three things to decide before you pay an influencer in Japan</h1>\n<div class=\"ans\"><b>Short answer</b>Decide who you want to reach, where they go after the post, and which one number counts as success. Then choose the person, not the follower count.</div>\n<h2>Who do you want to reach?</h2><p>“Young people in Japan” is too wide. “People in their 30s in Fukuoka who cook at home” is something you can check. Ask to see where the followers live and how old they are before you agree a fee.</p>\n<h2>Where do they go next?</h2><p>People who like a post search for your name or open your profile. If both are only in English, many will stop there. Have these ready in Japanese before the post goes up.</p><ul><li>A profile that says what you sell and who it is for</li><li>One page with the price, delivery and how to ask a question</li><li>The same product name in the post and on the page</li></ul>\n<h2>What counts as success?</h2><p>Pick one: enquiries, sign-ups or orders. Views alone won’t tell you whether to do it again.</p>\n<h2>What does it cost?</h2><p>Pricing differs by company. One agency in Hiroshima, Meisensha, publishes a <a href=\"https://www.meisensha.co.jp/influencer/\">base fee of 1.5 yen per follower</a>, before tax. For 50,000 followers that is 75,000 yen; the minimum fee is on request. Ask whether filming, travel and using the photos in ads cost extra.</p>\n<h2>Paid posts must be labelled</h2><p>Under Japan’s rules on hidden advertising, a post you paid for is <a href=\"https://www.caa.go.jp/policies/policy/representation/fair_labeling/faq/stealth_marketing/\">likely to be treated as your advertising</a> even if you did not tell the person what to write (Consumer Affairs Agency, in Japanese). The rule applies to the advertiser, not usually to the influencer. Ask for a clear “PR” label. If you have no company in Japan, ask a lawyer how the rule applies to you.</p>\n<h2>A request you can send in Japanese</h2><pre id=\"tpl10\" lang=\"ja\">〇〇様\n\nはじめまして。（国名）で〇〇を作っている、△△社の□□です。\n〇月〇日の投稿を拝見し、ご連絡しました。\n\n・お願いしたいこと：商品〇〇を使って、投稿1本\n・届けたい方：〇〇に住む、〇〇代の方\n・お支払い：〇〇円（税込）。投稿の〇日後に振り込みます\n・お願い：投稿に「PR」と入れてください。感想は、感じたとおりに書いてください\n\n見ている方の地域と年代が分かる画面を、送っていただけますか。</pre><button data-copy=\"tpl10\">Copy the request</button><p>It introduces your company, says what you ask for, who you want to reach and when you pay, and asks for a “PR” label and an honest opinion.</p>"
+  },
+  "en-ai-search": {
+   "mid": "",
+   "h": "<h1>Does AI search recommend you when people ask in Japanese?</h1>\n<div class=\"ans\"><b>Short answer</b>Ask five questions in Japanese without using your brand name. If you don’t appear, look at the pages the answer used and see what your site is missing.</div>\n<h2>Ask the way a Japanese buyer would</h2><p>An English question and a Japanese question can bring up different companies. Leave your brand out, and use the problem, the use and the budget instead.</p><pre id=\"tpl11\">肌が弱い人でも使える日焼け止めを3つ教えて\n(Suggest three sunscreens for sensitive skin)\n\n小さな会社向けの、日本語で使える在庫管理ソフトは？\n(Which stock control tools for small companies work in Japanese?)\n\n〇〇と〇〇のちがいは？ 値段はいくら？\n(How do A and B differ, and what do they cost?)</pre><button data-copy=\"tpl11\">Copy the questions</button><p>Change the product and the problem to match yours.</p>\n<h2>Ask more than once</h2><p>Answers change a little each time. Ask the same question on three different days, and note how often you appear, who appears instead, and which pages are linked.</p>\n<h2>What to fix first</h2><ul><li>Say in Japanese what the product is, who it is for and where it ships</li><li>Show the price, delivery time and return terms as text, not only in images</li><li>Write your brand name in both English and katakana, the same way everywhere</li><li>Answer common questions in the first sentence</li></ul><p>These changes also help the people who visit your page. They don’t guarantee that an AI will name you, so ask the same questions again after a month and compare.</p>"
+  }
+ }
+}
