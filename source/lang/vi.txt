@@ -2028,7 +2028,7 @@ AIが下書きする|AI viết nháp
 かかった費用の合計|Tổng chi phí
 60,000円|60.000 yên
 増えた予約|Lượt đặt tăng thêm
-12件|12 lượt
+12件|12
 1件あたり|Mỗi lượt
 5,000円|5.000 yên
 2026年11月27日〜12月26日。MICHINARIのサイトの、Search Consoleの数字です。|Từ 27/11 đến 26/12/2026. Số liệu Search Console của trang MICHINARI.
@@ -2367,3 +2367,85 @@ AIに向いている|Hợp với AI
 専用の道具は必要ですか？|Có cần công cụ chuyên dụng không?
 最初は表計算で足ります。項目と入力する人が決まってから、道具を選びます。|Ban đầu dùng bảng tính là đủ. Khi đã rõ các mục và người nhập thì hãy chọn công cụ.
 問い合わせが来た|Lượt hỏi
+AIを使う方針を決めた会社は、約7割まで増えた|Khoảng 70% công ty đã có chính sách dùng AI
+次の一手|Bước tiếp theo
+自社で使ってよい範囲を、先に決める|Trước hết, quyết định phạm vi được dùng trong công ty
+最初の4週間は、1つの仕事だけで試す|4 tuần đầu chỉ thử với một công việc
+毎週くり返している仕事を、1つ選ぶ|Chọn một việc lặp lại mỗi tuần
+受注が少ない原因は、広告の外にもある|Ít đơn hàng có thể do nguyên nhân ngoài quảng cáo
+5つの数字を、表示から順に並べる|Xếp 5 con số theo thứ tự, bắt đầu từ lượt hiển thị
+問い合わせ1件の費用を、2つに分ける|Tách chi phí mỗi lượt hỏi thành hai phần
+費用が上がった主な理由は、クリック単価ではなく問い合わせ率|Chi phí tăng chủ yếu do tỷ lệ hỏi, không phải giá mỗi lượt nhấp
+先月→今月|Tháng trước → tháng này
+2つに分ける|Tách thành hai
+15,700円|15.700 yên
+57％増えた|Tăng 57%
+10％増えた|Tăng 10%
+30％減った|Giảm 30%
+単価を下げる設定より先に、広告とページの内容を見る|Xem nội dung quảng cáo và trang trước khi chỉnh để hạ giá nhấp
+1件の費用 ＝ クリック単価 ÷ 問い合わせ率（100円未満は四捨五入）。数字は計算を説明するための例です。実際の会社のものではありません。|Chi phí mỗi lượt hỏi = giá mỗi lượt nhấp ÷ tỷ lệ hỏi (làm tròn đến 100 yên). Các con số chỉ là ví dụ để giải thích cách tính, không phải của công ty có thật.
+先に動いた数字で、次に見る所が決まる|Con số thay đổi trước cho biết cần xem gì tiếp
+直すのは1つだけにして、結果を見る|Chỉ sửa một chỗ rồi xem kết quả
+いちばん多く止まるのは、連絡がついてから商談までの間|Nhiều lượt dừng nhất ở giữa lúc liên lạc được và buổi trao đổi
+次へ進んだ|Đi tiếp
+止まった|Dừng lại
+いちばん多く止まった所|Nơi dừng nhiều nhất
+次に進んだ割合|Tỷ lệ đi tiếp
+広告を増やす前に、進まなかった16件の理由を書き出す|Trước khi tăng quảng cáo, ghi lại lý do 16 lượt không đi tiếp
+問い合わせを増やさなくても、受注は2倍にできる|Không cần thêm lượt hỏi, đơn hàng vẫn có thể gấp đôi
+広告費を増やす前に、商談になる割合を見る|Xem tỷ lệ thành buổi trao đổi trước khi tăng chi phí quảng cáo
+足りないのが作業か判断かで、頼み先は決まる|Thiếu người làm hay thiếu người quyết định sẽ cho biết nên nhờ ai
+候補の会社に、同じ5つの質問をする|Hỏi mọi công ty ứng viên cùng 5 câu hỏi
+連絡は、10日のあいだに3回と決めておく|Định sẵn 3 lần liên hệ trong 10 ngày
+見積もりを送る日に、3回分の日付と担当を決める|Ngay ngày gửi báo giá, định ngày và người phụ trách cho cả 3 lần
+新しい広告を考えるのは、この4週間のあと|Chỉ nghĩ đến quảng cáo mới sau 4 tuần này
+まず、管理画面の持ち主を確かめる|Trước tiên, kiểm tra ai sở hữu các trang quản trị
+広告より先に、問い合わせのあとの日付を並べる|Trước quảng cáo, hãy xếp lại các mốc ngày sau khi có lượt hỏi
+10件を表に書き、いちばん日数があいた所を1つ直す|Ghi 10 lượt vào bảng và sửa một chỗ có khoảng cách dài nhất
+すぐ答えられない質問が、最初に見直す所|Câu hỏi không trả lời ngay được là chỗ cần xem lại đầu tiên
+答えられなかった質問を、今週数える|Tuần này, đếm con số cho câu chưa trả lời được
+下書きはAI、確かめて送るのは人|AI viết nháp, con người kiểm tra và gửi
+送る担当と、AIに入れない情報を先に決める|Trước hết, định người gửi và thông tin không đưa vào AI
+人を選ぶのは、3つを決めたあと|Chỉ chọn người sau khi đã quyết 3 điều này
+フォロワーの数を見る前に、この3つを紙に書く|Viết 3 điều này ra giấy trước khi xem số người theo dõi
+聞いて直すまでを、1か月で1周する|Từ hỏi đến sửa, mỗi tháng một vòng
+社名を入れない質問を、今日5つ作る|Hôm nay, soạn 5 câu hỏi không có tên công ty
+進むか、やめるかは、6週間後の件数で決める|Đi tiếp hay dừng, quyết định bằng số lượt hỏi sau 6 tuần
+始める前に、何件なら進むかを書いておく|Trước khi bắt đầu, ghi rõ bao nhiêu lượt thì đi tiếp
+やり方まで頼むと、契約のあとも社内で続けられる|Nhờ cả cách làm thì hết hợp đồng công ty vẫn tự làm tiếp được
+手元で見られるもの|Thứ mình xem được
+契約のあと|Sau hợp đồng
+契約の前に、終わったときに受け取るものを書く|Trước khi ký, ghi rõ những gì sẽ nhận khi kết thúc
+次も頼むかは、1件あたりの費用で決める|Có nhờ tiếp hay không, quyết định bằng chi phí mỗi lượt
+いちばん多く表示されたのは「外部CMOとは」|Được hiển thị nhiều nhất là “CMO thuê ngoài là gì”
+10位に近い記事を1本選び、題名と最初の3行を直す|Chọn một bài gần hạng 10, sửa tiêu đề và 3 dòng đầu
+値段より先に、決めておくことが3つある|Có 3 điều cần quyết trước khi bàn giá
+最初の面談の前に、10の質問を送る|Gửi 10 câu hỏi trước buổi gặp đầu tiên
+判断が足りないならFDM、開発が足りないならFDE|Thiếu người quyết định thì chọn FDM, thiếu phát triển thì chọn FDE
+集客と営業の仕事|Việc thu hút khách và bán hàng
+システムの仕事|Việc hệ thống
+足りないもの|Thứ đang thiếu
+数字を増やすための判断|Quyết định để tăng con số
+決まったことを動かす開発|Phát triển để chạy việc đã quyết
+処理の時間、ミスの数|Thời gian xử lý, số lỗi
+返信の型、広告、ページ|Mẫu trả lời, quảng cáo, trang
+システムの連携、社内用のAI|Kết nối hệ thống, AI nội bộ
+迷ったら先にFDMと、直す仕事を1つ決める|Nếu phân vân, trước hết cùng FDM chọn một việc cần sửa
+求められるのは、数字、AI、引き渡しの3つ|Nhà tuyển dụng cần 3 điều: con số, AI và bàn giao
+自分でつくって数字を変えたものを、1つ書き出す|Ghi ra một thứ bạn tự làm và đã thay đổi con số
+現場のやり方を直したあと、数字が変わった|Sau khi sửa cách làm tại hiện trường, con số đã thay đổi
+始める前に、今の数字を1週間だけ数える|Trước khi bắt đầu, đếm con số hiện tại trong 1 tuần
+次の変更は、2027年2月の動的検索広告|Thay đổi tiếp theo: Quảng cáo tìm kiếm động, tháng 2/2027
+動的検索広告を使っているかを、1月に確かめる|Trong tháng 1, kiểm tra xem có đang dùng Quảng cáo tìm kiếm động không
+目標CPAは、3つの数字で決まる|CPA mục tiêu được quyết định bởi 3 con số
+自社の粗利と受注率を入れて計算する|Tính bằng lợi nhuận gộp và tỷ lệ chốt của chính công ty
+受注率が2倍になると、使える金額も2倍になる|Tỷ lệ chốt gấp đôi thì số tiền có thể chi cũng gấp đôi
+広告の設定より先に、受注率を見る|Xem tỷ lệ chốt trước khi xem cài đặt quảng cáo
+1つの設定で、検索以外の場所まで広がる|Một thiết lập, hiển thị cả ngoài trang tìm kiếm
+始める前に、どの問い合わせを数えるかを決める|Trước khi bắt đầu, quyết định sẽ đếm những lượt hỏi nào
+決め手は、困りごとから順に聞くと見えてくる|Hỏi lần lượt từ khó khăn, lý do quyết định sẽ lộ ra
+最近決めたお客さま1社に、この順番で聞く|Hỏi một khách hàng vừa quyết định gần đây theo thứ tự này
+導入事例は、1つつくれば4つの場面で使える|Làm một câu chuyện khách hàng, dùng được ở 4 nơi
+つくる前に、営業の人と使う場面を決める|Trước khi làm, thống nhất với bộ phận bán hàng sẽ dùng ở đâu
+急ぐ順に分けると、連絡する日が決まる|Chia theo mức gấp thì sẽ rõ ngày liên hệ
+会期の前に、翌日の2時間を空けておく|Trước hội chợ, để trống 2 giờ của ngày hôm sau

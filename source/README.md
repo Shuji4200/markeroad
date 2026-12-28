@@ -9,7 +9,7 @@
 `base_url` は独自ドメイン https://markeroad.com/ （2026-12-28から）。作り直すと `CNAME` も一緒に書き出され、GitHub Pages がこのドメインで公開する。`CNAME` を消すとドメインが外れるので注意。空にすると検索に出ない設定（noindex）に戻る。ドメインの行き先（DNS）はエックスサーバーの「DNSレコード設定」。SNSで出る画像は `img/og.png`。
 
 ## 直す場所
-- 記事と診断の文 `content.py` / 3つの分野（FDM、広告運用、BtoBマーケ）の9記事 `content_fields.py` / 現場の型の3記事 `content_pro.py` / 記事の図解と「よくある失敗と、避け方」 `figs.py` / コラム・資料・ひな形・施策の一覧 `data.json`
+- 記事と診断の文 `content.py` / 3つの分野（FDM、広告運用、BtoBマーケ）の9記事 `content_fields.py` / 現場の型の3記事 `content_pro.py` / 記事の図解（結論の題名と「次の一手」は HEAD）と「よくある失敗と、避け方」 `figs.py` / コラム・資料・ひな形・施策の一覧 `data.json`
 - 見た目 `style.css`（手描きふうの街、桃色の面、角かっこ形の見出しのブログ型。色と書体は運営会社MICHINARIに合わせている。色は先頭の1か所） / 表紙の絵と街の絵 `il.py`（`python3 il.py` で img/ の svg をつくり直す。どの記事にどの絵を使うかは USE） / 表紙の言葉 `ec.py`（「行/行」で書く。訳は `lang/*.txt` の 〔 〕 の行） / 動き `site.js` / ページの組み立て `build.py`
 - 確認用の1枚版は `python3 build.py single` → `single/`
 - 写真は `photos.py`（出どころの一覧つき）。取り込んだものが `photo/` に入る
