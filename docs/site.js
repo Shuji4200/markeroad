@@ -12,19 +12,19 @@ for(const X in I18N){const $=i=>G(i+X),W=(k,n)=>I18N[X][k].replace('{n}',n),ART=
 let setF=()=>{};
 if($('arts')){const F={k:'',g:'',n:'',p:''},NM={k:'種類',p:'柱',g:'目的',n:'業種'},cs=[...$('arts').children];let max=12;
 const has=(c,k,v)=>!v||c.dataset[k].split(',').includes(v),hit=(c,skip)=>Object.keys(F).every(k=>k===skip||has(c,k,F[k]))&&$('q').value.trim().toLowerCase().split(/\s+/).every(w=>!w||c.textContent.toLowerCase().includes(w)||c.dataset.w.toLowerCase().includes(w));
-const draw=()=>{let n=0;cs.forEach(c=>{const ok=hit(c);if(ok)n++;c.hidden=!ok||n>max});$('hit').textContent=n?W(n===1?3:2,n):W(4);$('mr').hidden=n<=max;$('clr').hidden=!$('q').value&&!Object.values(F).some(Boolean);
+const draw=()=>{let n=0;cs.forEach(c=>{const ok=hit(c);if(ok)n++;c.hidden=!ok||n>max;c.classList.toggle('lg',ok&&n===1&&!$('q').value&&!Object.values(F).some(Boolean))});$('hit').textContent=n?W(n===1?3:2,n):W(4);$('mr').hidden=n<=max;$('clr').hidden=!$('q').value&&!Object.values(F).some(Boolean);
 for(const k in NM){const box=$('f-'+k);box.querySelectorAll('button').forEach(b=>{b.setAttribute('aria-pressed',F[k]===b.dataset.v);b.lastChild.textContent=cs.filter(c=>hit(c,k)&&has(c,k,b.dataset.v)).length})}};
 $('fl').addEventListener('click',e=>{const b=e.target.closest('button');if(b){const{k,v}=b.dataset;F[k]=F[k]===v?'':v;max=12;draw()}});
 const reset=()=>{for(const k in F)F[k]='';$('q').value='';max=12};
 $('q').addEventListener('input',()=>{max=12;draw()});$('mr').addEventListener('click',()=>{max+=12;draw()});$('clr').addEventListener('click',()=>{reset();draw();$('q').focus()});
 setF=f=>{reset();const i=f.indexOf(':'),k=f.slice(0,i),v=f.slice(i+1);if(k==='q')$('q').value=v;else if(k in F)F[k]=v;draw()};
-if(innerWidth<1000)$('fl').open=false;setF(new URLSearchParams(location.search).get('f')||'q:');SET[ART]=setF}
+setF(new URLSearchParams(location.search).get('f')||'q:');SET[ART]=setF}
 // 全画面メニュー
 const mm=$('mm'),menu=(o,f)=>{mm.hidden=!o;document.body.classList.toggle('lock',!!o);$('mo').setAttribute('aria-expanded',!!o);if(o)(f||$('mc')).focus()};
 if(mm){$('mo').addEventListener('click',()=>menu(1));$('mo-s').addEventListener('click',()=>menu(1,$('hq')));$('mc').addEventListener('click',()=>{menu(0);$('mo').focus()});
 mm.addEventListener('keydown',e=>{if(e.key==='Escape'){menu(0);$('mo').focus()}if(e.key==='Tab'){const l=[...mm.querySelectorAll('a,button,input,summary')].filter(x=>x.offsetParent),a=l[0],z=l[l.length-1];if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}}});
 mm.addEventListener('click',e=>{if(e.target.closest('a'))menu(0)});
-const st=$('strip');$('stn').addEventListener('click',()=>{const end=st.scrollLeft+st.clientWidth>=st.scrollWidth-4;st.scrollTo({left:end?0:st.scrollLeft+st.clientWidth*.7})})}
+}
 // 言葉で探す（トップと全画面メニュー）
 for(const [fm,inp] of [['hf','hq'],['sf','sq']])if($(fm))$(fm).addEventListener('submit',e=>{e.preventDefault();const f='q:'+$(inp).value.trim();if(SINGLE){setF(f);if(mm)menu(0);if(location.hash==='#'+ART)scrollTo(0,0);location.hash=ART}else location.href=ART+'.html?f='+encodeURIComponent(f)});
 // 60秒診断：受注に近い所から順に見て、最初に止まっている所を1つ出す

@@ -1822,3 +1822,4 @@ AとBの人数と、商談になった数|How many were in A and B, and how many
 3回連絡して返事がなければ、個別の連絡は止めます。そのあとは、役に立つ案内を月に1回送るくらいにします。|If there is no reply after three contacts, stop writing individually. After that, something useful once a month is enough.
 次も出るかは、どう決めますか？|How do I decide whether to exhibit again?
 3か月後と6か月後に、商談と受注を数えて決めます。会期の直後の名刺の枚数だけでは決めません。|Count meetings and orders after 3 and 6 months, then decide. Do not decide only on the number of cards right after the show.
+注目|Featured

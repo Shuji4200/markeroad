@@ -88,6 +88,53 @@ def road():
     out.sort()
     dash=''.join(f'<polygon points="{pts([side(a,-wd(a)*.045),side(a+l,-wd(a+l)*.045),side(a+l,wd(a+l)*.045),side(a,wd(a)*.045)])}" fill="{RED}"/>' for a,l in ((x/26,.021) for x in range(0,24)))
     return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W_} {H}"><defs>{df}<linearGradient id="rd" x1="0" y1="1" x2=".8" y2="0"><stop offset="0" stop-color="#dcdfe0"/><stop offset="1" stop-color="#f1f1ed"/></linearGradient></defs><polygon points="{pts(L+Rr[::-1])}" fill="url(#rd)"/><polyline points="{pts(L)}" fill="none" stroke="#fff" stroke-width="5"/><polyline points="{pts(Rr)}" fill="none" stroke="#fff" stroke-width="5"/>{dash}{"".join(o for _,o in out)}</svg>'
+# ---- 手描きふうの絵（トップの街と、5つの分野）
+GR,LG='#6d6d6d','#ebebe9'
+WOB='<filter id="w" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="1" seed="{0}"/><feDisplacementMap in="SourceGraphic" scale="{1}"/></filter>'
+def soft(x):  # 色をやわらげて、線を灰色にする
+    for a,b in ((INK,GR),(NAVY,'#a9b0b8'),(RD2,'#d8695c'),(RED,'#ec8b7f'),(COR,'#f6bdb2'),(PINK,'#fde8e3'),(CRM,LG),(GRY,'#d5d7da'),('#5a3527','#b99a86')): x=x.replace(a,b)
+    return x
+def hand(v,vb,seed=3,sc=4): return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{vb}">{WOB.format(seed,sc)}<g filter="url(#w)">{soft(v)}</g></svg>'
+def dash():  # 大きなパソコンと、画面を一緒に見る2人
+    s=R(30,10,340,236,GRY,16,5)+R(48,28,304,196,W,4,4)+R(48,28,304,24,NAVY,3,4)+''.join(C(64+i*14,40,4,c,0) for i,c in enumerate((RED,COR,W)))
+    s+=R(48,52,62,172,CRM,2,4)+''.join(P(f'M62 {74+i*24}H{96-(i%2)*8}',s=5,c=[RED,GRY,GRY,GRY,GRY,GRY][i]) for i in range(6))
+    s+=R(124,64,66,34,PINK,3,3)+R(200,64,66,34,COR,3,3)+R(276,64,62,34,W,3,3)+P('M134 82H172M210 82H244M288 82H322',s=5)
+    s+=P('M126 160L156 134L184 146L214 118L246 130L282 108L336 112',s=6,c=RED)+P('M126 168L160 156L196 164L230 146L268 152L336 134',s=5,c=NAVY)
+    s+=''.join(P(f'M126 {182+i*16}H336',s=3) for i in range(3))+P('M172 182V214M226 182V214M280 182V214',s=3)
+    s+=P('M178 246H222L230 282H170Z',GRY,5)+P('M140 284H260',s=8)
+    return s+man(76,244,1.05,RED)+man(330,244,1.05,NAVY,'#5a3527',1)
+FIELD=dict(fdm=(dash(),'10 0 390 340'),team=(IL['team'],'8 0 224 182'),ads=(IL['mega'],'8 0 224 182'),btob=(IL['talk'],'8 0 224 182'),marketing=(IL['heart'],'8 0 224 182'),japan=(IL['globe'],'8 0 224 182'))
+def bld(x,w,h,k='dot',f=W,g=0):
+    """地面を y=0 とした建物"""
+    s=R(x,-h,w,h,f,1,2.6)
+    if k=='dot':
+        nx=max(2,int(w/13));ny=max(1,int((h-g-8)/15))
+        s+=''.join(P(f'M{x+w*(i+.5)/nx:.0f} {-h+10+j*15}v5',s=3) for i in range(nx) for j in range(ny))
+    if k=='line': s+=''.join(P(f'M{x+5} {-h+11+j*11}H{x+w-5}',s=2.4) for j in range(int((h-g-6)/11)))
+    if k=='win':
+        nx=max(2,int(w/22));s+=''.join(R(x+6+i*(w-10)/nx,-h+9+j*20,(w-10)/nx-5,11,LG,1,2.2) for i in range(nx) for j in range(max(1,int((h-g-8)/20))))
+    if g: s+=P(f'M{x} {-g}h{w}M{x+w*.36:.0f} 0v{-g+5}h{w*.28:.0f}v{g-5}',s=2.4)
+    return s
+tree=lambda x,s=1:G(x,0,s,P('M0 0V-16',s=3),P('M-10-14Q-17-24-8-30Q-6-41 3-38Q14-36 11-26Q17-15 8-13Q0-9-10-14Z',W,2.6))
+cloud=lambda x,y,s=1:G(x,y,s,P('M-30 8Q-42 4-32-4Q-30-15-16-12Q-6-24 8-14Q24-18 26-5Q42-2 32 8Q0 15-30 8Z',W,2.6))
+plane=lambda x,y,s,c,r=0:G(x,y,s,P('M-30 2L34-20L10 24L-2 9Z',c,3),P('M34-20L-2 9L-4 24L5 15',W,3),r=r)
+def shop(x,w=66,c=PINK): return bld(x,w,44,'',W)+P(f'M{x-4}-44H{x+w+4}L{x+w}-30H{x}Z',c,2.6)+''.join(P(f'M{x+w*i/5:.0f}-44v14',s=2) for i in range(1,5))+R(x+8,-22,w*.42,14,LG,1,2.2)+R(x+w*.66,-24,w*.2,24,LG,1,2.2)
+def kawara(x,w=104): return R(x+10,-34,w-20,34,W,1,2.6)+P(f'M{x-4}-34Q{x+12}-40 {x+20}-60H{x+w-20}Q{x+w-12}-40 {x+w+4}-34Z',LG,2.6)+''.join(P(f'M{x+26+i*13}-59l{(i-(w-52)/26)*2:.0f} 24',s=2) for i in range(int((w-50)/13)+1))+R(x+w*.3,-24,w*.4,10,PINK,1,2.2)+P(f'M{x+w*.4:.0f}-14V0M{x+w*.6:.0f}-14V0',s=2.2)
+def saw(x,n=3): return P(f'M{x} 0V-32'+''.join(f'L{x+i*28}-54V-32' if i else f'L{x}-54' for i in range(n))+''.join('' for _ in ())+f'L{x+n*28}-32V0Z',W,2.6)+R(x+n*28+8,-62,13,62,LG,1,2.6)+''.join(R(x+9+i*28,-20,14,9,LG,1,2.2) for i in range(n))
+def gable(x,w=58,h=26): return R(x+4,-h,w-8,h,W,1,2.6)+P(f'M{x-3} {-h}L{x+w/2}-{h+24}L{x+w+3} {-h}Z',LG,2.6)+R(x+w*.4,-17,w*.2,17,PINK,1,2.2)+R(x+10,-h+5,9,8,LG,1,2)
+def dome(x,w=54): return P(f'M{x} 0V-22A{w/2} 28 0 0 1 {x+w}-22V0Z',W,2.6)+R(x+w*.4,-18,w*.2,18,LG,1,2.2)+C(x+w/2,-32,5,LG,2.2)
+def tower(x): return P(f'M{x} 0L{x+15}-132H{x+37}L{x+52} 0Z',W,2.6)+''.join(P(f'M{x+16-i*1.55:.0f} {-122+i*12}H{x+36+i*1.55:.0f}',s=2.4) for i in range(10))
+def steel(x): return P(f'M{x} 0Q{x+22}-60 {x+25}-150Q{x+28}-60 {x+50} 0M{x+9}-32H{x+41}M{x+15}-62H{x+35}M{x+5}-14L{x+37}-46M{x+45}-14L{x+13}-46M{x+17}-74L{x+31}-54M{x+33}-74L{x+19}-54',s=3)+R(x+14,-88,22,9,PINK,2,2.6)+R(x+19,-118,12,7,PINK,2,2.4)
+def torii(x): return P(f'M{x} -38Q{x+26}-34 {x+52}-38M{x+5}-27H{x+47}M{x+12}-36V0M{x+40}-36V0',s=5,c=RED)
+base=lambda w:P(f'M4 1H{w-4}',s=2.2)
+TOWN=dict(
+ ta=(shop(8)+tree(88)+gable(104)+gable(168,50,22)+kawara(236)+tree(356,.9)+bld(378,74,40,'win')+torii(474)+tree(540,.8)+bld(556,30,48,'line'),'0 -72 594 78'),
+ tb=(dome(8)+tree(72,.8)+saw(90)+bld(218,88,34,'line',LG)+shop(326,62,LG)+tree(400)+kawara(418,92)+gable(530,54,28),'0 -72 594 78'),
+ ba=(bld(6,26,46)+bld(44,34,32,'win')+bld(92,54,34,'dot',W,10)+bld(158,30,60,'line')+bld(188,18,40,'dot',LG)+bld(222,46,28,'line',LG)+bld(284,26,64)+tree(322,.8)+bld(336,60,70,'win',W,14)+steel(410)+bld(476,30,96)+bld(518,40,182,'dot',W,12)+cloud(60,-92,.8)+cloud(236,-116,.95)+cloud(376,-150,.7)+cloud(572,-150,.5),'0 -190 594 196'),
+ bb=(tower(4)+bld(74,44,30,'win')+bld(118,22,50)+bld(154,52,52,'win',LG)+tree(218,.8)+bld(232,36,128,'dot',LG,10)+gable(286,50,34)+gable(336,56,48)+gable(392,50,34)+bld(458,40,60,'line')+bld(510,34,40,'dot')+tree(560)+cloud(96,-150,1.1)+cloud(186,-92,.7)+cloud(336,-120,.75)+cloud(424,-140,1.3)+cloud(540,-100,.9),'0 -190 594 196'))
 if __name__=='__main__':
     for k,v in IL.items(): open(f'img/il-{k}.svg','w').write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="8 0 224 182">{v}</svg>')
+    for k,(v,vb) in FIELD.items(): open(f'img/hd-{k}.svg','w').write(hand(v,vb,4,5 if k=='fdm' else 4))
+    for n,(k,(v,vb)) in enumerate(TOWN.items()): open(f'img/{k}.svg','w').write(hand(v+base(594),vb,n+2,3.4))
+    for k,c in (('p1',RED),('p2',COR)): open(f'img/{k}.svg','w').write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="-40 -40 84 76">{WOB.format(5,3)}<g filter="url(#w)">{plane(0,0,1,c)}</g></svg>')
     open('img/road.svg','w').write(road());print(len(IL),'pictures',set(USE.values())-set(IL))

@@ -1904,3 +1904,4 @@ AとBの人数と、商談になった数|Số người nhóm A, B và số thà
 3回連絡して返事がなければ、個別の連絡は止めます。そのあとは、役に立つ案内を月に1回送るくらいにします。|Nếu liên lạc 3 lần không có trả lời thì dừng liên lạc riêng. Sau đó chỉ gửi thông tin hữu ích khoảng mỗi tháng một lần.
 次も出るかは、どう決めますか？|Làm sao quyết định có tham gia lần sau không?
 3か月後と6か月後に、商談と受注を数えて決めます。会期の直後の名刺の枚数だけでは決めません。|Đếm số cuộc gặp và đơn hàng sau 3 tháng và 6 tháng rồi quyết định. Không quyết định chỉ bằng số danh thiếp ngay sau triển lãm.
+注目|Nổi bật
