@@ -52,6 +52,60 @@ IL=dict(
  mail=R(34,60,132,92,W,6)+P('M34 66L100 112L166 66',PINK)+C(166,60,20,RED)+T(166,70,'3',26,W)+man(196,130,.7,NAVY),
  stage=''.join(R(30+i*38,142-i*26,38,28+i*26,[CRM,PINK,COR,RED][i],2) for i in range(4))+P('M176 64V18')+P('M176 18L212 30L176 42Z',RED)+man(58,84,.6,NAVY)+P('M16 170H200'),
 )
+# ---- 図解と表紙の絵。紺・赤・灰色の3色で、輪かくの線と顔は描かない
+NV,GY,LGY='#26334f','#cdd3dc','#e8ebf0'
+f_=lambda d,c=NV,x='':f'<path d="{d}" fill="{c}"{x}/>'
+l_=lambda d,c=NV,s=5,x='':f'<path d="{d}" fill="none" stroke="{c}" stroke-width="{s}" stroke-linecap="round" stroke-linejoin="round"{x}/>'
+r_=lambda x,y,w,h,c=NV,r=2:f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{r}" fill="{c}"/>'
+o_=lambda x,y,r,c=NV:f'<circle cx="{x}" cy="{y}" r="{r}" fill="{c}"/>'
+def per(x,y,s=1,k=0,tie=RED,suit=NV,hair=NV):
+    """上半身の人。k: 0 短い髪、1 長い髪、2 横分け。原点は顔の中心"""
+    face=lambda:f'<path d="M-18-12V0Q-17 17 0 24Q17 17 18 0V-12Q0-26-18-12Z" fill="{W}" stroke="{hair}" stroke-width="2.6"/>'
+    h=''
+    if k==1: h+=f_('M-23 30Q-32-6-24-24Q-15-40 1-39Q20-39 26-21Q31-4 24 30Z',hair)
+    h+=f_('M-8 16H8V32L0 42L-8 32Z',W)
+    h+=f_('M-52 90V66Q-51 47-33 42L-12 34L0 58L12 34L33 42Q51 47 52 66V90Z',suit)
+    h+=f_('M-12 34L-7 28L0 38L7 28L12 34L2 88H-2Z',W)
+    h+=f_('M-4 41H4L2.500 47L6 68L0 76L-6 68L-2.500 47Z',tie) if k!=1 else f_('M-12 34L-20 46L-10 50L-1 88L0 58Z M12 34L20 46L10 50L1 88L0 58Z',GY)
+    h+=face()
+    h+={0:f_('M-21-2Q-27-26-15-34Q-6-42 9-38Q26-34 21-2L17-6Q18-16 12-21Q-2-14-15-18Q-18-12-17-6Z',hair),
+        1:f_('M-20 2Q-24-30 0-34Q24-30 20 2Q17-12 6-22Q-6-10-20 2Z',hair),
+        2:f_('M-21-1Q-26-22-16-32Q0-44 16-33Q25-24 21-1L17-6Q17-15 13-20Q4-16-6-24Q-9-14-17-6Z',hair)}[k]
+    return G(x,y,s,h)
+sp=lambda x,y,w,h,c=NV,d=1,n=0,lc=W:f_(f'M{x} {y}H{x+w}V{y+h}H{x+w*(.5+.16*d):.0f}L{x+w*(.5+.3*d):.0f} {y+h+14}L{x+w*(.5-.04*d):.0f} {y+h}H{x}Z' if d>0 else f'M{x} {y}H{x+w}V{y+h}H{x+w*.54:.0f}L{x+w*.2:.0f} {y+h+14}L{x+w*.34:.0f} {y+h}H{x}Z',c)+''.join(r_(x+11,y+12+i*13,w-22-(12 if i and i==n-1 else 0),5,lc,2) for i in range(n))
+win=lambda x,y,w,h:r_(x,y,w,h,LGY,3)+r_(x,y,w,15,NV,3)+r_(x,y+8,w,7,NV,0)+''.join(o_(x+10+i*9,y+7.5,2.4,W) for i in range(3))
+sheet=lambda x,y,w,h,c=LGY:f_(f'M{x} {y}H{x+w-20}L{x+w} {y+20}V{y+h}H{x}Z',c)+f_(f'M{x+w-20} {y}V{y+20}H{x+w}Z',GY)
+tick=lambda x,y,c=RED,s=6:l_(f'M{x-9} {y}L{x-2} {y+7}L{x+11} {y-9}',c,s)
+head=lambda d,c=RED:f_(d,c)
+IL0=IL
+IL=dict(
+ chart=l_('M46 26V152H202',NV,5)+r_(64,116,22,34,GY,0)+r_(98,94,22,56,GY,0)+r_(132,70,22,80,NV,0)+r_(166,38,22,112,RED,0),
+ chat=sp(34,30,112,62,NV,-1,3)+sp(112,92,92,48,RED,1,2),
+ search=win(34,28,142,108)+r_(48,56,86,16,W,8)+r_(56,62,40,4,RED,2)+''.join(r_(48,84+i*13,[92,74,84][i],5,GY,2) for i in range(3))+o_(166,112,34,NV)+o_(166,112,24,W)+l_('M191 137L212 158',NV,12),
+ doc=sheet(62,16,108,146)+''.join(r_(76,46+i*28,16,16,W,1)+r_(102,51+i*28,[50,40,50,34][i],6,NV,1) for i in range(4))+tick(85,53)+tick(85,81)+tick(85,109),
+ cal=r_(44,34,152,122,LGY,3)+r_(44,34,152,32,NV,3)+r_(70,22,10,24,NV,3)+r_(160,22,10,24,NV,3)+''.join(r_(58+j*27,78+i*25,18,16,RED if (i,j)==(1,3) else GY,1) for i in range(3) for j in range(5)),
+ mega=f_('M58 72H92L160 34V142L92 106H58Z',NV)+f_('M70 112H92L102 150H80Z',NV)+r_(166,34,9,108,RED,1)+l_('M190 62L210 50M194 88H216M190 114L210 126',RED,7),
+ cards=G(112,82,1,r_(-62,-36,124,74,GY,2),r=-11)+G(124,100,1,r_(-66,-40,132,80,NV,2),r_(-52,-24,34,34,W,1),r_(-6,-22,56,7,W,1),r_(-6,-6,42,5,GY,1),r_(-52,20,60,5,GY,1),r_(30,16,20,10,RED,1),r=4),
+ calc=r_(66,18,108,146,NV,6)+r_(80,32,80,30,W,2)+r_(118,43,34,8,NV,1)+''.join(r_(80+j*29,74+i*27,22,19,RED if j==2 and i==2 else GY,2) for i in range(3) for j in range(3)),
+ talk=per(66,96,.92,2)+per(174,96,.92,1)+sp(44,8,56,30,GY,1,1,NV)+sp(134,8,60,30,RED,-1,1),
+ globe=o_(112,92,66,NV)+l_('M46 92H178M112 26Q56 92 112 158M112 26Q168 92 112 158M58 58H166M58 126H166',W,3)+f_('M176 118Q146 78 146 58A30 30 0 0 1 206 58Q206 78 176 118Z',RED,f' stroke="{W}" stroke-width="5"')+o_(176,58,11,W),
+ factory=f_('M34 158V92L72 68V92L110 68V92L148 68V158Z',NV)+f_('M156 158L162 34H188L194 158Z',GY)+r_(161,50,28,10,RED,0)+''.join(r_(48+i*32,110,20,16,W,0) for i in range(3))+r_(22,158,190,6,NV,0),
+ inn=f_('M24 86Q70 74 120 34Q170 74 216 86V96H24Z',NV)+r_(46,96,148,60,LGY,0)+r_(82,104,76,34,RED,0)+l_('M107 104V138M133 104V138',W,3)+r_(92,138,8,18,NV,0)+r_(140,138,8,18,NV,0)+r_(20,156,200,6,NV,0),
+ car=f_('M28 132V104L58 96L80 60H150L184 94L212 102V132Z',NV)+f_('M74 92L90 70H112V92ZM122 70H145L166 92H122Z',W)+r_(28,112,184,6,RED,0)+o_(74,134,20,NV)+o_(74,134,9,W)+o_(168,134,20,NV)+o_(168,134,9,W)+r_(16,154,208,5,GY,0),
+ house=f_('M28 90L112 26L196 90L186 102L112 46L38 102Z',NV)+f_('M52 98L112 54L172 98V158H52Z',LGY)+r_(98,112,30,46,RED,0)+r_(66,108,20,20,NV,0)+r_(140,108,20,20,NV,0)+r_(24,158,176,6,NV,0),
+ video=r_(36,28,168,112,NV,4)+f_('M100 56L146 84L100 112Z',W)+r_(50,124,140,5,GY,0)+r_(50,124,62,5,RED,0)+o_(112,126.5,7,RED)+r_(92,146,56,8,GY,0),
+ board=r_(84,20,132,96,LGY,2)+l_('M84 20H216V116H84Z',NV,4)+l_('M104 94L132 70L154 80L194 42',RED,6)+l_('M150 116V150M126 158L150 128L174 158',NV,4)+per(56,92,1.02,0),
+ baton=per(56,92,.98,0)+per(184,92,.98,1)+sheet(98,92,46,58)+r_(106,120,28,5,NV,1)+r_(106,131,20,5,NV,1)+l_('M92 34H140',RED,7)+f_('M136 18L160 34L136 50Z',RED),
+ team=per(54,86,.88,1,suit='#8791a3',hair='#8791a3')+per(186,86,.88,2,tie=GY,suit='#8791a3',hair='#8791a3')+f'<g stroke="{W}" stroke-width="5" paint-order="stroke">'+per(120,80,1.1,0)+'</g>',
+ sign=r_(112,16,10,146,NV,1)+f_('M50 28H168L188 48L168 68H50Z',RED)+f_('M186 80H72L52 100L72 120H186Z',NV)+r_(66,45,74,6,W,1)+r_(92,97,74,6,W,1)+r_(74,158,88,6,GY,0),
+ ai=''.join(r_(74+i*22,24,8,132,GY,0)+r_(54,44+i*22,132,8,GY,0) for i in range(5))+r_(66,36,108,108,NV,4)+T(120,107,'AI',46,W)+r_(84,120,72,5,RED,0),
+ heart=r_(78,14,84,152,NV,10)+r_(86,28,68,118,W,1)+r_(86,28,68,62,GY,0)+f_('M86 90V78L106 58L122 74L134 64L154 82V90Z',NV)+f_('M108 122C90 109 94 97 102 97C106 97 108 101 108 103C108 101 110 97 114 97C122 97 126 109 108 122Z',RED)+r_(130,104,18,5,GY,1)+r_(130,114,12,5,GY,1),
+ clock=o_(120,92,70,NV)+o_(120,92,57,W)+l_('M120 92V52',NV,8)+l_('M120 92L148 108',RED,8)+o_(120,92,7,NV)+''.join(f_('M117 40H123V48H117Z',NV,f' transform="rotate({a} 120 92)"') for a in (0,90,180,270)),
+ think=per(86,94,1.1,2)+o_(182,48,34,RED)+T(182,64,'?',44,W)+o_(142,84,6,RED),
+ job=sheet(92,14,112,146)+per(148,64,.5,1)+''.join(r_(108,116+i*13,[80,64,74][i],5,NV,1) for i in range(3))+per(52,96,.9,0),
+ mail=f_('M40 44H200V148H40Z',NV)+l_('M44 50L120 108L196 50',W,5)+o_(196,46,20,RED,)+T(196,54,'1',24,W),
+ stage=''.join(r_(28+i*46,138-i*30,46,24+i*30,[GY,GY,NV,NV][i],0) for i in range(4))+r_(186,6,6,44,NV,0)+f_('M192 6L222 17L192 28Z',RED),
+)
 # どの記事に、どの絵を使うか
 USE={'ai-shikumi':'ai','ads-numbers':'chart','lead-leak':'board','fdm-fde':'team','fdm-jobs':'job','genba-cases':'chart','ads-2026':'mega','target-cpa':'calc','pmax-start':'search','customer-interview':'talk','case-study-making':'doc','after-exhibition':'cards','where-to-ask':'sign','estimate-followup':'mail','first-30-days':'cal','first-month':'board','five-questions':'think','ai-reply':'ai','influencer':'heart','ai-search':'ai','japan-test':'globe','handover':'baton','after-influencer':'chart','search-record':'search','distributor-questions':'talk',
 'aio-aeo-llmo':'ai','fdm-cost':'calc','fdm-companies':'team','inquiry-response':'clock','fdm-handover':'baton','reform-followup':'house','construction-direct-orders':'board','staffing-application-response':'job','video-production-orders':'video','factory-inquiry':'factory','ryokan-direct-booking':'inn','vacant-house-consultation':'house','car-inspection-repeat':'car','fdm-work-example':'board','abm-pmf':'sign','btob-strategy':'doc','web-ad-types':'mega','sns-marketing':'heart','first-3-months':'cal','inhouse-marketing':'stage','agency-not-working':'chart','hp-no-inquiry':'search','ai-gyomu':'clock','new-service':'stage','before-hiring-marketer':'think','external-cmo':'board','cmo-vs-agency':'sign',
@@ -103,7 +157,7 @@ def dash():  # 大きなパソコンと、画面を一緒に見る2人
     s+=''.join(P(f'M126 {182+i*16}H336',s=3) for i in range(3))+P('M172 182V214M226 182V214M280 182V214',s=3)
     s+=P('M178 246H222L230 282H170Z',GRY,5)+P('M140 284H260',s=8)
     return s+man(76,244,1.05,RED)+man(330,244,1.05,NAVY,'#5a3527',1)
-FIELD=dict(fdm=(dash(),'10 0 390 340'),team=(IL['team'],'8 0 224 182'),ads=(IL['mega'],'8 0 224 182'),btob=(IL['talk'],'8 0 224 182'),marketing=(IL['heart'],'8 0 224 182'),japan=(IL['globe'],'8 0 224 182'))
+FIELD=dict(fdm=(dash(),'10 0 390 340'),team=(IL0['team'],'8 0 224 182'),ads=(IL0['mega'],'8 0 224 182'),btob=(IL0['talk'],'8 0 224 182'),marketing=(IL0['heart'],'8 0 224 182'),japan=(IL0['globe'],'8 0 224 182'))
 def bld(x,w,h,k='dot',f=W,g=0):
     """地面を y=0 とした建物"""
     s=R(x,-h,w,h,f,1,2.6)
