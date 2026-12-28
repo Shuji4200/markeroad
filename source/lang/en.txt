@@ -1823,3 +1823,465 @@ AとBの人数と、商談になった数|How many were in A and B, and how many
 次も出るかは、どう決めますか？|How do I decide whether to exhibit again?
 3か月後と6か月後に、商談と受注を数えて決めます。会期の直後の名刺の枚数だけでは決めません。|Count meetings and orders after 3 and 6 months, then decide. Do not decide only on the number of cards right after the show.
 注目|Featured
+〔5つの/数字〕|〔5/numbers〕
+計算の例と、次に見る所の判断図つき|With a worked example and a chart of where to look next
+広告の成果が落ちたとき、どこから見る？5つの数字のたどり方|Ad results dropped. Where do you look first? Follow these five numbers
+〔4週間/AI〕|〔4 weeks/AI〕
+任せる仕事の選び方と、指示文の型つき|How to choose the job, with a prompt template
+社内でAIを使う仕組みのつくり方。最初の4週間で決めること|How to make AI stick at work: what to decide in the first four weeks
+集客を、4つの段階で学ぶ|Learn customer acquisition in four stages
+見つけてもらってから、社内で続くまでの道筋|The path from being found to running it in-house
+ホームページ、フォーム|Website, forms
+返信、見積もり、連絡|Replies, quotes, follow-up
+手順書、AIのルール|Guides, AI rules
+今どこで止まっているかが<br>分かると、次にすることが<br>決まります。|Once you see where things are stuck, you know what to do next.
+広告も、SNSも、ホームページも、1つの道の途中にあります。このメディアは、記事、図解、ひな形を4つの段階に分けて、順番に学べるようにしています。|Ads, social media and your website are all part of one path. We sort our articles, diagrams and templates into four stages so you can learn them in order.
+5つの分野|Five fields
+問い合わせが商談にならない。漏れている段を見つける4つの手順|Enquiries that never become meetings: four steps to find the leak
+現場を直して、数字が変わった会社|Companies that fixed the work and moved the numbers
+中小企業白書などの公開情報から、課題と解決をまとめました。MICHINARIの支援先ではありません。|Problems and solutions summarised from public sources such as the White Paper on Small and Medium Enterprises. These are not MICHINARI clients.
+ありの子（大分、菓子店、7名）|Arinoko (confectioner, Oita, 7 staff)
+来店客に聞いて、売れ残りを減らした|Asked customers, and cut unsold cakes
+課題|Problem
+解決|Solution
+お掃除でつくるやさしい未来（福岡、清掃、71名）|Osoji de Tsukuru Yasashii Mirai (cleaning, Fukuoka, 71 staff)
+スマホの報告を、お客さまの安心に変えた|Turned phone reports into peace of mind for clients
+清掃|Cleaning
+電算システム（IT、717名）|Densan System (IT, 717 staff)
+任せきりの広告を、自社で動かせるようにした|Took outsourced ads back into its own hands
+4社の事例を読む|Read the four cases
+AIへの指示文の型|AI prompt template
+【役割】あなたは〇〇を担当する人です。⏎【目的】だれが、何のために使う文章か：⏎【材料】使ってよい情報：⏎【形】長さ、見出し、入れる項目：⏎【決まり】⏎・分からないことは「確認」と書く⏎・金額と日付は、材料にあるものだけを使う⏎・お客さまの名前と連絡先は書かない⏎⏎【良い見本】⏎（実際に使った文章を1つ貼る）⏎⏎【確かめる人】　　　【確かめること】|[Role] You are in charge of ___.⏎[Purpose] Who will use this text, and why:⏎[Material] Information you may use:⏎[Format] Length, headings, items to include:⏎[Rules]⏎- If you are not sure, write "check"⏎- Use only prices and dates found in the material⏎- Do not write customer names or contact details⏎⏎[Good example]⏎(Paste one text you really used)⏎⏎[Who checks]      [What to check]
+広告の数字の記録表|Ad numbers log
+比べる期間：前　　〜　　／ 今　　〜⏎⏎　　　　　　　　　前　　　今⏎表示：⏎クリック率：⏎クリック単価：⏎問い合わせ率：⏎問い合わせ1件の費用：⏎受注率：⏎⏎いちばん動いた数字：⏎考えられる理由：⏎直すこと（1つだけ）：⏎変えた日：⏎結果を見る日：|Periods: before      to      / now      to⏎⏎                         before      now⏎Impressions:⏎Click rate:⏎Cost per click:⏎Enquiry rate:⏎Cost per enquiry:⏎Winning rate:⏎⏎Number that moved most:⏎Likely reason:⏎What to fix (one thing):⏎Date changed:⏎Date to check results:
+問い合わせから受注までの記録表|Enquiry-to-order log
+【先月の件数】⏎問い合わせ：　　件⏎連絡がついた：　　件⏎商談：　　件⏎受注：　　件⏎⏎【進まなかった理由】（1件ずつ書く）⏎会社の業種：⏎止まった段：⏎理由（相手の言葉で）：⏎次に連絡する日：⏎⏎【来月直すこと】（1つだけ）⏎担当：⏎見る数字：|[Last month]⏎Enquiries:⏎Reached:⏎Meetings:⏎Orders:⏎⏎[Why it stopped] (one line per enquiry)⏎Industry:⏎Stage where it stopped:⏎Reason (in their words):⏎Next contact date:⏎⏎[Fix next month] (one thing)⏎Owner:⏎Number to watch:
+ひな形をすべて見る（25点）|See all templates (25)
+まずはこの6本から|Start with these six
+運営会社|Who runs this site
+株式会社MICHINARIの道筋事業部が運営しています。会社の現場に入り、集客と営業の仕組みを一緒につくる会社です。|This site is run by the Michisuji division of MICHINARI, a company that works inside its clients' teams to build marketing and sales systems with them.
+よく探す言葉|Popular searches
+〔漏れ/4段〕|〔Find/the leak〕
+営業と一緒に使う、4段の記録表つき|With a four-stage log to share with sales
+こんな悩みに答えます|Problems we answer here
+頼み先の決め方|How to choose who to ask
+社内に足りないものは、どれですか|What is your company missing?
+作業をする人|People to do the work
+広告代理店、制作会社、フリーランス|Ad agency, web agency or freelancer
+判断する人|Someone to decide
+作業も判断も。社内に残したい|Both, and we want to keep the skill
+長く続ける人|Someone who will stay
+記事を書いた人|Who wrote this
+見積もりを送ってからの10日間|The ten days after you send a quote
+金額の理由を添える|Explain the price
+質問と答えを1つ送る|Send one question and answer
+番号で答えてもらう|Let them reply with a number
+30日の全体像|The 30 days at a glance
+持ち主を確かめる|Check who owns what
+問い合わせを数える|Count enquiries
+1つだけ直す|Fix one thing
+1枚で残す|Leave one page
+問い合わせのあと、どこで止まるか|Where does it stop after an enquiry?
+届いた日|Date received
+返した日|Date answered
+出した日|Date sent
+その後の連絡|Follow-up
+連絡した日|Date contacted
+受注|Order won
+決まった日|Date decided
+日付を並べて、いちばん日数があいた所から直します。|Line up the dates, then fix the longest gap first.
+5つの質問で、止まっている所を見つける|Find the blockage with five questions
+件数|Volume
+何件届いたか|How many came in?
+何時間で返したか|How many hours to reply?
+いつ連絡したか|When did you follow up?
+受注の数|Orders
+何件決まったか|How many were won?
+やめたこと|What you stopped
+何をやめたか|What did you stop doing?
+AIと人の分け方|How AI and people split the work
+質問が届く|A question arrives
+名前と住所を消す|Remove names and addresses
+AIが下書きする|AI writes a draft
+決まった返信だけ|Standard replies only
+人が確かめる|A person checks
+金額と約束を見る|Look at prices and promises
+人が送る|A person sends it
+担当の名前で送る|Under a staff member's name
+頼む前に、3つを順番に決める|Decide three things in order before you ask
+だれに来てほしいか|Who do you want to come?
+住んでいる場所と、来てほしい日|Where they live, and which day
+どこへ進んでほしいか|Where should they go next?
+地図、予約、LINE|Map, booking or LINE
+何が増えたら成功か|What counts as success?
+予約や来店の数を1つ|One number: bookings or visits
+1か月で1周する|One full round each month
+質問を5つ作る|Write five questions
+社名は入れない|Leave out your company name
+3回聞く|Ask three times
+日を変える|On different days
+書きとめる|Write it down
+名前と、使われたページ|Names, and the pages used
+サイトを直す|Fix your site
+足りない情報を足す|Add what is missing
+もう一度聞く|Ask again
+1か月後に、同じ質問で|A month later, same questions
+6週間たったら、どうするか|After six weeks, what next?
+決めた件数の問い合わせが来ましたか|Did you get the number of enquiries you set?
+来た。質問も具体的|Yes, with specific questions
+進む：協力先を探す|Go: look for a partner
+来たが、使い道を聞かれる|Yes, but people ask how to use it
+直す：説明を書きかえる|Fix: rewrite the description
+ほとんど来ない|Hardly any
+やめる：理由を1枚に残す|Stop: record the reason on one page
+頼み方で、残るものが変わる|What you ask for decides what stays
+作業だけを頼む|Ask only for the work
+毎月の報告だけが届く|You get only a monthly report
+次にすることは相手が決める|They decide what to do next
+やり方も頼む|Ask for the method too
+管理画面を自社で見られる|You can see the ad and site accounts
+1ページの手順書が残る|A one-page guide stays
+社内の担当が続けられる|Your own staff can carry on
+1件あたりの費用|Cost per result
+かかった費用の合計|Total cost
+60,000円|60,000 yen
+増えた予約|Extra bookings
+12件|12
+1件あたり|Per booking
+5,000円|5,000 yen
+2026年11月27日〜12月26日。MICHINARIのサイトの、Search Consoleの数字です。|27 November to 26 December 2026. Search Console figures for MICHINARI's own site.
+仕入れる前に決める3つ|Three things to settle before you import
+日本で売る権利|The right to sell in Japan
+どこまで、いつまで|Where, and until when
+許可や表示の担当|Permits and labels
+どちらの会社がするか|Which company handles them
+こわれたときの対応|When it breaks
+だれが直し、払うか|Who repairs it and who pays
+売り始めてから止まらない|No stopping once sales begin
+よくある失敗と、避け方|Common mistakes, and how to avoid them
+同じ現場で、受け持つものがちがう|Same workplace, different responsibilities
+受け持つ数字：問い合わせ、商談、受注|Numbers they own: enquiries, meetings, orders
+つくるもの：返信の型、広告、ページ|What they make: reply templates, ads, pages
+残るもの：手順書と、続けられる担当|What stays: guides, and staff who can carry on
+受け持つ数字：処理の時間、ミスの数|Numbers they own: processing time, errors
+つくるもの：システムの連携、社内用のAI|What they make: system links, in-house AI
+残るもの：動くシステムと、その説明書|What stays: a working system and its manual
+失敗|Mistake
+肩書きだけで選ぶ|Choosing by job title alone
+避け方|Instead
+つくったものを1つ見せてもらう|Ask to see one thing they have made
+先にシステムをつくる|Building a system first
+手作業で2週間試してから決める|Try it by hand for two weeks, then decide
+終わる条件を決めない|Not setting when it ends
+社内の担当が1人でできたら終わりにする|End when your own staff can do it alone
+3件の求人に共通する力|Skills all three job posts ask for
+問い合わせや商談まで見る|Follow enquiries through to meetings
+毎週使われる仕組みにする|Make things people use every week
+手順書に残し、教える|Write a guide and teach it
+現場で成果を残す人|Someone who delivers on site
+使える道具の名前だけを並べる|Listing only the tools you can use
+その道具で変えた数字を書く|Write the numbers you changed with them
+チームの成果を自分の成果にする|Claiming the team's result as yours
+自分が決めたことを分けて書く|Write separately what you decided
+うまくいった話だけを書く|Writing only success stories
+やめたことと、その理由も書く|Write what you stopped, and why
+公開されている数字の、前と後|Published numbers, before and after
+ありの子：原価率|Arinoko: cost of goods
+前|Before
+後|After
+お掃除でつくるやさしい未来：契約棟数|Osoji de Tsukuru Yasashii Mirai: buildings under contract
+7倍|7x
+電算システム：問い合わせなどの件数|Densan System: enquiries and other leads
+5倍|5x
+それぞれの会社で、期間も数え方もちがいます。会社どうしは比べられません。|Each company used its own period and way of counting, so the companies cannot be compared with each other.
+有名な会社のやり方をそのまままねる|Copying a famous company as is
+自社で止まっている所を先に確かめる|First find where your own work is stuck
+直す前の数字を残さない|Keeping no numbers from before
+始める前に、1週間だけ数える|Count for one week before you start
+全部の仕事を一度に変える|Changing every job at once
+1つの仕事で続いてから広げる|Make one job stick, then widen
+変更のカレンダー|Calendar of changes
+4月1日|1 April
+2つの広告が1つに|Two ad services become one
+8月11日|11 August
+日本で広告が開始|Ads start in Japan
+8月17日|17 August
+目標単価の動きが変更|Target cost works differently
+9月14日|14 September
+近い言葉へ広げる機能|A feature that widens to similar words
+10月26日|26 October
+LINE広告|LINE Ads
+今までの配信が停止|Old campaigns stop
+2027年2月|February 2027
+動的検索広告がAI Maxに|Dynamic Search Ads move to AI Max
+赤い印は、これから来る変更です。|The red mark shows a change still to come.
+お知らせを読まずに、自動で切りかわる|Missing the notice and being switched automatically
+毎月1日に、お知らせを1回開く|Open the notices on the 1st of each month
+全部の新機能をすぐに試す|Trying every new feature at once
+1つだけ選び、前の数字と比べる|Pick one and compare with past numbers
+設定を変えた日を忘れる|Forgetting when you changed a setting
+変えた日と理由を、1行で残す|Note the date and reason in one line
+目標CPAの計算式|The formula for target CPA
+目標CPA|Target CPA
+受注率と、使える金額|Winning rate and what you can spend
+ほかの会社の平均を目標にする|Using another company's average as your target
+自社の粗利と受注率から計算する|Work it out from your own margin and winning rate
+目標を急に半分にする|Suddenly halving the target
+今の実績に近い金額から、少しずつ下げる|Start near today's result and lower it slowly
+問い合わせの数だけで判断する|Judging by enquiries alone
+受注になった数まで見て決める|Count the orders won before you decide
+1つの設定で、どこまで広がるか|How far one campaign reaches
+検索|Search
+検索広告が出るのはここだけ|Search ads appear only here
+地図|Maps
+ニュースなどのサイト|News and other sites
+売り込みの電話まで成果に数える|Counting sales calls as results
+本当のお客さまだけを数える|Count only real customers
+写真を1枚だけ入れる|Adding only one photo
+横長と正方形を、数種類ずつ用意する|Prepare several wide and several square photos
+1週間でやめる|Stopping after one week
+4週目に、問い合わせの中身を見て決める|Decide in week 4, after reading the enquiries
+時間の順に聞く|Ask in time order
+何に困っていたか|What was the trouble?
+きっかけ|Trigger
+なぜ探したか|Why did you start looking?
+調べる|Search and read
+どこで見つけたか|Where did you find us?
+比べる|Compare
+何と迷ったか|What else did you consider?
+決め手は何か|What decided it?
+仲のよい会社だけに聞く|Asking only friendly clients
+見送りになった会社にも1社聞く|Ask one company that said no as well
+自社の説明を始めてしまう|Starting to pitch your own product
+聞く人と書く人を分ける|Have one person ask and another write
+きれいな言葉に書きかえる|Rewriting it in nicer words
+お客さまの言葉のまま残す|Keep the customer's own words
+ほめ言葉だけをのせる|Printing only praise
+迷ったことと、残っていることも書く|Include their doubts and what is still unsolved
+結果の期間を書かない|Not giving the period of the result
+いつからいつまでの数字かを書く|State the start and end dates of the numbers
+つくって、サイトに置くだけ|Making it, then only posting it on your site
+営業の人と、使う場面を決める|Decide with sales when to use it
+その日のうちに、4つに分ける|Sort into four on the same day
+名刺|Business cards
+全員に同じお礼メールを送る|Sending everyone the same thank-you email
+4つに分けて、文を変える|Sort into four and change the text
+名刺の枚数で成功を決める|Judging success by the number of cards
+3か月後の商談と受注を数える|Count meetings and orders three months later
+会期のあとに担当を決める|Choosing who follows up after the show
+会期の前に、翌日の2時間を空ける|Before the show, block two hours for the next day
+毎週くり返している仕事を1つ選び、指示文、良い見本、手順書の3つを残します。研修や道具選びより先に、だれが確かめるかを決めると、担当が替わっても続きます。|Choose one job you repeat every week, and leave three things: a prompt, good examples and a guide. If you decide who checks the output before you pick tools or run training, it will last even when staff change.
+AIを使いたいが、何に使うか決まらない|We want to use AI but do not know for what
+毎週くり返す仕事を1つ選ぶ|Choose one job you repeat every week
+一部の人だけが使っている|Only a few people use it
+良い見本と指示文を、同じ場所に置く|Keep good examples and prompts in one place
+担当が替わると元に戻る|When staff change, we go back to the start
+手順書と、確かめる人を決める|Settle the guide and who checks
+AIに任せる仕事の選び方|How to choose a job for AI
+最初の4週間にすること|What to do in the first four weeks
+社内に残す3つのものと、見る数字|Three things to keep, and the numbers to watch
+使い始めた会社は多い。差がつくのは、続ける仕組み|Many companies have started. What sets them apart is keeping it going
+向いている仕事と、先に直す仕事|Jobs that suit AI, and jobs to fix first
+最初の4週間|The first four weeks
+社内に残す3つのもの|Three things to keep in-house
+指示文は、5つに分けて書く|Write the prompt in five parts
+始める前に確かめること|Check before you start
+AIを使う方針を決めている会社|Companies with a policy on using AI
+日本の会社全体|All companies in Japan
+前回の調査|Previous survey
+今回の調査|Latest survey
+会社の大きさ別（今回）|By company size (latest)
+大企業|Large companies
+中小企業|Small and mid-sized
+「積極的に使う」と「使う範囲を決めて使う」の合計。総務省の令和8年版の白書から作成。|Companies that "use it actively" plus those that "use it in limited areas". Based on the 2026 white paper by Japan's Ministry of Internal Affairs and Communications.
+総務省の白書によると、生成AIを使う方針を決めている日本の会社は、1年で49.7％から68.9％に増えました。中小企業でも半分をこえています。|According to the ministry's white paper, the share of companies in Japan with a policy on using generative AI rose from 49.7% to 68.9% in one year. Even among small and mid-sized companies it is over half.
+ただし、方針があることと、仕事で続いていることは別です。使い方が担当の頭の中にしかないと、人が替わったときに元に戻ります。|Having a policy is not the same as using AI every week. If the know-how sits only in one person's head, it disappears when that person moves on.
+生成AIの活用方針（総務省 令和8年版 情報通信白書）|Policies on using generative AI (Ministry of Internal Affairs and Communications, 2026 white paper)
+AIに向いている|Good for AI
+先に手順を決める|Settle the steps first
+くり返し|Repetition
+毎週、同じ形でつくっている|Made in the same form every week
+毎回やり方がちがう|Done differently every time
+良い見本|Good examples
+過去に3つ以上ある|Three or more from the past
+何が良いかを言葉にできない|Nobody can say what "good" is
+まちがいの影響|If it goes wrong
+人が見れば直せる|A person can spot and fix it
+気づかないまま、お客さまに届く|It reaches the customer unnoticed
+返信の下書き、会議のまとめ、記事の構成案は始めやすい仕事です。値段の決定や苦情への返事は、人がします。|Draft replies, meeting notes and article outlines are easy places to start. People still set prices and answer complaints.
+仕事を1つ選ぶ|Choose one job
+かかる時間を測る|Time how long it takes
+指示文をつくる|Write the prompt
+良い見本を3つ集める|Collect three good examples
+2人で使ってみる|Two people try it
+直した所を書く|Note what you corrected
+手順書にする|Write the guide
+続けるかを決める|Decide whether to continue
+1つの仕事だけで4週間続けます。うまくいく前に広げると、どこを直せばよいか分からなくなります。|Stay with one job for four weeks. If you widen it before it works, you cannot tell what needs fixing.
+残すもの|What stays
+中身|Contents
+指示文|Prompt
+役割、目的、材料、形、決まり|Role, purpose, material, format, rules
+直した回数|Number of corrections
+実際に使った文章を3つ|Three texts you really used
+使われた回数|Times used
+手順書|Guide
+だれが、いつ、何を確かめるか|Who checks what, and when
+1回にかかる時間|Time per run
+長く書くより、決まりと見本を分けて書く方が、あとで直しやすくなります。|Keeping the rules and the examples separate makes a prompt easier to fix than simply writing more.
+型をコピー|Copy the template
+入れてはいけない情報を、1枚に書いた|The information you must not enter is listed on one page
+使うAIの設定で、入力が学習に使われるかを確かめた|You have checked in the settings whether your input is used for training
+まちがいを見つけたときに、だれに伝えるかを決めた|You have decided who to tell when you find a mistake
+研修だけで終わる|Stopping at training
+実際の仕事を1つ選び、その場でつくる|Pick one real job and build it on the spot
+指示文だけを配る|Handing out only the prompt
+だれが何を確かめるかも書く|Write who checks what as well
+一度つくって直さない|Making it once and never fixing it
+月に1回、直した所を見て更新する|Review the corrections once a month and update
+毎週している仕事を1つ選び、かかった時間を測る。|Choose one weekly job and time how long it takes.
+指示文、良い見本3つ、1ページの手順書。|A prompt, three good examples and a one-page guide.
+どのAIを選べばいいですか？|Which AI should we choose?
+今ある契約の中で始めます。先に決めるのは、任せる仕事と、入れてはいけない情報です。道具は、2週間使ってから比べます。|Start with what you already pay for. Decide the job and the information you must not enter first. Compare tools after two weeks of use.
+詳しさより、その仕事をよく知っている人が必要です。良い見本を選べる人を、最初の担当にします。|You need someone who knows the job well more than someone who knows AI. Make the first owner a person who can pick out good examples.
+効果はどう測りますか？|How do we measure the effect?
+1回にかかる時間と、直した回数の2つを数えます。始める前の数字がないと比べられないので、1週目に測ります。|Count two things: the time per run and the number of corrections. You cannot compare without a number from before, so measure in week 1.
+問い合わせ1件の費用は「クリック単価 ÷ 問い合わせ率」で決まります。先にどちらが動いたかを確かめ、次に検索された言葉、広告、ページの順に見ます。設定を変えるのは、そのあとです。|Cost per enquiry is cost per click divided by enquiry rate. First see which one moved, then look at the search words, the ad and the page in that order. Change settings only after that.
+問い合わせ1件の費用が上がった|Cost per enquiry went up
+クリック単価と問い合わせ率に分ける|Split it into cost per click and enquiry rate
+クリックはあるが、問い合わせがない|We get clicks but no enquiries
+広告とページの内容をそろえる|Make the ad and the page say the same thing
+問い合わせは多いが、受注がない|Many enquiries, but no orders
+返信の早さと、受注率を見る|Look at reply speed and winning rate
+5つの数字のつながり|How the five numbers connect
+費用が上がった理由の見つけ方|How to find why costs rose
+次に見る所を決める判断の図|A chart to decide where to look next
+まず、数字のつながりを知る|First, see how the numbers connect
+費用を、2つに分けて計算する|Split the cost in two
+動いた数字で、次に見る所が変わる|The number that moved tells you where to look
+比べる期間をそろえる|Compare equal periods
+直すのは、1回に1つ|Fix one thing at a time
+広告の数字は、つながっている|Ad numbers are linked
+見られた回数|Times seen
+クリック|Clicks
+クリック率|Click rate
+問い合わせ率|Enquiry rate
+商談|Meeting
+商談になる割合|Share that become meetings
+広告の数字は、左から右へ順番につながっています。右の数字が悪いとき、原因は左にあることも、広告の外にあることもあります。|Ad numbers connect from left to right. When a number on the right is bad, the cause may be further left, or outside the ads altogether.
+2025年のインターネット広告費は3兆3,093億円で、その88.7％が、数字を見ながら出し方を変える運用型の広告でした。見る順番を決めておくことが、費用のむだを減らします。|Japan spent 3.3093 trillion yen on internet ad media in 2025, and 88.7% of it went to performance ads, which are adjusted while watching the numbers. A fixed order for checking cuts waste.
+2025年 日本の広告費 インターネット広告媒体費 詳細分析（電通グループ各社の発表）|2025 Advertising Expenditures in Japan: internet media in detail (Dentsu Group companies)
+1件あたりの費用の式|The formula for cost per enquiry
+クリック単価|Cost per click
+200円|200 yen
+問い合わせ1件の費用|Cost per enquiry
+10,000円|10,000 yen
+先月|Last month
+今月|This month
+220円|220 yen
+約15,700円|About 15,700 yen
+この例では、クリック単価は1割しか上がっていません。費用が増えた主な理由は、問い合わせ率が下がったことです。単価を下げる設定より先に、ページと検索された言葉を見ます。|In this example, cost per click rose by only 10%. The main reason for the higher cost is the lower enquiry rate. Look at the page and the search words before you try to lower the click price.
+次に見る所|Where to look next
+先に動いた数字は、どれですか|Which number moved first?
+クリック単価が上がった|Cost per click rose
+検索された言葉と、競合の動き|Search words and competitors
+問い合わせ率が下がった|Enquiry rate fell
+広告とページの内容、フォーム|Ad and page content, the form
+表示が減った|Impressions fell
+予算、審査、季節|Budget, ad review, season
+どれも同じ|None of them moved
+受注率と、返信の早さ|Winning rate and reply speed
+理由を先に考えず、動いた数字から入ります。思いこみで直すと、うまくいっていた所までこわしてしまいます。|Start from the number that moved, not from a theory. Fixing by guesswork can break the parts that were working.
+同じ長さ、同じ曜日の数で比べます。|Compare the same number of days and the same mix of weekdays.
+直近の数日は外します。問い合わせは、クリックの何日かあとに届くことがあるからです。|Leave out the last few days, because an enquiry can arrive several days after the click.
+連休、セール、展示会があった週には印をつけます。|Mark weeks with long holidays, sales or trade shows.
+変えたことと結果を1枚に残すと、次の担当にも代理店にも、同じ話ができます。|Keep each change and its result on one page, and you can tell the same story to the next person in charge and to your agency.
+記録表をコピー|Copy the log
+毎日、設定を変える|Changing settings every day
+同じ長さの期間で比べてから変える|Compare equal periods before you change
+全体の平均だけを見る|Looking only at the overall average
+広告ごと、スマホとパソコンごとに分ける|Split by ad, and by phone and computer
+2つ同時に直す|Fixing two things at once
+1つ直して、結果を見てから次に進む|Fix one, see the result, then go on
+先月と今月の、クリック単価と問い合わせ率を並べる。|Put last month's and this month's cost per click and enquiry rate side by side.
+変えた日、変えたこと、結果を書いた記録。|A log of what you changed, when, and the result.
+毎日見た方がいいですか？|Should we check every day?
+止まっていないか、使いすぎていないかだけを毎日見ます。良し悪しは、2週間から4週間の長さで比べます。|Each day, check only that the ads are running and not overspending. Judge the results over two to four weeks.
+件数が少なくて、比べられません。|We have too few enquiries to compare.
+期間を長くします。それでも少ないときは、問い合わせの手前の、ページを読んだ人やフォームを開いた人の数を見ます。|Use a longer period. If that is still too few, look one step earlier: how many people read the page or opened the form.
+代理店の報告書には、何を書いてもらいますか？|What should our agency's report include?
+数字の動き、考えられる理由、次に直すことの3つです。理由がない報告書では、次の手を決められません。|Three things: how the numbers moved, the likely reason, and what to fix next. Without a reason, you cannot choose the next step.
+問い合わせから受注までを4つの段に分け、先月の件数を入れます。次に、進まなかった理由を1件ずつ書きます。広告を増やすのは、漏れている段を1つ直してからです。|Split the path from enquiry to order into four stages and fill in last month's numbers. Then write why each one stopped. Spend more on ads only after you fix one leaking stage.
+問い合わせのあと、連絡がつかない|We cannot reach people after they enquire
+最初の返信を早くし、候補の日を入れる|Reply sooner and offer some dates
+話はするが、商談に進まない|We talk, but it never becomes a meeting
+対象の会社かどうかの基準を決める|Set rules for which companies you serve
+商談のあと、返事が来ない|No answer after the meeting
+次に連絡する日を、その場で決める|Set the next contact date on the spot
+問い合わせから受注までを、4段に分ける方法|How to split enquiry to order into four stages
+漏れている段ごとに、直すこと|What to fix at each leaking stage
+営業とマーケで言葉をそろえる表|A table that gives sales and marketing the same words
+4つの段に分けて、件数を入れる|Split it into four stages and add the numbers
+見つける4つの手順|Four steps to find the leak
+言葉をそろえる表|A table to agree on words
+広告を増やす前に、割合を直す|Fix the rates before you add ads
+1か月の件数を、4段に分ける|One month's numbers in four stages
+40件|40
+30％が、連絡がつかない|30% cannot be reached
+連絡がついた|Reached
+28件|28
+57％が、商談に進まない|57% do not become meetings
+75％が、受注にならない|75% do not become orders
+3件|3
+「問い合わせが少ない」と「商談にならない」は、別の問題です。1つの数字だけで話すと、営業とマーケの意見が合わなくなります。|"Too few enquiries" and "enquiries that never become meetings" are different problems. If you talk about one number only, sales and marketing will disagree.
+言葉の意味をそろえる|Agree on what words mean
+何を「商談」と呼ぶかを、営業と決めます。|Decide with sales what counts as a meeting.
+先月の件数を入れる|Fill in last month's numbers
+電話も、紹介も、同じ表に入れます。|Put phone calls and referrals in the same table.
+進まなかった理由を書く|Write why it stopped
+相手の言葉のまま、1件ずつ書きます。|One line each, in the customer's own words.
+1つの段だけ直す|Fix one stage only
+前の3か月より下がった段から始めます。|Start with the stage that fell below its last three months.
+言葉|Word
+決めることの例|Example of a rule
+入力する人|Who enters it
+売り込みと求人の応募は数えない|Do not count sales pitches or job applications
+マーケ|Marketing
+電話かメールで、1回以上やりとりした|At least one exchange by phone or email
+営業|Sales
+困りごとと時期を聞けた|You heard the problem and the timing
+注文書が届いた|The purchase order arrived
+受注を3件から6件にするには|How to go from 3 orders to 6
+今|Now
+広告を増やす|Spend more on ads
+80件|80
+商談になる割合を2倍にする|Double the share that become meetings
+ほかの割合が変わらない場合の計算です。広告を増やす方だけ、費用も増えます。|This assumes the other rates stay the same. Only the "more ads" option also costs more.
+40件の問い合わせから3件の受注がある会社が、6件にしたいとします。問い合わせを2倍の80件にする方法と、商談になる割合を2倍にする方法があります。|Say a company wins 3 orders from 40 enquiries and wants 6. It can double enquiries to 80, or double the share that become meetings.
+どちらも計算では6件です。ただし、広告を増やすと、費用と、返信にかかる手間も増えます。|Both give 6 on paper. But more ads also mean more cost and more replies to write.
+漏れている段|Leaking stage
+よくある理由|Common reason
+最初に直すこと|Fix this first
+連絡がつかない|Cannot be reached
+受け取った返信に、話せる日の候補を3つ入れる|Offer three possible times in your first reply
+商談に進まない|Does not become a meeting
+対象の会社ではない|Not the kind of company you serve
+サイトに、合う会社と合わない会社を書く|Say on your site who you suit and who you do not
+受注にならない|Does not become an order
+社内で説明できない|They cannot explain it inside their company
+比べた表と、導入事例を1枚わたす|Give them a comparison table and a one-page case study
+営業のせい、広告のせいにする|Blaming sales, or blaming the ads
+件数を1つの表にして、一緒に見る|Put the numbers in one table and look together
+「検討中」のまま置いておく|Leaving it as "under consideration"
+次に連絡する日を必ず入れる|Always enter the next contact date
+点数や道具から始める|Starting with scores and tools
+まず10件の理由を手で書き出す|First write out the reasons for ten by hand
+先月の問い合わせを、4つの段に分けて数える。|Count last month's enquiries in four stages.
+4段の件数と、進まなかった理由の表。|A table of the four numbers and the reasons things stopped.
+どのくらいの割合なら普通ですか？|What rate is normal?
+業種と、問い合わせの種類で大きく変わります。資料の請求と、見積もりの依頼でもちがいます。ほかの会社ではなく、自社の前の3か月と比べます。|It depends a lot on your industry and the kind of enquiry. A brochure request and a quote request behave differently. Compare with your own last three months, not with other companies.
+件数が月に5件しかありません。|We only get five a month.
+3か月分をまとめて見ます。割合ではなく、1件ずつ理由を書く方が役に立ちます。|Look at three months together. Writing the reason for each one is more useful than a rate.
+専用の道具は必要ですか？|Do we need a special tool?
+最初は表計算で足ります。項目と入力する人が決まってから、道具を選びます。|A spreadsheet is enough at first. Choose a tool once you know the fields and who fills them in.
+問い合わせが来た|Enquiry

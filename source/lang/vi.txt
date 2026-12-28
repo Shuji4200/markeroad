@@ -1905,3 +1905,465 @@ AとBの人数と、商談になった数|Số người nhóm A, B và số thà
 次も出るかは、どう決めますか？|Làm sao quyết định có tham gia lần sau không?
 3か月後と6か月後に、商談と受注を数えて決めます。会期の直後の名刺の枚数だけでは決めません。|Đếm số cuộc gặp và đơn hàng sau 3 tháng và 6 tháng rồi quyết định. Không quyết định chỉ bằng số danh thiếp ngay sau triển lãm.
 注目|Nổi bật
+〔5つの/数字〕|〔5/con số〕
+計算の例と、次に見る所の判断図つき|Kèm ví dụ tính và sơ đồ xem tiếp ở đâu
+広告の成果が落ちたとき、どこから見る？5つの数字のたどり方|Quảng cáo kém đi, xem từ đâu? Lần theo 5 con số
+〔4週間/AI〕|〔4 tuần/AI〕
+任せる仕事の選び方と、指示文の型つき|Cách chọn việc giao cho AI, kèm mẫu câu lệnh
+社内でAIを使う仕組みのつくり方。最初の4週間で決めること|Cách xây quy trình dùng AI trong công ty: những việc cần quyết trong 4 tuần đầu
+集客を、4つの段階で学ぶ|Học cách thu hút khách qua 4 giai đoạn
+見つけてもらってから、社内で続くまでの道筋|Con đường từ lúc được tìm thấy đến khi tự duy trì trong công ty
+ホームページ、フォーム|Trang web, biểu mẫu
+返信、見積もり、連絡|Trả lời, báo giá, liên hệ lại
+手順書、AIのルール|Tài liệu hướng dẫn, quy tắc dùng AI
+今どこで止まっているかが<br>分かると、次にすることが<br>決まります。|Biết đang tắc ở đâu thì sẽ biết phải làm gì tiếp theo.
+広告も、SNSも、ホームページも、1つの道の途中にあります。このメディアは、記事、図解、ひな形を4つの段階に分けて、順番に学べるようにしています。|Quảng cáo, mạng xã hội và trang web đều nằm trên cùng một con đường. Chúng tôi chia bài viết, sơ đồ và mẫu thành 4 giai đoạn để bạn học theo thứ tự.
+5つの分野|5 lĩnh vực
+問い合わせが商談にならない。漏れている段を見つける4つの手順|Có khách hỏi mà không thành buổi trao đổi: 4 bước tìm chỗ rò rỉ
+現場を直して、数字が変わった会社|Những công ty sửa cách làm và con số đã thay đổi
+中小企業白書などの公開情報から、課題と解決をまとめました。MICHINARIの支援先ではありません。|Tổng hợp vấn đề và cách giải quyết từ thông tin công khai như Sách trắng doanh nghiệp nhỏ và vừa. Đây không phải khách hàng của MICHINARI.
+ありの子（大分、菓子店、7名）|Arinoko (tiệm bánh, Oita, 7 người)
+来店客に聞いて、売れ残りを減らした|Hỏi khách đến tiệm và giảm được hàng tồn
+課題|Vấn đề
+解決|Giải pháp
+お掃除でつくるやさしい未来（福岡、清掃、71名）|Osoji de Tsukuru Yasashii Mirai (vệ sinh, Fukuoka, 71 người)
+スマホの報告を、お客さまの安心に変えた|Biến báo cáo qua điện thoại thành sự yên tâm cho khách
+清掃|Vệ sinh
+電算システム（IT、717名）|Densan System (IT, 717 người)
+任せきりの広告を、自社で動かせるようにした|Từ khoán hết quảng cáo sang tự vận hành được
+4社の事例を読む|Đọc 4 trường hợp
+AIへの指示文の型|Mẫu câu lệnh cho AI
+【役割】あなたは〇〇を担当する人です。⏎【目的】だれが、何のために使う文章か：⏎【材料】使ってよい情報：⏎【形】長さ、見出し、入れる項目：⏎【決まり】⏎・分からないことは「確認」と書く⏎・金額と日付は、材料にあるものだけを使う⏎・お客さまの名前と連絡先は書かない⏎⏎【良い見本】⏎（実際に使った文章を1つ貼る）⏎⏎【確かめる人】　　　【確かめること】|[Vai trò] Bạn là người phụ trách ___.⏎[Mục đích] Ai dùng văn bản này và để làm gì:⏎[Tư liệu] Thông tin được phép dùng:⏎[Hình thức] Độ dài, tiêu đề, các mục cần có:⏎[Quy tắc]⏎- Chỗ nào không chắc thì ghi "cần kiểm tra"⏎- Chỉ dùng số tiền và ngày tháng có trong tư liệu⏎- Không ghi tên và thông tin liên hệ của khách⏎⏎[Bài mẫu tốt]⏎(Dán một văn bản đã dùng thật)⏎⏎[Người kiểm tra]      [Nội dung kiểm tra]
+広告の数字の記録表|Bảng ghi số liệu quảng cáo
+比べる期間：前　　〜　　／ 今　　〜⏎⏎　　　　　　　　　前　　　今⏎表示：⏎クリック率：⏎クリック単価：⏎問い合わせ率：⏎問い合わせ1件の費用：⏎受注率：⏎⏎いちばん動いた数字：⏎考えられる理由：⏎直すこと（1つだけ）：⏎変えた日：⏎結果を見る日：|Kỳ so sánh: trước      đến      / nay      đến⏎⏎                         trước      nay⏎Lượt hiển thị:⏎Tỷ lệ nhấp:⏎Giá mỗi lượt nhấp:⏎Tỷ lệ hỏi:⏎Chi phí mỗi lượt hỏi:⏎Tỷ lệ chốt:⏎⏎Con số thay đổi nhiều nhất:⏎Lý do có thể:⏎Việc cần sửa (chỉ 1):⏎Ngày thay đổi:⏎Ngày xem kết quả:
+問い合わせから受注までの記録表|Bảng ghi từ lượt hỏi đến chốt đơn
+【先月の件数】⏎問い合わせ：　　件⏎連絡がついた：　　件⏎商談：　　件⏎受注：　　件⏎⏎【進まなかった理由】（1件ずつ書く）⏎会社の業種：⏎止まった段：⏎理由（相手の言葉で）：⏎次に連絡する日：⏎⏎【来月直すこと】（1つだけ）⏎担当：⏎見る数字：|[Số lượng tháng trước]⏎Lượt hỏi:⏎Đã liên lạc được:⏎Buổi trao đổi:⏎Chốt đơn:⏎⏎[Lý do không tiến triển] (ghi từng trường hợp)⏎Ngành của khách:⏎Dừng ở bước nào:⏎Lý do (theo lời khách):⏎Ngày liên hệ tiếp theo:⏎⏎[Việc sửa tháng tới] (chỉ 1)⏎Người phụ trách:⏎Con số cần xem:
+ひな形をすべて見る（25点）|Xem tất cả mẫu (25 mẫu)
+まずはこの6本から|Bắt đầu từ 6 bài này
+運営会社|Công ty vận hành
+株式会社MICHINARIの道筋事業部が運営しています。会社の現場に入り、集客と営業の仕組みを一緒につくる会社です。|Trang này do bộ phận Michisuji của công ty MICHINARI vận hành. Chúng tôi vào tận nơi làm việc của khách hàng để cùng xây hệ thống thu hút khách và bán hàng.
+よく探す言葉|Từ khóa hay tìm
+〔漏れ/4段〕|〔Rò rỉ/4 bước〕
+営業と一緒に使う、4段の記録表つき|Kèm bảng ghi 4 bước dùng chung với bộ phận bán hàng
+こんな悩みに答えます|Bài này giải đáp những nỗi lo sau
+頼み先の決め方|Cách chọn nơi để nhờ
+社内に足りないものは、どれですか|Công ty bạn đang thiếu gì?
+作業をする人|Người làm việc
+広告代理店、制作会社、フリーランス|Đại lý quảng cáo, công ty thiết kế, freelancer
+判断する人|Người ra quyết định
+作業も判断も。社内に残したい|Cả hai, và muốn giữ lại trong công ty
+長く続ける人|Người gắn bó lâu dài
+記事を書いた人|Người viết bài
+見積もりを送ってからの10日間|10 ngày sau khi gửi báo giá
+金額の理由を添える|Kèm lý do của mức giá
+質問と答えを1つ送る|Gửi 1 câu hỏi kèm câu trả lời
+番号で答えてもらう|Để khách trả lời bằng số thứ tự
+30日の全体像|Toàn cảnh 30 ngày
+持ち主を確かめる|Kiểm tra ai đang nắm quyền
+問い合わせを数える|Đếm lượt hỏi
+1つだけ直す|Chỉ sửa 1 việc
+1枚で残す|Ghi lại thành 1 trang
+問い合わせのあと、どこで止まるか|Sau khi khách hỏi, việc dừng ở đâu
+届いた日|Ngày nhận
+返した日|Ngày trả lời
+出した日|Ngày gửi
+その後の連絡|Liên hệ lại
+連絡した日|Ngày liên hệ
+受注|Chốt đơn
+決まった日|Ngày chốt
+日付を並べて、いちばん日数があいた所から直します。|Xếp các ngày cạnh nhau rồi sửa chỗ có khoảng trống dài nhất trước.
+5つの質問で、止まっている所を見つける|Tìm chỗ tắc bằng 5 câu hỏi
+件数|Số lượng
+何件届いたか|Nhận được bao nhiêu?
+何時間で返したか|Trả lời sau mấy giờ?
+いつ連絡したか|Liên hệ lại khi nào?
+受注の数|Số đơn chốt
+何件決まったか|Chốt được bao nhiêu?
+やめたこと|Việc đã bỏ
+何をやめたか|Đã thôi làm gì?
+AIと人の分け方|Phân việc giữa AI và con người
+質問が届く|Nhận câu hỏi
+名前と住所を消す|Xóa tên và địa chỉ
+AIが下書きする|AI viết nháp
+決まった返信だけ|Chỉ những câu trả lời có sẵn
+人が確かめる|Người kiểm tra
+金額と約束を見る|Xem số tiền và lời hứa
+人が送る|Người gửi đi
+担当の名前で送る|Gửi bằng tên người phụ trách
+頼む前に、3つを順番に決める|Quyết định lần lượt 3 điều trước khi nhờ
+だれに来てほしいか|Muốn ai đến?
+住んでいる場所と、来てほしい日|Nơi họ sống và ngày muốn họ đến
+どこへ進んでほしいか|Muốn họ đi tiếp đến đâu?
+地図、予約、LINE|Bản đồ, đặt chỗ, LINE
+何が増えたら成功か|Tăng cái gì thì là thành công?
+予約や来店の数を1つ|Một con số: lượt đặt chỗ hoặc lượt đến
+1か月で1周する|Mỗi tháng một vòng
+質問を5つ作る|Soạn 5 câu hỏi
+社名は入れない|Không ghi tên công ty
+3回聞く|Hỏi 3 lần
+日を変える|Vào các ngày khác nhau
+書きとめる|Ghi lại
+名前と、使われたページ|Tên và trang được dùng
+サイトを直す|Sửa trang web
+足りない情報を足す|Bổ sung thông tin còn thiếu
+もう一度聞く|Hỏi lại
+1か月後に、同じ質問で|Sau 1 tháng, cùng câu hỏi
+6週間たったら、どうするか|Sau 6 tuần thì làm gì
+決めた件数の問い合わせが来ましたか|Có đủ số lượt hỏi đã đặt ra không?
+来た。質問も具体的|Đủ, câu hỏi cũng cụ thể
+進む：協力先を探す|Tiến: tìm đối tác
+来たが、使い道を聞かれる|Đủ, nhưng khách hỏi cách dùng
+直す：説明を書きかえる|Sửa: viết lại phần mô tả
+ほとんど来ない|Hầu như không có
+やめる：理由を1枚に残す|Dừng: ghi lý do vào 1 trang
+頼み方で、残るものが変わる|Cách nhờ khác nhau, thứ còn lại cũng khác
+作業だけを頼む|Chỉ nhờ làm việc
+毎月の報告だけが届く|Chỉ nhận báo cáo hằng tháng
+次にすることは相手が決める|Đối tác quyết định việc tiếp theo
+やり方も頼む|Nhờ cả cách làm
+管理画面を自社で見られる|Công ty tự xem được trang quản trị
+1ページの手順書が残る|Còn lại 1 trang hướng dẫn
+社内の担当が続けられる|Nhân viên của bạn làm tiếp được
+1件あたりの費用|Chi phí cho mỗi kết quả
+かかった費用の合計|Tổng chi phí
+60,000円|60.000 yên
+増えた予約|Lượt đặt tăng thêm
+12件|12 lượt
+1件あたり|Mỗi lượt
+5,000円|5.000 yên
+2026年11月27日〜12月26日。MICHINARIのサイトの、Search Consoleの数字です。|Từ 27/11 đến 26/12/2026. Số liệu Search Console của trang MICHINARI.
+仕入れる前に決める3つ|3 điều cần chốt trước khi nhập hàng
+日本で売る権利|Quyền bán tại Nhật
+どこまで、いつまで|Phạm vi và thời hạn
+許可や表示の担当|Giấy phép và nhãn mác
+どちらの会社がするか|Công ty nào phụ trách
+こわれたときの対応|Khi hàng bị hỏng
+だれが直し、払うか|Ai sửa, ai trả tiền
+売り始めてから止まらない|Bán rồi không bị gián đoạn
+よくある失敗と、避け方|Sai lầm thường gặp và cách tránh
+同じ現場で、受け持つものがちがう|Cùng nơi làm việc, khác phần phụ trách
+受け持つ数字：問い合わせ、商談、受注|Con số phụ trách: lượt hỏi, buổi trao đổi, đơn chốt
+つくるもの：返信の型、広告、ページ|Làm ra: mẫu trả lời, quảng cáo, trang web
+残るもの：手順書と、続けられる担当|Để lại: tài liệu và người làm tiếp được
+受け持つ数字：処理の時間、ミスの数|Con số phụ trách: thời gian xử lý, số lỗi
+つくるもの：システムの連携、社内用のAI|Làm ra: kết nối hệ thống, AI nội bộ
+残るもの：動くシステムと、その説明書|Để lại: hệ thống chạy được và tài liệu
+失敗|Sai lầm
+肩書きだけで選ぶ|Chọn chỉ theo chức danh
+避け方|Cách tránh
+つくったものを1つ見せてもらう|Nhờ cho xem 1 thứ họ đã làm
+先にシステムをつくる|Xây hệ thống trước
+手作業で2週間試してから決める|Làm thủ công 2 tuần rồi quyết định
+終わる条件を決めない|Không định điều kiện kết thúc
+社内の担当が1人でできたら終わりにする|Kết thúc khi nhân viên tự làm được một mình
+3件の求人に共通する力|Năng lực chung của 3 tin tuyển
+問い合わせや商談まで見る|Theo dõi đến lượt hỏi và buổi trao đổi
+毎週使われる仕組みにする|Làm thành quy trình dùng hằng tuần
+手順書に残し、教える|Viết hướng dẫn và chỉ lại
+現場で成果を残す人|Người tạo ra kết quả tại chỗ
+使える道具の名前だけを並べる|Chỉ liệt kê tên công cụ biết dùng
+その道具で変えた数字を書く|Ghi con số đã thay đổi nhờ công cụ đó
+チームの成果を自分の成果にする|Nhận thành quả của nhóm là của mình
+自分が決めたことを分けて書く|Ghi riêng phần mình quyết định
+うまくいった話だけを書く|Chỉ viết chuyện thành công
+やめたことと、その理由も書く|Viết cả việc đã bỏ và lý do
+公開されている数字の、前と後|Con số công khai, trước và sau
+ありの子：原価率|Arinoko: tỷ lệ giá vốn
+前|Trước
+後|Sau
+お掃除でつくるやさしい未来：契約棟数|Osoji de Tsukuru Yasashii Mirai: số tòa nhà ký hợp đồng
+7倍|7 lần
+電算システム：問い合わせなどの件数|Densan System: số lượt hỏi và tương tự
+5倍|5 lần
+それぞれの会社で、期間も数え方もちがいます。会社どうしは比べられません。|Mỗi công ty có kỳ và cách đếm khác nhau, nên không thể so sánh các công ty với nhau.
+有名な会社のやり方をそのまままねる|Bắt chước y nguyên công ty nổi tiếng
+自社で止まっている所を先に確かめる|Tìm chỗ tắc của công ty mình trước
+直す前の数字を残さない|Không lưu con số trước khi sửa
+始める前に、1週間だけ数える|Đếm trong 1 tuần trước khi bắt đầu
+全部の仕事を一度に変える|Thay đổi mọi việc cùng lúc
+1つの仕事で続いてから広げる|Một việc ổn định rồi mới mở rộng
+変更のカレンダー|Lịch thay đổi
+4月1日|1/4
+2つの広告が1つに|Hai loại quảng cáo gộp làm một
+8月11日|11/8
+日本で広告が開始|Bắt đầu có quảng cáo tại Nhật
+8月17日|17/8
+目標単価の動きが変更|Đổi cách hoạt động của giá mục tiêu
+9月14日|14/9
+近い言葉へ広げる機能|Tính năng mở rộng sang từ gần nghĩa
+10月26日|26/10
+LINE広告|Quảng cáo LINE
+今までの配信が停止|Chiến dịch cũ dừng lại
+2027年2月|Tháng 2/2027
+動的検索広告がAI Maxに|Quảng cáo tìm kiếm động chuyển sang AI Max
+赤い印は、これから来る変更です。|Dấu đỏ là thay đổi sắp tới.
+お知らせを読まずに、自動で切りかわる|Không đọc thông báo và bị chuyển tự động
+毎月1日に、お知らせを1回開く|Mở thông báo vào ngày 1 hằng tháng
+全部の新機能をすぐに試す|Thử ngay mọi tính năng mới
+1つだけ選び、前の数字と比べる|Chọn 1 và so với con số trước đó
+設定を変えた日を忘れる|Quên ngày đã đổi cài đặt
+変えた日と理由を、1行で残す|Ghi ngày và lý do trong 1 dòng
+目標CPAの計算式|Công thức tính CPA mục tiêu
+目標CPA|CPA mục tiêu
+受注率と、使える金額|Tỷ lệ chốt và số tiền có thể chi
+ほかの会社の平均を目標にする|Lấy trung bình của công ty khác làm mục tiêu
+自社の粗利と受注率から計算する|Tính từ lãi gộp và tỷ lệ chốt của mình
+目標を急に半分にする|Đột ngột giảm nửa mục tiêu
+今の実績に近い金額から、少しずつ下げる|Bắt đầu gần mức hiện tại rồi giảm dần
+問い合わせの数だけで判断する|Chỉ đánh giá theo số lượt hỏi
+受注になった数まで見て決める|Xem cả số đơn chốt rồi quyết định
+1つの設定で、どこまで広がるか|Một chiến dịch lan tới đâu
+検索|Tìm kiếm
+検索広告が出るのはここだけ|Quảng cáo tìm kiếm chỉ hiện ở đây
+地図|Bản đồ
+ニュースなどのサイト|Trang tin và trang khác
+売り込みの電話まで成果に数える|Tính cả cuộc gọi chào hàng là kết quả
+本当のお客さまだけを数える|Chỉ đếm khách hàng thật
+写真を1枚だけ入れる|Chỉ đưa vào 1 ảnh
+横長と正方形を、数種類ずつ用意する|Chuẩn bị vài ảnh ngang và vài ảnh vuông
+1週間でやめる|Dừng sau 1 tuần
+4週目に、問い合わせの中身を見て決める|Tuần 4, xem nội dung lượt hỏi rồi quyết định
+時間の順に聞く|Hỏi theo trình tự thời gian
+何に困っていたか|Đã gặp khó khăn gì
+きっかけ|Động lực
+なぜ探したか|Vì sao bắt đầu tìm
+調べる|Tìm hiểu
+どこで見つけたか|Tìm thấy ở đâu
+比べる|So sánh
+何と迷ったか|Đã phân vân với gì
+決め手は何か|Điều gì khiến quyết định
+仲のよい会社だけに聞く|Chỉ hỏi khách thân
+見送りになった会社にも1社聞く|Hỏi cả 1 công ty đã từ chối
+自社の説明を始めてしまう|Quay sang giới thiệu công ty mình
+聞く人と書く人を分ける|Tách người hỏi và người ghi
+きれいな言葉に書きかえる|Viết lại cho hay
+お客さまの言葉のまま残す|Giữ nguyên lời khách
+ほめ言葉だけをのせる|Chỉ đăng lời khen
+迷ったことと、残っていることも書く|Viết cả điều phân vân và việc còn tồn
+結果の期間を書かない|Không ghi kỳ của kết quả
+いつからいつまでの数字かを書く|Ghi rõ con số từ khi nào đến khi nào
+つくって、サイトに置くだけ|Làm xong chỉ đăng lên trang web
+営業の人と、使う場面を決める|Cùng bộ phận bán hàng định lúc dùng
+その日のうちに、4つに分ける|Chia làm 4 nhóm ngay trong ngày
+名刺|Danh thiếp
+全員に同じお礼メールを送る|Gửi cùng một thư cảm ơn cho mọi người
+4つに分けて、文を変える|Chia 4 nhóm và đổi nội dung
+名刺の枚数で成功を決める|Đo thành công bằng số danh thiếp
+3か月後の商談と受注を数える|Đếm buổi trao đổi và đơn chốt sau 3 tháng
+会期のあとに担当を決める|Sau triển lãm mới chọn người phụ trách
+会期の前に、翌日の2時間を空ける|Trước triển lãm, dành sẵn 2 giờ hôm sau
+毎週くり返している仕事を1つ選び、指示文、良い見本、手順書の3つを残します。研修や道具選びより先に、だれが確かめるかを決めると、担当が替わっても続きます。|Chọn 1 việc lặp lại hằng tuần và để lại 3 thứ: câu lệnh, bài mẫu tốt và tài liệu hướng dẫn. Nếu quyết định ai kiểm tra trước khi đào tạo hay chọn công cụ, việc này sẽ tiếp tục dù đổi người phụ trách.
+AIを使いたいが、何に使うか決まらない|Muốn dùng AI nhưng chưa biết dùng vào đâu
+毎週くり返す仕事を1つ選ぶ|Chọn 1 việc lặp lại hằng tuần
+一部の人だけが使っている|Chỉ một số người dùng
+良い見本と指示文を、同じ場所に置く|Để bài mẫu tốt và câu lệnh ở cùng một chỗ
+担当が替わると元に戻る|Đổi người phụ trách là quay về như cũ
+手順書と、確かめる人を決める|Chốt tài liệu hướng dẫn và người kiểm tra
+AIに任せる仕事の選び方|Cách chọn việc giao cho AI
+最初の4週間にすること|Việc cần làm trong 4 tuần đầu
+社内に残す3つのものと、見る数字|3 thứ cần giữ lại và con số cần xem
+使い始めた会社は多い。差がつくのは、続ける仕組み|Nhiều công ty đã bắt đầu. Khác biệt nằm ở quy trình duy trì
+向いている仕事と、先に直す仕事|Việc hợp với AI và việc cần sửa trước
+最初の4週間|4 tuần đầu tiên
+社内に残す3つのもの|3 thứ giữ lại trong công ty
+指示文は、5つに分けて書く|Viết câu lệnh thành 5 phần
+始める前に確かめること|Những điều cần kiểm tra trước khi bắt đầu
+AIを使う方針を決めている会社|Công ty đã có định hướng dùng AI
+日本の会社全体|Toàn bộ công ty Nhật
+前回の調査|Khảo sát trước
+今回の調査|Khảo sát này
+会社の大きさ別（今回）|Theo quy mô công ty (lần này)
+大企業|Công ty lớn
+中小企業|Công ty nhỏ và vừa
+「積極的に使う」と「使う範囲を決めて使う」の合計。総務省の令和8年版の白書から作成。|Tổng của "dùng tích cực" và "dùng trong phạm vi nhất định". Lập từ Sách trắng 2026 của Bộ Nội vụ và Truyền thông Nhật Bản.
+総務省の白書によると、生成AIを使う方針を決めている日本の会社は、1年で49.7％から68.9％に増えました。中小企業でも半分をこえています。|Theo sách trắng của Bộ, tỷ lệ công ty Nhật có định hướng dùng AI tạo sinh tăng từ 49,7% lên 68,9% trong 1 năm. Ngay cả công ty nhỏ và vừa cũng hơn một nửa.
+ただし、方針があることと、仕事で続いていることは別です。使い方が担当の頭の中にしかないと、人が替わったときに元に戻ります。|Tuy nhiên, có định hướng khác với việc dùng đều trong công việc. Nếu cách dùng chỉ nằm trong đầu một người thì khi đổi người, mọi thứ quay về như cũ.
+生成AIの活用方針（総務省 令和8年版 情報通信白書）|Định hướng dùng AI tạo sinh (Bộ Nội vụ và Truyền thông, Sách trắng thông tin truyền thông 2026)
+AIに向いている|Hợp với AI
+先に手順を決める|Định quy trình trước
+くり返し|Tính lặp lại
+毎週、同じ形でつくっている|Tuần nào cũng làm cùng một dạng
+毎回やり方がちがう|Mỗi lần làm một kiểu
+良い見本|Bài mẫu tốt
+過去に3つ以上ある|Đã có từ 3 bài trở lên
+何が良いかを言葉にできない|Không nói được thế nào là tốt
+まちがいの影響|Khi có sai sót
+人が見れば直せる|Người xem là sửa được
+気づかないまま、お客さまに届く|Đến tay khách mà không ai biết
+返信の下書き、会議のまとめ、記事の構成案は始めやすい仕事です。値段の決定や苦情への返事は、人がします。|Nháp thư trả lời, tóm tắt cuộc họp, dàn ý bài viết là những việc dễ bắt đầu. Định giá và trả lời khiếu nại vẫn do con người làm.
+仕事を1つ選ぶ|Chọn 1 việc
+かかる時間を測る|Đo thời gian cần
+指示文をつくる|Viết câu lệnh
+良い見本を3つ集める|Gom 3 bài mẫu tốt
+2人で使ってみる|Hai người dùng thử
+直した所を書く|Ghi chỗ đã sửa
+手順書にする|Viết thành tài liệu
+続けるかを決める|Quyết định có tiếp tục
+1つの仕事だけで4週間続けます。うまくいく前に広げると、どこを直せばよいか分からなくなります。|Chỉ làm 1 việc trong 4 tuần. Nếu mở rộng trước khi ổn, bạn sẽ không biết cần sửa chỗ nào.
+残すもの|Thứ để lại
+中身|Nội dung
+指示文|Câu lệnh
+役割、目的、材料、形、決まり|Vai trò, mục đích, tư liệu, hình thức, quy tắc
+直した回数|Số lần sửa
+実際に使った文章を3つ|3 văn bản đã dùng thật
+使われた回数|Số lần dùng
+手順書|Tài liệu hướng dẫn
+だれが、いつ、何を確かめるか|Ai, khi nào, kiểm tra gì
+1回にかかる時間|Thời gian mỗi lần
+長く書くより、決まりと見本を分けて書く方が、あとで直しやすくなります。|Thay vì viết dài, hãy tách quy tắc và bài mẫu; sau này sẽ dễ sửa hơn.
+型をコピー|Sao chép mẫu
+入れてはいけない情報を、1枚に書いた|Đã ghi thông tin không được nhập vào 1 trang
+使うAIの設定で、入力が学習に使われるかを確かめた|Đã kiểm tra trong cài đặt xem nội dung nhập có bị dùng để huấn luyện không
+まちがいを見つけたときに、だれに伝えるかを決めた|Đã định khi thấy sai sót thì báo cho ai
+研修だけで終わる|Chỉ dừng ở đào tạo
+実際の仕事を1つ選び、その場でつくる|Chọn 1 việc thật và làm ngay tại chỗ
+指示文だけを配る|Chỉ phát câu lệnh
+だれが何を確かめるかも書く|Ghi cả ai kiểm tra gì
+一度つくって直さない|Làm một lần rồi không sửa
+月に1回、直した所を見て更新する|Mỗi tháng xem chỗ đã sửa và cập nhật
+毎週している仕事を1つ選び、かかった時間を測る。|Chọn 1 việc làm hằng tuần và đo thời gian.
+指示文、良い見本3つ、1ページの手順書。|Câu lệnh, 3 bài mẫu tốt, 1 trang hướng dẫn.
+どのAIを選べばいいですか？|Nên chọn AI nào?
+今ある契約の中で始めます。先に決めるのは、任せる仕事と、入れてはいけない情報です。道具は、2週間使ってから比べます。|Bắt đầu với công cụ đang có. Điều cần quyết trước là việc giao cho AI và thông tin không được nhập. Dùng 2 tuần rồi hãy so sánh công cụ.
+詳しさより、その仕事をよく知っている人が必要です。良い見本を選べる人を、最初の担当にします。|Cần người hiểu rõ công việc hơn là người rành AI. Hãy chọn người biết chọn bài mẫu tốt làm phụ trách đầu tiên.
+効果はどう測りますか？|Đo hiệu quả thế nào?
+1回にかかる時間と、直した回数の2つを数えます。始める前の数字がないと比べられないので、1週目に測ります。|Đếm 2 thứ: thời gian mỗi lần và số lần sửa. Không có số liệu ban đầu thì không so sánh được, nên hãy đo ngay tuần 1.
+問い合わせ1件の費用は「クリック単価 ÷ 問い合わせ率」で決まります。先にどちらが動いたかを確かめ、次に検索された言葉、広告、ページの順に見ます。設定を変えるのは、そのあとです。|Chi phí mỗi lượt hỏi bằng "giá mỗi lượt nhấp ÷ tỷ lệ hỏi". Trước hết xem cái nào thay đổi, rồi xem từ khóa tìm kiếm, quảng cáo và trang web theo thứ tự. Sau đó mới đổi cài đặt.
+問い合わせ1件の費用が上がった|Chi phí mỗi lượt hỏi tăng
+クリック単価と問い合わせ率に分ける|Tách thành giá mỗi lượt nhấp và tỷ lệ hỏi
+クリックはあるが、問い合わせがない|Có lượt nhấp nhưng không ai hỏi
+広告とページの内容をそろえる|Cho quảng cáo và trang web khớp nội dung
+問い合わせは多いが、受注がない|Nhiều lượt hỏi nhưng không chốt được
+返信の早さと、受注率を見る|Xem tốc độ trả lời và tỷ lệ chốt
+5つの数字のつながり|5 con số liên kết thế nào
+費用が上がった理由の見つけ方|Cách tìm lý do chi phí tăng
+次に見る所を決める判断の図|Sơ đồ quyết định xem tiếp ở đâu
+まず、数字のつながりを知る|Trước hết, hiểu các con số nối với nhau ra sao
+費用を、2つに分けて計算する|Tách chi phí thành 2 phần để tính
+動いた数字で、次に見る所が変わる|Con số nào đổi thì xem tiếp chỗ đó
+比べる期間をそろえる|So sánh cùng độ dài thời gian
+直すのは、1回に1つ|Mỗi lần chỉ sửa 1 thứ
+広告の数字は、つながっている|Các con số quảng cáo nối với nhau
+見られた回数|Số lần được thấy
+クリック|Lượt nhấp
+クリック率|Tỷ lệ nhấp
+問い合わせ率|Tỷ lệ hỏi
+商談|Buổi trao đổi
+商談になる割合|Tỷ lệ thành buổi trao đổi
+広告の数字は、左から右へ順番につながっています。右の数字が悪いとき、原因は左にあることも、広告の外にあることもあります。|Các con số nối nhau từ trái sang phải. Khi con số bên phải xấu, nguyên nhân có thể ở bên trái, hoặc nằm ngoài quảng cáo.
+2025年のインターネット広告費は3兆3,093億円で、その88.7％が、数字を見ながら出し方を変える運用型の広告でした。見る順番を決めておくことが、費用のむだを減らします。|Năm 2025, chi phí quảng cáo internet tại Nhật là 3.309,3 tỷ yên, trong đó 88,7% là quảng cáo điều chỉnh theo số liệu. Định sẵn thứ tự xem sẽ giảm lãng phí.
+2025年 日本の広告費 インターネット広告媒体費 詳細分析（電通グループ各社の発表）|Chi phí quảng cáo Nhật Bản 2025: phân tích chi tiết quảng cáo internet (các công ty Tập đoàn Dentsu)
+1件あたりの費用の式|Công thức chi phí mỗi lượt
+クリック単価|Giá mỗi lượt nhấp
+200円|200 yên
+問い合わせ1件の費用|Chi phí mỗi lượt hỏi
+10,000円|10.000 yên
+先月|Tháng trước
+今月|Tháng này
+220円|220 yên
+約15,700円|Khoảng 15.700 yên
+この例では、クリック単価は1割しか上がっていません。費用が増えた主な理由は、問い合わせ率が下がったことです。単価を下げる設定より先に、ページと検索された言葉を見ます。|Trong ví dụ này, giá mỗi lượt nhấp chỉ tăng 10%. Lý do chính khiến chi phí tăng là tỷ lệ hỏi giảm. Hãy xem trang web và từ khóa trước khi tìm cách hạ giá.
+次に見る所|Xem tiếp ở đâu
+先に動いた数字は、どれですか|Con số nào thay đổi trước?
+クリック単価が上がった|Giá mỗi lượt nhấp tăng
+検索された言葉と、競合の動き|Từ khóa tìm kiếm và đối thủ
+問い合わせ率が下がった|Tỷ lệ hỏi giảm
+広告とページの内容、フォーム|Nội dung quảng cáo và trang, biểu mẫu
+表示が減った|Lượt hiển thị giảm
+予算、審査、季節|Ngân sách, xét duyệt, mùa vụ
+どれも同じ|Không số nào đổi
+受注率と、返信の早さ|Tỷ lệ chốt và tốc độ trả lời
+理由を先に考えず、動いた数字から入ります。思いこみで直すと、うまくいっていた所までこわしてしまいます。|Đừng đoán lý do trước, hãy bắt đầu từ con số thay đổi. Sửa theo cảm tính có thể làm hỏng cả phần đang tốt.
+同じ長さ、同じ曜日の数で比べます。|So sánh cùng số ngày và cùng số thứ trong tuần.
+直近の数日は外します。問い合わせは、クリックの何日かあとに届くことがあるからです。|Bỏ vài ngày gần nhất, vì lượt hỏi có thể đến sau lượt nhấp vài ngày.
+連休、セール、展示会があった週には印をつけます。|Đánh dấu tuần có kỳ nghỉ dài, khuyến mãi hoặc triển lãm.
+変えたことと結果を1枚に残すと、次の担当にも代理店にも、同じ話ができます。|Ghi thay đổi và kết quả vào 1 trang thì có thể nói cùng một câu chuyện với người phụ trách sau và với đại lý.
+記録表をコピー|Sao chép bảng ghi
+毎日、設定を変える|Ngày nào cũng đổi cài đặt
+同じ長さの期間で比べてから変える|So sánh hai kỳ bằng nhau rồi mới đổi
+全体の平均だけを見る|Chỉ xem trung bình chung
+広告ごと、スマホとパソコンごとに分ける|Tách theo quảng cáo, điện thoại và máy tính
+2つ同時に直す|Sửa 2 thứ cùng lúc
+1つ直して、結果を見てから次に進む|Sửa 1 thứ, xem kết quả rồi làm tiếp
+先月と今月の、クリック単価と問い合わせ率を並べる。|Đặt giá mỗi lượt nhấp và tỷ lệ hỏi của tháng trước và tháng này cạnh nhau.
+変えた日、変えたこと、結果を書いた記録。|Bản ghi ngày đổi, nội dung đổi và kết quả.
+毎日見た方がいいですか？|Có nên xem mỗi ngày không?
+止まっていないか、使いすぎていないかだけを毎日見ます。良し悪しは、2週間から4週間の長さで比べます。|Mỗi ngày chỉ xem quảng cáo có bị dừng hay chi quá không. Đánh giá tốt xấu thì so trong 2 đến 4 tuần.
+件数が少なくて、比べられません。|Số lượng quá ít, không so sánh được.
+期間を長くします。それでも少ないときは、問い合わせの手前の、ページを読んだ人やフォームを開いた人の数を見ます。|Kéo dài kỳ so sánh. Nếu vẫn ít, xem bước ngay trước đó: số người đọc trang hoặc mở biểu mẫu.
+代理店の報告書には、何を書いてもらいますか？|Báo cáo của đại lý cần có gì?
+数字の動き、考えられる理由、次に直すことの3つです。理由がない報告書では、次の手を決められません。|Ba điều: con số thay đổi thế nào, lý do có thể, và việc cần sửa tiếp. Báo cáo không có lý do thì không quyết định được bước sau.
+問い合わせから受注までを4つの段に分け、先月の件数を入れます。次に、進まなかった理由を1件ずつ書きます。広告を増やすのは、漏れている段を1つ直してからです。|Chia chặng từ lượt hỏi đến chốt đơn thành 4 bước và điền số của tháng trước. Sau đó ghi lý do không tiến triển của từng trường hợp. Chỉ tăng quảng cáo sau khi đã sửa 1 bước rò rỉ.
+問い合わせのあと、連絡がつかない|Khách hỏi xong thì không liên lạc được
+最初の返信を早くし、候補の日を入れる|Trả lời sớm hơn và đề xuất vài ngày
+話はするが、商談に進まない|Có nói chuyện nhưng không thành buổi trao đổi
+対象の会社かどうかの基準を決める|Đặt tiêu chí công ty nào là đối tượng
+商談のあと、返事が来ない|Sau buổi trao đổi không thấy trả lời
+次に連絡する日を、その場で決める|Chốt ngày liên hệ tiếp theo ngay tại chỗ
+問い合わせから受注までを、4段に分ける方法|Cách chia từ lượt hỏi đến chốt đơn thành 4 bước
+漏れている段ごとに、直すこと|Cần sửa gì ở từng bước rò rỉ
+営業とマーケで言葉をそろえる表|Bảng thống nhất từ ngữ giữa bán hàng và marketing
+4つの段に分けて、件数を入れる|Chia thành 4 bước và điền số lượng
+見つける4つの手順|4 bước để tìm ra
+言葉をそろえる表|Bảng thống nhất từ ngữ
+広告を増やす前に、割合を直す|Sửa tỷ lệ trước khi tăng quảng cáo
+1か月の件数を、4段に分ける|Chia số lượng 1 tháng thành 4 bước
+40件|40
+30％が、連絡がつかない|30% không liên lạc được
+連絡がついた|Đã liên lạc được
+28件|28
+57％が、商談に進まない|57% không thành buổi trao đổi
+75％が、受注にならない|75% không chốt đơn
+3件|3
+「問い合わせが少ない」と「商談にならない」は、別の問題です。1つの数字だけで話すと、営業とマーケの意見が合わなくなります。|"Ít lượt hỏi" và "không thành buổi trao đổi" là 2 vấn đề khác nhau. Nếu chỉ nói về một con số, bán hàng và marketing sẽ bất đồng.
+言葉の意味をそろえる|Thống nhất nghĩa của từ
+何を「商談」と呼ぶかを、営業と決めます。|Cùng bộ phận bán hàng định thế nào là "buổi trao đổi".
+先月の件数を入れる|Điền số của tháng trước
+電話も、紹介も、同じ表に入れます。|Cả điện thoại và giới thiệu đều ghi vào cùng một bảng.
+進まなかった理由を書く|Ghi lý do không tiến triển
+相手の言葉のまま、1件ずつ書きます。|Ghi từng trường hợp, đúng lời của khách.
+1つの段だけ直す|Chỉ sửa 1 bước
+前の3か月より下がった段から始めます。|Bắt đầu từ bước thấp hơn 3 tháng trước đó.
+言葉|Từ
+決めることの例|Ví dụ quy ước
+入力する人|Người nhập
+売り込みと求人の応募は数えない|Không tính chào hàng và ứng tuyển
+マーケ|Marketing
+電話かメールで、1回以上やりとりした|Đã trao đổi ít nhất 1 lần qua điện thoại hoặc email
+営業|Bán hàng
+困りごとと時期を聞けた|Đã nghe được khó khăn và thời điểm
+注文書が届いた|Đã nhận đơn đặt hàng
+受注を3件から6件にするには|Để tăng từ 3 đơn lên 6 đơn
+今|Hiện nay
+広告を増やす|Tăng quảng cáo
+80件|80
+商談になる割合を2倍にする|Tăng gấp đôi tỷ lệ thành buổi trao đổi
+ほかの割合が変わらない場合の計算です。広告を増やす方だけ、費用も増えます。|Tính với giả định các tỷ lệ khác không đổi. Chỉ cách tăng quảng cáo mới làm tăng chi phí.
+40件の問い合わせから3件の受注がある会社が、6件にしたいとします。問い合わせを2倍の80件にする方法と、商談になる割合を2倍にする方法があります。|Giả sử một công ty chốt 3 đơn từ 40 lượt hỏi và muốn đạt 6 đơn. Có thể tăng gấp đôi lượt hỏi lên 80, hoặc tăng gấp đôi tỷ lệ thành buổi trao đổi.
+どちらも計算では6件です。ただし、広告を増やすと、費用と、返信にかかる手間も増えます。|Tính ra cả hai đều là 6 đơn. Nhưng tăng quảng cáo thì chi phí và công trả lời cũng tăng.
+漏れている段|Bước rò rỉ
+よくある理由|Lý do thường gặp
+最初に直すこと|Sửa đầu tiên
+連絡がつかない|Không liên lạc được
+受け取った返信に、話せる日の候補を3つ入れる|Đưa 3 khung giờ có thể nói chuyện vào thư trả lời đầu tiên
+商談に進まない|Không thành buổi trao đổi
+対象の会社ではない|Không phải công ty đối tượng
+サイトに、合う会社と合わない会社を書く|Ghi trên trang web công ty nào hợp và không hợp
+受注にならない|Không chốt được đơn
+社内で説明できない|Khách không giải thích được trong nội bộ
+比べた表と、導入事例を1枚わたす|Đưa bảng so sánh và 1 trang câu chuyện khách hàng
+営業のせい、広告のせいにする|Đổ lỗi cho bán hàng hoặc quảng cáo
+件数を1つの表にして、一緒に見る|Gom số liệu vào 1 bảng và cùng xem
+「検討中」のまま置いておく|Để mãi ở trạng thái "đang cân nhắc"
+次に連絡する日を必ず入れる|Luôn ghi ngày liên hệ tiếp theo
+点数や道具から始める|Bắt đầu bằng chấm điểm và công cụ
+まず10件の理由を手で書き出す|Trước hết ghi tay lý do của 10 trường hợp
+先月の問い合わせを、4つの段に分けて数える。|Đếm lượt hỏi tháng trước theo 4 bước.
+4段の件数と、進まなかった理由の表。|Bảng số lượng 4 bước và lý do không tiến triển.
+どのくらいの割合なら普通ですか？|Tỷ lệ bao nhiêu là bình thường?
+業種と、問い合わせの種類で大きく変わります。資料の請求と、見積もりの依頼でもちがいます。ほかの会社ではなく、自社の前の3か月と比べます。|Tùy nhiều vào ngành và loại lượt hỏi. Xin tài liệu và xin báo giá cũng khác nhau. Hãy so với 3 tháng trước của chính mình, không phải với công ty khác.
+件数が月に5件しかありません。|Mỗi tháng chỉ có 5 lượt.
+3か月分をまとめて見ます。割合ではなく、1件ずつ理由を書く方が役に立ちます。|Gộp 3 tháng lại để xem. Ghi lý do từng trường hợp hữu ích hơn tính tỷ lệ.
+専用の道具は必要ですか？|Có cần công cụ chuyên dụng không?
+最初は表計算で足ります。項目と入力する人が決まってから、道具を選びます。|Ban đầu dùng bảng tính là đủ. Khi đã rõ các mục và người nhập thì hãy chọn công cụ.
+問い合わせが来た|Lượt hỏi

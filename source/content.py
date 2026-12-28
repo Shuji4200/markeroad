@@ -157,3 +157,6 @@ dict(t='「社内で続ける」から直す',p='今は回っていても、人�
 import sys;sys.modules.setdefault('content',sys.modules[__name__])
 import content_fields as F
 X.update(F.X);NEWT.update(F.NEWT);NEWB.update(F.NEWB);NEWTT+=F.NEWTT;ORDER+=F.ORDER
+import content_pro as Q_
+X.update(Q_.X);NEWT.update(Q_.NEWT);NEWB.update(Q_.NEWB);NEWTT+=Q_.NEWTT;ORDER=Q_.ORDER+ORDER
+for k in Q_.ORDER: X[k]['dt']=F.DT
