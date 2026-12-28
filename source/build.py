@@ -251,6 +251,7 @@ else:
         ld=J(f'<script type="application/ld+json">{json.dumps(x,ensure_ascii=False)}</script>' for x in LD.get(i,[]))
         open(f'{OUT}/{f}','w').write(f'<!DOCTYPE html>\n<html lang="{l.tag}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{E(ti)}</title><meta name="description" content="{E(d)}"><meta property="og:title" content="{E(t)}"><meta property="og:description" content="{E(d)}"><meta property="og:type" content="{"article" if i in LD else "website"}"><meta property="og:site_name" content="{E(l.media)}"><meta name="twitter:card" content="summary_large_image">{seo}{font(l)}<link rel="stylesheet" href="style.css?v={VER}">{ld}</head><body>\n{fix(frame(head,l,i,n),i)}\n<main>{fix(h,i)}</main>\n{fix(frame(foot,l,i),i)}\n<script src="site.js?v={VER}"></script></body></html>')
     open(OUT+'/robots.txt','w').write(f'User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n' if BASE else 'User-agent: *\nDisallow: /\n')
+    if BASE and not BASE.endswith('.github.io') and BASE.count('/')==2: open(OUT+'/CNAME','w').write(BASE.split('/')[2]+'\n')  # GitHub Pages の独自ドメイン
     if BASE: open(OUT+'/sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+J(f'<url><loc>{BASE}/{"" if i=="top" else i+".html"}</loc><lastmod>{ISO}</lastmod></url>' for i in P)+'</urlset>')
 L_.report()
 if not S: open(OUT+'/.nojekyll','w').close()  # GitHub Pages がそのまま配れるようにする
