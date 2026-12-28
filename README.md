@@ -28,4 +28,4 @@
 株式会社MICHINARI → 事業部「道筋」 → メディア「マーケの道筋」（外国語では MarkeRoad）。事業部の名前は `config.json` の `division`。外国語の表記は `lang/*.txt` の「道筋事業部」の行。
 
 ## 前の見た目
-1つ前の見た目（写真と大きな英語の見出し）は `michinari-v1`、「路面の文字」（オレンジと黒）は `romen-no-moji`、「銀の道」は `gin-no-michi` のブランチにある。
+1つ前の見た目（立体の道の絵と記事の表紙）は `media-v1`、その前（写真と大きな英語の見出し）は `michinari-v1`、「路面の文字」（オレンジと黒）は `romen-no-moji`、「銀の道」は `gin-no-michi` のブランチにある。
