@@ -6,7 +6,7 @@
 ## 公開前にすること
 1. `source/config.json` の `name`（媒体名）、`name_en`（英語の媒体名）、 `base_url`（例 https://example.jp/）を入れる。
 2. `source/` で `python3 build.py` を実行すると `docs/` が作り直される。
-`base_url` が空の間は、検索に出ない設定（noindex）のまま。入れると外れ、サイトマップも出る。
+`base_url` は 2026-12-28 に GitHub Pages のURLを入れ、検索に出る設定にした。空にすると検索に出ない設定（noindex）に戻る。独自ドメインにするときは、ここを書きかえて作り直す。SNSで出る画像は `img/og.png`。
 
 ## 直す場所
 - 記事と診断の文 `content.py` / 3つの分野（FDM、広告運用、BtoBマーケ）の9記事 `content_fields.py` / 現場の型の3記事 `content_pro.py` / 記事の図解と「よくある失敗と、避け方」 `figs.py` / コラム・資料・ひな形・施策の一覧 `data.json`

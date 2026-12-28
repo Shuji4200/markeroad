@@ -5,7 +5,7 @@ import json,re,html,os,shutil,sys,urllib.parse as U
 import content as c,figs as FG,photos as ph_,langs as L_,ec as EC_
 CF=json.load(open('config.json'));NAME,NAME_EN,OP,OPU,BASE=CF['name'],CF['name_en'],CF['operator'],CF['operator_url'],CF['base_url'].rstrip('/');DIV=CF['division']+'事業部';en_=L_.BY['en']
 S=len(sys.argv)>1 and sys.argv[1]=='single';OUT='single' if S else CF.get('out','site')
-D=json.load(open('data.json'));DATE='2026.12.27';ISO='2026-12-27'
+D=json.load(open('data.json'));DATE='2026.12.27';ISO='2026-12-28'
 E=html.escape;J=''.join
 TT=[dict(a=t['a'],n=t['n'],g=t['g'],x=t['x']) for t in c.NEWTT+D['TT']]
 TX={t['a']:t['x'] for t in TT}
@@ -233,7 +233,7 @@ FAM=lambda l:('family=Zen+Kaku+Gothic+New:wght@500;700;900&' if l.ja else f'fami
 def font(*ls): return '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;600;700;900&'+J(map(FAM,ls))+'display=swap">'
 css,js=open('style.css').read(),open('site.js').read().replace('/*I18N*/{}',json.dumps({l.x:l.ui() for l in L_.ALL},ensure_ascii=False)).replace('/*LANGS*/{}',json.dumps({l.code:l.tag for l in L_.ALL}))
 shutil.rmtree(OUT,ignore_errors=True);os.makedirs(OUT+'/photo');os.makedirs(OUT+'/img')
-for f in set(re.findall(r'src="((?:img|photo)/[^"]+)"',J(p[2] for p in P.values())+ends()))|set(re.findall(r'url\((img/[^)]+)\)',css)): shutil.copy(f,f'{OUT}/{f}')  # 使う画像だけ
+for f in set(re.findall(r'src="((?:img|photo)/[^"]+)"',J(p[2] for p in P.values())+ends()))|({'img/og.png'} if BASE else set())|set(re.findall(r'url\((img/[^)]+)\)',css)): shutil.copy(f,f'{OUT}/{f}')  # 使う画像だけ
 if S:
     secs=J(f'<section id="p-{i}" lang="{L_.BY[l].tag}" data-c="{l}" data-nav="{L_.BY[l].id(n) if n else ""}"{"" if i=="top" else " hidden"}>{fix(h,i)}</section>\n' for i,(t,d,h,n,l) in P.items())
     snap=open('preview.html').read()
@@ -245,7 +245,7 @@ else:
     open(OUT+'/style.css','w').write(css);open(OUT+'/site.js','w').write(js)
     for i,(t,d,h,n,l) in P.items():
         f='index.html' if i=='top' else i+'.html';u=f'{BASE}/{"" if i=="top" else f}';l=L_.BY[l];b=L_.base(i);ti=t if b=='top' else f'{t}｜{NAME}' if l.ja else f'{t} | {NAME_EN}'
-        ogi='og.png'
+        ogi='img/og.png'
         seo=f'<link rel="canonical" href="{u}"><meta property="og:url" content="{u}"><meta property="og:image" content="{BASE}/{ogi}">' if BASE else '<meta name="robots" content="noindex">'
         if BASE: seo+=J(f'<link rel="alternate" hreflang="{g}" href="{BASE}/{"" if x=="top" else x+".html"}">' for g,x in [(y.tag,y.id(b)) for y in L_.ALL]+[('x-default',b)])
         ld=J(f'<script type="application/ld+json">{json.dumps(x,ensure_ascii=False)}</script>' for x in LD.get(i,[]))
