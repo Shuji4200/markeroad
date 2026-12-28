@@ -241,7 +241,7 @@ AIに自社の名前が出るか確かめる質問|Questions to check if AI name
 結果を見る|See the result
 最初に直す所|Fix this first
 今の状態|Where you are now
-オレンジのマスは「はい」の数です。「いいえ」と「不明」は同じに数えます。|Orange squares are “yes” answers. “No” and “Not sure” count the same.
+赤いマスは「はい」の数です。「いいえ」と「不明」は同じに数えます。|Red squares are “yes” answers. “No” and “Not sure” count the same.
 まず小さく試すこと|A small first test
 次に読む|Read next
 使うひな形|Template to use
@@ -1057,7 +1057,7 @@ AIで減らす業務<br>書き出しシート|Work for AI:<br>worksheet
 Web広告・SNS<br>早見表 2026|Ads and social<br>at a glance 2026
 AI検索の<br>基本|AI search:<br>the basics
 日本進出<br>サービス資料|Entering Japan:<br>service guide
-マーケティングを、<br>道順で学ぶ。|Learn marketing,<br>one stop at a time.
+マーケティングを、<br><em>道順で学ぶ。</em>|Learn marketing,<br><em>one stop at a time.</em>
 学びたい人のためのマーケメディア|A marketing magazine for people who want to learn
 何から始めるか迷わないように、マーケの手順を一本の道に並べました。記事もひな形も、会員登録なしで読めます。|Not sure where to start? We put the steps of marketing in order, like stops on a road. Read every article and template without signing up.
 探す|Search
@@ -1143,7 +1143,7 @@ AI|AI
 〔早見表〕|QUICK/GUIDE
 〔AI/検索〕|AI/SEARCH
 〔日本/進出〕|ENTER/JAPAN
-まずはこの6本。上から順に進め。|Start with these six. Take them in order.
+まずはこの6本から。|Start with these six.
 この記事を読む|Read this article
 # 2026-12-28 3つの分野の記事
 〔2026/広告〕|2026/Ads

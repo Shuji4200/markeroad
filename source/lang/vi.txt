@@ -241,7 +241,7 @@ AIに自社の名前が出るか確かめる質問|Câu hỏi để xem AI có n
 結果を見る|Xem kết quả
 最初に直す所|Chỗ cần sửa đầu tiên
 今の状態|Tình trạng hiện tại
-オレンジのマスは「はい」の数です。「いいえ」と「不明」は同じに数えます。|Ô màu cam là số câu trả lời "Có". "Không" và "Không rõ" được tính như nhau.
+赤いマスは「はい」の数です。「いいえ」と「不明」は同じに数えます。|Ô màu đỏ là số câu trả lời "Có". "Không" và "Không rõ" được tính như nhau.
 まず小さく試すこと|Việc nên thử nhỏ trước
 次に読む|Đọc tiếp
 使うひな形|Mẫu nên dùng
@@ -1139,7 +1139,7 @@ AIで減らす業務<br>書き出しシート|Việc giao cho AI:<br>bảng li�
 Web広告・SNS<br>早見表 2026|Quảng cáo, mạng xã hội<br>tra nhanh 2026
 AI検索の<br>基本|AI search:<br>kiến thức cơ bản
 日本進出<br>サービス資料|Vào thị trường Nhật:<br>tài liệu dịch vụ
-マーケティングを、<br>道順で学ぶ。|Học marketing,<br>đi từng chặng.
+マーケティングを、<br><em>道順で学ぶ。</em>|Học marketing,<br><em>đi từng chặng.</em>
 学びたい人のためのマーケメディア|Kênh marketing cho người muốn học
 何から始めるか迷わないように、マーケの手順を一本の道に並べました。記事もひな形も、会員登録なしで読めます。|Để bạn không phân vân nên bắt đầu từ đâu, chúng tôi xếp các bước marketing thành một con đường. Đọc mọi bài và mẫu mà không cần đăng ký.
 探す|Tìm
@@ -1225,7 +1225,7 @@ AI|AI
 〔早見表〕|TRA/NHANH
 〔AI/検索〕|TÌM KIẾM/AI
 〔日本/進出〕|VÀO/NHẬT BẢN
-まずはこの6本。上から順に進め。|Bắt đầu với 6 bài này. Đi lần lượt.
+まずはこの6本から。|Bắt đầu từ 6 bài này.
 この記事を読む|Đọc bài này
 # 2026-12-28 3つの分野の記事
 〔2026/広告〕|2026/Q.cáo
