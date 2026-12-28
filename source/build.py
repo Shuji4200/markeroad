@@ -41,6 +41,7 @@ th=lambda i,l=1,big=0:im(f'photo/{i}{"" if big else "-s"}.webp',1600 if big else
 ph=lambda i:im(f'img/{i}.webp',1200,675)
 chip=lambda *l:'<div class="fo">'+J(f'<span class="ch">{x}</span>' for x in l if x)+'</div>'
 slug=lambda x:x['u'].split('/')[1]
+EC_.LAB.update({a['id']:(c.P[a['p']],a['k']) for a in A});EC_.LAB.update({x['u'].split('/')[1]:('','コラム') for x in D['C']})
 ea=lambda a:EC_.ec(a['id'])
 ex=lambda x,k='':EC_.ec(slug(x))
 def bx(href,img,k,h,p='',chips='',cl='card',at=''): return f'<a class="{cl}" href="{href}"{at}>{img}<div class="bd"><span class="k">{k}</span><h3>{h}</h3>{f"<p>{p}</p>" if p else ""}{chips}</div></a>'
@@ -56,11 +57,12 @@ def tcard(t,pre):
 RANK=['external-cmo','fdm-companies','hp-no-inquiry','web-ad-types','first-3-months'];CI={x['u'].split('/')[1]:x for x in D['C']}
 rank=f'<section><h2>よく読まれているコラム</h2><ol class="rk">{J(f"""<li><a href="{OPU}column/{r}/"><span>{CI[r]["h"]}</span></a></li>""" for r in RANK)}</ol><p class="nt" style="margin-top:10px">2026年11月27日〜12月26日に、運営会社MICHINARIのサイトで見られた回数の順です。</p></section>'
 promo=f'<section class="pr"><div><h2>どこから直すかを、60秒で決める</h2><p>8つの質問に答えると、最初に直す所と読む記事が出ます。</p><a class="btn" href="@check">診断を始める</a></div></section>'
-crumb=lambda *l:(f'<div class="wd"><div class="w1x">{EC_.big(EC_.EN[l[0]])}<b>{l[0]}</b></div>{EC_.PL()}</div>' if len(l)==1 and '<' not in l[0] else '')+'<p class="crumb"><a href="@top">トップ</a>'+J(f' ＞ {x}' for x in l)+'</p>'
+crumb=lambda *l:'<p class="crumb"><a href="@top">トップ</a>'+J(f' ＞ {x}' for x in l)+'</p>'
 ALL=[(a,a['k'],[a['g']]+a.get('g2',[]),a['n'],a['p'],card) for a in A]+[(x,'コラム',[x['g']],x['n'],'',ccard) for x in D['C']]+[(x,'資料',[x['g']],x['n'],'',dcard) for x in D['D']]
+ALL.sort(key=lambda r:r[0].get('dt',DATE) if r[5] is card else '',reverse=True)  # 新しい記事から並べる
 cntg=lambda i,f=lambda r:1:sum(1 for r in ALL if i in r[2] and f(r))
 LINE='https://lin.ee/5DKzvf8P'
-cta=f'<section class="band dk cta"><div class="in"><div><h2>うちなら何から始める？</h2><p>頼むことが決まっていなくても大丈夫です。相談は無料で、{OP}がお答えします。</p></div><div class="row"><a class="btn go" href="@contact">無料で相談する</a><a class="btn ol" href="{LINE}">LINEで聞く</a></div></div></section>'
+cta=f'<section class="band cta"><div class="in"><section class="c1"><div><h2>どこから直すかを、60秒で決める</h2><p>8つの質問に答えると、最初に直す所と読む記事が出ます。</p><a class="btn ol" href="@check">診断を始める</a></div>{im("img/il-doc.svg",224,182)}</section><section class="c2"><div><h2>うちなら何から始める？</h2><p>頼むことが決まっていなくても大丈夫です。相談は無料で、{OP}がお答えします。</p><p class="row"><a class="btn" href="@contact">無料で相談する</a><a class="btn ol" href="{LINE}">LINEで聞く</a></p></div>{im("img/il-team.svg",224,182)}</section></div></section>'
 TAGS=[['AI検索','SNS','インフルエンサー','Web広告','Google広告'],['ホームページ','顧客インタビュー'],['返信','見積もり','導入事例','展示会'],['引き継ぎ','AI'],['費用','外部CMO','採用','求人','代理店'],[]]
 GP=['検索、AI、SNS、広告','ホームページ、フォーム、応募','返信、見積もり、そのあとの連絡','引き継ぎ、AIのルール、育て方','費用、会社の選び方、始める順番','海外の商品と、日本の協力先']
 IN={};[IN.__setitem__(n,IN.get(n,0)+1) for r in ALL for n in r[3].split(',') if n]
@@ -68,7 +70,7 @@ P={}  # id: (title, desc, html, nav, lang)
 def slots(): return f'<div class="g4">'+J(f'<section class="sl">{th("s-"+s[3])}<span class="k">{s[0]}・{s[1]}</span><h3>{s[2]}</h3><a class="btn" href="@contact">取材を受ける</a></section>' for s in D['SL'])+'</div><p class="nt" style="margin-top:16px">どれも募集中の枠です。写真はイメージで、取材先の会社ではありません。</p>'
 START=['first-30-days','five-questions','first-month','estimate-followup','ai-reply','handover']
 # ---- トップ
-NEW=['ads-2026','fdm-jobs','customer-interview','target-cpa','genba-cases'];NEWX=['japan-test','ads-2026','fdm-jobs','customer-interview','distributor-questions']
+NEW=['ads-2026','fdm-jobs','customer-interview','target-cpa','genba-cases','case-study-making','pmax-start'];NEWX=['japan-test','ads-2026','fdm-jobs','customer-interview','target-cpa','genba-cases','distributor-questions']
 COL=['ryokan-direct-booking','factory-inquiry','car-inspection-repeat','construction-direct-orders','vacant-house-consultation']
 ENT={e['id']:e for e in EN}
 HE={'新着記事':'New','まずはこの6本から。':'Start here','5つの入り口':'Fields','学びたいことから探す':'Search','そのまま使えるひな形':'Templates','業種別のコラム':'Column','無料の資料':'Document'}
@@ -78,32 +80,35 @@ band=lambda x,st='':f'<div class="band"{st}><div class="in">{x}</div></div>\n'
 tags=lambda l:J(filt('q:'+x,'<i>#</i>'+x) for x in l)
 def sbox(): return f'<form class="sb" id="sf" role="search">{ic("s")}<input type="search" id="sq" aria-label="学びたいことを入れる" placeholder="学びたいことを入れる"><button class="go">探す</button></form>'
 def hero():
-    num=J(f'<div><dd>{n}</dd><dt>{t}</dt></div>' for n,t in((len(A),'記事'),(len(D['C']),'コラム'),(len(TT),'ひな形'),(len(D['D']),'資料')))
-    pic=J(im(f'img/{n}.webp',w,h,0) for n,w,h in(('v2-inhouse',1200,675),('hero-tokyo',1200,674),('v2-subsidy',1200,675)))
-    tri=EC_.PL('',' style="--w:21%;--t:-32deg;left:62%;top:22%"')+EC_.PL(' c',' style="--w:12%;--t:80deg;left:8%;top:44%"')+EC_.PL(' d',' style="--w:17%;--t:14deg;right:6%;bottom:12%"')
-    return f'''<section class="hero"><div class="sky"></div><div class="in"><div><span class="tag" aria-hidden="true">Be the Light of Japan.</span><h1>マーケティングを、<br><em>道順で学ぶ。</em></h1><p class="ld">何から始めるか迷わないように、マーケの手順を一本の道に並べました。記事もひな形も、会員登録なしで読めます。</p>{sbox()}<div class="tg">{tags(QT)}</div><dl class="num">{num}</dl></div><div class="pics" aria-hidden="true">{pic}{tri}</div></div></section>'''
+    return f'''<section class="hero"><img class="rdi" src="img/road.svg" alt="" width="1600" height="640"><div class="in"><h1>マーケティングを、<br><em>道順で学ぶ。</em></h1><p class="ld">何から始めるか迷わないように、マーケの手順を一本の道に並べました。記事もひな形も、会員登録なしで読めます。</p>{sbox()}<div class="tg">{tags(QT)}</div></div></section>'''
 QT=['AI検索','SNS','インフルエンサー','Web広告','返信','費用']
-WP=dict(fdm='biz-inhouse',ads='v2-web',btob='head-services',marketing='v2-promo',japan='hero-city')
-def goals(): return '<div class="gl">'+J(f'<section><span class="ct">{cntg(n)}</span><div><h3>{filt("g:"+g,g)}</h3><p>{GP[n]}</p></div><div class="tg">{tags(TAGS[n])}{J(filt("n:"+x,x) for x in dict.fromkeys(y for r in ALL if n in r[2] for y in r[3].split(",") if y))}{"""<a href="@japan">日本市場参入</a>""" if n==5 else ""}</div></section>' for n,g in enumerate(c.G))+'</div>'
+def goals(): return '<div class="gl">'+J(f'<section><h3>{filt("g:"+g,g)}<span class="ct">{cntg(n)}</span></h3><p>{GP[n]}</p><div class="tg">{tags(TAGS[n])}{J(filt("n:"+x,x) for x in dict.fromkeys(y for r in ALL if n in r[2] for y in r[3].split(",") if y))}{"""<a href="@japan">日本市場参入</a>""" if n==5 else ""}</div></section>' for n,g in enumerate(c.G))+'</div>'
 WAY=[('fdm','FDM','FDMって何？','会社の現場に入り、集客の仕組みを一緒につくる。新しいマーケターの働き方です。'),('ads','広告運用','広告を動かす','いくら使うか、どの広告から始めるか。自分で計算して決められるようになります。'),('btob','BtoBマーケ','会社に売る','顧客インタビュー、導入事例、展示会。営業と一緒に受注まで進める手順です。'),('marketing','マーケティング','施策を知る','AI検索、広告、SNS、インフルエンサー。それぞれの始め方と、見る数字が分かります。'),('japan','日本市場参入','日本で売ってみる','会社をつくる前に、小さく試す。海外の商品を日本に届けるときの順番です。')]
-def ways(l): return '<div class="way">'+J(f'<a class="wy" href="@{i}">{ph(WP[i])}<div><h3>{h}</h3><span class="wt">{n}</span><p>{d}</p></div></a>' for i,n,h,d in l)+'</div>'
-def six(): return '<ol class="rt">'+J(f'<li><a href="@{i}"><span class="rn">{n+1:02}</span>{ea(AI[i])}<div class="tx"><h3>{AI[i]["h"]}</h3><p>{AI[i]["d"]}</p><span class="rd1">この記事を読む</span></div></a></li>' for n,i in enumerate(START))+'</ol>'
+def ways(l):  # 5つの分野と、それぞれの記事
+    def row(i,n,h,d):
+        l=[a for a in sorted(A,key=lambda a:a.get('dt',DATE),reverse=True) if a['p']==i];s=J(card(a) for a in l[:3])
+        if len(l)<3: s+=dcard(DOC['japan-entry-guide'])
+        return f'<section class="wy"><div class="wh"><h3>{n}</h3><p>{d}</p><a class="al" href="@{i}">{h}</a></div><div class="g3 sw">{s}</div></section>'
+    return J(row(*x) for x in l)
+def wide(a,k=''): return f'<a class="wide{k}" href="@{a["id"]}">{ea(a)}<div class="bd"><span class="k">{goal(a["g"],c.G[a["g"]],a["k"])}</span><h3>{a["h"]}</h3><p>{a["d"]}</p>{chip(c.P[a["p"]],a.get("dt",DATE))}</div></a>'
+def six():
+    def row(n,a): x,y=a['pick'][0];return f'<li><a class="cs" href="@{a["id"]}">{ea(a)}<div><span class="rn">{n+1:02}</span><h3>{a["h"]}</h3>{chip(c.P[a["p"]],a["k"])}<dl><div><dt>困りごと</dt><dd>{x}</dd></div><div><dt>答え</dt><dd>{y}</dd></div></dl></div></a></li>'
+    return '<ol class="rt">'+J(row(n,AI[i]) for n,i in enumerate(START[:3]))+'</ol><div class="g3 sw">'+J(card(AI[i]) for i in START[3:])+'</div>'
 def top(ids,abroad=False):
-    al=lambda i,t:f'<a class="al" href="@{i}">{t}</a>'
+    al=lambda i,t:f'<a class="al" href="@{i}">{t}</a>';mr=lambda x:f'<div class="mr">{x}</div>'
     return hero()+J([
-     band(f'<div class="hr">{hd("新着記事")}{al("articles","記事をすべて見る")}</div><div class="nw">{card(AI[ids[0]],"",1)}<div class="ls">{J(sa(AI[i]) for i in ids[1:])}</div></div>'),
-     f'<div class="band navy"><div class="in">{hd("まずはこの6本から。","1本ずつ進むと、最初の30日から引き継ぎまで、ひと通り分かります。")}{six()}</div></div>',
-     band(hd("5つの入り口")+ways(WAY[::-1] if abroad else WAY)),
-     f'<div class="band gray"><div class="in">{hd("学びたいことから探す","言葉を押すと、その記事だけが並びます。")}{goals()}</div></div>',
-     band(f'<div class="hr">{hd("そのまま使えるひな形","会員登録も入力もいりません。コピーして、自社の言葉に直して使えます。")}{al("templates",f"ひな形をすべて見る（{len(TT)}点）")}</div><div class="g3 sw">{J(tcard(t,"tt-") for t in TT if t["a"] in ("estimate-followup","ai-reply","influencer"))}</div>'),
-     f'<div class="band yel"><div class="in two w">{rank}{promo}</div></div>',
-     band(f'<div class="hr">{hd("業種別のコラム")}{filt("k:コラム",f"コラムをすべて見る（{len(D[chr(67)])}本）",AL)}</div><div class="g3 sw">{J(ccard(CI[i]) for i in COL+["staffing-application-response"])}</div>'),
-     band(f'<div class="hr">{hd("無料の資料")}{al("docs","資料をすべて見る")}</div><div class="g3 sw">{J(dcard(DOC[i]) for i in ("growth-checklist","hp-checklist","marketing-3months"))}</div>')])+cta
+     f'<div class="band new"><div class="in">{hd("新着記事")}{wide(AI[ids[0]])}<div class="g3">{J(card(AI[i]) for i in ids[1:])}</div>{mr(al("articles","記事をすべて見る"))}</div></div>',
+     band(hd("まずはこの6本から。","1本ずつ進むと、最初の30日から引き継ぎまで、ひと通り分かります。")+six()),
+     f'<div class="band panel"><div class="in">{hd("5つの入り口")}{ways(WAY[::-1] if abroad else WAY)}</div></div>',
+     f'<div class="band"><div class="in">{hd("学びたいことから探す","言葉を押すと、その記事だけが並びます。")}{goals()}</div></div>',
+     f'<div class="band panel"><div class="in">{hd("そのまま使えるひな形","会員登録も入力もいりません。コピーして、自社の言葉に直して使えます。")}<div class="g3 sw">{J(tcard(t,"tt-") for t in TT if t["a"] in ("estimate-followup","ai-reply","influencer"))}</div>{mr(al("templates",f"ひな形をすべて見る（{len(TT)}点）"))}</div></div>',
+     f'<div class="band"><div class="in two w"><div>{hd("業種別のコラム")}<div class="g2">{J(ccard(CI[i]) for i in COL[:4])}</div>{mr(filt("k:コラム",f"コラムをすべて見る（{len(D[chr(67)])}本）",AL))}</div><aside class="side">{rank}<section><h2>無料の資料</h2><div class="dl">{J(sm(OPU+DOC[i]["u"],ex(DOC[i]),"無料",DOC[i]["h"]) for i in ("growth-checklist","hp-checklist","marketing-3months"))}</div><p class="mr">{al("docs","資料をすべて見る")}</p></section></aside></div></div>'])+cta
 P['top']=(f'{NAME}｜Webマーケティングの手順・比較・ひな形','マーケティングやFDMを学びたい人のためのメディア。集客から受注までの手順、頼み先の比較、そのまま使えるひな形を、学びたいことや業種から探せます。',top(NEW),'','ja')
 # ---- 記事を探す
 def side(k,t,vs): return f'<div><h2>{t}</h2><div id="f-{k}">'+J(f'<button type="button" data-k="{k}" data-v="{v}" aria-pressed="false"><span>{v}</span><span></span></button>' for v in vs)+'</div></div>'
 kinds=list(dict.fromkeys(r[1] for r in ALL))
-P['articles']=('記事を探す','記事、コラム、資料を、種類、柱、目的、業種、言葉から探せます。',f'''<div class="ph"><div class="in">{crumb('記事を探す')}<h1>記事を探す</h1><div class="sb">{ic("s")}<input type="search" id="q" aria-label="言葉で探す" placeholder="例：見積もり、AI、代理店"></div><div class="tg">{tags(sum(TAGS[:3],[])+TAGS[4])}</div></div></div><div class="band"><div class="in"><div class="fg"><details class="fl" id="fl" open><summary>しぼり込む</summary>{side('k','種類',kinds)}{side('p','柱',c.P.values())}{side('g','目的',c.G)}{side('n','業種',sorted(IN,key=lambda n:-IN[n]))}</details><div><div class="lh"><p id="hit" role="status" style="font-weight:900"></p><button type="button" id="clr" hidden>条件を消す</button></div><div class="g3" id="arts">{J(r[5](r[0],f' data-k="{r[1]}" data-g="{','.join(c.G[i] for i in r[2])}" data-n="{r[3]}" data-p="{c.P.get(r[4],"")}" data-w="{c.G[r[2][0]]} {c.P.get(r[4],"")} {r[3]} {r[0].get("p","") if r[4]=="" else ""}"') for r in ALL)}</div><div class="more"><button type="button" id="mr" hidden>もっと見る</button></div><p class="nt" style="margin-top:28px">「コラム」と「資料」は、運営会社MICHINARIのサイトで開きます。</p></div></div></div></div>''','articles','ja')
+HIT=lambda x:' '.join(dict.fromkeys(t for t in sum(TAGS,[])+QT if t in x['h']+x.get('d','')+x.get('p','')+('Google広告' if re.search('P-MAX|2026年の広告|Web広告',x['h']) else '')))  # 訳しても、言葉のボタンで見つかるようにする
+P['articles']=('記事を探す','記事、コラム、資料を、種類、柱、目的、業種、言葉から探せます。',f'''<div class="ph"><div class="in">{crumb('記事を探す')}<h1>記事を探す</h1><div class="sb">{ic("s")}<input type="search" id="q" aria-label="言葉で探す" placeholder="例：見積もり、AI、代理店"></div><div class="tg">{tags(sum(TAGS[:3],[])+TAGS[4])}</div></div></div><div class="band"><div class="in"><div class="fg"><details class="fl" id="fl" open><summary>しぼり込む</summary>{side('k','種類',kinds)}{side('p','柱',c.P.values())}{side('g','目的',c.G)}{side('n','業種',sorted(IN,key=lambda n:-IN[n]))}</details><div><div class="lh"><p id="hit" role="status" style="font-weight:900"></p><button type="button" id="clr" hidden>条件を消す</button></div><div class="g3" id="arts">{J(r[5](r[0],f' data-k="{r[1]}" data-g="{','.join(c.G[i] for i in r[2])}" data-n="{r[3]}" data-p="{c.P.get(r[4],"")}" data-w="{c.G[r[2][0]]} {c.P.get(r[4],"")} {r[3]} {HIT(r[0])} {r[0].get("p","") if r[4]=="" else ""}"') for r in ALL)}</div><div class="more"><button type="button" id="mr" hidden>もっと見る</button></div><p class="nt" style="margin-top:28px">「コラム」と「資料」は、運営会社MICHINARIのサイトで開きます。</p></div></div></div></div>''','articles','ja')
 # ---- ひな形
 gs=[c.G[i] for i in range(6) if any(t['g']==i for t in TT)]
 P['templates']=('そのまま使えるひな形','返信、見積もり後の連絡、AIへの指示文、契約前の質問など、コピーして使えるひな形の一覧です。',f'''<div class="band" style="padding-top:0"><div class="in">{crumb("ひな形")}<h1>そのまま使えるひな形</h1><p class="lead">会員登録も入力もいりません。社内の資料に入れて使ってもかまいません。ほかのサイトや本にのせるときは、媒体名とページのURLを書いてください。</p></div></div><div class="band"><div class="in"><div class="tabs" role="group" aria-label="目的" data-tabs="tall"><button type="button" data-v="">すべて</button>{J(f'<button type="button" data-v="{g}">{g}</button>' for g in gs)}</div><div class="g3" id="tall">{J(tcard(t,'ta-') for t in TT)}</div></div></div>'''+cta,'templates','ja')
@@ -120,7 +125,7 @@ P['talk']=('社長の話 取材を受けてくれる会社を募集','問い合�
 # ---- 3つの柱
 def pil(p,t,lead,mid,col,doc,link):
     l=[a for a in A if a['p']==p]
-    return f'''<div class="band" style="padding-top:0"><div class="in">{crumb(c.P[p])}<h1>{t}</h1><p class="lead" style="font-size:19px">{lead}</p></div></div><div class="band"><div class="in two w"><section class="fs">{card(l[0],'',1)}<div class="g2">{J(map(card if len(l)%2 else sa,l[1:]))}</div></section><aside class="side">{promo}{rank}</aside></div></div>{mid}<div class="band"><div class="in">{hd('あわせて読みたいコラム')}<div class="g3">{J(ccard(CI[x]) for x in col)}</div><p class="row" style="margin-top:32px"><a class="btn go" href="{OPU}{link}">MICHINARIの{c.P[p]}支援を見る</a><a class="btn" href="{OPU}document/{doc}/">資料を無料で受け取る</a></p></div></div>'''
+    return f'''<div class="band" style="padding-top:0"><div class="in">{crumb(c.P[p])}<h1>{t}</h1><p class="lead" style="font-size:19px">{lead}</p></div></div><div class="band"><div class="in two w"><section class="fs">{wide(l[0])}<div class="g2">{J(map(card,l[1:]))}</div></section><aside class="side">{promo}{rank}</aside></div></div>{mid}<div class="band"><div class="in">{hd('あわせて読みたいコラム')}<div class="g3">{J(ccard(CI[x]) for x in col)}</div><p class="row" style="margin-top:32px"><a class="btn go" href="{OPU}{link}">MICHINARIの{c.P[p]}支援を見る</a><a class="btn" href="{OPU}document/{doc}/">資料を無料で受け取る</a></p></div></div>'''
 P['fdm']=('FDMとは 現場に入るマーケター','FDM（Forward Deployed Marketer）の意味、代理店や顧問とのちがい、最初の1か月にすることを解説します。',pil('fdm','FDMは、現場に入るマーケター','Forward Deployed Marketerの略です。会社の現場に入り、集客と営業まわりの仕組みを一緒につくり、社内の人だけで回せる形にして渡します。',f'''<div class="band soft"><div class="in"><h2>3つがそろうと、FDM</h2><ol class="st"><li><b>現場に入る</b>担当の方と同じ画面で、同じ数字を見ます。</li><li><b>一緒につくる</b>返信のひな形やAIへの指示文を、使いながら直します。</li><li><b>社内に渡す</b>担当の方が一人で続けられるまで付き添います。</li></ol><h3 style="margin:36px 0 14px;font-size:22px">1つ欠けると、別の頼み方になる</h3>{stack('<table class="stack"><thead><tr><th>欠けていること</th><th>近い頼み方</th><th>起きやすいこと</th></tr></thead><tbody><tr><td>現場に入る</td><td>コンサル・顧問</td><td>計画は届くが、社内で動く人がいない</td></tr><tr><td>一緒につくる</td><td>アドバイザー</td><td>方向は決まるが、形にならない</td></tr><tr><td>社内に渡す</td><td>運用代行</td><td>契約が終わると、元に戻る</td></tr></tbody></table>')}<p class="nt" style="margin-top:12px">FDMは新しい呼び名で、決まった定義はまだありません。ここではMICHINARIの考え方で説明しています。作業だけを任せたい会社には、代理店や制作会社の方が合います。</p></div></div>''',['fdm-cost','fdm-companies','fdm-work-example'],'fdm-guide','service/fdm/'),'fdm','ja')
 P['ads']=('広告運用 いくら使い、何を見るかを決める','広告費の決め方、P-MAXと検索広告のちがい、2026年の変更を、管理画面に入る前から分かるように解説します。',pil('ads','いくら使い、何を見るかを、自分で決める','広告費の決め方、媒体の選び方、数字の見方を伝えます。代理店に任せている人も、提案の良し悪しを自分で判断できるようになります。',f'''<div class="band soft"><div class="in"><h2>広告を始める5つの順番</h2><ol class="st"><li><b>目標を決める</b>問い合わせ1件に使える金額を出す</li><li><b>数えられるようにする</b>問い合わせと、売り込みの連絡を分ける</li><li><b>1つの広告で試す</b>探している人に出す検索広告から</li><li><b>30日分を見る</b>毎日変えずに、数字をためる</li><li><b>直すか、広げるか</b>受注まで見て、次の1つを決める</li></ol></div></div>''',['web-ad-types','agency-not-working','hp-no-inquiry'],'media-guide','service/shisaku/'),'ads','ja')
 P['btob']=('BtoBマーケ 会社に選ばれる理由をつくる','顧客インタビュー、導入事例、展示会のあとの連絡など、会社を相手にするマーケティングの手順をひな形つきで解説します。',pil('btob','会社に選ばれる理由を、つくって届ける','会社を相手にする商売は、決める人が何人もいて、時間もかかります。お客さまに聞く、伝える、追いかけるを、営業と一緒に進める手順を伝えます。',f'''<div class="band soft"><div class="in"><h2>聞くことから始める5つの段階</h2><ol class="st"><li><b>聞く</b>選んだ理由を、3人のお客さまに聞く</li><li><b>決める</b>だれの、どの困りごとを助けるかを1文にする</li><li><b>見せる</b>導入事例と資料で、社内で説明しやすくする</li><li><b>出会う</b>展示会、検索、紹介で接点をつくる</li><li><b>追いかける</b>話した内容に合わせて連絡する</li></ol></div></div>''',['btob-strategy','abm-pmf','factory-inquiry'],'btob-strategy-sheet','service/shisaku/'),'btob','ja')
@@ -141,7 +146,7 @@ def toc(hs,en,t=''): return f'<nav class="toc" aria-label="{"Contents" if en els
 LD={}
 def ahead(i,en,k,h,ds,dt):
     a=AI[i[3:] if en else i]
-    return f'<header class="ah"><div><div class="dt"><span class="k">{goal(a["g"],k)}</span>{dt}</div><h1>{h}</h1><p class="ds">{ds}</p>{by(en)}</div>{ea(a)}</header>'
+    return f'<header class="ah"><h1>{h}</h1><div class="dt">{by(en)}<div>{dt}</div></div>{ea(a)}<p class="ds">{ds}</p></header>'
 def by(en): return f'<div class="by">{im("img/michinari.webp",224,224)}<p><b>{"By" if en else "テキスト"} <a href="{OPU+"en/" if en else "@about"}">{"MICHINARI" if en else OP}</a></b><span>{"A marketing company in Tokyo" if en else "このメディアの運営会社"}</span></p></div>'
 def art(i,h,desc,body,a=None):
     en=a is None;hs=[]
@@ -155,7 +160,7 @@ def art(i,h,desc,body,a=None):
     if ext: src=f'<div class="src"><b>{"Sources, checked on 27 December 2026" if en else f"出典（2026年12月{28 if a.get('dt') else 27}日に確認）"}</b><ul>{J(f"""<li><a href="{u}">{t}</a>（{U.urlparse(u).netloc}）</li>""" for u,t in ext.items())}</ul></div>'
     if en:
         rel=[e for e in EN if e['id']!=i];pl=AI[i[3:]]['p']
-        return f'''<div class="ar"><div class="ahw"><div class="in"><p class="crumb"><a href="@en">{NAME_EN}</a> &gt; <a href="@en-{pl}">{en_.T[c.P[pl]]}</a> &gt; {h}</p>{ahead(i,1,en_.T[c.P[AI[i[3:]]['p']]],h,desc,'Updated 27 December 2026')}</div></div><div class="in artg"><article class="body">{ans}{toc(hs,1)}{rest}{src}<div class="fb">{ex(DOC['japan-entry-guide'],'Guide')}<div><h3>Where should you start in Japan?</h3><p>Tell us what you sell and who you want to reach.</p><a class="btn go" href="{OPU}en/contact/">Talk to MICHINARI</a></div></div><h2 id="{i}-next">Read next</h2><div class="g2">{J(f"""{bx('@'+e['id'],EC_.ec(e['id'][3:]),'Guide',e['h'])}""" for e in rel)}</div></article><aside class="side"><div class="sk">{toc(hs,1,' (side)')}<!--side--></div></aside></div></div>'''
+        return f'''<div class="ar"><div class="ahw"><div class="in"><p class="crumb"><a href="@en">{NAME_EN}</a> &gt; <a href="@en-{pl}">{en_.T[c.P[pl]]}</a> &gt; {h}</p>{ahead(i,1,en_.T[c.P[AI[i[3:]]['p']]],h,desc,'Updated 27 December 2026')}</div></div><div class="in artg"><article class="body">{ans}{toc(hs,1)}{rest}{src}<div class="fb">{ex(DOC['japan-entry-guide'],'Guide')}<div><h3>Where should you start in Japan?</h3><p>Tell us what you sell and who you want to reach.</p><a class="btn go" href="{OPU}en/contact/">Talk to MICHINARI</a></div></div><h2 id="{i}-next">Read next</h2><div class="g2 rel">{J(f"""{bx('@'+e['id'],EC_.ec(e['id'][3:]),'Guide',e['h'])}""" for e in rel)}</div></article></div></div>'''
     fid=f'{i}-faq';hs.append((fid,'よくある質問'));d=DOC[a['mid']]
     rel=sorted([x for x in A if x['id']!=i],key=lambda x:-(2*(x['p']==a['p'])+3*(x['g']==a['g'])))[:4]
     LD[i]=[{"@context":"https://schema.org","@type":"Article","headline":h,"description":desc,"dateModified":a.get("dt",DATE).replace(".","-"),"author":{"@type":"Organization","name":OP,"url":OPU},"publisher":{"@type":"Organization","name":OP}},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q_,"acceptedAnswer":{"@type":"Answer","text":t}} for q_,t in a['faq']]}]
@@ -163,8 +168,9 @@ def art(i,h,desc,body,a=None):
 <div class="pk"><b>困りごと別の答え</b>{J(f'<div><span>{x}</span><b>{y}</b></div>' for x,y in a['pick'])}</div><div class="lr"><b>この記事で分かること</b><ul>{J(f'<li>{x}</li>' for x in a['learn'])}</ul></div>{toc(hs,0)}{rest}
 <div class="keep"><div><b>小さく試す</b>{a['tr']}</div><div><b>社内に残す</b>{a['ke']}</div></div><h2 id="{fid}">よくある質問</h2><div class="fq">{J(f'<details{" open" if n==0 else ""}><summary>{x}</summary><p>{y}</p></details>' for n,(x,y) in enumerate(a['faq']))}</div>{src}
 <div class="fb">{ex(d,'資料')}<div><h3>うちなら何から始める？</h3><p>記事の内容を自社に当てはめて、最初の1つを一緒に決めます。相談は無料です。</p><p class="row" style="margin:0"><a class="btn go" href="@contact">無料で相談する</a><a class="btn ol" href="{OPU}{d['u']}">先に資料を読む</a></p></div></div>
-<h2 id="{i}-next">あわせて読みたい</h2><div class="g2">{J(map(sa,rel))}</div></article><aside class="side"><div class="sk">{toc(hs,0,'（横）')}{promo}</div></aside></div></div>'''
+</article></div><section class="rel in"><h2 id="{i}-next">あわせて読みたい</h2><div class="g3 sw g4x">{J(map(card,rel))}</div></section></div>'''
 for a in A: P[a['id']]=(a['h'],a['d']+'。'+re.sub('<.*?>','',re.search(r'</b>(.*?)</div>',a['b'])[1])[:90],art(a['id'],a['h'],a['d'],a['b'],a),a['p'],'ja')
+for i,(t,d,h,n,l) in list(P.items()): P[i]=(t,d,re.sub(r'(<p class="crumb">(?:(?!</p>).)*</p>)(<h1>.*?</h1>)(<p class="lead"[^>]*>.*?</p>)?',r'<div class="pgt"><div class="w1x">\1\2\3</div></div>',h,count=1,flags=re.S),n,l)
 # ---- ほかの言語（日本語のページと同じ形。文は lang/*.txt）
 AB={'en-'+k:(e['h'],e['p'],art(e['id'],e['h'],e['p'],D['body'][e['id']]['h'])) for e in EN for k in [e['id'][3:]]}  # 海外の会社向けに書いた記事
 tr=lambda l,h,strict=False:l.page(h,TX,U.quote,strict)
@@ -173,7 +179,7 @@ for l in L_.ALL[1:]:
     for i in JA:
         j=l.id(i);t,d,h,n,_=P[i]
         if 'en-'+i in AB:
-            t,d,h=AB['en-'+i];h=tr(l,h,True).replace('<!--side-->',tr(l,promo))
+            t,d,h=AB['en-'+i];ecs=[];h=tr(l,re.sub(r'<span class="ec .*?</span></span><img[^>]*></span>',lambda m:ecs.append(tr(l,m[0])) or '<!--ec-->',h,flags=re.S),True);h=re.sub('<!--ec-->',lambda m:ecs.pop(0),h)
             if l.code!='en': t,d=l.text(t,True),l.text(d,True)
             P[j]=(t,d,h,n,l.code);continue
         dot='。' if l.width=='full' else '. '
@@ -183,12 +189,12 @@ for l in L_.ALL[1:]:
         P[j]=(l.text(t),d,tr(l,h),n,l.code)
         if i in LD: LD[j]=l.ld(LD[i])
 # ---- 枠
-NAV=[('articles','記事'),('templates','ひな形'),('check','60秒診断'),('docs','資料')]
-BAR=list(c.P.items())+list(c.G)
+NAV=[('articles','記事'),('templates','ひな形'),('check','60秒診断'),('docs','資料')];MN=list(c.P.items())+[NAV[0],NAV[1],NAV[3]]
+BAR=list(c.P.items())+[NAV[1]]+list(c.G)
 def head(nav):
     cur=lambda i:' aria-current="page"' if i==nav and not S else ''
     ln=lambda x:f'<a href="@{x[0]}"{cur(x[0])}>{x[1]}</a>' if isinstance(x,tuple) else filt('g:'+x,x)
-    return f'<header class="top"><div class="in"><a class="brand" href="@top">{LOGO}<b>{E(NAME)}</b><span>運営：{OP} {DIV}</span></a><nav class="mn" aria-label="おもなメニュー">{J(map(ln,NAV))}</nav><a class="tl" href="@contact">相談する</a><!--lang--><button type="button" class="ic" id="mo-s" aria-label="記事を探す">{ic("s")}</button><button type="button" class="ic" id="mo" aria-label="メニューを開く" aria-expanded="false" aria-controls="mm">{ic("m")}</button></div><div class="bar"><div class="in"><nav id="strip" aria-label="記事の分け方">{J(map(ln,BAR))}</nav><button type="button" class="ic" id="stn" aria-label="右へ送る">{ic("r")}</button></div></div></header><div class="mm" id="mm" role="dialog" aria-modal="true" aria-label="メニュー" hidden><div><div class="t"><b>{E(NAME)}</b><button type="button" class="ic" id="mc" aria-label="メニューを閉じる">{ic("x")}</button></div><form id="hf" role="search">{ic("s")}<input type="search" id="hq" aria-label="言葉で探す" placeholder="検索：見積もり、AI、代理店"></form><nav class="big" aria-label="すべてのメニュー">{J(map(ln,[("articles","すべての記事")]+BAR[:5]+NAV[1:]+[("services","できること"),("talk","社長の話")]))}<details><summary>もっと見る</summary>{J(map(ln,list(c.G)+[("events","勉強会"),("about","運営と記事の約束")]))}</details></nav><hr><!--langs--><p class="row"><a href="@contact">相談する</a><a href="{LINE}">LINEで聞く</a></p></div></div>'
+    return f'<header class="top"><div class="in"><a class="brand" href="@top">{LOGO}<b>{E(NAME)}</b><span>運営：{OP} {DIV}</span></a><nav class="mn" aria-label="おもなメニュー">{J(map(ln,MN))}</nav><a class="tl o" href="@check">60秒診断</a><a class="tl" href="@contact">相談する</a><!--lang--><button type="button" class="ic" id="mo-s" aria-label="記事を探す">{ic("s")}</button><button type="button" class="ic" id="mo" aria-label="メニューを開く" aria-expanded="false" aria-controls="mm">{ic("m")}</button></div><div class="bar"><div class="in"><nav id="strip" aria-label="記事の分け方">{J(map(ln,BAR))}</nav><button type="button" class="ic" id="stn" aria-label="右へ送る">{ic("r")}</button></div></div></header><div class="mm" id="mm" role="dialog" aria-modal="true" aria-label="メニュー" hidden><div><div class="t"><b>{E(NAME)}</b><button type="button" class="ic" id="mc" aria-label="メニューを閉じる">{ic("x")}</button></div><form id="hf" role="search">{ic("s")}<input type="search" id="hq" aria-label="言葉で探す" placeholder="検索：見積もり、AI、代理店"></form><nav class="big" aria-label="すべてのメニュー">{J(map(ln,[("articles","すべての記事")]+BAR[:5]+NAV[1:]+[("services","できること"),("talk","社長の話")]))}<details><summary>もっと見る</summary>{J(map(ln,list(c.G)+[("events","勉強会"),("about","運営と記事の約束")]))}</details></nav><hr><!--langs--><p class="row"><a href="@contact">相談する</a><a href="{LINE}">LINEで聞く</a></p></div></div>'
 def foot():
     ul=lambda t,l:f'<div><b>{t}</b><ul>{J(f"<li>{x}</li>" for x in l)}</ul></div>';ln=lambda i,t:f'<a href="@{i}">{t}</a>';pp=f'<a href="{OPU}privacy/">プライバシーポリシー</a>'
     return f'<footer><div class="in"><div><div><b class="fn">{E(NAME)}</b><p style="max-width:22em">マーケティングを学びたい人のための、手順・比較・ひな形のメディア。</p><p style="margin-top:10px">運営：<a href="{OPU}">{OP}</a> {DIV}</p></div>{ul("このメディアについて",[ln("about","運営と記事の約束"),ln("talk","取材を受ける"),ln("contact","相談と問い合わせ"),pp])}{ul("使う",[ln("templates","ひな形"),ln("check","60秒診断"),ln("docs","無料の資料"),ln("events","勉強会"),ln("services","できること")])}{ul("読む",[ln("articles","すべての記事"),*(ln(*x) for x in c.P.items())])}</div><!--langs--><a class="up" href="#top" data-up aria-label="上へもどる"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 15l7-7 7 7"/></svg></a><p class="cp">© 2026 MICHINARI Inc.</p></div></footer>'
@@ -201,14 +207,14 @@ def frame(f,l,i,*a):
     return h.replace('<!--langs-->',f'<nav class="lgs" aria-label="{T("言語")}">{GLOBE}{ul}</nav>')
 FAM=lambda l:('family=Zen+Kaku+Gothic+New:wght@500;700;900&' if l.ja else f'family=Noto+Sans+{l.font}:wght@500;700;900&') if l.font else ''
 def font(*ls): return '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;600;700;900&'+J(map(FAM,ls))+'display=swap">'
-import sky as SK_;css,js=open('style.css').read()+SK_.css(),open('site.js').read().replace('/*I18N*/{}',json.dumps({l.x:l.ui() for l in L_.ALL},ensure_ascii=False)).replace('/*LANGS*/{}',json.dumps({l.code:l.tag for l in L_.ALL}))
+css,js=open('style.css').read(),open('site.js').read().replace('/*I18N*/{}',json.dumps({l.x:l.ui() for l in L_.ALL},ensure_ascii=False)).replace('/*LANGS*/{}',json.dumps({l.code:l.tag for l in L_.ALL}))
 shutil.rmtree(OUT,ignore_errors=True);os.makedirs(OUT+'/photo');os.makedirs(OUT+'/img')
-for f in set(re.findall(r'src="((?:img|photo)/[^"]+)"',J(p[2] for p in P.values()))): shutil.copy(f,f'{OUT}/{f}')  # 使う画像だけ
+for f in set(re.findall(r'src="((?:img|photo)/[^"]+)"',J(p[2] for p in P.values())))|set(re.findall(r'url\((img/[^)]+)\)',css)): shutil.copy(f,f'{OUT}/{f}')  # 使う画像だけ
 if S:
     secs=J(f'<section id="p-{i}" lang="{L_.BY[l].tag}" data-c="{l}" data-nav="{L_.BY[l].id(n) if n else ""}"{"" if i=="top" else " hidden"}>{fix(h,i)}</section>\n' for i,(t,d,h,n,l) in P.items())
     snap=open('preview.html').read()
     w=lambda f,*a:J(f'<div class="L" data-c="{l.code}" lang="{l.tag}"{"" if l.ja else " hidden"}>{fix(frame(f,l,l.id("top"),*a),"menu")}</div>' for l in L_.ALL)
-    desc='集客と受注の手順を伝えるWebメディアの確認用サイト。記事、比較、ひな形、60秒診断を、目的、業種、言葉から探せる。赤、紺、生成りの、運営会社MICHINARIと同じ見た目。'
+    desc='集客と受注の手順を伝えるWebメディアの確認用サイト。記事、比較、ひな形、60秒診断を、目的、業種、言葉から探せる。記事の表紙が並ぶ読みもののサイト。'
     open(OUT+'/index.html','w').write(f'<!DOCTYPE html>\n<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{E(NAME)}</title><meta name="claude:search" content="{desc}">{font(*L_.ALL)}<style>\n{css}</style></head><body data-single="1">\n<div class="pv"><div class="in">公開前の確認用です。Preview before launch.</div></div>{w(head,"")}\n<main>{secs}</main>{w(foot)}\n<script>{js}</script>{snap}</body></html>')
 else:
     import hashlib;VER=hashlib.md5((css+js).encode()).hexdigest()[:8]

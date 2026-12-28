@@ -10,7 +10,7 @@
 
 ## 直す場所
 - 記事と診断の文 `content.py` / 3つの分野（FDM、広告運用、BtoBマーケ）の9記事 `content_fields.py` / コラム・資料・ひな形・施策の一覧 `data.json`
-- 見た目 `style.css`（運営会社MICHINARIのサイトと同じ赤・紺・生成り、書体、角丸、三角。色は先頭の1か所） / 線で描いた街 `sky.py` / 表紙の言葉 `ec.py`（「行/行」で書く。訳は `lang/*.txt` の 〔 〕 の行） / 動き `site.js` / ページの組み立て `build.py`
+- 見た目 `style.css`（記事の表紙が主役。赤・紺・生成りと書体は運営会社MICHINARIに合わせている。色は先頭の1か所） / 表紙の絵とトップの絵 `il.py`（`python3 il.py` で img/ の svg をつくり直す。どの記事にどの絵を使うかは USE） / 表紙の言葉 `ec.py`（「行/行」で書く。訳は `lang/*.txt` の 〔 〕 の行） / 動き `site.js` / ページの組み立て `build.py`
 - 確認用の1枚版は `python3 build.py single` → `single/`
 - 写真は `photos.py`（出どころの一覧つき）。取り込んだものが `photo/` に入る
 
@@ -28,4 +28,4 @@
 株式会社MICHINARI → 事業部「道筋」 → メディア「マーケの道筋」（外国語では MarkeRoad）。事業部の名前は `config.json` の `division`。外国語の表記は `lang/*.txt` の「道筋事業部」の行。
 
 ## 前の見た目
-「路面の文字」（オレンジと黒）は `romen-no-moji`、「銀の道」は `gin-no-michi` のブランチにある。
+1つ前の見た目（写真と大きな英語の見出し）は `michinari-v1`、「路面の文字」（オレンジと黒）は `romen-no-moji`、「銀の道」は `gin-no-michi` のブランチにある。
