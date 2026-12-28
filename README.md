@@ -10,7 +10,7 @@
 
 ## 直す場所
 - 記事と診断の文 `content.py` / 3つの分野（FDM、広告運用、BtoBマーケ）の9記事 `content_fields.py` / コラム・資料・ひな形・施策の一覧 `data.json`
-- 見た目 `style.css`（記事の表紙が主役。赤・紺・生成りと書体は運営会社MICHINARIに合わせている。色は先頭の1か所） / 表紙の絵とトップの絵 `il.py`（`python3 il.py` で img/ の svg をつくり直す。どの記事にどの絵を使うかは USE） / 表紙の言葉 `ec.py`（「行/行」で書く。訳は `lang/*.txt` の 〔 〕 の行） / 動き `site.js` / ページの組み立て `build.py`
+- 見た目 `style.css`（手描きふうの街、桃色の面、角かっこ形の見出しのブログ型。色と書体は運営会社MICHINARIに合わせている。色は先頭の1か所） / 表紙の絵と街の絵 `il.py`（`python3 il.py` で img/ の svg をつくり直す。どの記事にどの絵を使うかは USE） / 表紙の言葉 `ec.py`（「行/行」で書く。訳は `lang/*.txt` の 〔 〕 の行） / 動き `site.js` / ページの組み立て `build.py`
 - 確認用の1枚版は `python3 build.py single` → `single/`
 - 写真は `photos.py`（出どころの一覧つき）。取り込んだものが `photo/` に入る
 
