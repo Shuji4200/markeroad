@@ -1,5 +1,5 @@
 # 記事ごとの追加情報。4サイトの型（結論・わかること・目的別の答え・FAQ・試す/残す）にそろえる
-P=dict(fdm='FDM',marketing='マーケティング',japan='日本市場参入')
+P=dict(fdm='FDM',ads='広告運用',btob='BtoBマーケ',marketing='マーケティング',japan='日本市場参入')
 G=["見つけてもらう","問い合わせにつなげる","受注につなげる","社内で続ける","進め方・頼み方を決める","日本で売り始める"]
 # id: 柱, 種類, 目的, 業種, サムネの文字(改行=|), 絵, 案内する資料, わかること, 目的別の答え, FAQ, 小さく試す, 社内に残す
 X={
@@ -152,3 +152,8 @@ R=[dict(t='「見つけてもらう」から直す',p='問い合わせのあと�
 dict(t='「問い合わせにつなげる」から直す',p='来た人が、頼む前に迷って帰っているかもしれません。人を増やす前に、入口を直します。',s='自分のスマホで、サイトから問い合わせを最後まで送ってみる。',a=['first-30-days','where-to-ask'],v='問い合わせにつなげる'),
 dict(t='「受注につなげる」から直す',p='届いた相談を取りこぼしているかもしれません。広告費をかけずに、いちばん早く試せる所です。',s='直近の問い合わせを3件書き出し、返信と見積もりの日付を並べる。',a=['estimate-followup','first-month'],v='受注につなげる'),
 dict(t='「社内で続ける」から直す',p='今は回っていても、人が変わると止まるおそれがあります。やり方を残す所から始めます。',s='くり返している作業を1つ選び、1ページの手順書にする。',a=['handover','five-questions'],v='社内で続ける')]
+
+# ---- 3つの分野の記事（content_fields.py）
+import sys;sys.modules.setdefault('content',sys.modules[__name__])
+import content_fields as F
+X.update(F.X);NEWT.update(F.NEWT);NEWB.update(F.NEWB);NEWTT+=F.NEWTT;ORDER+=F.ORDER

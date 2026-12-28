@@ -1145,3 +1145,680 @@ AI|AI
 〔日本/進出〕|ENTER/JAPAN
 まずはこの6本。上から順に進め。|Start with these six. Take them in order.
 この記事を読む|Read this article
+# 2026-12-28 3つの分野の記事
+〔2026/広告〕|2026/Ads
+2026年の広告の変更まとめ。Google、LINEヤフー、ChatGPT|What changed in ads in 2026: Google, LINE Yahoo and ChatGPT
+〔求人/3件〕|3 job/posts
+FDMの求人3件を読み比べ。仕事、年収、必要な力|Three FDM job posts compared: the work, the pay and the skills
+〔聞く/10問〕|Ask/10
+BtoBの顧客インタビューの進め方。10の質問とお願い文|How to run B2B customer interviews: 10 questions and a request note
+5つの入り口|Five ways in
+BtoBマーケ|B2B marketing
+会社に売る|Sell to companies
+顧客インタビュー、導入事例、展示会。営業と一緒に受注まで進める手順です。|Customer interviews, case studies and trade shows. Steps you take with sales, all the way to the order.
+広告運用|Running ads
+広告を動かす|Run your ads
+いくら使うか、どの広告から始めるか。自分で計算して決められるようになります。|How much to spend and which ads to start with. You will be able to work it out and decide for yourself.
+Google広告|Google Ads
+顧客インタビュー|Customer interviews
+導入事例|Case studies
+展示会|Trade shows
+求人|Jobs
+ひな形をすべて見る（22点）|See all templates (22)
+事例|Cases
+まとめ|Roundup
+FDMとFDEのちがいは？どちらに頼むかを3つの質問で決める|FDM or FDE? Three questions to decide which one to hire
+生まれた場所、受け持ち、残るもの。比較表つき|Where each began, what each handles and what stays with you. With a comparison table
+日本1件と米国2件。応募の前につくる実績のひな形つき|One job in Japan and two in the US. With a template to show your results before you apply
+〔4社〕|4 firms
+現場のやり方を直して、数字が変わった4社の事例|Four companies that fixed how they work and saw the numbers change
+白書などの公開情報から、前と後を1つの表に|Before and after in one table, from government white papers and other public sources
+切りかわる時期と、1月に確かめる5つのこと|When each switch happens, and five things to check in January
+〔いくら/まで？〕|How/much?
+広告費はいくらまで？目標CPAを3つの数字で決める|How much can you spend on ads? Set your target CPA with three numbers
+粗利から逆算する計算表つき|With a worksheet that starts from gross profit
+P-MAXとは？検索広告とのちがいと、始める前の準備|What is Performance Max? How it differs from search ads, and what to prepare
+どちらから始めるかの判断表つき|With a table to decide which to start with
+3人に聞いて、選ばれる理由を見つける|Ask three people and find out why customers choose you
+〔事例〕|Cases
+営業で使われる導入事例のつくり方。6つの項目とお願い文|How to write case studies that sales will use: 6 items and a request note
+読んだ人が社内で説明できる1枚にする|One page the reader can use to explain it inside their company
+〔名刺の/あと〕|After/the show
+展示会のあと、名刺をどう追う？4つの分け方と連絡文|After a trade show, how do you follow up? Four groups and the messages to send
+当日、3日後、2週間後の文例つき|With sample messages for the same day, 3 days and 2 weeks later
+FDMかFDEかを決めるメモ|Memo: FDM or FDE?
+困っている仕事：⏎今、止まっている所：⏎1. 足りないのは、判断ですか、しくみですか：⏎2. 今ある道具の設定だけで直せますか（はい／いいえ／不明）：⏎3. 終わったあと、社内のだれが続けますか：⏎最初に頼むこと（1つだけ）：|The work we are struggling with:⏎Where it is stuck now:⏎1. What is missing, judgment or a system?:⏎2. Can we fix it just by changing settings in our current tools? (yes / no / not sure):⏎3. Who inside the company will carry on afterwards?:⏎What to ask for first (one thing only):
+FDMの実績を伝える1枚|One page that shows your results as an FDM
+【動かした数字】⏎何の数字か：⏎前：　　　後：　　　期間：⏎自分が決めたこと：⏎⏎【つくったもの】⏎だれの、どの仕事のためか：⏎使った道具：⏎今も使っている人数と回数：⏎⏎【うまくいかなかったこと】⏎やめたこと：⏎次に変えたこと：|[A number I moved]⏎What the number is:⏎Before:　　　After:　　　Period:⏎What I decided myself:⏎⏎[Something I built]⏎Who it was for, and which task:⏎Tools used:⏎How many people still use it, and how often:⏎⏎[What did not work]⏎What I stopped:⏎What I changed next:
+直す前と後の記録|Before-and-after record
+直す仕事：⏎困っていること：⏎直す前の数字（時間、件数、金額）：⏎数えた期間：⏎⏎試すこと（1つだけ）：⏎始めた日：⏎担当：⏎⏎直した後の数字：⏎同じ期間で比べましたか（はい／いいえ）：⏎続けること：⏎やめること：|The work to fix:⏎What is going wrong:⏎Numbers before (time, count, money):⏎Period counted:⏎⏎What to try (one thing only):⏎Start date:⏎Person in charge:⏎⏎Numbers after:⏎Compared over the same length of time? (yes / no):⏎What to keep doing:⏎What to stop:
+1月の広告の確認表|January ad checklist
+1. 自動で切りかわる設定があるか：⏎2. 切りかわる日：⏎3. 今の問い合わせ1件あたりの費用（直近30日）：⏎4. 目標の単価は、今の実績と合っているか：⏎5. 変更の記録を書く人：⏎⏎【変更の記録】⏎日付：⏎変わったこと：⏎前の30日の数字：⏎後の30日の数字：|1. Is any setting going to switch automatically?:⏎2. Date of the switch:⏎3. Current cost per inquiry (last 30 days):⏎4. Does the target cost match current results?:⏎5. Who keeps the change log:⏎⏎[Change log]⏎Date:⏎What changed:⏎Numbers for the 30 days before:⏎Numbers for the 30 days after:
+目標CPAの計算表|Target CPA worksheet
+A. 受注1件の粗利：　　　円⏎B. そのうち広告に使ってよい割合：　　　％⏎C. 問い合わせから受注になる割合：　　　％⏎⏎目標CPA ＝ A × B × C ＝　　　円⏎⏎D. ほしい問い合わせの数（月）：　　　件⏎毎月の広告費 ＝ 目標CPA × D ＝　　　円⏎⏎E. ページを見た人が問い合わせる割合：　　　％⏎クリック単価の上限 ＝ 目標CPA × E ＝　　　円⏎⏎決めた日：　　　見直す日：|A. Gross profit per order:　　　yen⏎B. Share of it you can spend on ads:　　　%⏎C. Share of inquiries that become orders:　　　%⏎⏎Target CPA = A × B × C =　　　yen⏎⏎D. Inquiries you want per month:　　　⏎Monthly ad budget = target CPA × D =　　　yen⏎⏎E. Share of visitors who send an inquiry:　　　%⏎Highest cost per click = target CPA × E =　　　yen⏎⏎Date set:　　　Date to review:
+P-MAXを始める前の確認表|Checklist before you start Performance Max
+□ 成果に数えるものを決めた（問い合わせ、予約、購入）⏎□ 売り込みの連絡を、成果から外す方法を決めた⏎□ 広告から来た人が見るページがある⏎□ 見出しと説明文を用意した⏎□ 横長と正方形の写真、ロゴを用意した⏎□ 1日の予算と、やめる条件を決めた⏎⏎除外する言葉：⏎結果を見る日：|□ We decided what counts as a result (inquiry, booking, purchase)⏎□ We decided how to keep sales pitches out of the results⏎□ There is a page for people who come from the ad⏎□ Headlines and descriptions are ready⏎□ Landscape and square photos and a logo are ready⏎□ We set a daily budget and the condition for stopping⏎⏎Words to exclude:⏎Date to look at the results:
+顧客インタビューの10の質問|10 questions for a customer interview
+【お願い文】⏎〇〇様⏎いつもお世話になっております。サービスをよくするため、お選びいただいたときのことを30分ほどうかがえないでしょうか。⏎売り込みはいたしません。うかがった内容は社内だけで使います。⏎候補の日：⏎⏎【質問】⏎1. お仕事の内容を教えてください⏎2. 探し始める前、何に困っていましたか⏎3. 探そうと決めたきっかけは何でしたか⏎4. 最初に、どこで調べましたか⏎5. ほかに、どんな方法や会社と比べましたか⏎6. 社内では、だれと相談しましたか⏎7. 最後まで迷ったことは何でしたか⏎8. 決めた理由を1つだけ選ぶと、何ですか⏎9. 使い始めて、変わったことはありますか⏎10. 同じ立場の人にすすめるなら、何と言いますか|[Request]⏎Dear 〇〇,⏎Thank you for working with us. To improve our service, could we ask you for about 30 minutes how you came to choose us?⏎This is not a sales call. What you tell us will only be used inside our company.⏎Possible dates:⏎⏎[Questions]⏎1. Please tell us about your work⏎2. Before you started looking, what was the problem?⏎3. What made you decide to start looking?⏎4. Where did you look first?⏎5. What other methods or companies did you compare?⏎6. Who did you talk to inside your company?⏎7. What were you unsure about until the end?⏎8. If you had to pick one reason for your decision, what would it be?⏎9. Has anything changed since you started using it?⏎10. What would you say to someone in the same position?
+導入事例のお願い文と項目|Case study request note and items
+【お願い文】⏎〇〇様⏎貴社での使い方を、導入事例としてご紹介させていただけないでしょうか。⏎・お時間：オンラインで45分ほど⏎・のせる場所：当社のサイトと営業資料⏎・公開前に原稿をお見せします。出したくない数字や名前は消します⏎・公開したあとも、ご連絡をいただければ取り下げます⏎⏎【事例の6項目】⏎1. 会社の紹介（業種、人数、担当の方の仕事）：⏎2. 前に困っていたこと：⏎3. 比べたものと、迷ったこと：⏎4. 決めた理由：⏎5. 始めてからやったこと（順番と期間）：⏎6. 変わったことと、まだ残っていること：|[Request]⏎Dear 〇〇,⏎May we introduce how your company uses our service as a case study?⏎・Time: about 45 minutes online⏎・Where it appears: our website and sales materials⏎・We will show you the draft first and remove any numbers or names you do not want shown⏎・We will also take it down after publication if you ask us to⏎⏎[Six items for the case study]⏎1. About the company (industry, size, the person's job):⏎2. The problem before:⏎3. What they compared, and what they were unsure about:⏎4. The reason they decided:⏎5. What they did after starting (order and length):⏎6. What changed, and what is still left to do:
+展示会のあとの連絡文（3回分）|Follow-up messages after a trade show (3 messages)
+【当日か翌日】⏎〇〇様⏎本日は展示会でお立ち寄りいただき、ありがとうございました。⏎お話しいただいた「〇〇」について、参考になる資料を1つお送りします。⏎⏎【3日後】⏎〇〇様⏎先日の「〇〇」の件で、よく聞かれることを1つお伝えします。⏎（答えを2行で書く）⏎15分ほど、オンラインで今の状況をうかがえますか。候補の日：⏎⏎【2週間後】⏎〇〇様⏎ご検討の状況をうかがいたく、ご連絡しました。近いものの番号だけお返事ください。⏎1. 話を聞きたい　2. 時期を先にしたい　3. 情報だけほしい　4. 今は必要ない⏎⏎（案内メールには、会社名、住所、配信を止める方法を書く）|[Same day or next day]⏎Dear 〇〇,⏎Thank you for stopping by our booth today.⏎You mentioned "〇〇", so here is one document that may help.⏎⏎[3 days later]⏎Dear 〇〇,⏎About "〇〇" from the other day, here is the answer to a question we often hear.⏎(Write the answer in 2 lines)⏎Could we talk online for about 15 minutes about where things stand? Possible dates:⏎⏎[2 weeks later]⏎Dear 〇〇,⏎I am writing to ask how things are going. Please just reply with the closest number.⏎1. I would like to talk　2. Later would be better　3. Just send information　4. Not needed now⏎⏎(In marketing emails, include your company name, address and how to unsubscribe)
+広告費の決め方、P-MAXと検索広告のちがい、2026年の変更を、管理画面に入る前から分かるように解説します。|How to set an ad budget, how Performance Max differs from search ads, and what changed in 2026, explained before you ever open the ad console.
+広告運用 いくら使い、何を見るかを決める|Running ads: decide how much to spend and what to look at
+いくら使い、何を見るかを、自分で決める|Decide for yourself how much to spend and what to look at
+広告費の決め方、媒体の選び方、数字の見方を伝えます。代理店に任せている人も、提案の良し悪しを自分で判断できるようになります。|How to set a budget, choose a channel and read the numbers. Even if an agency runs your ads, you will be able to judge its proposals yourself.
+広告を始める5つの順番|Five steps to start advertising
+目標を決める|Set a target
+問い合わせ1件に使える金額を出す|Work out what you can spend per inquiry
+数えられるようにする|Make it countable
+問い合わせと、売り込みの連絡を分ける|Separate real inquiries from sales pitches
+1つの広告で試す|Try one kind of ad
+探している人に出す検索広告から|Start with search ads, shown to people who are looking
+30日分を見る|Look at 30 days
+毎日変えずに、数字をためる|Let the numbers build up without daily changes
+直すか、広げるか|Fix it or grow it
+受注まで見て、次の1つを決める|Look as far as orders, then choose the next single step
+MICHINARIの広告運用支援を見る|See MICHINARI's advertising support
+顧客インタビュー、導入事例、展示会のあとの連絡など、会社を相手にするマーケティングの手順をひな形つきで解説します。|Customer interviews, case studies, follow-up after trade shows: how to market to companies, step by step, with templates.
+BtoBマーケ 会社に選ばれる理由をつくる|B2B marketing: give companies a reason to choose you
+会社に選ばれる理由を、つくって届ける|Build the reason companies choose you, and get it across
+会社を相手にする商売は、決める人が何人もいて、時間もかかります。お客さまに聞く、伝える、追いかけるを、営業と一緒に進める手順を伝えます。|When you sell to companies, several people decide and it takes time. Here is how to ask customers, tell your story and follow up, together with sales.
+聞くことから始める5つの段階|Five stages that begin with asking
+選んだ理由を、3人のお客さまに聞く|Ask three customers why they chose you
+決める|Decide
+だれの、どの困りごとを助けるかを1文にする|Put whose problem you solve, and which one, in a single sentence
+見せる|Show
+導入事例と資料で、社内で説明しやすくする|Use case studies and documents that are easy to explain inside a company
+出会う|Meet
+展示会、検索、紹介で接点をつくる|Make contact through trade shows, search and introductions
+追いかける|Follow up
+話した内容に合わせて連絡する|Get in touch in a way that fits what you talked about
+MICHINARIのBtoBマーケ支援を見る|See MICHINARI's B2B marketing support
+FDM、広告運用、BtoBマーケ、マーケティング、日本市場参入の5つ|Five topics: FDM, running ads, B2B marketing, marketing and entering Japan
+FDMは集客と営業の仕事を、FDEはシステムの仕事を、どちらも相手の会社の現場に入って進めます。数字を増やすための判断が足りないならFDM、判断は決まっていて開発が足りないならFDEです。|An FDM handles marketing and sales work, and an FDE handles systems. Both go inside the client's company to do it. If you lack the judgment to grow your numbers, choose an FDM. If the decision is made and you lack development, choose an FDE.
+2026.12.28 更新|Updated 28 December 2026
+問い合わせや商談を増やしたい|We want more inquiries and sales meetings
+システムをつなぎ、自動で動かしたい|We want to connect systems and automate work
+どちらも必要そう|We seem to need both
+先にFDMと、直す仕事を1つ決める|Start with an FDM and pick one task to fix
+FDEが生まれた会社と、もとの仕事|Where the FDE came from, and what the job was
+FDMとFDEの受け持ちのちがい|What an FDM and an FDE each handle
+どちらに頼むかを決める3つの質問|Three questions to decide which to hire
+FDEはどこで生まれたか|Where did the FDE begin?
+FDMとFDEのちがい|How FDM and FDE differ
+実際の会社では、どう分けているか|How real companies split the work
+迷ったら、小さい方から|If you are unsure, start small
+FDEはForward Deployed Engineerの略で、米国のソフトウェア会社パランティアが2010年代の初めにつくった職種です。技術者がお客さまの会社に入り、その場で使える形まで開発します。2025年にはOpenAIもFDEのチームをつくりました。|FDE is short for Forward Deployed Engineer, a role the US software company Palantir created in the early 2010s. An engineer goes into the customer's company and builds until the product is usable there. OpenAI also set up an FDE team in 2025.
+FDMは、この働き方をマーケティングに広げた呼び名です。まだ新しく、決まった定義はありません。|FDM takes this way of working into marketing. The name is still new and has no fixed definition.
+もとの情報：|Based on:
+FDEの成り立ちの解説（The Pragmatic Engineer）|Background on the FDE role (The Pragmatic Engineer)
+比べること|Point
+受け持つ数字|Numbers they own
+問い合わせ、商談、受注|Inquiries, meetings, orders
+処理の時間、ミスの数、動く割合|Processing time, error count, uptime
+お客さまとのやりとり、広告、サイト|Customer conversations, ads, website
+社内のシステム、データのつながり|Internal systems and how data connects
+返信の型、広告、ページ、AIへの指示文|Reply templates, ads, pages, AI prompts
+システムどうしの連携、社内用のAI|Links between systems, internal AI
+もとの経験|Background
+集客、広告、営業|Marketing, advertising, sales
+ソフトウェアの開発|Software development
+終わったあとに残るもの|What stays after they leave
+手順書と、続けられる担当|A manual, and someone who can carry on
+動くシステムと、その説明書|A working system and its documentation
+日本でFDMとFDEの両方を募集している株式会社くるみバディの求人では、FDMがAI検索対策、広告、広報を進めます。ページや顧客管理、計測の改修が必要なときは、FDEと分担すると書かれています。|Kurumi Buddy Inc. in Japan is hiring both FDMs and FDEs. Its job post says the FDM runs AI search, ads and PR, and shares the work with an FDE when pages, customer management or tracking need rebuilding.
+判断と実行はFDM、つくり込みはFDEという分け方です。|In short, the FDM judges and runs, and the FDE builds.
+FDMの求人（株式会社くるみバディ、Green）|FDM job post (Kurumi Buddy Inc., on Green)
+足りないのは、判断か、しくみか|Is judgment missing, or a system?
+何をすべきか分からないならFDMです。やることが決まっているならFDEです。|If you do not know what to do, choose an FDM. If you already know, choose an FDE.
+今ある道具の設定で直せるか|Can settings in your current tools fix it?
+直せるなら、開発はいりません。FDMと設定を見直します。|If so, you do not need development. Review the settings with an FDM.
+終わったあと、だれが続けるか|Who will carry on afterwards?
+続ける人がいないと、どちらに頼んでも元に戻ります。先に担当を決めます。|Without that person, things slip back whichever you hire. Name them first.
+メモをコピー|Copy the memo
+システムをつくってから使い方を考えると、使われないまま残ることがあります。先に手作業で2週間試し、うまくいった手順だけを自動にします。|If you build a system first and think about how to use it later, it may never be used. Try the work by hand for two weeks, then automate only the steps that went well.
+代理店や顧問もふくめた6つの頼み先の比較|Compare six kinds of help, including agencies and advisers
+困っている仕事を1つ選び、下の3つの質問に答える。|Pick one task you are struggling with and answer the three questions below.
+頼む仕事の範囲を書いた1枚。|One page that states the scope of the work you will hire for.
+1人で両方できる人はいますか？|Can one person do both?
+います。ただし、集客の判断とシステムの開発は別の力です。頼む前に、これまで自分でつくったものを見せてもらうと分かります。|Some can. But judging marketing and developing systems are different skills. Before you hire, ask to see something they have built themselves.
+中小企業にもFDEは必要ですか？|Does a small company need an FDE?
+今ある道具の設定で足りるなら、いりません。社内のデータをつなぐ開発が必要になったときに考えます。|Not if settings in your current tools are enough. Think about it when you need development that connects your internal data.
+決まった資格はありますか？|Is there an official qualification?
+国の資格はありません。呼び名も新しく、会社によって仕事の範囲がちがいます。契約の前に、やることを文章で確かめます。|There is no national license. The name is new and the scope of work differs by company, so confirm in writing what will be done before you sign.
+出典（2026年12月28日に確認）|Sources (checked on 28 December 2026)
+3件に共通するのは、集客の数字を自分で動かした経験、AIで仕組みをつくる力、相手の会社が自分で続けられるまで教える力です。肩書きや資格より、動かした数字とつくったものが見られます。|All three posts want experience moving a marketing number yourself, the ability to build with AI, and the ability to teach until the client can carry on alone. Numbers you moved and things you built count for more than titles or certificates.
+広告や集客の経験がある|You have experience in ads or marketing
+AIで小さな道具を1つつくる|Build one small tool with AI
+AIは得意だが、集客は未経験|You are good with AI but new to marketing
+集客の数字を1つ受け持つ|Take charge of one marketing number
+どちらも未経験|You are new to both
+身近な会社の集客を1つ手伝う|Help a company near you with one marketing task
+日本と米国の求人3件の、仕事と年収|The work and pay in three job posts from Japan and the US
+3件に共通する3つの力|Three skills all of them share
+応募の前につくる、実績の1枚|One page of results to make before you apply
+求人3件の比較|Three job posts compared
+共通する3つの力|Three skills they share
+広告代理店の仕事と、どこがちがうか|How it differs from agency work
+応募の前につくる1枚|One page to make before you apply
+今の仕事で始める30日|Thirty days to start in your current job
+会社|Company
+仕事|Work
+年収|Yearly pay
+求める経験|Experience wanted
+くるみバディ（東京）|Kurumi Buddy (Tokyo)
+AI検索対策、広告、広報を軸に、課題を選び、実行と改善まで進める|Chooses which problems to tackle around AI search, ads and PR, then runs and improves the work
+700万〜1,500万円|7 to 15 million yen
+広告運用やマーケティングの実務経験を生かす|Hands-on experience in ad operations or marketing
+Minerva（ニューヨーク）|Minerva (New York)
+お客さまのマーケティング部門に入り、試す仕事を選んでAIの仕組みをつくる|Joins the client's marketing team, picks what to pilot and builds AI systems
+20万〜24万ドルと株式|200,000 to 240,000 US dollars plus equity
+数字に責任を持った経験と、現場で使われた道具をつくった経験|Has owned a number, and has built a tool that a team really used
+Profound（ニューヨークなど）|Profound (New York and elsewhere)
+お客さまの会議に入り、報告や調査、下書きのAIの流れをつくる|Joins client meetings and builds AI workflows for reports, research and drafts
+12万〜19万ドル（米国）|120,000 to 190,000 US dollars (US)
+マーケティングの経験2〜6年|2 to 6 years in marketing
+金額は募集ページに書かれていた幅で、平均ではありません。募集が終わっていることもあります。|These are the ranges shown in the job posts, not averages. Some posts may have closed.
+Forward Deployed Marketerの求人（Minerva）|Forward Deployed Marketer job post (Minerva)
+Forward Deployed Marketing Engineerの求人（Profound、Wellfound）|Forward Deployed Marketing Engineer job post (Profound, on Wellfound)
+数字を受け持つ|Own a number
+くるみバディの求人は、投稿数や再生数ではなく、問い合わせや商談につながったかで評価すると書いています。|Kurumi Buddy says it judges results by whether they led to inquiries and meetings, not by the number of posts or views.
+AIで自分でつくる|Build with AI yourself
+Minervaの求人は、見せるための試作ではなく、毎週使われる仕組みをつくることを求めています。|Minerva asks for systems that are used every week, not prototypes made for show.
+相手に渡す|Hand it over
+Minervaは、2つ目の仕組みを相手が自分で動かせたら終わりとしています。Profoundも、ひな形や手順書に残すことを仕事に入れています。|Minerva considers the job done when the client runs the second system without you. Profound also includes leaving templates and playbooks in the job.
+受け持つ範囲|Scope
+契約した広告|The ads in the contract
+事業の数字から選んだ課題|Problems chosen from the business numbers
+評価|How it is judged
+広告の成果|Ad results
+問い合わせや商談につながったか|Whether it led to inquiries and meetings
+終わり方|How it ends
+契約が続くかぎり運用|Runs for as long as the contract lasts
+相手が続けられる形にして渡す|Handed over so the client can carry on
+代理店の経験はむだになりません。くるみバディの求人も、広告運用などの実行から入り、課題を決める側に広げる道を示しています。|Agency experience is not wasted. Kurumi Buddy's post also describes starting from hands-on work such as ads and growing into choosing which problems to solve.
+経歴を長く書くより、次の3つを1枚にまとめます。うまくいかなかったことも書くと、考え方が伝わります。|Rather than a long career history, put these three things on one page. Writing about what did not work also shows how you think.
+ひな形をコピー|Copy the template
+社内の集客の数字を1つ選び、今の値を書く|Choose one marketing number at your company and write down its current value
+時間がかかっている作業を1つ選び、AIで下書きをつくる|Pick one slow task and make a first draft with AI
+ほかの人に使ってもらい、直した所を書く|Have someone else use it, and note what you fixed
+前と後の数字を比べ、手順書を渡す|Compare the numbers and hand over a manual
+FDMが最初の1か月で見ること|What an FDM looks at in the first month
+自分が動かした数字を1つ、下のひな形に書く。|Write one number you moved in the template below.
+数字、つくったもの、結果をまとめた1枚。|One page with your number, what you built and the result.
+未経験でもなれますか？|Can I become an FDM with no experience?
+ここで見た3件は、どれも集客の経験を土台にしています。まず今の仕事の中で、数字を1つ受け持つところから始めるのが近道です。|All three posts build on marketing experience. The shortest route is to take charge of one number in your current job.
+プログラミングはできないとだめですか？|Do I need to be able to code?
+Profoundの求人では、コードを書けることは必須ではありません。ただし3件とも、AIを使った仕組みを現場に入れることを仕事にしています。|Profound's post does not require coding. But in all three, the job includes bringing AI into the client's daily work.
+年収はこの金額が普通ですか？|Is this pay normal?
+いいえ。3件だけの募集額で、平均ではありません。物価も契約の形も国によってちがうので、そのまま比べられません。|No. These are the figures in just three posts, not an average. Prices and contracts differ by country, so you cannot compare them directly.
+4社とも、道具や施策を増やす前に、困っている所を確かめています。そのあと、社内の人が続けられる形にしました。FDMという名前の支援ではありませんが、現場から直すという進め方が同じです。|All four checked where the trouble was before adding tools or campaigns, then set things up so their own staff could carry on. None of this was sold as FDM support, but the approach is the same: start by fixing the work on site.
+SNSをしても客が増えない|We post on social media but get no more customers
+事例1：来ている人に聞く|Case 1: ask the people who already come
+訪問や電話の準備に時間がかかる|Preparing visits and calls takes too long
+事例2：優先順位を数字にする|Case 2: turn priorities into numbers
+仕事の質が人によってちがう|Quality differs from person to person
+事例3：報告の形をそろえる|Case 3: use one format for reports
+広告を任せきりにしている|We leave ads entirely to someone else
+事例4：自社で見られる形にする|Case 4: make the numbers visible in-house
+仕事のやり方を直した4社の、前と後|Before and after at four companies that fixed how they work
+4社に共通する進め方|What the four have in common
+自社で最初に直す所の選び方|How to choose what to fix first at your company
+4社の前と後|Before and after at the four companies
+事例1：思っていた客と、来ている客がちがった|Case 1: the real customers were not who they expected
+事例2：ベテランの勘を、点数にした|Case 2: turning a veteran's instinct into a score
+事例3：報告が、そのままお客さまへの連絡になった|Case 3: the work report became a message to the customer
+事例4：任せきりをやめて、自分たちで見る|Case 4: from leaving it to others to looking for themselves
+困っていたこと|The problem
+直したこと|What they fixed
+変わった数字|What changed
+1. ありの子（大分、菓子店、7名）|1. Arinoko (Oita, cake shop, 7 staff)
+ケーキが売れ残る|Cakes went unsold
+来店客に聞き、発信と仕込みの量を変えた|Asked visitors, then changed what they posted and how much they baked
+売上が創業時の2.5倍、原価率が50％から32％|Sales grew to 2.5 times the opening level, and cost of goods fell from 50% to 32%
+2. キミセ醤油（岡山、調味料、70名）|2. Kimise Shoyu (Okayama, seasonings, 70 staff)
+顧客の管理に時間がかかる|Managing customer records took too long
+連絡の優先順位を数字にし、リストを自動でつくった|Scored who to contact first and made the lists automatically
+残業が1人あたり月3時間6分減った|Overtime fell by 3 hours 6 minutes per person per month
+3. お掃除でつくるやさしい未来（福岡、清掃、71名）|3. Osouji de Tsukuru Yasashii Mirai (Fukuoka, cleaning, 71 staff)
+遠くの現場の質が心配|Worried about quality at distant sites
+スマホの完了報告を、写真つきでお客さまにも届けた|Sent phone-based completion reports to customers too, with photos
+5年間で清掃の契約棟数が7倍|Buildings under contract grew 7 times in 5 years
+4. 電算システム（IT、717名）|4. Densan System (IT, 717 staff)
+広告を任せきりで、良し悪しが分からない|Left ads to an agency and could not tell if they worked
+外のマーケターと数字を見える形にし、自社の運用に変えた|Made the numbers visible with an outside marketer and moved ads in-house
+Facebook広告の問い合わせなどの件数が5倍、1件の費用が半分|Conversions from Facebook ads grew 5 times at half the cost each
+従業員数と結果は、もとのページが書かれたときのものです。1から3は中小企業白書、4は支援した会社が公開している事例です。4は2022年度と2023年度の比較です。|Staff numbers and results are as of when each source was written. Cases 1 to 3 are from Japan's White Papers on Small and Medium Enterprises. Case 4 is published by the company that gave the support, and compares fiscal 2022 with fiscal 2023.
+2022年版 中小企業白書（中小企業庁）|2022 White Paper on Small and Medium Enterprises (SME Agency, Japan)
+2021年版 中小企業白書（中小企業庁）|2021 White Paper on Small and Medium Enterprises (SME Agency, Japan)
+電算システムの導入事例（WACUL）|Densan System case study (WACUL)
+ありの子は、SNSのフォロワーが1,000人ほどになっても客足が伸びませんでした。専門家と調べると、買う見込みの少ない人が多いと分かりました。|Arinoko reached about 1,000 followers on social media, but no more people came to the shop. An expert helped them check, and many followers turned out to be unlikely to buy.
+来店客に聞くと、30代ではなく40代から60代の女性が中心でした。そこで発信の内容を変え、検索と過去の売上から毎日の量を決めるようにしました。|When they asked visitors, most were women in their 40s to 60s, not their 30s. So they changed what they posted, and began setting each day's quantity from search data and past sales.
+まねできること：|What you can copy:_
+発信を増やす前に、来ている人に聞く。|Ask the people who already come before you post more.
+キミセ醤油は、売上の約8割が訪問販売です。だれに連絡するかを決める作業に、時間がかかっていました。|Kimise Shoyu makes about 80% of its sales through home visits. Deciding who to contact took a lot of time.
+若手の担当がベテランに聞き取り、優先順位を点数にしました。電話で約束を1件とる時間も、平均で2.6分短くなりました。|A younger staff member interviewed the veterans and turned priorities into a score. The average time to win one appointment by phone also fell by 2.6 minutes.
+道具を入れる前に、決め方を言葉と数字にする。|Put how you decide into words and numbers before you bring in a tool.
+この会社は、離れた現場のスタッフとやりとりする道具を入れ、次に作業の報告を加えました。スタッフがスマホで完了を押すと、お客さまにも知らせが届きます。|The company first brought in a tool to talk with staff at distant sites, then added work reports. When staff tap "done" on their phones, the customer is notified too.
+お客さまから名前つきのお礼が返るようになり、スタッフのやる気にもつながったとされています。|Customers began to send thanks by name, which is said to have lifted staff motivation.
+社内の報告を、お客さまの安心にも使う。|Use internal reports to reassure customers too.
+電算システムは、広告を代理店に任せていて、管理画面も見られない状態でした。外のマーケターと一緒に数字を見える形にし、未経験の社員が広告を動かせるようにしました。|Densan System had left its ads to an agency and could not see the ad console. With an outside marketer, it made the numbers visible, and staff with no marketing background learned to run the ads.
+数字の結果だけでなく、自分たちで続けられることを最後の目標にしていました。|The final goal was not only the numbers but being able to carry on by themselves.
+代理店を変える前に、自社で見られる数字を増やす。|Before you change agencies, increase the numbers you can see yourself.
+困っている所を確かめる|Check where the trouble is
+道具を選ぶのは、そのあとです。|Choose the tool after that.
+聞く、数える|Ask and count
+お客さま、ベテラン、管理画面。答えは現場にありました。|Customers, veterans, the ad console. The answers were already there.
+小さく入れる|Start small
+事例2と3は、1つの仕事で使ってから、次の仕事に広げています。|Cases 2 and 3 used it for one task first, then widened to the next.
+社内の人が続ける|Your own staff carry on
+外の人の力を借りても、続けるのは社内の担当です。|Outside help is fine, but the people who continue are your own.
+自社の止まっている所を見つける5つの質問|Five questions to find where your company is stuck
+いちばん時間がかかっている仕事を1つ選び、かかった時間を1週間書く。|Pick the task that takes the most time and record the time for one week.
+直す前の数字。これがないと、あとで比べられない。|The numbers before you fix anything. Without them you cannot compare later.
+同じことをすれば、同じ結果になりますか？|Will we get the same results if we do the same?
+なりません。業種も時期もちがいます。まねするのは数字ではなく、困っている所を先に確かめる順番です。|No. The industry and the timing differ. What to copy is not the number but the order: check where the trouble is first.
+補助金や支援制度は使えますか？|Can we use subsidies or support programs?
+4社のうち3社は、専門家の派遣、補助金、県の支援事業を使っています。今使える制度は、地域の商工会議所や都道府県の窓口で確かめてください。|Three of the four used an expert visit program, a subsidy or a prefectural support project. Ask your local chamber of commerce or prefectural office what is available now.
+社内に詳しい人がいません。|Nobody here knows much about this.
+事例1と3も、詳しい人がいない所から始めています。セミナーや支援事業で教わりながら、自社で続けています。|Cases 1 and 3 also began without an expert on staff. They learned through seminars and support programs and kept going themselves.
+大きな流れは3つです。古い機能がAIの機能に切りかわること、LINEとヤフーの広告が1つになったこと、AIとの会話に広告が出始めたことです。1月は、自動で切りかわる設定がないかを先に確かめます。|There were three big shifts. Older features are moving to AI features, LINE and Yahoo ads became one, and ads began to appear in AI conversations. In January, first check whether any of your settings will switch automatically.
+Google広告を使っている|You use Google Ads
+動的検索広告と、目標単価を確かめる|Check Dynamic Search Ads and your target cost
+LINE広告を使っていた|You used LINE Ads
+LINEヤフー広告への移行を確かめる|Check your move to LINE Yahoo Ads
+ChatGPT広告が気になる|You are curious about ChatGPT ads
+今の広告の数字がそろってから考える|Think about it once you have solid numbers from your current ads
+2026年に変わったこと7つ|Seven things that changed in 2026
+自動で切りかわる機能と、その時期|Which features switch automatically, and when
+1月に管理画面で確かめる5つのこと|Five things to check in the ad console in January
+7つの変更の一覧|The seven changes at a glance
+Google：目標より良かった会社ほど注意|Google: take care if you were beating your target
+LINEヤフー：LINE広告は配信が止まった|LINE Yahoo: the old LINE Ads have stopped
+AIとの会話に出る広告|Ads inside AI conversations
+1月に確かめる5つのこと|Five things to check in January
+広告|Ads
+変わったこと|What changed
+時期|When
+動的検索広告が、AI Maxに自動で切りかわる|Dynamic Search Ads switch to AI Max automatically
+2027年2月から|From February 2027
+使っているかを確かめ、先に試す|Check whether you use them, and try it early
+自動作成アセットなどが、AI Maxに切りかわる|Automatically created assets and others switch to AI Max
+2026年9月から|From September 2026
+設定が変わっていないかを見る|Check that your settings have not changed
+ディスプレイ広告が、デマンドジェネレーションにまとまる|Display campaigns merge into Demand Gen
+2026年6月から任意、あとで自動|Optional from June 2026, automatic later
+移す前の数字を残す|Save your numbers before you move
+予算が足りないときの、目標単価の動きが変わった|Target cost works differently when the budget is limited
+2026年8月17日|17 August 2026
+目標を今の実績に合わせる|Match the target to your current results
+LINEヤフー|LINE Yahoo
+LINE広告とヤフーのディスプレイ広告が1つになった|LINE Ads and Yahoo display ads became one
+2026年4月1日|1 April 2026
+LINE広告を使っていたら移行する|Move over if you used LINE Ads
+検索広告に、近い言葉へ広げる機能が入った|Search ads gained a feature that reaches related words
+2026年9月14日|14 September 2026
+検索された言葉を月1回見る|Look at the searched words once a month
+日本で広告が始まった|Ads began in Japan
+2026年8月11日|11 August 2026
+急がず、仕組みだけ知っておく|No rush. Just learn how they work
+8月17日から、予算が足りないキャンペーンでも、決めた目標の単価に近づくように動きます。たとえば目標が10,000円で、実績が5,000円だった場合、費用が10,000円に近づくことがあります。今の成果を保ちたいなら、目標を実績に合わせて下げます。|Since 17 August, campaigns with a limited budget also move toward the target cost you set. For example, if your target was 10,000 yen and you were paying 5,000 yen, the cost may rise toward 10,000 yen. To keep today's results, lower the target to match them.
+目標に基づく入札の変更（Google 広告ヘルプ）|Change to target-based bidding (Google Ads Help)
+動的検索広告からAI Maxへの切りかえ（Google）|Dynamic Search Ads upgrading to AI Max (Google)
+デマンドジェネレーションへの統合（Google 広告ヘルプ）|Merging into Demand Gen (Google Ads Help)
+それまでのLINE広告は、2026年10月26日に配信が止まりました。続けるには「LINEヤフー広告 ディスプレイ広告」に移します。管理画面はしばらく見られますが、終わる日はまだ決まっていません。必要な報告書は早めに保存します。|The old LINE Ads stopped running on 26 October 2026. To continue, move to the display ads in LINE Yahoo Ads. You can still view the old console for now, and no end date has been set. Save the reports you need early.
+プラットフォームの統合について（LINEヤフー for Business）|About the platform merger (LINE Yahoo for Business)
+LINE広告の配信停止のお知らせ（LINEヤフー for Business）|Notice that LINE Ads has stopped (LINE Yahoo for Business)
+検索クエリーマッチングの提供開始（LINEヤフー for Business）|Launch of search query matching (LINE Yahoo for Business)
+ChatGPTの広告は、無料プランとGoプランの大人の利用者に出ます。OpenAIは、広告が答えに影響しないこと、会話の内容を広告主に渡さないことを約束しています。|ChatGPT ads are shown to adults on the Free and Go plans. OpenAI promises that ads do not influence answers and that conversations are not passed to advertisers.
+GoogleのAIによる概要やAIモードの中に出る広告は、確かめた時点では英語と一部の国だけで、日本は入っていません。|Ads inside Google's AI Overviews and AI Mode were limited to English and certain countries when we checked. Japan was not included.
+ChatGPTでの広告のテスト（OpenAI）|Testing ads in ChatGPT (OpenAI)
+AIによる概要とAIモードの広告（Google 広告ヘルプ）|Ads in AI Overviews and AI Mode (Google Ads Help)
+確認表をコピー|Copy the checklist
+変更の前と後を比べられるように、直近30日の数字を先に残します。|Save the last 30 days of numbers first, so you can compare before and after.
+目標の単価の決め方|How to set a target cost
+使っている広告の管理画面で、お知らせを1つ開く。|Open one notice in the console of the ads you use.
+変更の日と、前後の数字を書いた記録。|A record of the date of each change and the numbers before and after.
+全部に対応しないといけませんか？|Do I have to deal with all of these?
+いいえ。使っている広告の行だけ確かめれば十分です。|No. Just check the rows for the ads you use.
+代理店に任せています。何を聞けばいいですか？|An agency runs our ads. What should I ask?
+「自動で切りかわる設定はありますか」「切りかわる前と後の数字を見せてもらえますか」の2つを聞きます。|Ask two things: "Will any of our settings switch automatically?" and "Can you show us the numbers before and after?"
+Metaやほかの媒体は、なぜないのですか？|Why are Meta and others not here?
+この記事では、公式のページで中身を確かめられた変更だけをのせています。確かめられたものから足します。|We list only changes we could confirm on official pages. We will add others once we confirm them.
+受注1件の粗利に、広告に使ってよい割合と、問い合わせが受注になる割合をかけます。粗利20万円、広告に3割、受注率20％なら、問い合わせ1件に使える目標は12,000円です。|Multiply the gross profit per order by the share you can spend on ads and by the share of inquiries that become orders. With 200,000 yen of profit, 30% for ads and 20% winning rate, your target is 12,000 yen per inquiry.
+いくら使えばよいか分からない|You do not know how much to spend
+粗利から逆に計算する|Work back from gross profit
+問い合わせは来るが、受注にならない|You get inquiries but no orders
+広告より先に、受注率を見る|Look at the winning rate before the ads
+目標より高い|You are above the target
+クリック率、問い合わせ率の順に見る|Check click rate, then inquiry rate
+1件の問い合わせに使ってよい金額の出し方|How to work out what you can spend per inquiry
+毎月の広告費と、クリック単価の目安|A guide to monthly budget and cost per click
+目標より高いときに見る順番|What to check, in order, when you are above target
+計算に使う3つの数字|Three numbers you need
+受注率が変わると、使える金額も変わる|If the winning rate changes, so does what you can spend
+毎月の広告費と、クリック単価を出す|Work out the monthly budget and cost per click
+自動入札に目標を入れるとき|When you enter a target for automatic bidding
+数字|Number
+意味|Meaning
+例|Example
+A. 粗利|A. Gross profit
+受注1件の売上から、仕入れや外注費を引いた金額|Sales from one order minus purchasing and outsourcing costs
+200,000円|200,000 yen
+B. 広告に使う割合|B. Share for ads
+粗利のうち、広告に回してよい分|The part of gross profit you can put into ads
+C. 受注率|C. Winning rate
+問い合わせのうち、受注になった割合|Share of inquiries that became orders
+200,000円に30％をかけると60,000円です。これが受注1件に使える広告費です。さらに20％をかけた12,000円が、問い合わせ1件の目標になります。この目標をCPAと呼びます。|200,000 yen times 30% is 60,000 yen. That is what you can spend on ads per order. Multiply by 20% and you get 12,000 yen, your target per inquiry. This target is called CPA.
+数字は計算を説明するための例です。実際の会社のものではありません。|These numbers are examples to explain the calculation. They are not from a real company.
+受注率|Winning rate
+問い合わせ1件の目標|Target per inquiry
+6,000円|6,000 yen
+12,000円|12,000 yen
+18,000円|18,000 yen
+受注率が10％から20％に上がると、使える金額は2倍になります。広告の設定を直すより、返信や見積もりを直す方が早いことがあります。|If your winning rate rises from 10% to 20%, you can spend twice as much. Fixing replies and quotes is sometimes faster than fixing ad settings.
+見積もりのあとに連絡する3回の型|Three follow-ups after you send a quote
+月に30件の問い合わせがほしいなら、12,000円に30件をかけて、毎月36万円です。|If you want 30 inquiries a month, 12,000 yen times 30 is 360,000 yen a month.
+ページを見た人の2％が問い合わせるなら、クリック1回に使えるのは240円までです。1,500回のクリックで30件になります。|If 2% of visitors send an inquiry, you can spend up to 240 yen per click. 1,500 clicks give you 30 inquiries.
+計算表をコピー|Copy the worksheet
+先に、問い合わせを数える設定をします。数えられていないと、自動入札は正しく動きません。|Set up inquiry tracking first. Automatic bidding does not work properly without it.
+目標を低くしすぎると、広告が出る機会を失います。まず今の実績に近い金額から始めます。|If the target is too low, your ads lose chances to appear. Start close to your current results.
+良し悪しは、直近30日で30件以上の成果がたまってから見ます。毎日変えません。|Judge only after you have at least 30 results in the last 30 days. Do not change it every day.
+「目標アクション単価」入札戦略について（Google 広告ヘルプ）|About Target CPA bidding (Google Ads Help)
+見るもの|What to look at
+低いときに直すこと|What to fix if it is weak
+1. 検索された言葉|1. Words people searched
+関係のない言葉を外す|Exclude unrelated words
+2. クリック率|2. Click rate
+見出しを、探している人の言葉に変える|Use the searcher's own words in the headline
+3. 問い合わせ率|3. Inquiry rate
+広告とページの内容をそろえ、フォームを短くする|Match the page to the ad and shorten the form
+4. 受注率|4. Winning rate
+返信の早さと、見積もりのあとの連絡を見直す|Review how fast you reply and how you follow up after a quote
+代理店に任せている会社が確かめたい5つの数字|Five numbers to check if you leave ads to an agency
+自社の3つの数字を、下の計算表に入れる。|Put your own three numbers into the worksheet below.
+目標の金額と、決めた理由。|The target amount and why you chose it.
+受注率が分かりません。|I do not know our winning rate.
+直近の問い合わせを10件書き出し、そのうち何件が受注になったかを数えます。少ない数なので、3か月後に計算し直します。|List your last 10 inquiries and count how many became orders. It is a small sample, so calculate again in 3 months.
+ほかの会社の平均と比べてもいいですか？|Can I compare with other companies' averages?
+参考にはなりますが、目標には使いません。粗利と受注率がちがえば、使ってよい金額も変わるからです。|It is useful to know, but do not use it as a target. A different profit and winning rate mean a different amount you can spend.
+何度も買ってくれる商品のときは？|What if customers buy again and again?
+1回目の粗利ではなく、1年間の粗利で計算する方法があります。最初は1回目だけで計算すると安全です。|You can calculate with one year of gross profit instead of the first order. To be safe, start with the first order only.
+P-MAXは、1つの設定でGoogleの検索、YouTube、地図、Gmailなどに広告を出す方法です。どこに出すかはAIが決めます。問い合わせを正しく数えられていない会社は、先に検索広告から始めます。|Performance Max shows your ads on Google Search, YouTube, Maps, Gmail and more from a single setup. AI decides where they appear. If you cannot count inquiries correctly yet, start with search ads.
+はじめて広告を出す|You are advertising for the first time
+検索広告から始める|Start with search ads
+問い合わせの数を正しく数えられている|You already count inquiries correctly
+P-MAXを足してみる|Try adding Performance Max
+電話や来店が多く、数えられていない|You get many calls and visits but do not count them
+数え方を先に決める|Decide how to count first
+P-MAXと検索広告のちがい|How Performance Max and search ads differ
+先に検索広告から始めた方がよい会社|Companies that should start with search ads
+始める前にそろえる6つのもの|Six things to prepare before you start
+両方を使うと、どちらが出るか|If you use both, which one shows?
+最初の1か月の見方|How to read the first month
+AIに任せない3つのこと|Three things not to leave to AI
+検索広告|Search ads
+出る場所|Where they appear
+検索の結果|Search results
+検索、YouTube、地図、Gmail、ほかのサイトなど|Search, YouTube, Maps, Gmail, other sites and more
+だれに出すか|Who sees them
+選んだ言葉で検索した人|People who searched the words you chose
+目標に合わせてAIが探した人|People AI finds to match your goal
+用意するもの|What you prepare
+言葉、見出し、説明文|Keywords, headlines, descriptions
+見出し、説明文、写真、動画、ロゴ|Headlines, descriptions, photos, videos, logo
+分かりやすさ|How clear it is
+どの言葉から来たかが見やすい|Easy to see which words brought people
+全体の成果は見やすく、細かい理由は見えにくい|Overall results are clear, detailed reasons less so
+はじめて広告を出す会社|Companies new to advertising
+成果を数えられていて、さらに広げたい会社|Companies that can count results and want to reach further
+検索された言葉が、検索広告に「完全一致」で登録した言葉と同じなら、検索広告が優先されます。社名や、必ず出したい言葉は、完全一致で登録しておきます。|If the searched words are the same as an exact match keyword in your search ads, the search ad takes priority. Register your company name and other must-show words as exact match.
+P-MAX キャンペーンについて（Google 広告ヘルプ）|About Performance Max campaigns (Google Ads Help)
+広告から来た問い合わせの数が分からない|You do not know how many inquiries came from ads
+写真や動画がまだない|You have no photos or videos yet
+どんな言葉で探されているかを知りたい|You want to know what words people use to find you
+予算が小さく、相手をしぼって出したい|Your budget is small and you want to reach a narrow group
+検索広告で「問い合わせにつながる言葉」が分かると、P-MAXに教える材料にもなります。|Once search ads show you which words lead to inquiries, you can use them to guide Performance Max too.
+見出しは3つから入れられますが、Googleは11個以上をすすめています。数を増やすときも、同じ意味の言いかえではなく、値段、早さ、実績のようにちがう理由を書きます。|You can start with 3 headlines, but Google recommends 11 or more. When you add more, do not repeat the same point in new words. Give different reasons, such as price, speed or track record.
+アセットグループのベストプラクティス（Google 広告ヘルプ）|Asset group best practices (Google Ads Help)
+1〜2週目|Weeks 1 to 2
+大きく変えずに、数え方が正しいかだけを見る|Change little, and only check that counting works
+広告が出た場所と、問い合わせの中身を見る|Look at where the ads appeared and what the inquiries say
+本当のお客さまの件数で、続けるかを決める|Decide whether to continue by the number of real customers
+何を成果に数えるか|What counts as a result
+売り込みの連絡まで数えると、AIは同じ相手を増やします。|If you count sales pitches too, AI brings you more of the same.
+出したくない言葉と場所|Words and places to avoid
+求人を探す人など、合わない言葉を除外します。|Exclude words that do not fit, such as job seekers' searches.
+書いてよいこと|What may be said
+自動でつくられた文も、広告主の責任になります。事実とちがう表現がないかを見ます。|You are responsible for text made automatically too. Check that nothing is untrue.
+Web広告の種類と選び方|Types of web ads and how to choose
+先月の問い合わせのうち、本当のお客さまが何件かを数える。|Count how many of last month's inquiries were real customers.
+成果に数えるものと、数えないものの一覧。|A list of what counts as a result and what does not.
+検索広告をやめて、P-MAXだけにしてもいいですか？|Can I stop search ads and use only Performance Max?
+Googleは、P-MAXを検索広告を補うものとして説明しています。まず両方を並べて、結果を比べる方が安全です。|Google describes Performance Max as something that complements search campaigns. It is safer to run both first and compare.
+どこに出たかは分かりますか？|Can I see where the ads appeared?
+チャネル別の結果や、広告が出た場所のレポートがあります。月に1回は開いて、合わない場所がないかを見ます。|There are reports by channel and by placement. Open them once a month and check for places that do not fit.
+営業の電話ばかり増えました。|We only get more sales calls.
+売り込みの問い合わせまで成果に数えていると、同じような相手が増えることがあります。成果に数えるものを見直します。|If you count sales pitches as results, you may get more people like that. Review what you count.
+最近受注した3社に、30分ずつ、選ぶまでの順番を聞きます。「なぜ買いましたか」と聞くより、探し始めたきっかけから順にたどる方が、本当の理由が出やすくなります。|Ask three recent customers, 30 minutes each, how they came to choose. Rather than asking "Why did you buy?", follow the story from what made them start looking. The real reason comes out more easily.
+だれに売ればよいか迷っている|You are not sure who to sell to
+最近受注した3社に聞く|Ask three companies that recently ordered
+比べられて負けることが多い|You often lose when compared
+見送りになった会社にも聞く|Also ask companies that turned you down
+サイトの言葉が決まらない|You cannot settle the words on your website
+お客さまが使った言葉を集める|Collect the words your customers use
+だれに、何人聞くか|Who to ask, and how many
+そのまま使える10の質問|10 questions you can use as they are
+聞いた言葉を、サイトと営業に使う方法|How to use what you hear on your website and in sales
+だれに聞くか|Who to ask
+4つの手順|Four steps
+聞き方で変わること|The way you ask changes the answer
+録音するとき|When you record
+聞いた言葉の使い道|How to use what you heard
+相手|Who
+分かること|What you learn
+人数の目安|How many
+半年以内に受注した会社|Companies that ordered in the last 6 months
+選ばれた理由と、迷った所|Why they chose you and where they hesitated
+3人|3 people
+見送りになった会社|Companies that turned you down
+足りなかったことと、選んだ相手|What was missing and who they chose
+1〜2人|1 to 2 people
+長く続いている会社|Long-term customers
+続ける理由と、次に困ること|Why they stay and what they will need next
+時間がたつと記憶が変わるので、受注から日が浅い会社を先にします。会社の代表だけでなく、実際に探した担当の方に聞きます。|Memories change over time, so start with the most recent orders. Talk to the person who did the searching, not only the head of the company.
+知りたいことを1つに決める|Choose one thing you want to know
+例：なぜ、安い会社ではなく当社を選んだのか。|Example: why did they choose us and not a cheaper company?
+お願いを送る|Send a request
+売り込みではないこと、時間、使い道を書きます。|Say that it is not a sales call, how long it takes and how you will use it.
+順番に聞く|Ask in order
+2人で参加し、1人が聞き、1人が書きます。|Go in pairs. One asks and one writes.
+その日のうちにまとめる|Write it up the same day
+お客さまの言葉を、言いかえずに書きます。|Keep the customer's own words. Do not rephrase them.
+お願い文と質問をコピー|Copy the request and questions
+さけたい聞き方|Avoid asking
+言いかえ|Ask this instead
+この機能は便利でしたか|Was this feature useful?
+最後に使ったのは、どんな場面でしたか|When did you last use it, and for what?
+値段は高いと思いましたか|Did you think the price was high?
+金額を見たとき、社内で何と言われましたか|What did people at your company say when they saw the price?
+また買いますか|Will you buy again?
+次に同じことで困ったら、最初に何をしますか|If you had the same problem again, what would you do first?
+相手が答えに迷ったら、5秒待ちます。説明を足すと、相手はこちらの考えに合わせてしまいます。|If they hesitate, wait 5 seconds. If you add explanations, they will adjust to what you think.
+個人情報保護委員会は、通話を録音していると伝える義務は、個人情報保護法にはないと説明しています。ただし、だれの話か分かる録音は個人情報なので、使い道を知らせるか公表する必要があります。信頼のために、最初に許可をもらい、使い道も伝えます。|Japan's Personal Information Protection Commission explains that the privacy law does not require you to tell people a call is being recorded. But a recording that shows who is speaking is personal information, so you must tell them or publish how you will use it. To keep their trust, ask permission first and explain the use.
+通話の録音についてのFAQ（個人情報保護委員会）|FAQ on recording calls (Personal Information Protection Commission, Japan)
+出てきた話|What came up
+直す所|What to improve
+探し始めたきっかけ|Why they started looking
+広告と記事の見出し|Headlines for ads and articles
+比べた相手|Who they compared you with
+サイトの比較の説明|The comparison on your website
+迷ったこと|What they were unsure about
+よくある質問と、見積もりの説明|Your FAQ and the notes on your quote
+決めた理由|Why they decided
+会社の紹介文と、営業の最初のひとこと|Your company description and sales opening line
+聞いた内容から戦略を1枚にまとめる方法|How to turn what you heard into a one-page strategy
+最近受注した会社を3社書き、1社に30分のお願いを送る。|List three recent customers and send one of them a 30-minute request.
+お客さまの言葉をそのまま書いた表。|A table of your customers' own words.
+何人に聞けばいいですか？|How many people should I ask?
+まず3人です。同じ話が2人から出たら、そこを先に直します。新しい話が出なくなるまで、少しずつ足します。|Start with 3. If two people say the same thing, fix that first. Add a few more until nothing new comes up.
+お礼は必要ですか？|Do I need to give a thank-you gift?
+決まりはありません。渡すなら、よい感想を頼むためではなく、時間へのお礼だと先に伝えます。相手の会社の決まりも確かめます。|There is no rule. If you do, say in advance that it is for their time and not for a good review. Check their company's rules too.
+アンケートではだめですか？|Would a survey do?
+数を知るにはアンケートが向いています。なぜ選んだかという順番を知るには、話を聞く方が向いています。|Surveys are good for finding out how many. Talking is better for finding out how and why they chose.
+お客さまが社内で説明するときに困らない情報を入れます。よい結果だけでなく、前に困っていたこと、比べたもの、迷ったこと、まだ残っていることまで書くと、営業で使えます。|Include what the reader needs to explain it inside their company. Write not only good results but also the earlier problem, what was compared, the doubts and what is still left to do. Then sales can use it.
+事例が1つもない|You have no case studies
+いちばん話しやすい1社から|Start with the one customer who is easiest to ask
+事例はあるが、使われていない|You have some, but nobody uses them
+「迷ったこと」を書き足す|Add what the customer was unsure about
+社名を出せない|You cannot name the company
+業種と人数だけで書く|Write only the industry and size
+営業で使われる事例に入れる6つのこと|Six things to include so sales will use it
+お客さまへのお願い文|A request note for your customer
+社名を出せないときの書き方|How to write it when you cannot give the name
+使われない事例と、使われる事例|Case studies that go unused, and ones that get used
+入れる6つのこと|Six things to include
+つくる手順|How to make one
+社名を出せないとき|When you cannot give the name
+1つの事例を、4か所で使う|Use one case study in four places
+項目|Item
+使われにくい|Rarely used
+使われやすい|Often used
+題名|Title
+〇〇社様の導入事例|Case study: Company 〇〇
+見積もりに3日かかっていた会社が、当日に返せるまで|From three days per quote to a same-day reply
+困りごと|Problem
+業務の効率化が課題|Needed to work more efficiently
+担当が1人で、休むと見積もりが止まる|One person did it all, so quotes stopped when they were off
+選んだ理由|Why they chose
+サポートがよかった|Good support
+値段が安い会社と迷い、設定を一緒にできる方にした|Almost chose a cheaper company, but picked the one that would set it up with them
+満足している|Satisfied
+見積もりが平均3日から1日に。期間は導入後の3か月|Quotes went from 3 days to 1 on average, in the first 3 months
+書き方を説明するための例です。実際の会社の話ではありません。|These are examples to show how to write. They are not about a real company.
+読む人が、自分と近い会社かを判断します。|Readers use this to judge whether the company is like theirs.
+前に困っていたこと|The problem before
+数字か場面で書きます。|Write it as a number or a scene.
+比べたものと、迷ったこと|What they compared and their doubts
+営業でいちばん聞かれる所です。|This is what sales gets asked about most.
+1つにしぼります。|Keep it to one.
+始めてからやったこと|What they did after starting
+順番と期間、相手の会社の手間も書きます。|Include the order, the time and the work on the customer's side.
+変わったことと、残っていること|What changed and what is left
+測った期間も一緒に書きます。|State the period you measured too.
+順番|Step
+目安|Rough time
+1. 選ぶ|1. Choose
+営業の人と、次に売りたい相手に近い会社を選ぶ|With sales, pick a company close to those you want to sell to next
+30分|30 minutes
+2. お願いする|2. Ask permission
+のせる場所と、確認の方法を先に伝える|Explain first where it will appear and how they can check it
+返事まで1〜2週間|1 to 2 weeks for a reply
+3. 聞く|3. Interview
+6つの項目を順番に聞く|Ask about the six items in order
+45分|45 minutes
+4. 書く|4. Write
+1枚にまとめ、数字に期間をつける|Keep it to one page and give a period for each number
+半日|Half a day
+5. 確かめる|5. Confirm
+お客さまに原稿を見てもらい、許可を残す|Show the customer the draft and keep a record of the permission
+1〜2週間|1 to 2 weeks
+目安は会社の大きさで変わります。大きな会社では、広報や法務の確認に時間がかかります。|Times vary with company size. Large companies need longer for PR and legal checks.
+お願い文と項目をコピー|Copy the request and items
+業種、地域、人数の幅だけを書く|Give only the industry, region and a size range
+ロゴの代わりに、困りごとを大きく書く|Show the problem in large type instead of a logo
+めずらしい特徴は消す。組み合わせで会社が分かることがあります|Remove unusual details. A combination of facts can reveal who it is
+「実在の会社ですが、社名は出せません」と正直に書く|Be honest: "This is a real company, but we cannot give its name"
+使う場所|Where
+切り出す部分|Which part to use
+初めての商談|First sales meeting
+困りごとと、前と後の1枚|The problem, and a one-page before and after
+見積もりのあと|After a quote
+迷ったことと、決めた理由|The doubts and the reason they decided
+サイト|Website
+全文と、よくある質問|The full text and an FAQ
+題名と結果だけの大きな紙|A large sheet with only the title and result
+話を聞くときの10の質問|10 questions for the interview
+営業の人に「どんな事例があれば話しやすいか」を聞く。|Ask sales what kind of case study would help them talk.
+許可をもらった範囲と、日付の記録。|A record of what was permitted, and when.
+数字の結果がありません。|We have no numbers to show.
+「かかる時間が減った」「聞かれることが減った」のような変化でも書けます。数字がないことを、あるように書いてはいけません。|You can write changes such as "it takes less time" or "we get fewer questions". Never write as if you had numbers when you do not.
+断られたら、どうしますか？|What if they say no?
+社名なしならよいか、社内の資料だけならよいかを聞きます。それも難しければ、そこで終わります。|Ask whether it is fine without the name, or for internal use only. If that is also difficult, leave it there.
+何本あればいいですか？|How many do we need?
+本数より、業種と困りごとがちがうことが大切です。まず、よく売れる相手に近い3本を目指します。|Variety of industries and problems matters more than the number. Aim first for three that are close to your best customers.
+名刺は、その日のうちに4つに分けます。今すぐ話したい人には当日か翌日に、個別の連絡をします。全員に同じお礼メールを送って終わりにすると、話した内容が消えてしまいます。|Sort the business cards into four groups the same day. Contact those who want to talk soon individually, that day or the next. If everyone gets the same thank-you email, what you talked about is lost.
+名刺が机にたまっている|Business cards are piling up on the desk
+4つに分けるところから|Start by sorting them into four
+全員に同じメールを送っている|You send everyone the same email
+話した内容で文を変える|Change the message to fit what you talked about
+出てよかったか分からない|You cannot tell if the show was worth it
+商談1件あたりの費用を出す|Work out the cost per sales meeting
+会期の前に決めておく3つのこと|Three things to decide before the show
+名刺を4つに分ける基準|How to sort cards into four groups
+当日、3日後、2週間後の連絡文|Messages for the same day, 3 days and 2 weeks later
+会期の前に決める3つのこと|Three things to decide before the show
+名刺を4つに分ける|Sort the cards into four groups
+3回の連絡文|Three follow-up messages
+メールを送るときの決まり|Rules for sending email
+出てよかったかを数える|Count whether it was worth it
+次の回までに残すこと|What to keep for next time
+ほしい相手|Who you want to meet
+業種、人数、困りごとを1文で書きます。|Write the industry, size and problem in one sentence.
+ブースで聞く1つの質問|One question to ask at the booth
+例：今、いちばん時間がかかっている作業は何ですか。|Example: what task takes you the most time right now?
+連絡する担当と時間|Who will follow up, and when
+会期の翌日に、2時間を空けておきます。|Keep two hours free the day after the show.
+名刺の裏か写真に、話した内容を10文字でも残します。これがないと、あとで全員同じ文になります。|Write even a few words about the conversation on the back of the card or on a photo of it. Without this, everyone ends up with the same message.
+分け方|Group
+目印|Sign
+A. 今すぐ|A. Now
+時期か予算の話が出た|They mentioned timing or budget
+電話か個別のメールで、話す日を決める|Call or write personally and set a date to talk
+当日か翌日|Same or next day
+B. 近いうち|B. Soon
+困りごとが合っている|Their problem fits
+話した内容に合う資料を送る|Send material that fits the conversation
+3日以内|Within 3 days
+C. 情報集め|C. Gathering information
+興味はあるが、時期は先|Interested, but later
+役に立つ案内を月1回送る|Send something useful once a month
+1週間以内|Within 1 week
+D. 対象外|D. Not a fit
+同業者、売り込みなど|Competitors, people selling to you
+連絡しない|Do not contact
+なし|None
+AとBの相手に使います。Cの相手には、1回目だけを送ります。|Use these for groups A and B. Send only the first one to group C.
+連絡文をコピー|Copy the messages
+名刺などの書面でアドレスを知らせた人には、同意がなくても広告のメールを送れます。|In Japan, you may send marketing email without prior consent to people who gave you their address in writing, such as on a business card.
+送り主の名前、住所、配信を止める方法を書きます。|Include the sender's name, address and how to unsubscribe.
+止めてほしいと言われたら、それより後は送れません。|Once someone asks you to stop, you may not send any more.
+商品を売る通信販売のメールには、特定商取引法の決まりもあります。|Mail-order sales emails are also covered by the Act on Specified Commercial Transactions.
+迷惑メール防止の法律のパンフレット（総務省、消費者庁）|Leaflet on Japan's anti-spam law (Ministry of Internal Affairs and Communications, Consumer Affairs Agency)
+名刺の情報の使い方についてのFAQ（個人情報保護委員会）|FAQ on using business card details (Personal Information Protection Commission, Japan)
+見る数字|Number
+計算|Calculation
+名刺1枚の費用|Cost per card
+全部の費用 ÷ 名刺の枚数|Total cost ÷ number of cards
+100万円 ÷ 200枚 ＝ 5,000円|1,000,000 yen ÷ 200 = 5,000 yen
+商談1件の費用|Cost per meeting
+全部の費用 ÷ 商談の数|Total cost ÷ number of meetings
+100万円 ÷ 20件 ＝ 50,000円|1,000,000 yen ÷ 20 = 50,000 yen
+受注1件の費用|Cost per order
+全部の費用 ÷ 受注の数|Total cost ÷ number of orders
+100万円 ÷ 4件 ＝ 250,000円|1,000,000 yen ÷ 4 = 250,000 yen
+費用には、出展料だけでなく、準備と当日の人件費も入れます。受注1件の費用が、1件の粗利より小さいかを見ます。例の数字は、計算を説明するためのものです。|Count staff time for preparation and the show itself, not only the booth fee. Check that the cost per order is lower than the gross profit per order. The figures are examples to explain the calculation.
+よく聞かれた質問を3つ|Three questions people often asked
+足が止まった言葉や展示|Words or displays that made people stop
+AとBの人数と、商談になった数|How many were in A and B, and how many became meetings
+やめること1つ|One thing to stop doing
+次の展示会で使う導入事例のつくり方|How to write a case study for your next show
+前の展示会の名刺を10枚だけ、4つに分ける。|Take just 10 cards from your last show and sort them into four.
+分け方の基準と、連絡文3つ。|Your sorting rules and three messages.
+名刺をもらった人に、案内メールを送ってもいいですか？|May I send marketing email to someone who gave me a business card?
+名刺などの書面でアドレスを知らせた人には、同意がなくても広告のメールを送れる例外があります。ただし、送り主の名前と、配信を止める方法は必ず書きます。通信販売の広告は、別の法律の決まりがあります。|In Japan there is an exception that lets you send marketing email without consent to people who gave their address in writing, such as on a business card. You must always include the sender's name and how to unsubscribe. Mail-order advertising falls under a different law.
+いつまで追いかけますか？|How long should I follow up?
+3回連絡して返事がなければ、個別の連絡は止めます。そのあとは、役に立つ案内を月に1回送るくらいにします。|If there is no reply after three contacts, stop writing individually. After that, something useful once a month is enough.
+次も出るかは、どう決めますか？|How do I decide whether to exhibit again?
+3か月後と6か月後に、商談と受注を数えて決めます。会期の直後の名刺の枚数だけでは決めません。|Count meetings and orders after 3 and 6 months, then decide. Do not decide only on the number of cards right after the show.
