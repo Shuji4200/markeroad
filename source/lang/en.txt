@@ -956,7 +956,7 @@ MICHINARIは、海外の会社との面談に同席し、日本語と英語の�
 食品では、国内で販売や営業に使わないことがはっきりしている場合などに届出がいらないとされています。大勢に無料で配る場合は届出がいります。くわしくはジェトロのページで確かめてください。|For food, a notification isn’t needed in cases such as when it’s clear the items won’t be sold or used for business in Japan. Giving them away free to many people does need one. Check JETRO’s page for details.
 出典（2026年12月27日に確認）|Sources, checked on 27 December 2026
 名前の由来|Why the name
-今までマーケティングをしてこなかった会社が、マーケティングの力で売上を上げていく。そこまでの「道筋」を、順番に示すメディアです。|MarkeRoad is short for “marketing road”. We show companies that have never done marketing the way to higher sales, one step at a time.
+今までマーケティングをしてこなかった会社が、マーケティングの力で売上を上げていく。そこまでの「道筋」を、順番に示すメディアです。|The Japanese name, Marke no Michisuji, means “the marketing route”. We show companies that have never done marketing the way to higher sales, one step at a time.
 記事|Articles
 ひな形|Templates
 相談する|Contact
@@ -992,7 +992,7 @@ MICHINARIは、海外の会社との面談に同席し、日本語と英語の�
 # 画面の短い文
 運営：株式会社MICHINARI 道筋事業部|By Michisuji, a division of MICHINARI
 道筋事業部|Michisuji division
-株式会社MICHINARIの中に事業部「道筋」があり、その中にあるメディアが「マーケの道筋」です。|MarkeRoad is a publication of Michisuji, a division of MICHINARI Inc. “Michisuji” (道筋) is Japanese for the route that leads you somewhere.
+株式会社MICHINARIの中に事業部「道筋」があり、その中にあるメディアが「マーケの道筋」です。|{name} is a publication of Michisuji, a division of MICHINARI Inc. “Michisuji” (道筋) is Japanese for the route that leads you somewhere.
 MICHINARI（日本語）|MICHINARI (Japanese)
 言語|Language
 言語を選ぶ|Choose a language
@@ -5035,3 +5035,117 @@ ROASとROI|ROAS and ROI
 自分でできること|What you can do
 タグの名前|Tag name
 入力するもの|What to enter
+日本で売れるかの確かめ方と、日本で使う媒体の選び方を、海外の会社に向けて順番に伝えるメディアです。|A site that shows overseas companies, step by step, how to test demand in Japan and choose the right channels.
+マーケの道筋｜日本で売るためのマーケティング|{name} | Marketing for selling in Japan
+日本で売れるかを、<br><em>先に確かめる。</em>|Will it sell in Japan?<br><em>Find out first.</em>
+だれに売り、どの媒体を使うか。会社をつくる前に決めることを、順番に並べました。記事もひな形も、会員登録なしで読めます。|Who to sell to, and which channels to use. We set out what to decide before you open a company in Japan, one step at a time. Every article and template is free, with no sign-up.
+日本で売る順番を見る|See the steps
+あなたに合う入口|Where are you starting from?
+立場によって、先に知りたいことはちがいます。近いものを選んでください。|What you need to know first depends on your role. Pick the one closest to you.
+海外の会社の方|Overseas companies
+日本で売れるか、どの媒体を使うかを知りたい|Will it sell in Japan, and which channels should we use?
+経営者の方|Business owners
+いくら使い、だれに任せるかを決めたい|How much should we spend, and who should do the work?
+担当者の方|Marketing staff
+何から始めて、どう報告するかを知りたい|Where do I start, and what do I report?
+日本で、どの媒体を使うか|Which channels to use in Japan
+したいことから選びます。全部を同時に始める必要はありません。|Choose by what you want to do. You don’t need to start them all at once.
+したいこと|What you want to do
+日本で使うおもな場所|Main channels in Japan
+探している人に見つけてもらう|Be found by people already searching
+Google検索、Yahoo!検索|Google Search, Yahoo! JAPAN Search
+お客さまが使う日本語の言葉|The Japanese words your customers use
+まだ知らない人に見てもらう|Reach people who don’t know you yet
+写真と動画で、使う場面が伝わるか|Whether your photos and videos show how it is used
+使った人から広めてもらう|Have users spread the word
+インフルエンサー、口コミ|Influencers, reviews
+広告だと分かる表示を入れているか|Whether posts are clearly labelled as ads
+インフルエンサーマーケティングとは|What is influencer marketing?
+ニュースとして知らせる|Announce it as news
+PR TIMESなどのプレスリリース|Press releases on PR TIMES and similar services
+新しい事実が、1つあるか|Whether you have at least one new fact to share
+会ったあとも、つながる|Stay in touch after the first contact
+LINE公式アカウント|LINE Official Account
+日本語で返事をする人がいるか|Who will reply in Japanese
+ネットで売る|Sell online
+Amazon、楽天市場、TikTok Shop、自社の店|Amazon, Rakuten Ichiba, TikTok Shop, your own store
+手数料と送料を引いて、利益が残るか|Whether a profit is left after fees and shipping
+TikTok Shopとは|What is TikTok Shop?
+日本で売る前に読む6本|Six articles to read before you sell in Japan
+MICHINARIが、海外の会社とすること|What MICHINARI does with overseas companies
+WEBマーケティングの戦略づくりだけをお手伝いします。|We help with one thing: your web marketing strategy for Japan.
+一緒に決めること|What we decide together
+だれに売るかを決める|Who to sell to
+何で選ばれるかを決める|Why they would choose you
+どこで売り、どこで知らせるかを決める|Where to sell, and where to be seen
+いくら使うかの目安を決める|Roughly how much to spend
+何から始めるかの順番を決める|What to do first, and in what order
+お受けしていないこと|What we don’t take on
+お店の出店と運営|Opening and running online stores
+ページや動画の制作|Producing pages or videos
+広告の設定と運用|Setting up and running ads
+輸入、在庫、発送|Importing, stock and shipping
+許可、届け出、税、契約の手続き|Permits, filings, tax and contracts
+海外の会社の方へ|For overseas companies
+だれに、どこで売るかの計画を、一緒につくります。|We plan with you who to sell to and where to sell.
+集客に使うお金、任せる相手、売上につながっているかの見方。経営者が決めることを、順番に案内します。|How much to spend, who to work with, and how to see if it leads to sales. A step-by-step guide to the decisions only an owner can make.
+経営者の方へ 使うお金と、任せる相手を決める|For business owners: decide the budget and who does the work
+＞ 経営者の方へ|> For business owners
+使うお金と、任せる相手を決める|Decide the budget, and who does the work
+広告の画面を覚える必要はありません。経営者が決めることだけを、順番に案内します。|You don’t need to learn the ad screens. We cover only the decisions an owner has to make, in order.
+よくある悩みと、答え|Common worries, and short answers
+いくら使えばいいか分からない|I don’t know how much to spend
+問い合わせ1件に使える金額を、利益から先に出します。|Start from your profit, and work out what you can afford per enquiry.
+任せてよい会社か、判断できない|I can’t tell if a company is safe to hire
+頼む前と契約の後に、確かめる質問を決めておきます。|Decide in advance what to ask before you sign and after you start.
+売上につながっているか見えない|I can’t see if it leads to sales
+問い合わせから受注までの、どこで止まっているかを数えます。|Count where things stop between the enquiry and the order.
+この順番で進める|Follow these steps
+直す所を1つ決める|Choose one thing to fix
+使える金額を出す|Work out what you can spend
+広告の数字の見方|How to read ad numbers
+社内に残す形を決める|Decide how to keep it in-house
+引き継ぎの進め方|How to hand over the work
+頼むことが決まっていなくても大丈夫です。相談は無料です。|It’s fine if you haven’t decided what to ask for. Talking to us is free.
+ほかの入口|Other starting points
+急にマーケティングの担当になった人へ。最初の30日にすること、画面の設定、上司に見せる数字を、順番に案内します。|For people suddenly put in charge of marketing. What to do in the first 30 days, how to set up the tools, and which numbers to show your manager.
+担当者の方へ 最初の30日にすることを決める|For marketing staff: plan your first 30 days
+＞ 担当者の方へ|> For marketing staff
+最初の30日で、することを決める|Plan your first 30 days
+急に担当になった人も、順番に読めば進められます。記事のページは、そのまま上司やお客さまに送れます。|Even if the job is new to you, read in order and you can move forward. You can send any article to your manager or client as it is.
+何から手をつければいいか分からない|I don’t know where to start
+最初の30日は、新しいことを増やさず、今の数字を集めます。|For the first 30 days, add nothing new. Collect the numbers you already have.
+言葉も、管理画面も分からない|The words and the screens make no sense to me
+用語集を横に開いて、設定の記事を上から順に進めます。|Keep the glossary open beside you, and work down the setup articles.
+上司に、何を報告すればいいか分からない|I don’t know what to report to my manager
+問い合わせの数と、1件にかかった費用から報告します。|Start with the number of enquiries, and the cost of each one.
+言葉を知る|Learn the words
+30日の予定を決める|Plan the 30 days
+画面を見られるようにする|Get access to the screens
+アカウントの権限のもらい方|How to be given account access
+数字を数える|Count the numbers
+日本で売れるかの確かめ方と、日本で使う媒体の選び方を、海外の会社に向けて順番に案内します。|A step-by-step guide for overseas companies: how to test demand in Japan, and how to choose the channels you use there.
+海外の会社の方へ 日本で売れるかを、先に確かめる|For overseas companies: find out first if it will sell in Japan
+＞ 海外の会社の方へ|> For overseas companies
+日本で売れるかを、先に確かめる|Find out first if it will sell in Japan
+会社をつくる前に、決められることがあります。確かめ方と媒体の選び方を、7つの言語で読めます。|There is a lot you can decide before you set up a company. Read how to test demand and choose channels, in seven languages.
+日本で売れるか分からない|We don’t know if it will sell in Japan
+日本語のページを1枚つくり、少ない広告費で反応を見ます。|Build one page in Japanese, and watch the response on a small ad budget.
+どの媒体を使えばいいか分からない|We don’t know which channels to use
+買う人が今どこを見ているかで選びます。下の表で比べられます。|Choose by where your buyers are looking now. The table below compares them.
+日本の会社に、何を聞かれるか分からない|We don’t know what a Japanese partner will ask
+日本で扱う会社が、仕入れの前に聞くことを先に用意します。|Prepare answers now to what Japanese distributors ask before they buy.
+日本で売る前の4つの順番|Four steps before you sell in Japan
+買う人を1つに決める|Choose one type of buyer
+だれの、どんな困りごとを助ける商品かを書く|Write down whose problem your product solves
+翻訳ではなく、日本の人に向けて書き直す|Rewrite it for people in Japan, don’t just translate
+問い合わせの数と、質問の中身を残す|Keep the number of enquiries, and what people asked
+始める前に決めた件数と比べる|Compare with the number you set at the start
+WEBマーケティングの戦略づくりだけをお手伝いします。決めた内容は、日本で実際に作業をする会社に、そのまま渡せる形にします。|We help with one thing: your web marketing strategy for Japan. We write it so you can hand it straight to the companies that will do the work in Japan.
+日本で売りたい商品について、話を聞かせてください|Tell us about the product you want to sell in Japan
+だれに、何を売りたいかが分かれば、相談を始められます。|If you know what you want to sell and to whom, we can start talking.
+日本での売り方を相談する|Talk to us about Japan
+海外の会社には、戦略づくりだけをお手伝いしています。|For companies outside Japan, we help with strategy only.
+運営：株式会社MICHINARI|Run by MICHINARI Inc.
+経営者の方へ|For business owners
+担当者の方へ|For marketing staff

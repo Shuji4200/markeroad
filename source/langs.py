@@ -13,7 +13,7 @@ LANGS=[dict(code='ja',tag='ja',name='日本語',short='日本語',width='full',f
        dict(code='zh',tag='zh-Hans',name='简体中文',short='简体',width='full',font='SC'),
        dict(code='vi',tag='vi',name='Tiếng Việt',short='VI',width='half')]
 JP=re.compile(r'[぀-ヿ一-鿿]');KANA=re.compile(r'[぀-ヺ]');LET=re.compile(r'[A-Za-z]{2}')
-CF=json.load(open('config.json'));OK=re.compile(r'MICHINARI|MarkeRoad|&gt;|（CC0）|（[\w.-]+\.(?:jp|com|org)）|'+re.escape(CF['name_en']))
+CF=json.load(open('config.json'));OK=re.compile(r'MICHINARI|&gt;|（CC0）|（[\w.-]+\.(?:jp|com|org)）|'+re.escape(CF['name_en']))
 MON='Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split()
 UI=['コピーしました','文を選んでコピーしてください','{n}件','1件','合うものがありません。言葉か条件を変えてください。','自動の切りかえを止める','自動の切りかえを始める','{n}問目がまだです。分からないときは「不明」を選んでください。','大きく止まっている所は見つかりませんでした','次に人を増やす準備ができています。見つけてもらう所を広げます。','2問中{n}問が「はい」','見つけてもらう','問い合わせにつなげる','受注につなげる','社内で続ける']
 

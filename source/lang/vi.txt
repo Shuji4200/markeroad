@@ -956,7 +956,7 @@ MICHINARIは、海外の会社との面談に同席し、日本語と英語の�
 食品では、国内で販売や営業に使わないことがはっきりしている場合などに届出がいらないとされています。大勢に無料で配る場合は届出がいります。くわしくはジェトロのページで確かめてください。|Với thực phẩm, thường không cần khai báo nếu rõ ràng không dùng để bán hoặc kinh doanh tại Nhật. Phát miễn phí cho nhiều người thì cần khai báo. Xem chi tiết trên trang của JETRO.
 出典（2026年12月27日に確認）|Nguồn (kiểm tra ngày 27/12/2026)
 名前の由来|Ý nghĩa tên gọi
-今までマーケティングをしてこなかった会社が、マーケティングの力で売上を上げていく。そこまでの「道筋」を、順番に示すメディアです。|MarkeRoad nghĩa là "con đường marketing". Trang này chỉ ra theo thứ tự con đường để một công ty chưa từng làm marketing tăng doanh số bằng sức mạnh của marketing.
+今までマーケティングをしてこなかった会社が、マーケティングの力で売上を上げていく。そこまでの「道筋」を、順番に示すメディアです。|{name} nghĩa là "con đường marketing". Trang này chỉ ra theo thứ tự con đường để một công ty chưa từng làm marketing tăng doanh số bằng sức mạnh của marketing.
 
 # メニューと診断
 記事|Bài viết
@@ -1074,7 +1074,7 @@ These changes also help the people who visit your page. They don’t guarantee t
 # 画面の短い文
 運営：株式会社MICHINARI 道筋事業部|Vận hành: Michisuji, bộ phận của MICHINARI
 道筋事業部|(bộ phận Michisuji)
-株式会社MICHINARIの中に事業部「道筋」があり、その中にあるメディアが「マーケの道筋」です。|Michisuji là một bộ phận của MICHINARI Inc., và MarkeRoad là trang nội dung của bộ phận này. "Michisuji" (道筋) trong tiếng Nhật nghĩa là lộ trình dẫn đến nơi cần đến.
+株式会社MICHINARIの中に事業部「道筋」があり、その中にあるメディアが「マーケの道筋」です。|Michisuji là một bộ phận của MICHINARI Inc., và {name} là trang nội dung của bộ phận này. "Michisuji" (道筋) trong tiếng Nhật nghĩa là lộ trình dẫn đến nơi cần đến.
 MICHINARI（日本語）|MICHINARI (tiếng Nhật)
 言語|Ngôn ngữ
 言語を選ぶ|Chọn ngôn ngữ
@@ -5118,3 +5118,117 @@ ROASとROI|ROAS và ROI
 自分でできること|Việc tự làm được
 タグの名前|Tên thẻ
 入力するもの|Cần nhập gì
+日本で売れるかの確かめ方と、日本で使う媒体の選び方を、海外の会社に向けて順番に伝えるメディアです。|Trang hướng dẫn công ty nước ngoài từng bước: cách kiểm tra sản phẩm có bán được ở Nhật không và cách chọn kênh phù hợp.
+マーケの道筋｜日本で売るためのマーケティング|{name} | Marketing để bán hàng tại Nhật
+日本で売れるかを、<br><em>先に確かめる。</em>|Có bán được ở Nhật không?<br><em>Hãy kiểm tra trước.</em>
+だれに売り、どの媒体を使うか。会社をつくる前に決めることを、順番に並べました。記事もひな形も、会員登録なしで読めます。|Bán cho ai, dùng kênh nào. Chúng tôi xếp theo thứ tự những điều cần quyết định trước khi lập công ty tại Nhật. Bài viết và mẫu đều miễn phí, không cần đăng ký.
+日本で売る順番を見る|Xem các bước
+あなたに合う入口|Chọn lối vào phù hợp với bạn
+立場によって、先に知りたいことはちがいます。近いものを選んでください。|Mỗi vai trò cần biết những điều khác nhau trước tiên. Hãy chọn mục gần với bạn nhất.
+海外の会社の方|Công ty nước ngoài
+日本で売れるか、どの媒体を使うかを知りたい|Muốn biết có bán được ở Nhật không và nên dùng kênh nào
+経営者の方|Chủ doanh nghiệp
+いくら使い、だれに任せるかを決めたい|Muốn quyết định chi bao nhiêu và giao cho ai
+担当者の方|Người phụ trách marketing
+何から始めて、どう報告するかを知りたい|Muốn biết bắt đầu từ đâu và báo cáo thế nào
+日本で、どの媒体を使うか|Dùng kênh nào tại Nhật
+したいことから選びます。全部を同時に始める必要はありません。|Chọn theo điều bạn muốn làm. Không cần bắt đầu tất cả cùng lúc.
+したいこと|Điều bạn muốn làm
+日本で使うおもな場所|Kênh chính tại Nhật
+探している人に見つけてもらう|Để người đang tìm kiếm tìm thấy bạn
+Google検索、Yahoo!検索|Google Tìm kiếm, Yahoo! JAPAN Tìm kiếm
+お客さまが使う日本語の言葉|Từ tiếng Nhật mà khách hàng dùng
+まだ知らない人に見てもらう|Tiếp cận người chưa biết đến bạn
+写真と動画で、使う場面が伝わるか|Ảnh và video có cho thấy cách dùng không
+使った人から広めてもらう|Để người đã dùng giới thiệu giúp
+インフルエンサー、口コミ|Influencer, đánh giá
+広告だと分かる表示を入れているか|Bài đăng có ghi rõ là quảng cáo không
+インフルエンサーマーケティングとは|Influencer marketing là gì
+ニュースとして知らせる|Thông báo như một tin tức
+PR TIMESなどのプレスリリース|Thông cáo báo chí trên PR TIMES và dịch vụ tương tự
+新しい事実が、1つあるか|Có ít nhất một thông tin mới không
+会ったあとも、つながる|Giữ liên lạc sau lần gặp đầu
+LINE公式アカウント|Tài khoản LINE Official
+日本語で返事をする人がいるか|Có người trả lời bằng tiếng Nhật không
+ネットで売る|Bán hàng trực tuyến
+Amazon、楽天市場、TikTok Shop、自社の店|Amazon, Rakuten Ichiba, TikTok Shop, cửa hàng của riêng bạn
+手数料と送料を引いて、利益が残るか|Còn lãi sau khi trừ phí và tiền vận chuyển không
+TikTok Shopとは|TikTok Shop là gì
+日本で売る前に読む6本|6 bài nên đọc trước khi bán tại Nhật
+MICHINARIが、海外の会社とすること|MICHINARI làm gì cùng công ty nước ngoài
+WEBマーケティングの戦略づくりだけをお手伝いします。|Chúng tôi chỉ hỗ trợ một việc: xây dựng chiến lược web marketing.
+一緒に決めること|Những điều cùng quyết định
+だれに売るかを決める|Bán cho ai
+何で選ばれるかを決める|Vì sao khách chọn bạn
+どこで売り、どこで知らせるかを決める|Bán ở đâu và quảng bá ở đâu
+いくら使うかの目安を決める|Chi khoảng bao nhiêu
+何から始めるかの順番を決める|Làm gì trước, theo thứ tự nào
+お受けしていないこと|Những việc chúng tôi không nhận
+お店の出店と運営|Mở và vận hành gian hàng
+ページや動画の制作|Làm trang web hoặc video
+広告の設定と運用|Cài đặt và chạy quảng cáo
+輸入、在庫、発送|Nhập khẩu, tồn kho, giao hàng
+許可、届け出、税、契約の手続き|Giấy phép, khai báo, thuế và hợp đồng
+海外の会社の方へ|Dành cho công ty nước ngoài
+だれに、どこで売るかの計画を、一緒につくります。|Cùng bạn lập kế hoạch bán cho ai và bán ở đâu.
+集客に使うお金、任せる相手、売上につながっているかの見方。経営者が決めることを、順番に案内します。|Chi bao nhiêu, giao cho ai và làm sao biết có tạo ra doanh thu. Hướng dẫn từng bước những điều chủ doanh nghiệp cần quyết định.
+経営者の方へ 使うお金と、任せる相手を決める|Dành cho chủ doanh nghiệp: quyết định ngân sách và người thực hiện
+＞ 経営者の方へ|> Dành cho chủ doanh nghiệp
+使うお金と、任せる相手を決める|Quyết định ngân sách và người thực hiện
+広告の画面を覚える必要はありません。経営者が決めることだけを、順番に案内します。|Bạn không cần học màn hình quảng cáo. Chúng tôi chỉ nói về những điều chủ doanh nghiệp phải quyết định, theo thứ tự.
+よくある悩みと、答え|Băn khoăn thường gặp và câu trả lời
+いくら使えばいいか分からない|Không biết nên chi bao nhiêu
+問い合わせ1件に使える金額を、利益から先に出します。|Tính từ lợi nhuận để biết có thể chi bao nhiêu cho mỗi lượt hỏi.
+任せてよい会社か、判断できない|Không biết công ty đó có đáng tin để giao việc không
+頼む前と契約の後に、確かめる質問を決めておきます。|Chuẩn bị sẵn câu hỏi cần xác nhận trước khi thuê và sau khi ký hợp đồng.
+売上につながっているか見えない|Không thấy được có tạo ra doanh thu hay không
+問い合わせから受注までの、どこで止まっているかを数えます。|Đếm xem từ lượt hỏi đến đơn hàng bị dừng ở bước nào.
+この順番で進める|Làm theo thứ tự này
+直す所を1つ決める|Chọn một điểm cần sửa
+使える金額を出す|Tính số tiền có thể chi
+広告の数字の見方|Cách đọc số liệu quảng cáo
+社内に残す形を決める|Quyết định cách giữ lại trong công ty
+引き継ぎの進め方|Cách bàn giao
+頼むことが決まっていなくても大丈夫です。相談は無料です。|Chưa quyết định cần nhờ gì cũng không sao. Tư vấn miễn phí.
+ほかの入口|Lối vào khác
+急にマーケティングの担当になった人へ。最初の30日にすること、画面の設定、上司に見せる数字を、順番に案内します。|Dành cho người đột nhiên phụ trách marketing. Việc cần làm trong 30 ngày đầu, cách cài đặt và số liệu cho cấp trên, theo thứ tự.
+担当者の方へ 最初の30日にすることを決める|Dành cho người phụ trách marketing: lên kế hoạch 30 ngày đầu
+＞ 担当者の方へ|> Dành cho người phụ trách marketing
+最初の30日で、することを決める|Lên kế hoạch cho 30 ngày đầu
+急に担当になった人も、順番に読めば進められます。記事のページは、そのまま上司やお客さまに送れます。|Dù mới nhận việc, bạn chỉ cần đọc theo thứ tự là làm được. Có thể gửi thẳng bài viết cho cấp trên hoặc khách hàng.
+何から手をつければいいか分からない|Không biết bắt đầu từ đâu
+最初の30日は、新しいことを増やさず、今の数字を集めます。|Trong 30 ngày đầu, đừng thêm việc mới. Hãy thu thập số liệu hiện có.
+言葉も、管理画面も分からない|Không hiểu thuật ngữ lẫn màn hình quản lý
+用語集を横に開いて、設定の記事を上から順に進めます。|Mở sẵn bảng thuật ngữ và làm theo các bài cài đặt từ trên xuống.
+上司に、何を報告すればいいか分からない|Không biết báo cáo gì với cấp trên
+問い合わせの数と、1件にかかった費用から報告します。|Bắt đầu báo cáo từ số lượt hỏi và chi phí cho mỗi lượt.
+言葉を知る|Hiểu thuật ngữ
+30日の予定を決める|Lên lịch 30 ngày
+画面を見られるようにする|Có quyền xem màn hình
+アカウントの権限のもらい方|Cách nhận quyền truy cập tài khoản
+数字を数える|Đếm số liệu
+日本で売れるかの確かめ方と、日本で使う媒体の選び方を、海外の会社に向けて順番に案内します。|Hướng dẫn từng bước cho công ty nước ngoài: cách kiểm tra sản phẩm có bán được ở Nhật không và cách chọn kênh tại Nhật.
+海外の会社の方へ 日本で売れるかを、先に確かめる|Dành cho công ty nước ngoài: kiểm tra trước xem có bán được ở Nhật không
+＞ 海外の会社の方へ|> Dành cho công ty nước ngoài
+日本で売れるかを、先に確かめる|Kiểm tra trước xem có bán được ở Nhật không
+会社をつくる前に、決められることがあります。確かめ方と媒体の選び方を、7つの言語で読めます。|Có nhiều điều quyết định được trước khi lập công ty. Đọc cách kiểm tra và cách chọn kênh bằng 7 ngôn ngữ.
+日本で売れるか分からない|Không biết có bán được ở Nhật không
+日本語のページを1枚つくり、少ない広告費で反応を見ます。|Làm một trang tiếng Nhật và xem phản ứng với ngân sách quảng cáo nhỏ.
+どの媒体を使えばいいか分からない|Không biết nên dùng kênh nào
+買う人が今どこを見ているかで選びます。下の表で比べられます。|Chọn theo nơi người mua đang xem. Bạn có thể so sánh trong bảng bên dưới.
+日本の会社に、何を聞かれるか分からない|Không biết đối tác Nhật sẽ hỏi gì
+日本で扱う会社が、仕入れの前に聞くことを先に用意します。|Chuẩn bị trước câu trả lời cho những điều nhà phân phối Nhật hỏi trước khi nhập hàng.
+日本で売る前の4つの順番|4 bước trước khi bán tại Nhật
+買う人を1つに決める|Chọn một nhóm người mua
+だれの、どんな困りごとを助ける商品かを書く|Viết ra sản phẩm giúp ai, giải quyết vấn đề gì
+翻訳ではなく、日本の人に向けて書き直す|Viết lại cho người Nhật, không chỉ dịch
+問い合わせの数と、質問の中身を残す|Ghi lại số lượt hỏi và nội dung câu hỏi
+始める前に決めた件数と比べる|So với con số đã đặt ra trước khi bắt đầu
+WEBマーケティングの戦略づくりだけをお手伝いします。決めた内容は、日本で実際に作業をする会社に、そのまま渡せる形にします。|Chúng tôi chỉ hỗ trợ xây dựng chiến lược web marketing. Nội dung được trình bày để bạn giao thẳng cho công ty thực hiện tại Nhật.
+日本で売りたい商品について、話を聞かせてください|Hãy kể về sản phẩm bạn muốn bán tại Nhật
+だれに、何を売りたいかが分かれば、相談を始められます。|Chỉ cần biết muốn bán gì, cho ai là có thể bắt đầu trao đổi.
+日本での売り方を相談する|Trao đổi về cách bán tại Nhật
+海外の会社には、戦略づくりだけをお手伝いしています。|Với công ty nước ngoài, chúng tôi chỉ hỗ trợ xây dựng chiến lược.
+運営：株式会社MICHINARI|Vận hành: MICHINARI Inc.
+経営者の方へ|Dành cho chủ doanh nghiệp
+担当者の方へ|Dành cho người phụ trách marketing
