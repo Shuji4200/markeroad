@@ -4168,3 +4168,953 @@ Using AI|Dùng AI
 Start here|Bắt đầu
 求人に書く仕事の中身を、現場の人から聞き取ります。|Lắng nghe nhân viên tại chỗ để biết cần viết gì trong tin tuyển dụng.
 8つの分野|8 lĩnh vực
+〔Googleビジネス/プロフィールとは？〕|〔Google Business/Profile là gì?〕
+Googleビジネスプロフィールとは？登録の方法と、口コミの頼み方|Google Business Profile là gì? Cách đăng ký và cách xin đánh giá
+本人の確認でつまずかない準備つき|Kèm phần chuẩn bị để không vướng ở bước xác minh
+〔GA4とは？/はじめての設定〕|〔GA4 là gì?/Thiết lập lần đầu〕
+GA4とは？はじめての設定方法と、最初に変える3つの設定|GA4 là gì? Cách thiết lập lần đầu và 3 cài đặt nên đổi trước
+画面の順番と、終わったかの確認表つき|Kèm thứ tự màn hình và bảng kiểm tra đã xong chưa
+広告を始める前の準備リスト。設定の日に止まらない5つのもの|Danh sách chuẩn bị trước khi chạy quảng cáo: 5 thứ để ngày thiết lập không bị dừng
+広告アカウントの権限の渡し方。パスワードを教えずに頼む方法|Cách cấp quyền tài khoản quảng cáo mà không cần đưa mật khẩu
+計測タグとコンバージョンとは？広告の成果を数えるしくみ|Thẻ đo lường và chuyển đổi là gì? Cách đếm kết quả quảng cáo
+ひな形をすべて見る（35点）|Xem tất cả mẫu (35)
+〔お金をかける前に/直す3つのこと〕|〔Trước khi chi tiền/3 việc cần sửa〕
+中小企業のデジタルマーケティング活用術。お金をかける前に直す3つと、90日の進め方|Digital marketing cho công ty nhỏ: 3 việc cần sửa trước khi chi tiền và kế hoạch 90 ngày
+困りごと別の選び方と、90日の計画表つき|Kèm cách chọn theo từng vấn đề và bảng kế hoạch 90 ngày
+〔広告を始める前の/準備リスト〕|〔Danh sách chuẩn bị/trước khi quảng cáo〕
+そのまま送れる準備の表つき|Kèm bảng chuẩn bị có thể gửi ngay
+〔広告アカウントの/権限の渡し方〕|〔Cách cấp quyền/tài khoản quảng cáo〕
+Google、Meta、TikTok、X、GA4の画面の場所つき|Kèm vị trí màn hình của Google, Meta, TikTok, X và GA4
+〔計測タグと/コンバージョンとは？〕|〔Thẻ đo lường và/chuyển đổi là gì?〕
+何を数えるかを決める表つき|Kèm bảng quyết định nên đếm gì
+〔Search Consoleとは？/登録の方法〕|〔Search Console là gì?/Cách đăng ký〕
+Search Consoleとは？登録の方法と、最初に見る所|Search Console là gì? Cách đăng ký và chỗ nên xem đầu tiên
+2つの登録の選び方と、確認表つき|Kèm cách chọn giữa 2 kiểu đăng ký và bảng kiểm tra
+〔はじめての用語集/30の言葉〕|〔Từ điển cơ bản/30 từ〕
+デジタルマーケティングの用語集。はじめての人のための30の言葉|Từ điển digital marketing: 30 từ cho người mới bắt đầu
+計算の例と、報告書の読み方の図つき|Kèm ví dụ tính toán và hình cách đọc báo cáo
+90日の計画を書く1枚|Một trang để viết kế hoạch 90 ngày
+【今の困りごと（1つだけ）】⏎・⏎⏎【先に直すこと（1〜30日）】⏎・地図の情報を直す人：⏎・返信の期限（例：その日のうち）：⏎・よくある質問を3つ：⏎⏎【試す方法（31〜60日。1つだけ）】⏎・方法：⏎・使うお金と時間：⏎⏎【見直し（61〜90日）】⏎・問い合わせの数（前 → 後）：⏎・続ける、直す、やめる：⏎・決める日と、決める人：|[Vấn đề hiện tại (chỉ 1)]⏎- ⏎⏎[Việc sửa trước (ngày 1 đến 30)]⏎- Người sửa thông tin bản đồ:⏎- Hạn trả lời (ví dụ: trong ngày):⏎- 3 câu hỏi thường gặp:⏎⏎[Cách sẽ thử (ngày 31 đến 60, chỉ 1)]⏎- Cách:⏎- Tiền và thời gian dùng:⏎⏎[Xem lại (ngày 61 đến 90)]⏎- Số liên hệ (trước → sau):⏎- Tiếp tục, sửa hay dừng:⏎- Ngày quyết định và người quyết định:
+広告を始める前の準備の表|Bảng chuẩn bị trước khi chạy quảng cáo
+【1. 目標】⏎・広告で増やしたいもの：⏎・1件に払ってよい金額：　　　円⏎⏎【2. 送る先のページ】⏎・URL：⏎・頼めること、値段の目安、問い合わせの方法がのっているか：⏎⏎【3. 数える設定】⏎・何を1件と数えるか：⏎・タグを入れる人：⏎⏎【4. アカウントと支払い】⏎・会社で使うメールアドレス：⏎・支払い方法と、名義：⏎・入れる人（会社の人を2人以上）：⏎⏎【5. 写真と文】⏎・使ってよい写真や動画の場所：⏎・使ってはいけない言葉：|[1. Mục tiêu]⏎- Muốn tăng gì nhờ quảng cáo:⏎- Số tiền có thể trả cho 1 lượt:       yên⏎⏎[2. Trang đích]⏎- URL:⏎- Có ghi việc nhận làm, giá tham khảo, cách liên hệ không:⏎⏎[3. Cài đặt đếm]⏎- Tính gì là 1 lượt:⏎- Người gắn thẻ:⏎⏎[4. Tài khoản và thanh toán]⏎- Email dùng ở công ty:⏎- Cách thanh toán và người đứng tên:⏎- Người vào được (ít nhất 2 người của công ty):⏎⏎[5. Ảnh và chữ]⏎- Nơi để ảnh và video được phép dùng:⏎- Từ không được dùng:
+権限を渡すときの連絡文|Tin nhắn khi cấp quyền
+〇〇様⏎⏎広告アカウントの権限をお渡しします。⏎パスワードはお送りしません。下の3つを教えてください。⏎⏎・招待を受け取るメールアドレス（またはビジネスのID）：⏎・担当される作業（設定する、数字を見る）：⏎・作業される方の人数：⏎⏎契約が終わる日に、権限を外します。⏎それまでに、設定の内容と数字を1枚にまとめてください。|Kính gửi 〇〇,⏎⏎Chúng tôi sẽ cấp quyền vào tài khoản quảng cáo.⏎Chúng tôi không gửi mật khẩu. Xin cho biết 3 điều sau.⏎⏎- Email nhận lời mời (hoặc ID doanh nghiệp):⏎- Việc phụ trách (thiết lập, hoặc xem số liệu):⏎- Số người sẽ làm:⏎⏎Vào ngày kết thúc hợp đồng, chúng tôi sẽ gỡ quyền.⏎Trước ngày đó, xin tóm tắt cài đặt và số liệu trên 1 trang.
+言葉を調べる|Tra từ
+はじめての用語集|Từ điển cơ bản
+中小企業のデジタルマーケティングは、広告やSNSより先に、地図の情報、返信の早さ、よくある質問の3つを直すところから始めます。どれもお金をかけずにできます。そのあとで、困りごとに合う方法を1つだけ選び、90日で続けるかを決めます。|Với công ty nhỏ, digital marketing bắt đầu bằng 3 việc cần sửa trước khi nghĩ đến quảng cáo hay mạng xã hội: thông tin trên bản đồ, tốc độ trả lời và câu hỏi thường gặp. Cả ba đều không tốn tiền. Sau đó, chọn đúng 1 cách hợp với vấn đề của mình và trong 90 ngày quyết định có tiếp tục hay không.
+何から始めればよいか分からない|Không biết bắt đầu từ đâu
+地図、返信、よくある質問の順に直す|Sửa theo thứ tự: bản đồ, trả lời, câu hỏi thường gặp
+担当が1人しかいない|Chỉ có 1 người phụ trách
+方法を1つにしぼり、週2時間で続ける|Chỉ giữ 1 cách, mỗi tuần làm 2 giờ
+前に試して、続かなかった|Đã thử nhưng không duy trì được
+やめる日を先に決めてから始める|Định trước ngày dừng rồi mới bắt đầu
+お金をかけずに先に直す3つの所|3 chỗ sửa trước mà không tốn tiền
+困りごとに合う方法の選び方|Cách chọn phương pháp hợp với vấn đề
+90日の進め方と、やめる目安|Cách đi trong 90 ngày và khi nào nên dừng
+うまくいかない原因は、方法を先に選ぶこと|Không hiệu quả vì chọn cách làm trước
+お金をかける前に、3つを直す|Sửa 3 việc trước khi chi tiền
+困りごとで、方法を1つ選ぶ|Chọn 1 cách theo vấn đề
+90日の進め方|Cách đi trong 90 ngày
+自分でする仕事と、頼む仕事|Việc tự làm và việc nhờ làm
+直す順番は、今の困りごとで決まる|Vấn đề hiện tại quyết định sửa gì trước
+今、いちばん困っていることは？|Hiện khó nhất là gì?
+見つけてもらえない|Khách không tìm thấy
+地図と検索から|Từ bản đồ và tìm kiếm
+問い合わせがない|Không có ai liên hệ
+よくある質問から|Từ câu hỏi thường gặp
+返信から|Từ việc trả lời
+今月の困りごとを、1つだけ選ぶ|Chỉ chọn 1 vấn đề của tháng này
+よくある始め方|Cách bắt đầu hay gặp
+起きること|Điều xảy ra
+先にすること|Việc làm trước
+SNSのアカウントをつくる|Tạo tài khoản mạng xã hội
+書くことがなくなり、止まる|Hết thứ để viết rồi dừng
+お客さまによく聞かれることを集める|Gom các câu khách hay hỏi
+クリックは増えるが、問い合わせがない|Lượt nhấp tăng nhưng không ai liên hệ
+送る先のページを直す|Sửa trang đích
+サイトを新しくする|Làm lại trang web
+きれいになったが、数が変わらない|Đẹp hơn nhưng con số không đổi
+どこで帰られているかを見る|Xem khách rời đi ở đâu
+地図の情報|Thông tin bản đồ
+営業時間、電話番号、写真を直します。すぐに終わり、近くの人に効きます。|Sửa giờ mở cửa, số điện thoại và ảnh. Làm nhanh và có tác dụng với người ở gần.
+返信の早さ|Tốc độ trả lời
+問い合わせに、その日のうちに返す決まりをつくります。返信のひな形を1つ用意します。|Đặt quy tắc trả lời trong ngày. Chuẩn bị 1 mẫu trả lời.
+電話で聞かれることを3つ選び、答えをサイトにのせます。|Chọn 3 điều khách hay hỏi qua điện thoại và đăng câu trả lời lên web.
+地図の直し方は、|Cách sửa thông tin bản đồ, xem_
+Googleビジネスプロフィールとは|Google Business Profile là gì
+最初の1本|Cách đầu tiên
+探している人に見つからない|Người đang tìm không thấy mình
+検索広告、地図|Quảng cáo tìm kiếm, bản đồ
+SNS、SNSの広告|Mạng xã hội, quảng cáo mạng xã hội
+Meta広告とは|Quảng cáo Meta là gì
+見積もりの返事が来ないとき|Khi báo giá không có phản hồi
+何が効いているか分からない|Không biết cái gì có hiệu quả
+数える設定|Cài đặt đếm
+計測タグとコンバージョンとは|Thẻ đo lường và chuyển đổi là gì
+90日で、直す、試す、決める|90 ngày: sửa, thử, quyết định
+直す|Sửa
+地図、返信、質問|Bản đồ, trả lời, câu hỏi
+1〜30日|Ngày 1 đến 30
+試す|Thử
+方法は1つだけ|Chỉ 1 cách
+31〜60日|Ngày 31 đến 60
+続ける、直す、やめる|Tiếp tục, sửa hay dừng
+61〜90日|Ngày 61 đến 90
+今日の日付から、90日後をカレンダーに書く|Ghi vào lịch ngày thứ 90 kể từ hôm nay
+3つを直し、問い合わせの数を数え始める|Sửa 3 việc và bắt đầu đếm số liên hệ
+毎週の数が、表に書いてある|Con số mỗi tuần đã ghi trong bảng
+方法を1つ試す|Thử 1 cách
+予算と担当が、途中で変わっていない|Ngân sách và người phụ trách không đổi giữa chừng
+前と後の数を比べる|So sánh con số trước và sau
+続ける、直す、やめるを決めた|Đã quyết định tiếp tục, sửa hay dừng
+日数は、毎週2時間を使えるときの、このメディアの目安です。|Số ngày là mức tham khảo của trang này, khi mỗi tuần dùng được 2 giờ.
+90日の計画をコピー|Sao chép kế hoạch 90 ngày
+社内でする|Tự làm trong công ty
+頼んでもよい|Có thể nhờ
+だれに売るか、いくらまで使うか|Bán cho ai, chi tối đa bao nhiêu
+決めるための材料づくり|Chuẩn bị tài liệu để quyết định
+つくること|Việc tạo ra
+お客さまの声、事例、写真の許可|Ý kiến khách, ví dụ, xin phép dùng ảnh
+ページ、広告の画像、動画|Trang web, ảnh quảng cáo, video
+続けること|Việc duy trì
+返信、数字の記録|Trả lời, ghi số liệu
+広告の調整、月の報告|Điều chỉnh quảng cáo, báo cáo tháng
+決めることまで任せると、契約が終わったあとに何も残りません。|Nếu giao cả việc quyết định, khi hết hợp đồng sẽ không còn lại gì.
+時間|Thời gian
+問い合わせへの返信も追いついていない|Trả lời liên hệ còn chưa kịp
+だれのための商品かを1文で言える|Nói được trong 1 câu sản phẩm dành cho ai
+何でもできます、と説明している|Giới thiệu là “việc gì cũng làm được”
+小さく試して、数で決めたい|Muốn thử nhỏ rồi quyết định bằng con số
+1か月で必ず結果がほしい|Nhất định phải có kết quả trong 1 tháng
+3つを直す所から、現場で一緒に進めます。返信のひな形と、毎週の数え方をつくり、90日後に社内の人だけで続けられる形にします。 FDMは、会社の中に入り、やり方を一緒につくって引き渡す仕事です。くわしくは|Cùng làm tại chỗ, bắt đầu từ việc sửa 3 điều. Tạo mẫu trả lời và cách đếm hằng tuần, để sau 90 ngày nhân viên tự làm tiếp được. FDM vào trong công ty, cùng xây cách làm rồi bàn giao. Chi tiết xem_
+広告を試すと決めたら、次は|Khi đã quyết định thử quảng cáo, hãy đọc_
+広告を始める前の準備リスト|Danh sách chuẩn bị trước khi chạy quảng cáo
+を読んでください。|.
+方法を3つ同時に始める|Bắt đầu 3 cách cùng lúc
+困りごとを1つ選び、方法も1つにする|Chọn 1 vấn đề và chỉ dùng 1 cách
+担当者に全部任せる|Giao hết cho người phụ trách
+使うお金と、やめる日は社長が決める|Giám đốc quyết định số tiền và ngày dừng
+1か月でやめる|Dừng sau 1 tháng
+90日の計画を先に書き、途中で変えない|Viết kế hoạch 90 ngày trước và không đổi giữa chừng
+最近のお客さま3人に、何で知ったかを聞く。|Hỏi 3 khách gần đây nhất xem họ biết đến mình từ đâu.
+90日の計画を書いた1枚と、問い合わせの数の記録。|Một trang kế hoạch 90 ngày và bản ghi số liên hệ.
+広告を出さなくても始められますか？|Không chạy quảng cáo có bắt đầu được không?
+始められます。地図の情報、返信の早さ、よくある質問のページは、お金をかけずに直せます。広告は、そのあとの方がむだになりにくくなります。|Được. Thông tin bản đồ, tốc độ trả lời và trang câu hỏi thường gặp đều sửa được mà không tốn tiền. Chạy quảng cáo sau đó sẽ ít lãng phí hơn.
+SNSは必ずいりますか？|Có bắt buộc phải làm mạng xã hội không?
+必ずではありません。お客さまがSNSで探さない仕事なら、検索と地図を先にします。最近のお客さま3人に、何で知ったかを聞いて決めます。|Không hẳn. Nếu khách không tìm loại dịch vụ này trên mạng xã hội thì làm tìm kiếm và bản đồ trước. Hỏi 3 khách gần đây nhất biết đến mình từ đâu rồi quyết định.
+社長がするのと、担当がするのと、どちらがいいですか？|Giám đốc làm hay nhân viên làm thì tốt hơn?
+決めるのは社長、続けるのは担当に分けます。担当だけに任せると、値段や事例を出してよいかの判断で止まります。|Chia ra: giám đốc quyết định, nhân viên duy trì. Nếu chỉ giao cho nhân viên, việc sẽ dừng ở những câu như có được đăng giá hay ví dụ không.
+＞ 中小企業のデジタルマーケティング活用術。お金をかける前に直す3つと、90日の進め方|> Digital marketing cho công ty nhỏ: 3 việc cần sửa trước khi chi tiền và kế hoạch 90 ngày
+広告を始める前にそろえるものは、目標、送る先のページ、数える設定、アカウントと支払い、写真と文の5つです。設定の日に止まる原因の多くは、画面の使い方ではなく、この5つが足りないことです。下の表を埋めて、担当者や代理店にそのまま送れます。|Trước khi chạy quảng cáo cần đủ 5 thứ: mục tiêu, trang đích, cài đặt đếm, tài khoản và thanh toán, ảnh và chữ. Ngày thiết lập bị dừng phần lớn không phải do cách dùng màn hình mà do thiếu một trong 5 thứ này. Điền bảng dưới đây rồi gửi ngay cho người phụ trách hoặc đại lý.
+広告の設定の日に、いつも止まる|Cứ đến ngày thiết lập quảng cáo là bị dừng
+5つのものを、前の週にそろえる|Chuẩn bị đủ 5 thứ từ tuần trước
+代理店に何を渡せばよいか分からない|Không biết đưa gì cho đại lý
+下の表を埋めて、そのまま送る|Điền bảng dưới đây rồi gửi luôn
+ページがまだない|Chưa có trang web
+広告より先に、1ページをつくる|Làm 1 trang trước khi quảng cáo
+広告を出す前にそろえる5つのもの|5 thứ cần đủ trước khi chạy quảng cáo
+足りないと、どこで困るか|Thiếu thì vướng ở đâu
+だれが用意するかの分け方|Phân công ai chuẩn bị
+足りないと、ここで止まる|Thiếu là dừng ở đây
+1. 目標は、数と金額で書く|1. Viết mục tiêu bằng số lượng và số tiền
+2. 送る先のページは、4つを見る|2. Kiểm tra 4 điểm ở trang đích
+3. 数える設定は、広告より先に入れる|3. Cài đặt đếm trước khi quảng cáo
+4. アカウントは、会社の名前で持つ|4. Tài khoản đứng tên công ty
+5. 写真と文は、使ってよいかを確かめる|5. Kiểm tra ảnh và chữ có được dùng không
+準備の表|Bảng chuẩn bị
+公開までの1週間|Tuần trước khi chạy
+5つがそろうと、広告は止まらない|Đủ 5 thứ thì quảng cáo không bị dừng
+広告を始められる|Có thể chạy quảng cáo
+1件の金額|Số tiền mỗi lượt
+送る先|Nơi dẫn đến
+支払いと権限|Thanh toán và quyền
+写真と文|Ảnh và chữ
+使う許可|Quyền sử dụng
+いちばん足りないものを、今週そろえる|Tuần này, chuẩn bị thứ đang thiếu nhất
+そろえるもの|Thứ cần chuẩn bị
+足りないと起きること|Thiếu thì sao
+だれが用意するか|Ai chuẩn bị
+よかったのかを、だれも判断できない|Không ai biết có tốt hay không
+社長か、責任者|Giám đốc hoặc quản lý
+送る先のページ|Trang đích
+クリックされても、問い合わせがない|Có người nhấp nhưng không ai liên hệ
+サイトの担当|Người phụ trách web
+どの広告から来たか分からない|Không biết đến từ quảng cáo nào
+サイトの担当か、つくった会社|Người phụ trách web hoặc công ty làm web
+アカウントと支払い|Tài khoản và thanh toán
+設定の日に、入れない|Ngày thiết lập không vào được
+経理と、広告の担当|Kế toán và người phụ trách quảng cáo
+ありもので出して、直しが増える|Dùng tạm thứ có sẵn nên phải sửa nhiều
+商品にくわしい人|Người hiểu rõ sản phẩm
+「知ってもらいたい」だけでは、設定の画面で選べません。「問い合わせを月に5件、1件1万円まで」のように書きます。金額の決め方は、|Chỉ viết “muốn được biết đến” thì không chọn được trên màn hình cài đặt. Hãy viết như “mỗi tháng 5 lượt liên hệ, tối đa 10.000 yên mỗi lượt”. Cách định số tiền, xem_
+広告と同じ言葉が、最初の画面にある|Màn hình đầu có cùng từ với quảng cáo
+頼めることと、値段の目安がのっている|Có ghi việc nhận làm và giá tham khảo
+スマホで、文字が読める大きさになっている|Chữ đủ lớn để đọc trên điện thoại
+問い合わせの方法が、すぐに見つかる|Dễ thấy cách liên hệ
+あとから入れても、前の分は数えられません。問い合わせの完了を1件と数える設定を、公開の前に試します。しくみは、|Cài sau thì không đếm được phần trước đó. Hãy đặt mỗi lần gửi liên hệ xong là 1 lượt và thử trước khi chạy. Cách hoạt động, xem_
+よい形|Nên làm
+さける形|Nên tránh
+持ち主|Chủ sở hữu
+会社で使うメールアドレス|Email dùng ở công ty
+担当者個人のアカウント|Tài khoản cá nhân của nhân viên
+会社のカードか、請求書|Thẻ công ty hoặc hóa đơn
+担当者の立てかえ|Nhân viên trả trước
+会社の人が2人以上|Ít nhất 2 người của công ty
+代理店の人だけ|Chỉ người của đại lý
+頼む会社には、パスワードではなく権限を渡します。方法は、|Cấp quyền cho công ty được thuê, không đưa mật khẩu. Cách làm, xem_
+広告アカウントの権限の渡し方|Cách cấp quyền tài khoản quảng cáo
+写っている人から、広告に使う許可をもらっている|Người trong ảnh đã đồng ý cho dùng trong quảng cáo
+ほかの会社の写真や、キャラクターを使っていない|Không dùng ảnh hay nhân vật của công ty khác
+「必ず」「日本一」など、証明できない言葉を使っていない|Không dùng từ không chứng minh được như “chắc chắn”, “số 1 Nhật Bản”
+健康、美容、お金の商品は、使えない表現を先に調べている|Với sản phẩm sức khỏe, làm đẹp, tài chính, đã tra trước cách nói không được phép
+業種によって決まりがちがいます。迷う言葉は、公開の前に専門家に確かめます。|Mỗi ngành có quy định khác nhau. Từ nào phân vân thì hỏi chuyên gia trước khi chạy.
+書けない所は「不明」と書いて進みます。不明が残った所が、最初の打ち合わせの議題になります。|Chỗ nào chưa viết được thì ghi “chưa rõ” rồi đi tiếp. Những chỗ đó là nội dung cho buổi họp đầu tiên.
+7日前|Trước 7 ngày
+準備の表を埋めて、関係する人に送る|Điền bảng chuẩn bị và gửi cho người liên quan
+5日前|Trước 5 ngày
+ページを直し、数える設定を入れる|Sửa trang và cài đặt đếm
+3日前|Trước 3 ngày
+自分で1回問い合わせて、数えられたかを見る|Tự gửi 1 liên hệ và xem có được đếm không
+前の日|Trước 1 ngày
+支払い方法と、出す地域をもう一度見る|Xem lại cách thanh toán và khu vực hiển thị
+公開の日|Ngày chạy
+審査に出し、カレンダーに日付を書く|Gửi duyệt và ghi ngày vào lịch
+準備の表を、担当者と一緒に埋めます。足りないページや写真は現場で集め、次からは社内だけで準備できる形にします。 FDMは、会社の中に入り、やり方を一緒につくって引き渡す仕事です。くわしくは|Cùng người phụ trách điền bảng chuẩn bị. Gom trang và ảnh còn thiếu tại chỗ, để lần sau công ty tự chuẩn bị được. FDM vào trong công ty, cùng xây cách làm rồi bàn giao. Chi tiết xem_
+へ進みます。|.
+公開の日に、カードの名義で止まる|Ngày chạy bị dừng vì tên trên thẻ
+経理の人に、1週間前に聞く|Hỏi kế toán trước 1 tuần
+広告とページの言葉がちがう|Quảng cáo và trang dùng từ khác nhau
+広告の見出しを、ページの最初にも入れる|Đặt tiêu đề quảng cáo ở đầu trang luôn
+数える設定を後回しにする|Để cài đặt đếm lại sau
+公開の前に、自分で1回問い合わせる|Tự gửi 1 liên hệ trước khi chạy
+下の表のうち、すぐ書ける所だけを5分で埋める。|Trong 5 phút, chỉ điền những chỗ viết được ngay trong bảng dưới đây.
+埋めた準備の表。次の広告でも、同じ表を使える。|Bảng chuẩn bị đã điền. Lần quảng cáo sau dùng lại được.
+全部そろうまで、始められませんか？|Phải đủ hết mới bắt đầu được sao?
+目標、送る先のページ、支払い方法、数える設定の4つは、なければ始められません。写真と文は、あとから足せます。|Không thể thiếu 4 thứ: mục tiêu, trang đích, cách thanh toán và cài đặt đếm. Ảnh và chữ có thể thêm sau.
+ホームページのトップに送ってもいいですか？|Dẫn về trang chủ được không?
+さけます。広告で見た内容が、すぐに見つからないからです。頼めること、値段の目安、問い合わせの方法がのったページに送ります。|Nên tránh, vì khách không thấy ngay điều đã xem trong quảng cáo. Hãy dẫn đến trang có việc nhận làm, giá tham khảo và cách liên hệ.
+予算はいくらから始めますか？|Nên bắt đầu với ngân sách bao nhiêu?
+1件の問い合わせに払える金額を先に決めます。その10倍ほどを、最初の30日で試す金額の目安にします。目安は、このメディアの考えです。|Trước hết định số tiền có thể trả cho 1 lượt liên hệ. Lấy khoảng 10 lần số đó làm mức thử trong 30 ngày đầu. Đây là mức tham khảo của trang này.
+＞ 広告を始める前の準備リスト。設定の日に止まらない5つのもの|> Danh sách chuẩn bị trước khi chạy quảng cáo: 5 thứ để ngày thiết lập không bị dừng
+広告アカウントは、パスワードを教えずに、相手のメールアドレスやビジネスのIDに権限を渡して使ってもらいます。だれが何をしたかが分かり、契約が終わったら、その人だけを外せます。自社の人を2人以上、管理者にしてから渡します。|Để người khác dùng tài khoản quảng cáo, đừng đưa mật khẩu mà hãy cấp quyền cho email hoặc ID doanh nghiệp của họ. Như vậy biết ai đã làm gì, và khi hết hợp đồng chỉ cần gỡ đúng người đó. Trước khi cấp, hãy để ít nhất 2 người của công ty làm quản trị.
+代理店にパスワードを聞かれた|Đại lý hỏi mật khẩu
+メールアドレスを聞き、権限を渡す|Hỏi email của họ rồi cấp quyền
+前の担当しか入れない|Chỉ người phụ trách cũ vào được
+会社の人を2人、管理者にする|Cho 2 người của công ty làm quản trị
+どの権限を選べばよいか分からない|Không biết chọn quyền nào
+相手の仕事に合う、いちばん小さい権限にする|Chọn quyền nhỏ nhất đủ cho việc của họ
+パスワードを教えずに、入れる人を増やす方法|Cách thêm người mà không đưa mật khẩu
+媒体ごとの画面の場所と、選ぶ権限|Vị trí trên từng nền tảng và quyền nên chọn
+契約が終わったときに外すもの|Cần gỡ gì khi hết hợp đồng
+パスワードを教えると困ること|Đưa mật khẩu thì gặp rắc rối gì
+渡す前の3つの準備|3 bước chuẩn bị trước khi cấp quyền
+Meta広告（Facebook、Instagram）|Quảng cáo Meta (Facebook, Instagram)
+TikTok広告とX広告|Quảng cáo TikTok và X
+計測の道具も、一緒に渡す|Cấp luôn quyền các công cụ đo lường
+契約が終わる日にすること|Việc làm vào ngày hết hợp đồng
+パスワードではなく、権限を渡す|Cấp quyền, đừng đưa mật khẩu
+パスワードを教える|Đưa mật khẩu
+権限を渡す|Cấp quyền
+作業した人|Ai đã làm
+分からない|Không biết
+人ごとに分かる|Biết từng người
+見せる範囲|Phạm vi được xem
+全部見える|Xem được hết
+仕事に合わせて選べる|Chọn được theo việc
+契約の終わり|Khi hết hợp đồng
+パスワードを変える|Phải đổi mật khẩu
+その人だけを外す|Chỉ gỡ người đó
+管理者の一覧を開き、知らない人がいないかを見る|Mở danh sách quản trị, xem có ai lạ không
+困ること|Rắc rối
+権限で渡すと|Nếu cấp quyền
+だれが変えたか分からない|Không biết ai đã thay đổi
+人ごとに記録が分かれる|Lịch sử ghi riêng từng người
+契約が終わったあとも入れる|Hết hợp đồng vẫn vào được
+その人の権限だけを外せる|Gỡ được quyền của riêng người đó
+支払いの情報まで見える|Thấy cả thông tin thanh toán
+見せる範囲を選べる|Chọn được phạm vi cho xem
+管理者の一覧を見て、会社の人が2人以上いるかを確かめます。|Xem danh sách quản trị, kiểm tra có ít nhất 2 người của công ty.
+相手の仕事を聞く|Hỏi họ sẽ làm việc gì
+設定をする人か、数字を見るだけの人かを聞きます。|Hỏi họ sẽ thiết lập hay chỉ xem số liệu.
+いちばん小さい権限を選ぶ|Chọn quyền nhỏ nhất
+足りなければ、あとから上げます。最初から管理者にはしません。|Thiếu thì nâng lên sau. Đừng cho làm quản trị ngay từ đầu.
+Google広告では、メールアドレスで招待する|Google Ads: mời bằng email
+アクセスとセキュリティ|Quyền truy cập và bảo mật
+招待|Mời
+承諾|Chấp nhận
+メールアドレス|Email
+頼む会社の担当者|Người phụ trách ở công ty được thuê
+権限|Quyền
+標準|Tiêu chuẩn
+管理者にする人|Người làm quản trị
+自社の2人だけ|Chỉ 2 người của công ty
+招待状を送信|Gửi lời mời
+相手の仕事を聞いてから、権限を選ぶ|Hỏi việc của họ rồi mới chọn quyền
+画面を開く|Mở màn hình
+「管理者」のメニューから「アクセスとセキュリティ」を開きます。|Từ menu “Quản trị”, mở “Quyền truy cập và bảo mật”.
+招待する|Mời
+＋を押し、相手のメールアドレスと、権限の種類を選びます。|Bấm +, nhập email của họ và chọn loại quyền.
+送る|Gửi
+「招待状を送信」を押します。相手が受けると使えます。|Bấm “Gửi lời mời”. Họ chấp nhận là dùng được.
+合う人|Hợp với ai
+管理者|Quản trị
+人を増やす、外す。すべての設定|Thêm, gỡ người. Mọi cài đặt
+自社の責任者|Người chịu trách nhiệm của công ty
+広告をつくる、直す|Tạo và sửa quảng cáo
+設定を頼む会社|Công ty được thuê thiết lập
+読み取り専用|Chỉ đọc
+広告と数字を見る|Xem quảng cáo và số liệu
+報告を受ける人|Người nhận báo cáo
+請求|Thanh toán
+支払いを見る、直す|Xem và sửa thanh toán
+経理の人|Kế toán
+メールのみ|Chỉ nhận email
+お知らせのメールを受け取る|Nhận email thông báo
+数字だけ知りたい人|Người chỉ cần biết số liệu
+アクセス権の種類（Google、英語）|Các loại quyền truy cập (Google, tiếng Anh)
+アクセスを管理する（Google、英語）|Quản lý quyền truy cập (Google, tiếng Anh)
+相手のIDを聞く|Hỏi ID của họ
+頼む会社の、ビジネスポートフォリオのIDを教えてもらいます。|Hỏi công ty được thuê ID danh mục kinh doanh của họ.
+パートナーに足す|Thêm làm đối tác
+自社のビジネス設定の「パートナー」から、相手のIDを入れます。|Trong cài đặt doanh nghiệp của mình, mở “Đối tác” và nhập ID của họ.
+渡すものを選ぶ|Chọn thứ cần chia sẻ
+広告アカウント、Facebookページ、Instagramのうち、いるものだけを選びます。|Chỉ chọn thứ cần: tài khoản quảng cáo, Trang Facebook hay Instagram.
+Metaの公式ヘルプは、ログインしないと細かい手順を読めません。上の手順は、公式の案内と、代理店向けの解説をもとにまとめました。画面の言葉がちがうときは、公式ヘルプを先に見てください。|Trợ giúp chính thức của Meta chỉ hiện các bước chi tiết sau khi đăng nhập. Các bước trên được tổng hợp từ hướng dẫn chính thức và một bài giải thích dành cho đại lý. Nếu chữ trên màn hình khác, hãy xem trợ giúp chính thức trước.
+パートナーに権限を渡す（Meta、英語）|Cấp quyền cho đối tác (Meta, tiếng Anh)
+パートナーの権限の解説（Chatfuel、英語）|Giải thích quyền đối tác (Chatfuel, tiếng Anh)
+開く場所|Mở ở đâu
+ビジネスセンターの「パートナー」|“Đối tác” trong Trung tâm kinh doanh
+ads.x.com の右上の、アカウントの名前|Tên tài khoản ở góc trên bên phải ads.x.com
+相手のビジネスセンターのID|ID Trung tâm kinh doanh của họ
+相手のXのユーザー名|Tên người dùng X của họ
+設定を頼む人|Người thiết lập
+オペレーター|Người vận hành
+広告マネージャー|Người quản lý quảng cáo
+数字を見るだけの人|Người chỉ xem số liệu
+アナリスト|Người phân tích
+キャンペーンアナリスト|Người phân tích chiến dịch
+気をつけること|Lưu ý
+相手が招待を受けるまで、使えない|Chưa chấp nhận lời mời thì chưa dùng được
+権限を渡せるのは、アカウント管理者だけ|Chỉ quản trị viên tài khoản mới cấp quyền được
+パートナーを追加する（TikTok、英語）|Thêm đối tác (TikTok, tiếng Anh)
+権限の種類（TikTok、英語）|Các loại quyền (TikTok, tiếng Anh)
+複数の人で使う（X、英語）|Dùng chung nhiều người (X, tiếng Anh)
+道具|Công cụ
+「管理」の「プロパティのアクセス管理」|“Quản lý quyền truy cập vào tài sản” trong “Quản trị”
+編集者|Người chỉnh sửa
+「設定」の「ユーザーと権限」|“Người dùng và quyền” trong “Cài đặt”
+フルユーザー|Người dùng toàn quyền
+Googleビジネスプロフィール|Google Business Profile
+設定の「ユーザーとアクセス権」|“Người dùng và quyền truy cập” trong cài đặt
+アクセス権の管理（Googleアナリティクス）|Quản lý quyền truy cập (Google Analytics)
+所有者、ユーザー、権限（Search Console）|Chủ sở hữu, người dùng và quyền (Search Console)
+オーナーと管理者（Googleビジネスプロフィール）|Chủ sở hữu và người quản lý (Google Business Profile)
+数字と設定の内容を、1枚で受け取る|Nhận số liệu và cài đặt trên 1 trang
+相手の権限を外す|Gỡ quyền của họ
+支払い方法が、自社のものになっているかを見る|Xem cách thanh toán có phải của công ty mình không
+自社の管理者が、2人とも入れるかを試す|Thử xem cả 2 quản trị của công ty có vào được không
+今だれが入れるかを一覧にするところから始めます。FDMも、パスワードではなく権限を受け取って作業し、終わる日に外してもらいます。 FDMは、会社の中に入り、やり方を一緒につくって引き渡す仕事です。くわしくは|Bắt đầu bằng việc lập danh sách ai đang vào được. FDM cũng nhận quyền chứ không nhận mật khẩu, và được gỡ quyền vào ngày kết thúc. FDM vào trong công ty, cùng xây cách làm rồi bàn giao. Chi tiết xem_
+頼む会社だけが管理者になる|Chỉ công ty được thuê làm quản trị
+自社の人を2人、先に管理者にする|Cho 2 người của mình làm quản trị trước
+全員を管理者にする|Cho tất cả làm quản trị
+見るだけの人は、読み取り専用にする|Người chỉ xem thì để quyền chỉ đọc
+契約のあとも、権限が残る|Hết hợp đồng vẫn còn quyền
+終わる日に外すと、カレンダーに書く|Ghi vào lịch: gỡ quyền vào ngày kết thúc
+広告アカウントを開き、管理者がだれかを見る。|Mở tài khoản quảng cáo và xem ai là quản trị.
+入れる人の一覧と、契約が終わる日にすることの表。|Danh sách người vào được, và bảng việc làm vào ngày hết hợp đồng.
+代理店のアカウントで広告を出してもらってもいいですか？|Để đại lý chạy bằng tài khoản của họ có được không?
+契約が終わったときに、過去の数字が残るかを先に聞きます。自社でアカウントを持ち、代理店に権限を渡す形なら、数字は自社に残ります。|Trước hết hãy hỏi khi hết hợp đồng có giữ được số liệu cũ không. Nếu công ty mình sở hữu tài khoản và cấp quyền cho đại lý thì số liệu ở lại với mình.
+前の担当が辞めて、だれも入れません。|Người phụ trách cũ nghỉ việc, không ai vào được.
+まず、その人に連絡して、権限を渡してもらいます。連絡できないときは、各社の公式の窓口に相談します。会社の書類を求められることがあります。|Trước hết liên hệ người đó để nhờ cấp quyền. Nếu không liên lạc được, hãy hỏi bộ phận hỗ trợ chính thức của nền tảng. Có thể họ yêu cầu giấy tờ công ty.
+管理者は、何人にすればいいですか？|Nên có mấy người quản trị?
+会社の人を2人以上にします。1人だけだと、辞めたときや、スマホをなくしたときに入れなくなります。|Ít nhất 2 người của công ty. Nếu chỉ có 1, khi người đó nghỉ việc hoặc mất điện thoại thì không vào được nữa.
+＞ 広告アカウントの権限の渡し方。パスワードを教えずに頼む方法|> Cách cấp quyền tài khoản quảng cáo mà không cần đưa mật khẩu
+コンバージョンとは、問い合わせ、予約、購入など、広告を見た人にしてほしい行動のことです。計測タグは、その行動が起きたことを広告の会社や解析の道具に知らせる、短い印です。サイトに一度入れると、どの広告から何件来たかを数えられます。|Chuyển đổi là hành động bạn muốn người xem quảng cáo thực hiện, như liên hệ, đặt chỗ, mua hàng. Thẻ đo lường là đoạn đánh dấu ngắn báo cho nền tảng quảng cáo hay công cụ phân tích biết hành động đó đã xảy ra. Gắn vào web một lần là đếm được mỗi quảng cáo mang lại bao nhiêu lượt.
+広告が効いているのか分からない|Không biết quảng cáo có hiệu quả không
+問い合わせの完了を数える|Đếm số liên hệ đã gửi xong
+タグを入れてと言われたが、意味が分からない|Được bảo gắn thẻ nhưng không hiểu là gì
+ページに入れる短い印だと考える|Hãy coi đó là một đoạn đánh dấu ngắn đặt vào trang
+数えた件数と、本当の件数が合わない|Số đếm không khớp số thật
+月に1回、受付の記録と見比べる|Mỗi tháng 1 lần so với sổ tiếp nhận
+コンバージョンと計測タグの意味|Chuyển đổi và thẻ đo lường nghĩa là gì
+何を数えるかの決め方|Cách quyết định đếm gì
+入れたあとに確かめること|Cần kiểm tra gì sau khi gắn
+どの困りごとを減らせるのか|Giảm được vấn đề nào
+数えられるまでの流れ|Quá trình để được đếm
+何を1件と数えるか|Tính gì là 1 lượt
+タグの種類と、入れる場所|Các loại thẻ và nơi gắn
+Google広告で、コードを書かずに数える|Đếm trong Google Ads mà không viết mã
+原因|Nguyên nhân
+数えると分かること|Đếm rồi thì biết được
+クリックまでしか見ていない|Chỉ xem đến lượt nhấp
+問い合わせになった広告|Quảng cáo nào mang lại liên hệ
+どの広告をやめるか決められない|Không quyết được nên dừng quảng cáo nào
+1件の費用が分からない|Không biết chi phí cho 1 lượt
+広告ごとの、1件の費用|Chi phí mỗi lượt của từng quảng cáo
+代理店の報告が正しいか分からない|Không biết báo cáo của đại lý có đúng không
+同じ数字を見ていない|Hai bên không nhìn cùng một con số
+受付の記録とのちがい|Chênh lệch với sổ tiếp nhận
+問い合わせが終わったページで、1件と数える|Tính 1 lượt ở trang hiện ra sau khi gửi liên hệ
+広告を押す|Nhấp quảng cáo
+検索やSNSから|Từ tìm kiếm hay mạng xã hội
+ページを見る|Xem trang
+タグが動く|Thẻ hoạt động
+問い合わせる|Gửi liên hệ
+フォームを送る|Gửi biểu mẫu
+完了のページ|Trang hoàn tất
+ここで1件と数える|Tính 1 lượt ở đây
+広告の画面|Màn hình quảng cáo
+件数と費用が出る|Hiện số lượt và chi phí
+自社のフォームに、完了のページがあるかを見る|Xem biểu mẫu của mình có trang hoàn tất không
+広告を押した人がサイトに来て、問い合わせを終えると、「ありがとうございました」のページが開きます。そのページのタグが動き、1件と記録されます。だれが押したかの名前は、ふつう記録されません。|Khi người nhấp quảng cáo vào web và gửi liên hệ xong, trang “Cảm ơn bạn” mở ra. Thẻ trên trang đó hoạt động và ghi 1 lượt. Tên người nhấp thường không được ghi lại.
+大事な1件は、いちばん最後の行動にする|Lượt quan trọng nên là hành động cuối cùng
+ページを見た|Xem trang
+1,000人|1.000 người
+数えると多すぎる|Đếm thì quá nhiều
+料金を見た|Xem giá
+300人|300 người
+フォームを開いた|Mở biểu mẫu
+60人|60 người
+問い合わせた|Đã liên hệ
+20件|20 lượt
+これを1件と数える|Tính cái này là 1 lượt
+数えるものを、1つか2つに決める|Chỉ chọn 1 hoặc 2 điều để đếm
+いちばん大事な1件|Lượt quan trọng nhất
+参考に見る行動|Hành động xem để tham khảo
+問い合わせの完了|Gửi liên hệ xong
+資料の請求、料金のページを見た|Xin tài liệu, xem trang giá
+予約の完了|Đặt chỗ xong
+地図や電話番号を押した|Bấm bản đồ hoặc số điện thoại
+通販|Cửa hàng online
+購入の完了|Mua hàng xong
+カートに入れた|Thêm vào giỏ
+応募の完了|Ứng tuyển xong
+仕事の説明を最後まで見た|Đọc hết mô tả công việc
+大事な1件は、1つか2つにします。ページを見ただけの人まで数えると、広告の自動の機能が、見るだけの人を集めてしまいます。|Chỉ nên có 1 hoặc 2 loại lượt quan trọng. Nếu đếm cả người chỉ xem trang, tính năng tự động của quảng cáo sẽ kéo về những người chỉ xem.
+だれが使うか|Ai dùng
+Googleタグ|Thẻ Google
+Google広告、GA4|Google Ads, GA4
+すべてのページに入れる|Gắn vào mọi trang
+Metaピクセル|Meta Pixel
+Facebook、Instagramの広告|Quảng cáo Facebook, Instagram
+TikTokピクセル|TikTok Pixel
+Googleタグマネージャー|Google Tag Manager
+タグが増えた会社|Công ty có nhiều thẻ
+いくつものタグを1か所で管理する|Quản lý nhiều thẻ ở 1 chỗ
+最初は、使う広告のタグだけで足ります。3つより増えたら、タグマネージャーでまとめると直しやすくなります。3つは、このメディアの目安です。|Lúc đầu chỉ cần thẻ của quảng cáo đang dùng. Khi có hơn 3 thẻ, gom vào Tag Manager sẽ dễ sửa hơn. Con số 3 là mức tham khảo của trang này.
+「目標」の「概要」で、コンバージョン アクションを作成します。|Trong “Mục tiêu”, mở “Tóm tắt” và tạo hành động chuyển đổi.
+サイトを調べる|Quét trang web
+サイトのドメインを入れて「スキャン」を押します。|Nhập tên miền của web và bấm “Quét”.
+ページで決める|Xác định theo trang
+「コードなしで自動的に作成する」を選び、完了のページのURLを入れます。|Chọn cách tạo tự động không cần mã và nhập URL trang hoàn tất.
+終える|Hoàn tất
+内容を見て「同意して完了」を押します。|Xem lại nội dung và bấm “Đồng ý và hoàn tất”.
+完了のページがないフォームでは、この方法は使えません。サイトをつくった会社に、完了のページをつくれるかを聞きます。|Biểu mẫu không có trang hoàn tất thì không dùng được cách này. Hãy hỏi công ty làm web xem có tạo được trang đó không.
+自分で1回問い合わせる|Tự gửi 1 liên hệ
+次の日までに、1件増えている|Đến hôm sau tăng thêm 1 lượt
+コンバージョンの「ステータス」|“Trạng thái” của chuyển đổi
+二重に数えていないか|Có bị đếm 2 lần không
+1回の問い合わせで、1件だけ増える|1 lần liên hệ chỉ tăng 1 lượt
+月に1回、受付の記録と比べる|Mỗi tháng 1 lần so với sổ tiếp nhận
+ちがいの理由を説明できる|Giải thích được lý do chênh lệch
+数字は、ぴったり同じにはなりません。記録を断る人や、別のスマホから問い合わせる人がいるからです。|Các con số sẽ không khớp hoàn toàn, vì có người từ chối ghi nhận, có người liên hệ bằng điện thoại khác.
+タグそのものは無料です。かかるのは、入れる人の時間です。頼むときは、「何を1件と数えるか」「入れたあとの試し方」「記録を残す場所」を見積もりに書いてもらいます。|Bản thân thẻ thì miễn phí. Cái tốn là thời gian của người gắn. Khi thuê, hãy yêu cầu ghi trong báo giá: “tính gì là 1 lượt”, “cách thử sau khi gắn” và “nơi lưu ghi chép”.
+何を1件と数えるかを、営業の人と一緒に決めます。受付の記録と見比べる表をつくり、毎月の確認を社内に残します。 FDMは、会社の中に入り、やり方を一緒につくって引き渡す仕事です。くわしくは|Cùng nhân viên bán hàng quyết định tính gì là 1 lượt. Làm bảng so với sổ tiếp nhận để công ty tự kiểm tra hằng tháng. FDM vào trong công ty, cùng xây cách làm rồi bàn giao. Chi tiết xem_
+次は、来た人の動きを見る|Tiếp theo, để xem khách làm gì trên web, hãy đọc_
+GA4とは|GA4 là gì
+を読むと、数字がつながります。|_để nối các con số lại.
+ページを見ただけで1件と数える|Chỉ xem trang cũng tính 1 lượt
+問い合わせの完了だけを数える|Chỉ đếm liên hệ đã gửi xong
+タグを2回入れて、件数が倍になる|Gắn thẻ 2 lần nên số lượt gấp đôi
+入れた場所を書き、1回だけ試す|Ghi lại nơi gắn và thử đúng 1 lần
+入れた人しか場所を知らない|Chỉ người gắn biết nó ở đâu
+入れた日、場所、入れた人を1枚に残す|Ghi ngày, nơi và người gắn trên 1 trang
+自分で問い合わせフォームを1回送り、完了のページが出るかを見る。|Tự gửi biểu mẫu liên hệ 1 lần và xem trang hoàn tất có hiện ra không.
+数えるものの一覧と、タグを入れた日と場所の記録。|Danh sách những gì được đếm, và ghi chép ngày, nơi gắn thẻ.
+タグを入れると、ページは壊れますか？|Gắn thẻ có làm hỏng trang không?
+決まった場所に入れれば、見た目は変わりません。心配なときは、入れる前の状態を残してから進めます。サイトをつくった会社に頼むのも安全です。|Gắn đúng chỗ thì giao diện không đổi. Nếu lo, hãy lưu lại trạng thái trước khi gắn. Nhờ công ty làm web cũng an toàn.
+電話の問い合わせも数えられますか？|Có đếm được liên hệ qua điện thoại không?
+スマホで電話番号を押した回数は数えられます。押したあとに話したかまでは分からないので、受けた電話の記録と合わせて見ます。|Đếm được số lần bấm vào số điện thoại trên di động. Nhưng không biết sau đó có nói chuyện hay không, nên hãy xem cùng sổ ghi cuộc gọi đến.
+個人の情報を集めることになりませんか？|Như vậy có thu thập thông tin cá nhân không?
+名前や電話番号を送らない設定で使います。そのうえで、アクセスの記録を使っていることを、サイトのプライバシーポリシーに書きます。書き方は専門家に確かめます。|Hãy dùng cài đặt không gửi tên hay số điện thoại. Đồng thời ghi trong chính sách quyền riêng tư của web rằng có dùng dữ liệu truy cập. Cách viết thì hỏi chuyên gia.
+＞ 計測タグとコンバージョンとは？広告の成果を数えるしくみ|> Thẻ đo lường và chuyển đổi là gì? Cách đếm kết quả quảng cáo
+GA4（Googleアナリティクス）とは、サイトに来た人の数、どこから来たか、どのページを見たかを記録する、無料の道具です。アカウントをつくり、サイトにタグを入れると、入れた日からの数字がたまります。広告を出す1か月前には入れておきます。|GA4 (Google Analytics) là công cụ miễn phí ghi lại có bao nhiêu người vào web, họ đến từ đâu và xem trang nào. Tạo tài khoản và gắn thẻ vào web thì số liệu tích lũy từ ngày đó. Hãy gắn ít nhất 1 tháng trước khi chạy quảng cáo.
+サイトを何人が見たか分からない|Không biết bao nhiêu người xem web
+GA4を入れて、30日ためる|Gắn GA4 và tích lũy 30 ngày
+入れたが、画面を開いていない|Đã gắn nhưng không mở ra xem
+月に1回、3つの数字だけを見る|Mỗi tháng 1 lần, chỉ xem 3 con số
+前の会社がつくったまま|Vẫn để nguyên như công ty trước làm
+会社の人が編集できるかを確かめる|Kiểm tra người của công ty có chỉnh sửa được không
+GA4で分かることと、分からないこと|GA4 cho biết gì và không cho biết gì
+アカウントづくりから、数え始めるまでの手順|Các bước từ tạo tài khoản đến khi bắt đầu đếm
+最初に変えておく3つの設定|3 cài đặt nên đổi trước
+GA4で分かること、分からないこと|Điều GA4 cho biết và không cho biết
+手順1：アカウントとプロパティをつくる|Bước 1: Tạo tài khoản và tài sản
+手順2：サイトをつなぐ|Bước 2: Kết nối web
+手順3：タグを入れる|Bước 3: Gắn thẻ
+キーイベントとコンバージョンのちがい|Sự kiện chính và chuyển đổi khác nhau thế nào
+月に1回、3つだけ見る|Mỗi tháng 1 lần, chỉ xem 3 điều
+来る前はSearch Console、来たあとはGA4|Trước khi đến: Search Console. Sau khi đến: GA4
+検索される|Khách tìm kiếm
+どんな言葉か|Bằng từ nào
+結果に出る|Hiện trong kết quả
+何回出たか|Hiện mấy lần
+サイトを見る|Xem trang web
+どのページか|Trang nào
+何件か|Bao nhiêu lượt
+2つを、同じ日に入れる|Cài cả 2 trong cùng một ngày
+分かる|Biết được
+来る前|Trước khi đến
+検索、広告、SNSなど、来た道|Đến từ đâu: tìm kiếm, quảng cáo, mạng xã hội
+検索された言葉のくわしい一覧|Danh sách chi tiết từ khách đã tìm
+来たあと|Sau khi đến
+見たページと、いた時間|Trang đã xem và thời gian ở lại
+その人の名前や会社名|Tên hay công ty của người đó
+完了した数|Số lượt hoàn tất
+受注になったか|Có thành đơn hàng không
+検索された言葉は、|Từ khách đã tìm, xem ở_
+で見ます。受注は、自社の記録で見ます。|. Đơn hàng thì xem sổ sách của công ty.
+会社で使うGoogleアカウント|Tài khoản Google dùng ở công ty
+サイトのURL|URL trang web
+サイトにタグを入れられる人。つくった会社か、自社の担当|Người gắn được thẻ vào web: công ty làm web hoặc người phụ trách của mình
+問い合わせの完了のページのURL|URL trang hoàn tất liên hệ
+始める|Bắt đầu
+analytics.google.com を開き、「測定を開始」を押します。|Mở analytics.google.com và bấm “Bắt đầu đo lường”.
+名前を入れる|Nhập tên
+アカウントには会社の名前、プロパティにはサイトの名前を入れます。|Tài khoản dùng tên công ty, tài sản dùng tên trang web.
+時間とお金の単位|Múi giờ và tiền tệ
+タイムゾーンは日本、通貨は日本円にします。|Nếu kinh doanh ở Nhật, chọn múi giờ Nhật Bản và tiền tệ là yên Nhật.
+仕事の種類|Loại hình kinh doanh
+業種と、会社の大きさ、使う目的を選びます。|Chọn ngành, quy mô công ty và mục đích sử dụng.
+最後に、利用規約が出ます。会社として同意してよい人が、読んでから進めます。|Cuối cùng sẽ hiện điều khoản dịch vụ. Người được phép đồng ý thay công ty hãy đọc rồi mới tiếp tục.
+ウェブを選ぶ|Chọn Web
+「データ ストリーム」で「ウェブ」を選びます。|Trong “Luồng dữ liệu”, chọn “Web”.
+URLを入れる|Nhập URL
+サイトのURLと、分かりやすい名前を入れます。|Nhập URL trang web và một tên dễ hiểu.
+そのまま進む|Giữ nguyên và tiếp tục
+「拡張計測機能」は、入れたままにします。|Để “Đo lường nâng cao” ở trạng thái bật.
+IDを控える|Ghi lại ID
+「G-」で始まる測定IDが出ます。|Hiện mã đo lường bắt đầu bằng “G-”.
+サイトの種類|Loại web
+入れ方|Cách gắn
+WordPress、Shopifyなど|WordPress, Shopify, v.v.
+設定の画面に、測定IDを入れる|Nhập mã đo lường ở màn hình cài đặt
+タグマネージャーを使っている|Đang dùng Tag Manager
+Googleタグとして、測定IDを足す|Thêm mã đo lường dưới dạng thẻ Google
+どちらでもない|Không thuộc hai loại trên
+タグを、すべてのページの head の始まりのすぐ後に入れる|Gắn thẻ ngay sau phần mở đầu head trên mọi trang
+記録が始まるまで、30分ほどかかることがあります。「リアルタイム」の画面を開き、自分のスマホでサイトを見て確かめます。|Có thể mất khoảng 30 phút mới bắt đầu ghi. Mở màn hình “Thời gian thực” và xem web bằng điện thoại của mình để kiểm tra.
+新しいサイトの設定を行う（Google）|Thiết lập cho trang web mới (Google)
+残す期間を、2か月から14か月に変える|Đổi thời gian giữ dữ liệu từ 2 tháng thành 14 tháng
+管理|Quản trị
+データの保持|Giữ lại dữ liệu
+保存|Lưu
+イベントデータの保持|Giữ lại dữ liệu sự kiện
+14か月|14 tháng
+変えられる人|Ai đổi được
+編集者より上の権限|Quyền từ Người chỉnh sửa trở lên
+入れた日のうちに、変えておく|Đổi ngay trong ngày gắn
+データを残す期間|Thời gian giữ dữ liệu
+「データの保持」|“Giữ lại dữ liệu”
+2か月を、14か月に変える|Đổi 2 tháng thành 14 tháng
+大事な行動|Hành động quan trọng
+「イベント」|“Sự kiện”
+問い合わせの完了に、キーイベントの印をつける|Đánh dấu việc gửi liên hệ xong là sự kiện chính
+「アクセス管理」|“Quản lý quyền truy cập”
+会社の人を2人以上、管理者にする|Cho ít nhất 2 người của công ty làm quản trị
+残す期間は、「データ探索」という、くわしく調べる画面に関係します。ふつうのレポートには影響しません。キーイベントの印は、つけた時からの分だけが数えられます。|Thời gian giữ dữ liệu liên quan đến “Khám phá”, màn hình phân tích chi tiết. Nó không ảnh hưởng báo cáo thông thường. Sự kiện chính chỉ được đếm từ lúc đánh dấu.
+データの保持（Google）|Giữ lại dữ liệu (Google)
+キーイベントの印をつける（Google）|Đánh dấu sự kiện chính (Google)
+キーイベントは、GA4の中で「大事」と印をつけた行動です。コンバージョンは、それをもとにGoogle広告で使う数です。数え方の設定がちがうので、2つの数字は同じにならないことがあります。|Sự kiện chính là hành động được đánh dấu “quan trọng” trong GA4. Chuyển đổi là con số dùng trong Google Ads dựa trên đó. Do cài đặt cách đếm khác nhau, hai con số có thể không bằng nhau.
+コンバージョンとキーイベント（Google）|Chuyển đổi và sự kiện chính (Google)
+リアルタイムの画面|Màn hình thời gian thực
+自分の訪問が出る|Hiện lượt truy cập của mình
+キーイベントが1件増える|Sự kiện chính tăng 1 lượt
+測定ID|Mã đo lường
+サイトに入れたものと同じ|Giống mã đã gắn trên web
+設定を頼まれた人は、アカウントの名前、測定ID、変えた設定の3つを担当者に返します。|Người được nhờ thiết lập gửi lại cho người phụ trách 3 điều: tên tài khoản, mã đo lường, cài đặt đã đổi.
+来た人の数。前の月と比べる|Số người đến. So với tháng trước
+どこから来たか。いちばん増えた道と、減った道を見る|Đến từ đâu. Xem nguồn tăng nhiều nhất và nguồn giảm
+問い合わせの数。多かったページを1つ見つける|Số liên hệ. Tìm 1 trang mang lại nhiều nhất
+最初の1か月は、数字を一緒に見る時間を週に1回つくります。見る所を3つにしぼり、社内の人が自分で気づける形にして渡します。 FDMは、会社の中に入り、やり方を一緒につくって引き渡す仕事です。くわしくは|Trong tháng đầu, mỗi tuần dành 1 buổi cùng xem số liệu. Thu gọn còn 3 chỗ cần xem, để nhân viên tự nhận ra thay đổi rồi mới bàn giao. FDM vào trong công ty, cùng xây cách làm rồi bàn giao. Chi tiết xem_
+入れたまま、見ていない|Gắn xong rồi không xem
+自分たちの訪問も数えている|Đếm cả lượt truy cập của chính mình
+社内からの訪問をのぞく設定を、担当に頼む|Nhờ người phụ trách cài đặt loại trừ truy cập nội bộ
+個人のアカウントでつくる|Tạo bằng tài khoản cá nhân
+会社で使うGoogleアカウントでつくる|Tạo bằng tài khoản Google của công ty
+「リアルタイム」の画面で、自分のスマホからの訪問が出るかを見る。|Mở màn hình “Thời gian thực” xem có hiện lượt truy cập từ điện thoại của mình không.
+アカウントの名前、入れる人、変えた設定の記録。|Ghi chép tên tài khoản, người vào được và cài đặt đã đổi.
+お金はかかりますか？|Có tốn tiền không?
+ふつうの会社は、無料の標準版で足ります。大きな会社向けに、有料の版があります。|Phần lớn công ty chỉ cần bản tiêu chuẩn miễn phí. Có bản trả phí cho công ty lớn.
+入れる前の数字も見られますか？|Có xem được số liệu trước khi gắn không?
+見られません。入れた日からの記録になります。広告を出す予定があるなら、1か月前には入れておきます。|Không. Chỉ ghi từ ngày gắn. Nếu định chạy quảng cáo, hãy gắn ít nhất 1 tháng trước.
+GA4とSearch Consoleは、どちらを先に入れますか？|Nên cài GA4 hay Search Console trước?
+同じ日に両方入れます。Search Consoleはサイトに来る前、GA4は来たあとを見る道具です。|Cài cả hai trong cùng ngày. Search Console để xem trước khi khách đến web, GA4 để xem sau khi khách đến.
+＞ GA4とは？はじめての設定方法と、最初に変える3つの設定|> GA4 là gì? Cách thiết lập lần đầu và 3 cài đặt nên đổi trước
+Search Consoleとは、Googleの検索で、自社のサイトがどう見られているかを調べる無料の道具です。検索された言葉、出た回数、押された回数、登録されていないページが分かります。サイトを加え、持ち主だと確かめると使えます。|Search Console là công cụ miễn phí cho biết trang web của bạn xuất hiện thế nào trên Google Tìm kiếm. Bạn thấy được từ khách đã tìm, số lần hiện, số lần được nhấp và trang nào chưa được lập chỉ mục. Thêm trang web và xác minh mình là chủ sở hữu là dùng được.
+検索に自社のページが出ない|Trang của mình không hiện khi tìm kiếm
+登録されているかを調べる|Kiểm tra đã được lập chỉ mục chưa
+どんな言葉で来ているか分からない|Không biết khách đến bằng từ nào
+検索された言葉の一覧を見る|Xem danh sách từ đã tìm
+新しいページを早く見つけてほしい|Muốn trang mới sớm được tìm thấy
+そのページの登録を頼む|Yêu cầu lập chỉ mục trang đó
+Search Consoleで分かること|Search Console cho biết gì
+登録と、持ち主の確認の方法|Cách đăng ký và xác minh chủ sở hữu
+登録した日にすることと、月に1回見る所|Việc làm trong ngày đăng ký và chỗ xem mỗi tháng 1 lần
+登録の方法は、2つから選ぶ|Chọn 1 trong 2 cách đăng ký
+登録の手順|Các bước đăng ký
+確認に使ったものは、消さない|Đừng xóa thứ đã dùng để xác minh
+登録した日にする3つのこと|3 việc làm trong ngày đăng ký
+月に1回、この順番で見る|Mỗi tháng 1 lần, xem theo thứ tự này
+検索に出てこない|Không hiện khi tìm kiếm
+ページのインデックス登録|Lập chỉ mục trang
+登録されていないページと、理由|Trang chưa được lập chỉ mục và lý do
+出ているのに、来ない|Có hiện nhưng không ai vào
+検索パフォーマンス|Hiệu suất
+出た回数と、押された割合|Số lần hiện và tỷ lệ được nhấp
+どんな人が来るか分からない|Không biết ai đang đến
+検索パフォーマンスの「クエリ」|“Cụm từ tìm kiếm” trong Hiệu suất
+検索された言葉|Từ khách đã tìm
+AIの答えに出ているか知りたい|Muốn biết có xuất hiện trong câu trả lời của AI không
+生成AIのレポート|Báo cáo AI tạo sinh
+AIによる概要とAIモードに出た回数|Số lần hiện trong Thông tin tổng quan do AI tạo và Chế độ AI
+表示回数、掲載順位、クリック数とは（Google）|Lượt hiển thị, vị trí và lượt nhấp là gì (Google)
+生成AIパフォーマンス レポート（Google）|Báo cáo hiệu suất AI tạo sinh (Google)
+ドメインの設定を直せるかで、方法を選ぶ|Chọn cách tùy theo có sửa được cài đặt tên miền không
+ドメインの設定（DNS）を直せますか|Có sửa được cài đặt tên miền (DNS) không?
+直せる|Sửa được
+ドメインで登録|Đăng ký theo miền
+サイトだけ直せる|Chỉ sửa được web
+URLプレフィックスで登録|Đăng ký theo tiền tố URL
+どちらも分からない|Không rõ cả hai
+つくった会社に聞く|Hỏi công ty làm web
+ドメインを買った会社の画面に入れるかを試す|Thử đăng nhập vào nơi đã mua tên miền
+ドメイン|Miền
+URLプレフィックス|Tiền tố URL
+入る範囲|Phạm vi
+www や http もまとめて全部|Tất cả, gồm cả www và http
+入れたURLで始まるページだけ|Chỉ các trang bắt đầu bằng URL đã nhập
+DNSの設定だけ|Chỉ qua cài đặt DNS
+ファイル、タグ、GA4などから選べる|Chọn được tệp, thẻ, GA4, v.v.
+ドメインの設定を直せる人がいる|Có người sửa được cài đặt tên miền
+サイトのファイルかタグだけ直せる|Chỉ sửa được tệp hoặc thẻ của web
+迷ったら、ドメインを選びます。あとからページやサイトが増えても、登録し直さずに済みます。|Nếu phân vân, chọn Miền. Sau này thêm trang hay web cũng không phải đăng ký lại.
+プロパティを追加する（Google）|Thêm tài sản (Google)
+開く|Mở
+Search Consoleに、会社で使うGoogleアカウントで入ります。|Vào Search Console bằng tài khoản Google của công ty.
+加える|Thêm
+「プロパティを追加」を押し、ドメインかURLプレフィックスを選びます。|Bấm “Thêm tài sản” và chọn Miền hoặc Tiền tố URL.
+印を受け取る|Nhận mã đánh dấu
+DNSに入れる文字か、確認用のファイルが出ます。|Bạn nhận được đoạn chữ để thêm vào DNS hoặc tệp xác minh.
+サイトに入れる|Đặt vào web
+ドメインを買った会社の画面か、サイトに、そのまま入れます。|Thêm nguyên như vậy ở nơi mua tên miền hoặc trên web.
+「確認」を押します。DNSは、反映に2、3日かかることがあります。|Bấm “Xác minh”. DNS có thể mất 2, 3 ngày mới có hiệu lực.
+すぐにできないときは、「後で確認」を選ぶと続きから始められます。|Nếu chưa làm ngay được, chọn “Xác minh sau” để lần sau làm tiếp.
+確かめ終わったあとも、DNSの文字やファイルは残します。Googleが時々見直すので、消すと持ち主と認められなくなります。サイトを新しくするときに消えやすいので、制作会社にも伝えます。|Xác minh xong vẫn giữ lại đoạn chữ DNS hoặc tệp đó. Google thỉnh thoảng kiểm tra lại, nếu bị xóa bạn sẽ không còn được công nhận là chủ sở hữu. Khi làm lại web rất dễ bị mất, nên hãy báo cả công ty làm web.
+サイトの所有権を確認する（Google）|Xác minh quyền sở hữu trang web (Google)
+サイトマップを送る|Gửi sơ đồ trang web
+「サイトマップ」に、ページの一覧のURLを入れて送ります。小さなサイトでは、なくても困りません。|Trong “Sơ đồ trang web”, nhập URL danh sách trang rồi gửi. Web nhỏ không có cũng không sao.
+大事なページを調べる|Kiểm tra trang quan trọng
+上の窓にURLを入れます。登録されていなければ「インデックス登録をリクエスト」を押します。|Nhập URL vào ô phía trên. Nếu chưa được lập chỉ mục, bấm “Yêu cầu lập chỉ mục”.
+人を足す|Thêm người
+「設定」の「ユーザーと権限」で、会社の人を足します。|Thêm người của công ty trong “Cài đặt”, mục “Người dùng và quyền”.
+頼んでも、必ず登録されるわけではありません。1日で済むことも、1、2週間かかることもあります。数字が出るまでにも、数日かかります。|Yêu cầu không có nghĩa là chắc chắn được lập chỉ mục. Có khi 1 ngày, có khi 1, 2 tuần. Số liệu cũng mất vài ngày mới hiện.
+サイトマップを管理する（Google）|Quản lý sơ đồ trang web (Google)
+URL検査ツール（Google）|Công cụ kiểm tra URL (Google)
+止まっている所で、直すことが決まる|Khách dừng ở đâu thì sửa ở đó
+出た回数|Số lần hiện
+押された数|Số lần nhấp
+直すこと|Cần sửa gì
+見つからない|Không thấy
+少ない|Ít
+ページをつくる|Làm trang
+選ばれない|Không được chọn
+多い|Nhiều
+題名を直す|Sửa tiêu đề
+決まらない|Chưa quyết
+中身を足す|Bổ sung nội dung
+出た回数がいちばん多い言葉を、1つ選ぶ|Chọn 1 từ có số lần hiện nhiều nhất
+見た結果|Kết quả thấy được
+考えられる理由|Lý do có thể
+出た回数が少ない|Ít được hiện
+その言葉のページがない|Không có trang cho từ đó
+お客さまの言葉で、1ページつくる|Làm 1 trang bằng lời của khách
+出ているが、押されない|Có hiện nhưng không được nhấp
+題名で内容が伝わらない|Tiêu đề không cho biết nội dung
+題名に、答えと相手を入れる|Đưa câu trả lời và đối tượng vào tiêu đề
+押されているが、問い合わせがない|Được nhấp nhưng không ai liên hệ
+ページの中身が足りない|Trang thiếu nội dung
+料金の目安と、頼み方を足す|Thêm giá tham khảo và cách đặt
+持ち主の確認|Xác minh chủ sở hữu
+「確認済み」になっている|Hiện “Đã xác minh”
+大事なページ|Trang quan trọng
+「URLはGoogleに登録されています」と出る|Hiện “URL nằm trên Google”
+設定を頼まれた人は、確かめた方法と、消してはいけないものを担当者に返します。|Người được nhờ thiết lập báo lại cho người phụ trách cách đã xác minh và thứ không được xóa.
+検索された言葉と、営業で聞かれる言葉を並べるところから始めます。足りないページを一緒につくり、月に1回の見直しを社内に残します。 FDMは、会社の中に入り、やり方を一緒につくって引き渡す仕事です。くわしくは|Bắt đầu bằng việc đặt từ khách tìm kiếm cạnh những câu nhân viên bán hàng hay được hỏi. Cùng làm các trang còn thiếu và để lại việc xem lại mỗi tháng 1 lần cho công ty. FDM vào trong công ty, cùng xây cách làm rồi bàn giao. Chi tiết xem_
+AIの答えに出る準備は、|Cách chuẩn bị để xuất hiện trong câu trả lời của AI, xem_
+AI検索対策とは|Tối ưu cho tìm kiếm AI là gì
+確認用のファイルを消す|Xóa tệp xác minh
+消してはいけないものとして、制作会社にも伝える|Báo cả công ty làm web rằng không được xóa
+毎日順位を見て、一喜一憂する|Ngày nào cũng xem thứ hạng rồi vui buồn theo
+月に1回、28日分をまとめて見る|Mỗi tháng 1 lần, xem gộp 28 ngày
+全部のページの登録を頼む|Yêu cầu lập chỉ mục mọi trang
+大事なページから、1つずつ頼む|Yêu cầu từng trang một, trang quan trọng trước
+検索の窓に「site:自社のURL」と入れて、出るページの数を見る。|Gõ “site:URL của công ty” vào ô tìm kiếm và xem có bao nhiêu trang hiện ra.
+確認の方法と、消してはいけないファイルや設定の記録。|Ghi chép cách xác minh và các tệp, cài đặt không được xóa.
+登録すると、検索の順位は上がりますか？|Đăng ký thì thứ hạng tìm kiếm có tăng không?
+上がりません。今の状態を知るための道具です。どの言葉で見られ、どこで止まっているかが分かるので、直す順番を決められます。|Không. Đây là công cụ để biết tình trạng hiện tại. Bạn thấy mình hiện với từ nào và khách dừng ở đâu, nên quyết được sửa gì trước.
+無料で使えます。Googleアカウントがいります。|Miễn phí. Cần có tài khoản Google.
+AIの答えに出た回数も分かりますか？|Có biết được số lần xuất hiện trong câu trả lời của AI không?
+分かります。Google検索のAIによる概要とAIモードについて、出た回数を見られるレポートがあります。ChatGPTなど、ほかのAIの分は入りません。|Có. Có báo cáo cho xem số lần hiện trong Thông tin tổng quan do AI tạo và Chế độ AI của Google Tìm kiếm. Không gồm các AI khác như ChatGPT.
+＞ Search Consoleとは？登録の方法と、最初に見る所|> Search Console là gì? Cách đăng ký và chỗ nên xem đầu tiên
+Googleビジネスプロフィールとは、Googleの検索と地図に、会社や店の名前、営業時間、電話番号、写真、口コミを出す無料のしくみです。登録したあと、本人の確認が終わると、情報を自分で直せます。近くのお客さまが来る店や、訪問する仕事に向いています。|Google Business Profile là dịch vụ miễn phí giúp hiện tên công ty hoặc cửa hàng, giờ mở cửa, số điện thoại, ảnh và đánh giá trên Google Tìm kiếm và Maps. Sau khi đăng ký và xác minh, bạn tự sửa thông tin được. Hợp với cửa hàng có khách ở gần và dịch vụ đến tận nơi.
+地図で探しても、自社が出ない|Tìm trên bản đồ không thấy mình
+登録して、本人の確認をする|Đăng ký và xác minh
+営業時間がまちがっている|Giờ mở cửa bị sai
+自社で管理できるようにして直す|Nhận quyền quản lý rồi sửa
+悪い口コミがついた|Bị đánh giá xấu
+落ち着いて、事実と対応を返事に書く|Bình tĩnh trả lời: sự thật và cách đã xử lý
+地図と検索に、会社の情報を出すしくみ|Cách đưa thông tin công ty lên bản đồ và tìm kiếm
+登録と、本人の確認の進め方|Cách đăng ký và xác minh
+口コミの頼み方で、してはいけないこと|Điều không được làm khi xin đánh giá
+順番は、3つのことで決まる|Thứ tự do 3 điều quyết định
+本人の確認で、つまずかない準備|Chuẩn bị để xác minh không bị vướng
+最初に入れる5つ|5 điều cần nhập trước
+口コミの頼み方|Cách xin đánh giá
+近くの人に見つからない|Người ở gần không thấy mình
+地図に登録がない|Chưa đăng ký trên bản đồ
+登録して、業種と地域を入れる|Đăng ký, nhập ngành nghề và khu vực
+来たら閉まっていた、と言われる|Khách nói “đến nơi thì đóng cửa”
+営業時間が古い|Giờ mở cửa đã cũ
+休みの日まで、自分で直す|Tự sửa, kể cả ngày nghỉ
+ほかの店と比べられて負ける|Bị thua khi so với cửa hàng khác
+写真と口コミが少ない|Ít ảnh và đánh giá
+店の様子と、返事を見せる|Cho xem không gian cửa hàng và cách trả lời
+近くて、内容が合い、知られている店が出やすい|Cửa hàng gần, đúng nhu cầu và được biết đến sẽ dễ hiện
+関連性|Mức độ liên quan
+距離|Khoảng cách
+知名度|Mức độ nổi bật
+地図で見つかる|Được thấy trên bản đồ
+探した言葉に合う|Đúng từ khách tìm
+探した人から近い|Gần người tìm
+口コミやサイトがある|Có đánh giá và web
+業種とサービスの説明を、今日見直す|Hôm nay xem lại ngành nghề và mô tả dịch vụ
+決まり方|Cách quyết định
+探した言葉と、店の内容が合うか|Nội dung cửa hàng có đúng với từ khách tìm không
+業種とサービスをくわしく書く|Ghi rõ ngành nghề và dịch vụ
+探した人から近いか|Có gần người tìm không
+住所を正しくする。距離は変えられない|Ghi đúng địa chỉ. Khoảng cách thì không đổi được
+どれだけ知られているか|Được biết đến nhiều hay ít
+口コミに返事をし、サイトも整える|Trả lời đánh giá và chỉnh trang web
+お金を払って、この順番を上げることはできません。|Không thể trả tiền để được xếp cao hơn.
+ローカル検索のランキングを改善するヒント（Google）|Mẹo cải thiện thứ hạng tìm kiếm địa phương (Google)
+地図で調べる|Tìm trên bản đồ
+自社の名前が、もう出ているかを見ます。|Xem tên công ty mình đã có sẵn chưa.
+出ていたら|Nếu đã có
+「ビジネス オーナーですか？」を押し、管理を始めます。|Bấm “Bạn sở hữu doanh nghiệp này?” và bắt đầu quản lý.
+出ていなければ|Nếu chưa có
+business.google.com/add を開き、名前、業種、住所を入れます。|Mở business.google.com/add và nhập tên, ngành nghề, địa chỉ.
+本人の確認をする|Xác minh
+画面に出た方法で進めます。方法は、Googleが決めます。|Làm theo cách hiện trên màn hình. Google quyết định cách nào.
+プロフィールを追加、確認する（Google）|Thêm hoặc xác nhận hồ sơ (Google)
+準備しておくこと|Cần chuẩn bị gì
+電話、メール|Điện thoại, email
+その番号やアドレスを、すぐに受け取れる人が操作する|Để người nhận được ngay cuộc gọi hoặc email đó thao tác
+外の看板や道、仕事の道具、かぎを開ける所を、続けて写せるようにする|Sẵn sàng quay liền một mạch: biển hiệu và đường bên ngoài, dụng cụ làm việc, chỗ mở khóa cửa
+ビデオ通話|Gọi video
+営業時間の中で、店にいる日に始める|Bắt đầu trong giờ mở cửa, vào ngày có mặt ở cửa hàng
+はがき|Bưu thiếp
+届くまで、名前と住所を変えない|Chưa nhận được thì đừng đổi tên và địa chỉ
+審査は、5営業日ほどかかります。はがきは、ふつう14日以内に届き、30日で使えなくなります。確認の番号は、だれにも教えません。Googleから聞かれることもありません。|Xét duyệt mất khoảng 5 ngày làm việc. Bưu thiếp thường đến trong 14 ngày và mã hết hạn sau 30 ngày. Đừng cho ai biết mã xác minh. Google cũng không hỏi mã này.
+オーナー確認を行う（Google）|Xác minh doanh nghiệp (Google)
+営業時間と、休みの日|Giờ mở cửa và ngày nghỉ
+業種。いちばん近いものを1つ目にする|Ngành nghề. Đặt loại gần nhất lên đầu
+電話番号と、サイトのURL|Số điện thoại và URL trang web
+外の看板、入り口、中の様子、仕事の写真|Ảnh biển hiệu, lối vào, bên trong và công việc
+頼めることと、値段の目安|Việc nhận làm và giá tham khảo
+してよいこと|Được làm
+してはいけないこと|Không được làm
+使った人に、QRコードやリンクを渡す|Đưa mã QR hoặc đường dẫn cho người đã dùng
+割引や品物と引きかえに頼む|Xin đánh giá để đổi lấy giảm giá hay quà
+思ったとおりに書いてもらう|Nhờ khách viết đúng như mình nghĩ
+高い点をつけるように頼む|Xin cho điểm cao
+悪い口コミ|Đánh giá xấu
+事実と、直したことを返事に書く|Trả lời: sự thật và điều đã sửa
+お金やサービスで、消してもらう|Trả tiền hay tặng dịch vụ để nhờ xóa
+割引と引きかえの口コミは、Googleの決まりで禁止されています。日本の法律でも、広告だと分からない投稿の問題になることがあります。|Quy định của Google cấm đánh giá để đổi lấy giảm giá. Theo luật Nhật, bài đăng không cho biết là quảng cáo cũng có thể bị coi là vi phạm.
+クチコミを増やすためのヒント（Google）|Mẹo để có thêm đánh giá (Google)
+口コミは、頼んでよい。お礼と引きかえにしない|Được xin đánh giá, nhưng không đổi lấy quà
+してはいけない|Không được
+してよい|Được
+割引と引きかえ|Đổi lấy giảm giá
+QRコードを渡す|Đưa mã QR
+高い点を頼む|Xin điểm cao
+思ったとおりに書く|Viết đúng như nghĩ
+お金で消す|Trả tiền để xóa
+返事を書く|Viết trả lời
+会計のときに渡す、QRコードを用意する|Chuẩn bị mã QR để đưa lúc tính tiền
+お客さま|Khách hàng
+近くから来る、または訪問する|Đến từ gần, hoặc mình đến tận nơi
+全国に、ネットだけで売る|Chỉ bán online trên cả nước
+情報|Thông tin
+営業時間を直す人が決まっている|Đã định ai sửa giờ mở cửa
+休みがよく変わり、だれも直さない|Ngày nghỉ hay đổi mà không ai sửa
+登録も、使うことも無料です。かかるのは、写真を足し、口コミに返事をする時間です。月に1時間ほどを、このメディアでは目安にしています。|Đăng ký và sử dụng đều miễn phí. Cái tốn là thời gian thêm ảnh và trả lời đánh giá. Trang này lấy mức khoảng 1 giờ mỗi tháng làm tham khảo.
+写真を撮る日と、口コミに返事をする人を一緒に決めます。返事の型を3つつくり、店の人だけで続けられる形にします。 FDMは、会社の中に入り、やり方を一緒につくって引き渡す仕事です。くわしくは|Cùng quyết định ngày chụp ảnh và người trả lời đánh giá. Tạo 3 mẫu trả lời để nhân viên cửa hàng tự làm tiếp được. FDM vào trong công ty, cùng xây cách làm rồi bàn giao. Chi tiết xem_
+店に来た人にまた来てもらう方法は、|Cách để khách đã đến quay lại, xem_
+の「一度きりで終わる」で説明しています。|, mục “Mua một lần rồi thôi”.
+会社の名前に、宣伝の言葉を足す|Thêm từ quảng cáo vào tên công ty
+看板と同じ名前だけを入れる|Chỉ ghi đúng tên trên biển hiệu
+はがきを待つ間に、住所を直す|Sửa địa chỉ khi đang chờ bưu thiếp
+確認が終わってから直す|Xác minh xong mới sửa
+悪い口コミに、怒って返す|Trả lời đánh giá xấu khi đang giận
+1日おいて、別の人に読んでもらってから返す|Để qua 1 ngày, nhờ người khác đọc rồi mới trả lời
+自社の名前をGoogleマップで調べ、営業時間が正しいかを見る。|Tìm tên công ty trên Google Maps và xem giờ mở cửa có đúng không.
+入れる人の一覧と、口コミへの返事の型。|Danh sách người vào được và mẫu trả lời đánh giá.
+店がない会社でも登録できますか？|Công ty không có cửa hàng có đăng ký được không?
+お客さまの所へ行って仕事をする会社は、登録できます。インターネットだけで商売をしていて、お客さまと直接会わない会社は対象になりません。|Công ty đến tận nơi khách để làm việc thì đăng ký được. Công ty chỉ bán trên mạng, không gặp khách trực tiếp thì không thuộc đối tượng.
+お金を払えば、上に出ますか？|Trả tiền có được lên trên không?
+出ません。Googleは、順位を上げるためのお金は受け取らないと案内しています。「必ず1位にします」という営業には気をつけます。|Không. Google cho biết không nhận tiền để nâng thứ hạng. Hãy cẩn thận với lời chào hàng “chắc chắn lên số 1”.
+悪い口コミは消せますか？|Có xóa được đánh giá xấu không?
+決まりに反する口コミは、報告できます。意見が合わないだけの口コミは、ふつう消えません。返事は、これから見る人に向けて書きます。|Đánh giá vi phạm quy định thì có thể báo cáo. Đánh giá chỉ khác ý kiến thường không bị xóa. Hãy viết trả lời cho những người sẽ đọc sau này.
+＞ Googleビジネスプロフィールとは？登録の方法と、口コミの頼み方|> Google Business Profile là gì? Cách đăng ký và cách xin đánh giá
+デジタルマーケティングの言葉は、「見られる」「押される」「問い合わせが来る」「お金」の4つに分けると覚えやすくなります。最初は、表示、クリック、CV、CPA、予算の5つで足ります。ほかの言葉は、出てきたときにこのページで調べてください。|Từ trong digital marketing dễ nhớ hơn nếu chia làm 4 nhóm: được thấy, được nhấp, có liên hệ và tiền. Lúc đầu chỉ cần 5 từ: hiển thị, nhấp, CV, CPA và ngân sách. Các từ khác, gặp thì tra ở trang này.
+会議の言葉が分からない|Không hiểu từ dùng trong cuộc họp
+30の言葉の、短い意味を見る|Xem nghĩa ngắn của 30 từ
+CVRとCTRを取りちがえる|Hay nhầm CVR với CTR
+どの段の割合かで覚える|Nhớ theo tỷ lệ của bước nào
+報告書が読めない|Không đọc được báo cáo
+見られた数から順番に読む|Đọc theo thứ tự, bắt đầu từ số lượt thấy
+広告や解析の報告に出てくる言葉|Từ trong báo cáo quảng cáo và phân tích
+似ている言葉のちがい|Các từ giống nhau khác nhau thế nào
+分からない言葉を聞き返す言い方|Cách hỏi lại từ không hiểu
+報告書は、見られた数から順番に読む|Đọc báo cáo theo thứ tự, bắt đầu từ số lượt thấy
+見られる、押される|Được thấy, được nhấp
+問い合わせが来る|Có liên hệ
+お金の言葉|Từ về tiền
+広告と検索の言葉|Từ về quảng cáo và tìm kiếm
+解析と、お客さまの言葉|Từ về phân tích và khách hàng
+まちがえやすい言葉|Từ dễ nhầm
+分からないときの聞き方|Cách hỏi khi không hiểu
+CPAは、費用をCVで割って出す|CPA là chi phí chia cho CV
+100,000円|100.000 yên
+1か月の広告費|Phí quảng cáo 1 tháng
+10件|10 lượt
+1件に使ったお金|Tiền cho 1 lượt
+先月の費用とCVの数で、CPAを計算する|Tính CPA từ chi phí và số CV tháng trước
+報告書は、上から下へ読む|Đọc báo cáo từ trên xuống
+回数|Số lần
+見て、押した割合|Tỷ lệ thấy rồi nhấp
+来て、問い合わせた割合|Tỷ lệ đến rồi liên hệ
+減り方がいちばん大きい段を、1つ見つける|Tìm 1 bước giảm nhiều nhất
+形は、段ごとに減る様子を表しています。実際の割合ではありません。|Hình thể hiện việc giảm dần qua từng bước, không phải tỷ lệ thật.
+広告の報告は、見られた数から始まり、問い合わせで終わります。どの段の話をしているかが分かると、知らない言葉が出ても迷いません。|Báo cáo quảng cáo bắt đầu từ số lượt thấy và kết thúc ở liên hệ. Biết đang nói về bước nào thì gặp từ lạ cũng không bối rối.
+短い意味|Nghĩa ngắn
+インプレッション（表示回数）|Impression (lượt hiển thị)
+広告やページが画面に出た回数|Số lần quảng cáo hay trang hiện trên màn hình
+同じ人に2回出たら、2回と数える|Hiện 2 lần với cùng 1 người thì tính 2
+リーチ|Reach (số người tiếp cận)
+見た人の数|Số người đã thấy
+同じ人に2回出ても、1人と数える|Hiện 2 lần với cùng 1 người vẫn tính 1
+押された回数|Số lần được nhấp
+広告からサイトに来た|Từ quảng cáo vào web
+CTR（クリック率）|CTR (tỷ lệ nhấp)
+見られたうち、押された割合|Tỷ lệ được nhấp trên số lần hiện
+1,000回出て20回押されたら、2％|Hiện 1.000 lần, nhấp 20 lần là 2%
+PV（ページビュー）|PV (lượt xem trang)
+ページが開かれた回数|Số lần trang được mở
+1人が3ページ見たら、3|1 người xem 3 trang là 3
+セッション|Phiên (session)
+1回の訪問|1 lần truy cập
+朝と夜に来たら、2回|Sáng vào, tối vào là 2 lần
+CV（コンバージョン）|CV (chuyển đổi)
+してほしい行動が起きた数|Số lần xảy ra hành động mong muốn
+問い合わせ、予約、購入|Liên hệ, đặt chỗ, mua hàng
+CVR（コンバージョン率）|CVR (tỷ lệ chuyển đổi)
+来た人のうち、行動した割合|Tỷ lệ người hành động trên số người đến
+100人来て3人が問い合わせたら、3％|100 người đến, 3 người liên hệ là 3%
+LP（ランディングページ）|LP (landing page)
+広告を押した人が、最初に見るページ|Trang đầu tiên người nhấp quảng cáo nhìn thấy
+1つの商品だけを説明したページ|Trang chỉ giới thiệu 1 sản phẩm
+これからお客さまになりそうな人|Người có thể trở thành khách
+資料を請求した会社|Công ty đã xin tài liệu
+直帰、離脱|Thoát ngay, rời đi
+ほかのページを見ずに帰る、途中で帰る|Rời đi mà không xem trang khác, hoặc rời giữa chừng
+料金のページで帰られる|Khách rời ở trang giá
+フォーム|Biểu mẫu (form)
+名前や用件を入れる欄|Ô để nhập tên và nội dung
+問い合わせの画面|Màn hình liên hệ
+CPC（クリック単価）|CPC (chi phí mỗi lượt nhấp)
+1回押されるのに使ったお金|Tiền cho 1 lượt nhấp
+費用 ÷ クリック|Chi phí ÷ lượt nhấp
+1,000回見せるのに使ったお金|Tiền để hiện 1.000 lần
+費用 ÷ 表示 × 1,000|Chi phí ÷ lượt hiển thị × 1.000
+1件の問い合わせに使ったお金|Tiền cho 1 lượt liên hệ
+費用 ÷ CV|Chi phí ÷ CV
+広告費の何倍売れたか|Doanh thu gấp mấy lần phí quảng cáo
+売上 ÷ 広告費|Doanh thu ÷ phí quảng cáo
+使ったお金に対して、残った利益|Lợi nhuận còn lại so với tiền đã chi
+利益 ÷ 使ったお金|Lợi nhuận ÷ tiền đã chi
+1人のお客さまが、長い間に払ってくれる金額|Số tiền 1 khách trả trong thời gian dài
+1回の金額 × 回数|Số tiền mỗi lần × số lần
+ROASが高くても、利益が残るとは限りません。仕入れと送料を引いた数も見ます。|ROAS cao chưa chắc còn lãi. Hãy xem cả con số sau khi trừ tiền nhập hàng và phí giao.
+くわしい記事|Bài chi tiết
+検索した言葉に合わせて出る広告|Quảng cáo hiện theo từ khách tìm
+ほかのサイトやアプリに出る、画像の広告|Quảng cáo hình ảnh trên web và ứng dụng khác
+リターゲティング|Retargeting (tiếp thị lại)
+一度来た人に、もう一度出す広告|Quảng cáo hiện lại cho người từng đến
+クリエイティブ|Creative (nội dung quảng cáo)
+広告に使う画像、動画、文|Hình ảnh, video, chữ dùng trong quảng cáo
+検索の結果に出やすくすること|Làm cho trang dễ hiện trong kết quả tìm kiếm
+インデックス|Lập chỉ mục (index)
+検索にページが登録されること|Trang được ghi nhận trong tìm kiếm
+Search Consoleとは|Search Console là gì
+タグ|Thẻ (tag)
+行動を知らせるために、サイトに入れる印|Đoạn đánh dấu gắn vào web để báo hành động
+サイトに来た人の動きを見る道具|Công cụ xem khách làm gì trên web
+目標に近づいているかを見る、途中の数字|Con số giữa đường cho biết có đang gần mục tiêu không
+ペルソナ|Persona (chân dung khách hàng)
+いちばん来てほしいお客さまを、1人に決めた姿|Khách mong muốn nhất, mô tả như 1 người cụ thể
+会社に売る、個人に売る|Bán cho công ty, bán cho cá nhân
+売り方別の記事|Bài theo cách bán
+会社の現場に入るマーケター|Người làm marketing vào tận công ty
+左の言葉|Từ bên trái
+右の言葉|Từ bên phải
+表示とリーチ|Hiển thị và reach
+CTRとCVR|CTR và CVR
+押された割合|Tỷ lệ được nhấp
+問い合わせた割合|Tỷ lệ liên hệ
+CPCとCPA|CPC và CPA
+1回押されるお金|Tiền mỗi lượt nhấp
+1件問い合わせが来るお金|Tiền mỗi lượt liên hệ
+ROASとROI|ROAS và ROI
+売上で見る|Xét theo doanh thu
+利益で見る|Xét theo lợi nhuận
+「うちの場合だと、何の数ですか」|“Với công ty tôi, đó là số của cái gì?”
+「先月と比べて、よいのですか」|“So với tháng trước thì tốt không?”
+「この数字が変わったら、次に何をしますか」|“Nếu con số này thay đổi, tiếp theo làm gì?”
+この3つを聞くと、言葉の意味だけでなく、次にすることまで分かります。|Hỏi 3 câu này, bạn không chỉ hiểu nghĩa của từ mà còn biết việc cần làm tiếp.
+言葉が分かったら、|Khi đã hiểu các từ, hãy xem toàn cảnh ở_
+で全体の流れを見てください。|.
+分からないまま、うなずく|Không hiểu mà vẫn gật đầu
+「うちの場合だと、何の数ですか」と聞く|Hỏi “Với công ty tôi, đó là số của cái gì?”
+会社ごとにちがう意味で話す|Mỗi công ty hiểu một nghĩa khác nhau
+何を1件と数えるかを、最初に決める|Ngay từ đầu, quyết định tính gì là 1 lượt
+言葉を全部覚えようとする|Cố nhớ hết mọi từ
+5つだけ覚えて、残りは調べる|Chỉ nhớ 5 từ, còn lại thì tra
+手元の報告書から、分からない言葉を3つ選んで調べる。|Chọn 3 từ chưa hiểu trong báo cáo đang có và tra.
+自社で「1件」と数えるものを決めた1文。|Một câu nêu rõ công ty mình tính gì là “1 lượt”.
+全部覚えないといけませんか？|Có phải nhớ hết không?
+いりません。最初は、表示、クリック、CV、CPA、予算の5つで足ります。ほかは、出てきたときにこのページを見ます。|Không. Lúc đầu chỉ cần 5 từ: hiển thị, nhấp, CV, CPA và ngân sách. Các từ khác, gặp thì xem trang này.
+会社によって意味がちがう言葉はありますか？|Có từ nào mỗi công ty hiểu khác nhau không?
+あります。とくに「CV」と「リード」は、資料の請求を入れるかどうかがちがいます。最初の打ち合わせで、何を1件と数えるかを決めます。|Có. Nhất là “CV” và “khách tiềm năng”: có nơi tính cả lượt xin tài liệu, có nơi không. Hãy quyết định tính gì là 1 lượt ngay ở buổi họp đầu tiên.
+知らないと言うのが、はずかしいです。|Tôi ngại nói là mình không biết.
+「うちの場合だと、何の数ですか」と聞くと、自然に確かめられます。言葉の意味より、自社の数字で話してもらう方が役に立ちます。|Hãy hỏi “Với công ty tôi, đó là số của cái gì?” để kiểm tra một cách tự nhiên. Nghe giải thích bằng số liệu của công ty mình có ích hơn là định nghĩa.
+＞ デジタルマーケティングの用語集。はじめての人のための30の言葉|> Từ điển digital marketing: 30 từ cho người mới bắt đầu
+かかった費用|Chi phí
+頼むとき|Khi nhờ
+書いてもらうこと|Điều khách viết
+その人ができること|Người đó làm được gì
+自分でできること|Việc tự làm được
+タグの名前|Tên thẻ
+入力するもの|Cần nhập gì

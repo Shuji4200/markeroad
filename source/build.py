@@ -77,7 +77,7 @@ P={}  # id: (title, desc, html, nav, lang)
 def slots(): return f'<div class="g4">'+J(f'<section class="sl">{th("s-"+s[3])}<span class="k">{s[0]}・{s[1]}</span><h3>{s[2]}</h3><a class="btn" href="@contact">取材を受ける</a></section>' for s in D['SL'])+'</div><p class="nt" style="margin-top:16px">どれも募集中の枠です。写真はイメージで、取材先の会社ではありません。</p>'
 START=['first-30-days','five-questions','first-month','estimate-followup','ai-reply','handover']
 # ---- トップ
-NEW=['geo-llmo','tiktok-shop','influencer-marketing','online-marketing','marketing-toha','google-ads-setup','meta-ads-setup','ads-numbers','ai-shikumi','lead-leak','ads-2026','fdm-jobs','customer-interview','target-cpa','genba-cases','case-study-making','pmax-start'];NEWX=['japan-test','ads-numbers','ai-shikumi','lead-leak','ads-2026','fdm-jobs','customer-interview','target-cpa','genba-cases','distributor-questions']
+NEW=['sme-digital','google-business','ga4','geo-llmo','tiktok-shop','influencer-marketing','online-marketing','marketing-toha','google-ads-setup','meta-ads-setup','ads-numbers','ai-shikumi','lead-leak','ads-2026','fdm-jobs','customer-interview','target-cpa','genba-cases','case-study-making','pmax-start'];NEWX=['japan-test','google-business','ga4','ads-numbers','ai-shikumi','lead-leak','ads-2026','fdm-jobs','customer-interview','target-cpa','genba-cases','distributor-questions']
 COL=['ryokan-direct-booking','factory-inquiry','car-inspection-repeat','construction-direct-orders','vacant-house-consultation']
 ENT={e['id']:e for e in EN}
 HE={'新着記事':'New','まずはこの6本から。':'Start here','5つの入り口':'Fields','学びたいことから探す':'Search','そのまま使えるひな形':'Templates','業種別のコラム':'Column','無料の資料':'Document'}

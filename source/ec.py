@@ -2,7 +2,15 @@
 表紙の題名は T に「行/行」で書く（2行。1行は11文字までがきれい）。訳は lang/*.txt の 〔 〕 の行。"""
 import re,html
 from cv import SC
-T={'marketing-toha':'マーケティングとは？/最初に知ること',
+T={'sme-digital':'お金をかける前に/直す3つのこと',
+'ads-checklist':'広告を始める前の/準備リスト',
+'account-access':'広告アカウントの/権限の渡し方',
+'conversion-tag':'計測タグと/コンバージョンとは？',
+'ga4':'GA4とは？/はじめての設定',
+'search-console':'Search Consoleとは？/登録の方法',
+'google-business':'Googleビジネス/プロフィールとは？',
+'glossary':'はじめての用語集/30の言葉',
+'marketing-toha':'マーケティングとは？/最初に知ること',
 'digital-marketing':'デジタルマーケティング/何から始める？',
 'online-marketing':'オンラインマーケティング/どうつなげる？',
 'geo-llmo':'AI検索対策とは？/GEOとLLMO',

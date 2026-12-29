@@ -1193,11 +1193,11 @@ FDMの実績を伝える1枚|One page that shows your results as an FDM
 直す前と後の記録|Before-and-after record
 直す仕事：⏎困っていること：⏎直す前の数字（時間、件数、金額）：⏎数えた期間：⏎⏎試すこと（1つだけ）：⏎始めた日：⏎担当：⏎⏎直した後の数字：⏎同じ期間で比べましたか（はい／いいえ）：⏎続けること：⏎やめること：|The work to fix:⏎What is going wrong:⏎Numbers before (time, count, money):⏎Period counted:⏎⏎What to try (one thing only):⏎Start date:⏎Person in charge:⏎⏎Numbers after:⏎Compared over the same length of time? (yes / no):⏎What to keep doing:⏎What to stop:
 1月の広告の確認表|January ad checklist
-1. 自動で切りかわる設定があるか：⏎2. 切りかわる日：⏎3. 今の問い合わせ1件あたりの費用（直近30日）：⏎4. 目標の単価は、今の実績と合っているか：⏎5. 変更の記録を書く人：⏎⏎【変更の記録】⏎日付：⏎変わったこと：⏎前の30日の数字：⏎後の30日の数字：|1. Is any setting going to switch automatically?:⏎2. Date of the switch:⏎3. Current cost per inquiry (last 30 days):⏎4. Does the target cost match current results?:⏎5. Who keeps the change log:⏎⏎[Change log]⏎Date:⏎What changed:⏎Numbers for the 30 days before:⏎Numbers for the 30 days after:
+1. 自動で切りかわる設定があるか：⏎2. 切りかわる日：⏎3. 今の問い合わせ1件あたりの費用（直近30日）：⏎4. 目標の単価は、今の実績と合っているか：⏎5. 変更の記録を書く人：⏎⏎【変更の記録】⏎日付：⏎変わったこと：⏎前の30日の数字：⏎後の30日の数字：|1. Is any setting going to switch automatically?:⏎2. Date of the switch:⏎3. Current cost per enquiry (last 30 days):⏎4. Does the target cost match current results?:⏎5. Who keeps the change log:⏎⏎[Change log]⏎Date:⏎What changed:⏎Numbers for the 30 days before:⏎Numbers for the 30 days after:
 目標CPAの計算表|Target CPA worksheet
-A. 受注1件の粗利：　　　円⏎B. そのうち広告に使ってよい割合：　　　％⏎C. 問い合わせから受注になる割合：　　　％⏎⏎目標CPA ＝ A × B × C ＝　　　円⏎⏎D. ほしい問い合わせの数（月）：　　　件⏎毎月の広告費 ＝ 目標CPA × D ＝　　　円⏎⏎E. ページを見た人が問い合わせる割合：　　　％⏎クリック単価の上限 ＝ 目標CPA × E ＝　　　円⏎⏎決めた日：　　　見直す日：|A. Gross profit per order:　　　yen⏎B. Share of it you can spend on ads:　　　%⏎C. Share of inquiries that become orders:　　　%⏎⏎Target CPA = A × B × C =　　　yen⏎⏎D. Inquiries you want per month:　　　⏎Monthly ad budget = target CPA × D =　　　yen⏎⏎E. Share of visitors who send an inquiry:　　　%⏎Highest cost per click = target CPA × E =　　　yen⏎⏎Date set:　　　Date to review:
+A. 受注1件の粗利：　　　円⏎B. そのうち広告に使ってよい割合：　　　％⏎C. 問い合わせから受注になる割合：　　　％⏎⏎目標CPA ＝ A × B × C ＝　　　円⏎⏎D. ほしい問い合わせの数（月）：　　　件⏎毎月の広告費 ＝ 目標CPA × D ＝　　　円⏎⏎E. ページを見た人が問い合わせる割合：　　　％⏎クリック単価の上限 ＝ 目標CPA × E ＝　　　円⏎⏎決めた日：　　　見直す日：|A. Gross profit per order:　　　yen⏎B. Share of it you can spend on ads:　　　%⏎C. Share of enquiries that become orders:　　　%⏎⏎Target CPA = A × B × C =　　　yen⏎⏎D. Enquiries you want per month:　　　⏎Monthly ad budget = target CPA × D =　　　yen⏎⏎E. Share of visitors who send an enquiry:　　　%⏎Highest cost per click = target CPA × E =　　　yen⏎⏎Date set:　　　Date to review:
 P-MAXを始める前の確認表|Checklist before you start Performance Max
-□ 成果に数えるものを決めた（問い合わせ、予約、購入）⏎□ 売り込みの連絡を、成果から外す方法を決めた⏎□ 広告から来た人が見るページがある⏎□ 見出しと説明文を用意した⏎□ 横長と正方形の写真、ロゴを用意した⏎□ 1日の予算と、やめる条件を決めた⏎⏎除外する言葉：⏎結果を見る日：|□ We decided what counts as a result (inquiry, booking, purchase)⏎□ We decided how to keep sales pitches out of the results⏎□ There is a page for people who come from the ad⏎□ Headlines and descriptions are ready⏎□ Landscape and square photos and a logo are ready⏎□ We set a daily budget and the condition for stopping⏎⏎Words to exclude:⏎Date to look at the results:
+□ 成果に数えるものを決めた（問い合わせ、予約、購入）⏎□ 売り込みの連絡を、成果から外す方法を決めた⏎□ 広告から来た人が見るページがある⏎□ 見出しと説明文を用意した⏎□ 横長と正方形の写真、ロゴを用意した⏎□ 1日の予算と、やめる条件を決めた⏎⏎除外する言葉：⏎結果を見る日：|□ We decided what counts as a result (enquiry, booking, purchase)⏎□ We decided how to keep sales pitches out of the results⏎□ There is a page for people who come from the ad⏎□ Headlines and descriptions are ready⏎□ Landscape and square photos and a logo are ready⏎□ We set a daily budget and the condition for stopping⏎⏎Words to exclude:⏎Date to look at the results:
 顧客インタビューの10の質問|10 questions for a customer interview
 【お願い文】⏎〇〇様⏎いつもお世話になっております。サービスをよくするため、お選びいただいたときのことを30分ほどうかがえないでしょうか。⏎売り込みはいたしません。うかがった内容は社内だけで使います。⏎候補の日：⏎⏎【質問】⏎1. お仕事の内容を教えてください⏎2. 探し始める前、何に困っていましたか⏎3. 探そうと決めたきっかけは何でしたか⏎4. 最初に、どこで調べましたか⏎5. ほかに、どんな方法や会社と比べましたか⏎6. 社内では、だれと相談しましたか⏎7. 最後まで迷ったことは何でしたか⏎8. 決めた理由を1つだけ選ぶと、何ですか⏎9. 使い始めて、変わったことはありますか⏎10. 同じ立場の人にすすめるなら、何と言いますか|[Request]⏎Dear 〇〇,⏎Thank you for working with us. To improve our service, could we ask you for about 30 minutes how you came to choose us?⏎This is not a sales call. What you tell us will only be used inside our company.⏎Possible dates:⏎⏎[Questions]⏎1. Please tell us about your work⏎2. Before you started looking, what was the problem?⏎3. What made you decide to start looking?⏎4. Where did you look first?⏎5. What other methods or companies did you compare?⏎6. Who did you talk to inside your company?⏎7. What were you unsure about until the end?⏎8. If you had to pick one reason for your decision, what would it be?⏎9. Has anything changed since you started using it?⏎10. What would you say to someone in the same position?
 導入事例のお願い文と項目|Case study request note and items
@@ -1210,9 +1210,9 @@ P-MAXを始める前の確認表|Checklist before you start Performance Max
 広告費の決め方、媒体の選び方、数字の見方を伝えます。代理店に任せている人も、提案の良し悪しを自分で判断できるようになります。|How to set a budget, choose a channel and read the numbers. Even if an agency runs your ads, you will be able to judge its proposals yourself.
 広告を始める5つの順番|Five steps to start advertising
 目標を決める|Set a target
-問い合わせ1件に使える金額を出す|Work out what you can spend per inquiry
+問い合わせ1件に使える金額を出す|Work out what you can spend per enquiry
 数えられるようにする|Make it countable
-問い合わせと、売り込みの連絡を分ける|Separate real inquiries from sales pitches
+問い合わせと、売り込みの連絡を分ける|Separate real enquiries from sales pitches
 1つの広告で試す|Try one kind of ad
 探している人に出す検索広告から|Start with search ads, shown to people who are looking
 30日分を見る|Look at 30 days
@@ -1238,7 +1238,7 @@ MICHINARIのBtoBマーケ支援を見る|See MICHINARI's B2B marketing support
 FDM、広告運用、BtoBマーケ、マーケティング、日本市場参入の5つ|Five topics: FDM, running ads, B2B marketing, marketing and entering Japan
 FDMは集客と営業の仕事を、FDEはシステムの仕事を、どちらも相手の会社の現場に入って進めます。数字を増やすための判断が足りないならFDM、判断は決まっていて開発が足りないならFDEです。|An FDM handles marketing and sales work, and an FDE handles systems. Both go inside the client's company to do it. If you lack the judgment to grow your numbers, choose an FDM. If the decision is made and you lack development, choose an FDE.
 2026.12.28 更新|Updated 28 December 2026
-問い合わせや商談を増やしたい|We want more inquiries and sales meetings
+問い合わせや商談を増やしたい|We want more enquiries and sales meetings
 システムをつなぎ、自動で動かしたい|We want to connect systems and automate work
 どちらも必要そう|We seem to need both
 先にFDMと、直す仕事を1つ決める|Start with an FDM and pick one task to fix
@@ -1255,7 +1255,7 @@ FDMは、この働き方をマーケティングに広げた呼び名です。�
 FDEの成り立ちの解説（The Pragmatic Engineer）|Background on the FDE role (The Pragmatic Engineer)
 比べること|Point
 受け持つ数字|Numbers they own
-問い合わせ、商談、受注|Inquiries, meetings, orders
+問い合わせ、商談、受注|Enquiries, meetings, orders
 処理の時間、ミスの数、動く割合|Processing time, error count, uptime
 お客さまとのやりとり、広告、サイト|Customer conversations, ads, website
 社内のシステム、データのつながり|Internal systems and how data connects
@@ -1323,7 +1323,7 @@ Profound（ニューヨークなど）|Profound (New York and elsewhere)
 Forward Deployed Marketerの求人（Minerva）|Forward Deployed Marketer job post (Minerva)
 Forward Deployed Marketing Engineerの求人（Profound、Wellfound）|Forward Deployed Marketing Engineer job post (Profound, on Wellfound)
 数字を受け持つ|Own a number
-くるみバディの求人は、投稿数や再生数ではなく、問い合わせや商談につながったかで評価すると書いています。|Kurumi Buddy says it judges results by whether they led to inquiries and meetings, not by the number of posts or views.
+くるみバディの求人は、投稿数や再生数ではなく、問い合わせや商談につながったかで評価すると書いています。|Kurumi Buddy says it judges results by whether they led to enquiries and meetings, not by the number of posts or views.
 AIで自分でつくる|Build with AI yourself
 Minervaの求人は、見せるための試作ではなく、毎週使われる仕組みをつくることを求めています。|Minerva asks for systems that are used every week, not prototypes made for show.
 相手に渡す|Hand it over
@@ -1333,7 +1333,7 @@ Minervaは、2つ目の仕組みを相手が自分で動かせたら終わりと
 事業の数字から選んだ課題|Problems chosen from the business numbers
 評価|How it is judged
 広告の成果|Ad results
-問い合わせや商談につながったか|Whether it led to inquiries and meetings
+問い合わせや商談につながったか|Whether it led to enquiries and meetings
 終わり方|How it ends
 契約が続くかぎり運用|Runs for as long as the contract lasts
 相手が続けられる形にして渡す|Handed over so the client can carry on
@@ -1486,14 +1486,14 @@ AIによる概要とAIモードの広告（Google 広告ヘルプ）|Ads in AI O
 「自動で切りかわる設定はありますか」「切りかわる前と後の数字を見せてもらえますか」の2つを聞きます。|Ask two things: "Will any of our settings switch automatically?" and "Can you show us the numbers before and after?"
 Metaやほかの媒体は、なぜないのですか？|Why are Meta and others not here?
 この記事では、公式のページで中身を確かめられた変更だけをのせています。確かめられたものから足します。|We list only changes we could confirm on official pages. We will add others once we confirm them.
-受注1件の粗利に、広告に使ってよい割合と、問い合わせが受注になる割合をかけます。粗利20万円、広告に3割、受注率20％なら、問い合わせ1件に使える目標は12,000円です。|Multiply the gross profit per order by the share you can spend on ads and by the share of inquiries that become orders. With 200,000 yen of profit, 30% for ads and 20% winning rate, your target is 12,000 yen per inquiry.
+受注1件の粗利に、広告に使ってよい割合と、問い合わせが受注になる割合をかけます。粗利20万円、広告に3割、受注率20％なら、問い合わせ1件に使える目標は12,000円です。|Multiply the gross profit per order by the share you can spend on ads and by the share of enquiries that become orders. With 200,000 yen of profit, 30% for ads and 20% winning rate, your target is 12,000 yen per enquiry.
 いくら使えばよいか分からない|You do not know how much to spend
 粗利から逆に計算する|Work back from gross profit
-問い合わせは来るが、受注にならない|You get inquiries but no orders
+問い合わせは来るが、受注にならない|You get enquiries but no orders
 広告より先に、受注率を見る|Look at the winning rate before the ads
 目標より高い|You are above the target
-クリック率、問い合わせ率の順に見る|Check click rate, then inquiry rate
-1件の問い合わせに使ってよい金額の出し方|How to work out what you can spend per inquiry
+クリック率、問い合わせ率の順に見る|Check click rate, then enquiry rate
+1件の問い合わせに使ってよい金額の出し方|How to work out what you can spend per enquiry
 毎月の広告費と、クリック単価の目安|A guide to monthly budget and cost per click
 目標より高いときに見る順番|What to check, in order, when you are above target
 計算に使う3つの数字|Three numbers you need
@@ -1509,20 +1509,20 @@ A. 粗利|A. Gross profit
 B. 広告に使う割合|B. Share for ads
 粗利のうち、広告に回してよい分|The part of gross profit you can put into ads
 C. 受注率|C. Winning rate
-問い合わせのうち、受注になった割合|Share of inquiries that became orders
-200,000円に30％をかけると60,000円です。これが受注1件に使える広告費です。さらに20％をかけた12,000円が、問い合わせ1件の目標になります。この目標をCPAと呼びます。|200,000 yen times 30% is 60,000 yen. That is what you can spend on ads per order. Multiply by 20% and you get 12,000 yen, your target per inquiry. This target is called CPA.
+問い合わせのうち、受注になった割合|Share of enquiries that became orders
+200,000円に30％をかけると60,000円です。これが受注1件に使える広告費です。さらに20％をかけた12,000円が、問い合わせ1件の目標になります。この目標をCPAと呼びます。|200,000 yen times 30% is 60,000 yen. That is what you can spend on ads per order. Multiply by 20% and you get 12,000 yen, your target per enquiry. This target is called CPA.
 数字は計算を説明するための例です。実際の会社のものではありません。|These numbers are examples to explain the calculation. They are not from a real company.
 受注率|Winning rate
-問い合わせ1件の目標|Target per inquiry
+問い合わせ1件の目標|Target per enquiry
 6,000円|6,000 yen
 12,000円|12,000 yen
 18,000円|18,000 yen
 受注率が10％から20％に上がると、使える金額は2倍になります。広告の設定を直すより、返信や見積もりを直す方が早いことがあります。|If your winning rate rises from 10% to 20%, you can spend twice as much. Fixing replies and quotes is sometimes faster than fixing ad settings.
 見積もりのあとに連絡する3回の型|Three follow-ups after you send a quote
-月に30件の問い合わせがほしいなら、12,000円に30件をかけて、毎月36万円です。|If you want 30 inquiries a month, 12,000 yen times 30 is 360,000 yen a month.
-ページを見た人の2％が問い合わせるなら、クリック1回に使えるのは240円までです。1,500回のクリックで30件になります。|If 2% of visitors send an inquiry, you can spend up to 240 yen per click. 1,500 clicks give you 30 inquiries.
+月に30件の問い合わせがほしいなら、12,000円に30件をかけて、毎月36万円です。|If you want 30 enquiries a month, 12,000 yen times 30 is 360,000 yen a month.
+ページを見た人の2％が問い合わせるなら、クリック1回に使えるのは240円までです。1,500回のクリックで30件になります。|If 2% of visitors send an enquiry, you can spend up to 240 yen per click. 1,500 clicks give you 30 enquiries.
 計算表をコピー|Copy the worksheet
-先に、問い合わせを数える設定をします。数えられていないと、自動入札は正しく動きません。|Set up inquiry tracking first. Automatic bidding does not work properly without it.
+先に、問い合わせを数える設定をします。数えられていないと、自動入札は正しく動きません。|Set up enquiry tracking first. Automatic bidding does not work properly without it.
 目標を低くしすぎると、広告が出る機会を失います。まず今の実績に近い金額から始めます。|If the target is too low, your ads lose chances to appear. Start close to your current results.
 良し悪しは、直近30日で30件以上の成果がたまってから見ます。毎日変えません。|Judge only after you have at least 30 results in the last 30 days. Do not change it every day.
 「目標アクション単価」入札戦略について（Google 広告ヘルプ）|About Target CPA bidding (Google Ads Help)
@@ -1532,7 +1532,7 @@ C. 受注率|C. Winning rate
 関係のない言葉を外す|Exclude unrelated words
 2. クリック率|2. Click rate
 見出しを、探している人の言葉に変える|Use the searcher's own words in the headline
-3. 問い合わせ率|3. Inquiry rate
+3. 問い合わせ率|3. Enquiry rate
 広告とページの内容をそろえ、フォームを短くする|Match the page to the ad and shorten the form
 4. 受注率|4. Winning rate
 返信の早さと、見積もりのあとの連絡を見直す|Review how fast you reply and how you follow up after a quote
@@ -1540,15 +1540,15 @@ C. 受注率|C. Winning rate
 自社の3つの数字を、下の計算表に入れる。|Put your own three numbers into the worksheet below.
 目標の金額と、決めた理由。|The target amount and why you chose it.
 受注率が分かりません。|I do not know our winning rate.
-直近の問い合わせを10件書き出し、そのうち何件が受注になったかを数えます。少ない数なので、3か月後に計算し直します。|List your last 10 inquiries and count how many became orders. It is a small sample, so calculate again in 3 months.
+直近の問い合わせを10件書き出し、そのうち何件が受注になったかを数えます。少ない数なので、3か月後に計算し直します。|List your last 10 enquiries and count how many became orders. It is a small sample, so calculate again in 3 months.
 ほかの会社の平均と比べてもいいですか？|Can I compare with other companies' averages?
 参考にはなりますが、目標には使いません。粗利と受注率がちがえば、使ってよい金額も変わるからです。|It is useful to know, but do not use it as a target. A different profit and winning rate mean a different amount you can spend.
 何度も買ってくれる商品のときは？|What if customers buy again and again?
 1回目の粗利ではなく、1年間の粗利で計算する方法があります。最初は1回目だけで計算すると安全です。|You can calculate with one year of gross profit instead of the first order. To be safe, start with the first order only.
-P-MAXは、1つの設定でGoogleの検索、YouTube、地図、Gmailなどに広告を出す方法です。どこに出すかはAIが決めます。問い合わせを正しく数えられていない会社は、先に検索広告から始めます。|Performance Max shows your ads on Google Search, YouTube, Maps, Gmail and more from a single setup. AI decides where they appear. If you cannot count inquiries correctly yet, start with search ads.
+P-MAXは、1つの設定でGoogleの検索、YouTube、地図、Gmailなどに広告を出す方法です。どこに出すかはAIが決めます。問い合わせを正しく数えられていない会社は、先に検索広告から始めます。|Performance Max shows your ads on Google Search, YouTube, Maps, Gmail and more from a single setup. AI decides where they appear. If you cannot count enquiries correctly yet, start with search ads.
 はじめて広告を出す|You are advertising for the first time
 検索広告から始める|Start with search ads
-問い合わせの数を正しく数えられている|You already count inquiries correctly
+問い合わせの数を正しく数えられている|You already count enquiries correctly
 P-MAXを足してみる|Try adding Performance Max
 電話や来店が多く、数えられていない|You get many calls and visits but do not count them
 数え方を先に決める|Decide how to count first
@@ -1575,16 +1575,16 @@ AIに任せない3つのこと|Three things not to leave to AI
 成果を数えられていて、さらに広げたい会社|Companies that can count results and want to reach further
 検索された言葉が、検索広告に「完全一致」で登録した言葉と同じなら、検索広告が優先されます。社名や、必ず出したい言葉は、完全一致で登録しておきます。|If the searched words are the same as an exact match keyword in your search ads, the search ad takes priority. Register your company name and other must-show words as exact match.
 P-MAX キャンペーンについて（Google 広告ヘルプ）|About Performance Max campaigns (Google Ads Help)
-広告から来た問い合わせの数が分からない|You do not know how many inquiries came from ads
+広告から来た問い合わせの数が分からない|You do not know how many enquiries came from ads
 写真や動画がまだない|You have no photos or videos yet
 どんな言葉で探されているかを知りたい|You want to know what words people use to find you
 予算が小さく、相手をしぼって出したい|Your budget is small and you want to reach a narrow group
-検索広告で「問い合わせにつながる言葉」が分かると、P-MAXに教える材料にもなります。|Once search ads show you which words lead to inquiries, you can use them to guide Performance Max too.
+検索広告で「問い合わせにつながる言葉」が分かると、P-MAXに教える材料にもなります。|Once search ads show you which words lead to enquiries, you can use them to guide Performance Max too.
 見出しは3つから入れられますが、Googleは11個以上をすすめています。数を増やすときも、同じ意味の言いかえではなく、値段、早さ、実績のようにちがう理由を書きます。|You can start with 3 headlines, but Google recommends 11 or more. When you add more, do not repeat the same point in new words. Give different reasons, such as price, speed or track record.
 アセットグループのベストプラクティス（Google 広告ヘルプ）|Asset group best practices (Google Ads Help)
 1〜2週目|Weeks 1 to 2
 大きく変えずに、数え方が正しいかだけを見る|Change little, and only check that counting works
-広告が出た場所と、問い合わせの中身を見る|Look at where the ads appeared and what the inquiries say
+広告が出た場所と、問い合わせの中身を見る|Look at where the ads appeared and what the enquiries say
 本当のお客さまの件数で、続けるかを決める|Decide whether to continue by the number of real customers
 何を成果に数えるか|What counts as a result
 売り込みの連絡まで数えると、AIは同じ相手を増やします。|If you count sales pitches too, AI brings you more of the same.
@@ -1593,7 +1593,7 @@ P-MAX キャンペーンについて（Google 広告ヘルプ）|About Performan
 書いてよいこと|What may be said
 自動でつくられた文も、広告主の責任になります。事実とちがう表現がないかを見ます。|You are responsible for text made automatically too. Check that nothing is untrue.
 Web広告の種類と選び方|Types of web ads and how to choose
-先月の問い合わせのうち、本当のお客さまが何件かを数える。|Count how many of last month's inquiries were real customers.
+先月の問い合わせのうち、本当のお客さまが何件かを数える。|Count how many of last month's enquiries were real customers.
 成果に数えるものと、数えないものの一覧。|A list of what counts as a result and what does not.
 検索広告をやめて、P-MAXだけにしてもいいですか？|Can I stop search ads and use only Performance Max?
 Googleは、P-MAXを検索広告を補うものとして説明しています。まず両方を並べて、結果を比べる方が安全です。|Google describes Performance Max as something that complements search campaigns. It is safer to run both first and compare.
@@ -2409,7 +2409,7 @@ FDMはForward Deployed Marketerの略です。FDEの働き方をマーケティ�
 〔見積もりの返事が来ない/催促のメールはいつ？〕|〔No reply to your quote?/When to follow up〕
 〔急に集客の担当に！/最初の30日〕|〔Suddenly in charge of/marketing: first 30 days〕
 〔FDMは最初の/1か月で何を見る？〕|〔An FDM's first month:/what they look at〕
-〔問い合わせのあとを見直す/5つの質問〕|〔After the inquiry:/5 questions to ask〕
+〔問い合わせのあとを見直す/5つの質問〕|〔After the enquiry:/5 questions to ask〕
 〔AIに返信を任せる前の/3つの線引き〕|〔Before AI replies for you:/draw 3 lines〕
 〔インフルエンサーに/頼む前に決めること〕|〔Before you hire/an influencer〕
 〔ChatGPTに/自社が出てこない？〕|〔Not showing up/in ChatGPT?〕
@@ -2771,7 +2771,7 @@ YouTubeやGmailなど|YouTube, Gmail and more
 何が増えたら成功か。問い合わせ、電話、予約のどれか1つ|What counts as success: enquiries, calls or bookings. Choose one
 1日の予算と、見直す日|The daily budget and the review date
 お客さまが検索しそうな言葉を10個|Ten words your customers are likely to search
-決まったら、|Once decided, go to
+決まったら、|Once decided, go to_
 Google広告の設定方法|how to set up Google Ads
 P-MAXやディスプレイから始める|Starting from P-MAX or Display
 検索広告を1つだけ出す|Run just one search ad
@@ -2869,7 +2869,7 @@ Instagramを使っている人の割合。総務省の令和7年度の調査か�
 写真か動画を3つ以上|Three or more photos or videos
 サイトに入れる計測の部品（ピクセル）|The tracking code for your site (the pixel)
 会社名義の支払い方法|A payment method in the company's name
-そろったら、|When you have everything, go to
+そろったら、|When you have everything, go to_
 Meta広告の設定方法|how to set up Meta ads
 文字だらけの画像を使う|Using images full of text
 使う場面が分かる写真にする|Use photos that show it in use
@@ -2948,7 +2948,7 @@ TikTokを使っている人の割合。総務省の令和7年度の調査から�
 名前|Name shown
 日本語は10文字まで表示される|Up to 10 Japanese characters are shown
 秒数の目安は、つくりやすさから決めたこのメディアの提案です。|The seconds are our own suggestion, based on how easy it is to make.
-動画が用意できたら、|When your video is ready, go to
+動画が用意できたら、|When your video is ready, go to_
 TikTok広告の設定方法|how to set up TikTok ads
 テレビの広告をそのまま流す|Running a TV ad as it is
 スマホで撮った縦の動画でも試す|Also test vertical video shot on a phone
@@ -3030,7 +3030,7 @@ Xを使っている人の割合。総務省の令和7年度の調査から作成
 つくったばかりで投稿がない|Just created, no posts
 答える人が決まっている|Someone is named to answer
 だれも見ていない|Nobody is watching
-条件がそろったら、|Once you meet the conditions, go to
+条件がそろったら、|Once you meet the conditions, go to_
 X広告の設定方法|how to set up X ads
 アカウントをつくってすぐ広告を出す|Advertising right after creating the account
 認証と、何の会社か分かる投稿を先に用意する|First get verified and post what your company does
@@ -4085,3 +4085,953 @@ FDMとは|What is an FDM?
 Using AI|Using AI
 求人に書く仕事の中身を、現場の人から聞き取ります。|Talks with your team to find out what the job ad should say.
 8つの分野|Eight topics
+〔Googleビジネス/プロフィールとは？〕|〔What is Google/Business Profile?〕
+Googleビジネスプロフィールとは？登録の方法と、口コミの頼み方|What is Google Business Profile? How to register, and how to ask for reviews
+本人の確認でつまずかない準備つき|With what to prepare so verification goes smoothly
+〔GA4とは？/はじめての設定〕|〔What is GA4?/First setup〕
+GA4とは？はじめての設定方法と、最初に変える3つの設定|What is GA4? First-time setup, and 3 settings to change first
+画面の順番と、終わったかの確認表つき|With the order of screens and a table to check you are done
+広告を始める前の準備リスト。設定の日に止まらない5つのもの|Checklist before you start ads: 5 things that keep setup day moving
+広告アカウントの権限の渡し方。パスワードを教えずに頼む方法|How to give access to an ad account without sharing your password
+計測タグとコンバージョンとは？広告の成果を数えるしくみ|What are tracking tags and conversions? How ad results are counted
+ひな形をすべて見る（35点）|See all templates (35)
+〔お金をかける前に/直す3つのこと〕|〔Before you spend:/3 things to fix〕
+中小企業のデジタルマーケティング活用術。お金をかける前に直す3つと、90日の進め方|Digital marketing for small companies: 3 things to fix before you spend, and a 90-day plan
+困りごと別の選び方と、90日の計画表つき|With a guide by problem and a 90-day plan sheet
+〔広告を始める前の/準備リスト〕|〔Checklist before/you start ads〕
+そのまま送れる準備の表つき|With a preparation sheet you can send as is
+〔広告アカウントの/権限の渡し方〕|〔How to give access/to an ad account〕
+Google、Meta、TikTok、X、GA4の画面の場所つき|With where to find it in Google, Meta, TikTok, X and GA4
+〔計測タグと/コンバージョンとは？〕|〔What are tracking tags/and conversions?〕
+何を数えるかを決める表つき|With a table for deciding what to count
+〔Search Consoleとは？/登録の方法〕|〔What is Search Console?/How to register〕
+Search Consoleとは？登録の方法と、最初に見る所|What is Search Console? How to register, and where to look first
+2つの登録の選び方と、確認表つき|With how to choose between the 2 types, and a checklist
+〔はじめての用語集/30の言葉〕|〔First glossary:/30 words〕
+デジタルマーケティングの用語集。はじめての人のための30の言葉|Digital marketing glossary: 30 words for beginners
+計算の例と、報告書の読み方の図つき|With a worked example and a picture of how to read a report
+90日の計画を書く1枚|One page to write your 90-day plan
+【今の困りごと（1つだけ）】⏎・⏎⏎【先に直すこと（1〜30日）】⏎・地図の情報を直す人：⏎・返信の期限（例：その日のうち）：⏎・よくある質問を3つ：⏎⏎【試す方法（31〜60日。1つだけ）】⏎・方法：⏎・使うお金と時間：⏎⏎【見直し（61〜90日）】⏎・問い合わせの数（前 → 後）：⏎・続ける、直す、やめる：⏎・決める日と、決める人：|[Current problem (just one)]⏎- ⏎⏎[Fix first (days 1 to 30)]⏎- Who fixes the map listing:⏎- Reply deadline (e.g. the same day):⏎- 3 common questions:⏎⏎[Method to try (days 31 to 60, just one)]⏎- Method:⏎- Money and time to use:⏎⏎[Review (days 61 to 90)]⏎- Number of enquiries (before → after):⏎- Continue, fix or stop:⏎- Decision date, and who decides:
+広告を始める前の準備の表|Preparation sheet before you start ads
+【1. 目標】⏎・広告で増やしたいもの：⏎・1件に払ってよい金額：　　　円⏎⏎【2. 送る先のページ】⏎・URL：⏎・頼めること、値段の目安、問い合わせの方法がのっているか：⏎⏎【3. 数える設定】⏎・何を1件と数えるか：⏎・タグを入れる人：⏎⏎【4. アカウントと支払い】⏎・会社で使うメールアドレス：⏎・支払い方法と、名義：⏎・入れる人（会社の人を2人以上）：⏎⏎【5. 写真と文】⏎・使ってよい写真や動画の場所：⏎・使ってはいけない言葉：|[1. Goal]⏎- What we want more of from ads:⏎- What we can pay for one:       yen⏎⏎[2. Page to send people to]⏎- URL:⏎- Does it show what we do, a price guide and how to contact us?:⏎⏎[3. Counting setup]⏎- What counts as one:⏎- Who installs the tag:⏎⏎[4. Account and payment]⏎- Company email address:⏎- Payment method and name on it:⏎- Who can log in (at least 2 people from our company):⏎⏎[5. Photos and text]⏎- Where the photos and videos we may use are:⏎- Words we must not use:
+権限を渡すときの連絡文|Message for giving access
+〇〇様⏎⏎広告アカウントの権限をお渡しします。⏎パスワードはお送りしません。下の3つを教えてください。⏎⏎・招待を受け取るメールアドレス（またはビジネスのID）：⏎・担当される作業（設定する、数字を見る）：⏎・作業される方の人数：⏎⏎契約が終わる日に、権限を外します。⏎それまでに、設定の内容と数字を1枚にまとめてください。|Dear 〇〇,⏎⏎We will give you access to our ad account.⏎We do not send passwords. Please tell us these 3 things.⏎⏎- The email address (or business ID) that will receive the invitation:⏎- The work you will do (set up, or view the numbers):⏎- How many people will work on it:⏎⏎We will remove the access on the day the contract ends.⏎Before then, please put the settings and the numbers on one page for us.
+言葉を調べる|Look up a word
+はじめての用語集|First glossary
+中小企業のデジタルマーケティングは、広告やSNSより先に、地図の情報、返信の早さ、よくある質問の3つを直すところから始めます。どれもお金をかけずにできます。そのあとで、困りごとに合う方法を1つだけ選び、90日で続けるかを決めます。|For a small company, digital marketing starts before ads or social media, by fixing three things: your map listing, how fast you reply, and answers to common questions. None of them costs money. After that, choose just one method that fits your problem and decide in 90 days whether to continue.
+何から始めればよいか分からない|We don’t know where to start
+地図、返信、よくある質問の順に直す|Fix the map listing, then replies, then common questions
+担当が1人しかいない|Only one person is in charge
+方法を1つにしぼり、週2時間で続ける|Keep to one method and give it 2 hours a week
+前に試して、続かなかった|We tried before and it didn’t last
+やめる日を先に決めてから始める|Set the date to stop before you start
+お金をかけずに先に直す3つの所|3 places to fix first at no cost
+困りごとに合う方法の選び方|How to choose a method that fits your problem
+90日の進め方と、やめる目安|How to use 90 days, and when to stop
+うまくいかない原因は、方法を先に選ぶこと|It fails when you choose the method first
+お金をかける前に、3つを直す|Fix 3 things before you spend money
+困りごとで、方法を1つ選ぶ|Choose one method by your problem
+90日の進め方|How to use the 90 days
+自分でする仕事と、頼む仕事|What to do yourself, and what to hand over
+直す順番は、今の困りごとで決まる|Your problem now decides what to fix first
+今、いちばん困っていることは？|What is your biggest problem now?
+見つけてもらえない|People can’t find us
+地図と検索から|Map and search first
+問い合わせがない|No enquiries come in
+よくある質問から|Common questions first
+返信から|Replies first
+今月の困りごとを、1つだけ選ぶ|Choose just one problem for this month
+よくある始め方|How people often start
+起きること|What happens
+先にすること|What to do first
+SNSのアカウントをつくる|Open a social media account
+書くことがなくなり、止まる|You run out of things to write and stop
+お客さまによく聞かれることを集める|Collect the questions customers often ask
+クリックは増えるが、問い合わせがない|Clicks go up, but no enquiries
+送る先のページを直す|Fix the page you send people to
+サイトを新しくする|Renew the website
+きれいになったが、数が変わらない|It looks better, but the numbers don’t change
+どこで帰られているかを見る|See where people leave
+地図の情報|Map listing
+営業時間、電話番号、写真を直します。すぐに終わり、近くの人に効きます。|Correct your opening hours, phone number and photos. It is quick, and it works for people nearby.
+返信の早さ|Reply speed
+問い合わせに、その日のうちに返す決まりをつくります。返信のひな形を1つ用意します。|Make a rule to reply to enquiries the same day. Prepare one reply template.
+電話で聞かれることを3つ選び、答えをサイトにのせます。|Pick 3 things people ask on the phone and put the answers on your site.
+地図の直し方は、|For how to fix your map listing, see_
+Googleビジネスプロフィールとは|What is Google Business Profile?
+最初の1本|The first one
+探している人に見つからない|People looking for us can’t find us
+検索広告、地図|Search ads, map
+SNS、SNSの広告|Social media, social media ads
+Meta広告とは|What are Meta ads?
+見積もりの返事が来ないとき|When a quote gets no reply
+何が効いているか分からない|We don’t know what is working
+数える設定|Counting setup
+計測タグとコンバージョンとは|What are tracking tags and conversions?
+90日で、直す、試す、決める|In 90 days: fix, try, decide
+直す|Fix
+地図、返信、質問|Map, replies, questions
+1〜30日|Days 1 to 30
+試す|Try
+方法は1つだけ|Just one method
+31〜60日|Days 31 to 60
+続ける、直す、やめる|Continue, fix or stop
+61〜90日|Days 61 to 90
+今日の日付から、90日後をカレンダーに書く|Mark the day 90 days from today on your calendar
+3つを直し、問い合わせの数を数え始める|Fix the 3 things and start counting enquiries
+毎週の数が、表に書いてある|Each week’s number is written in the sheet
+方法を1つ試す|Try one method
+予算と担当が、途中で変わっていない|The budget and the person have not changed midway
+前と後の数を比べる|Compare the numbers before and after
+続ける、直す、やめるを決めた|You have decided to continue, fix or stop
+日数は、毎週2時間を使えるときの、このメディアの目安です。|The number of days is this site’s guide for a company that can spend 2 hours every week.
+90日の計画をコピー|Copy the 90-day plan
+社内でする|Do in-house
+頼んでもよい|Can be handed over
+だれに売るか、いくらまで使うか|Who to sell to, and how much to spend
+決めるための材料づくり|Preparing material for the decision
+つくること|Making things
+お客さまの声、事例、写真の許可|Customer comments, examples, permission for photos
+ページ、広告の画像、動画|Pages, ad images, videos
+続けること|Keeping it going
+返信、数字の記録|Replies, recording the numbers
+広告の調整、月の報告|Adjusting ads, monthly reports
+決めることまで任せると、契約が終わったあとに何も残りません。|If you hand over even the decisions, nothing stays with you when the contract ends.
+時間|Time
+問い合わせへの返信も追いついていない|You can’t even keep up with replies to enquiries
+だれのための商品かを1文で言える|You can say in one sentence who the product is for
+何でもできます、と説明している|You say “we can do anything”
+小さく試して、数で決めたい|You want to try small and decide by numbers
+1か月で必ず結果がほしい|You need results within one month no matter what
+3つを直す所から、現場で一緒に進めます。返信のひな形と、毎週の数え方をつくり、90日後に社内の人だけで続けられる形にします。 FDMは、会社の中に入り、やり方を一緒につくって引き渡す仕事です。くわしくは|We work with you on site, starting with fixing the 3 things. We make the reply template and the weekly counting method, and shape them so your own staff can carry on alone after 90 days. An FDM joins your company, builds the way of working with you and hands it over. For details, see_
+広告を試すと決めたら、次は|Once you decide to try ads, read_
+広告を始める前の準備リスト|The checklist before you start ads
+を読んでください。|.
+方法を3つ同時に始める|Starting 3 methods at once
+困りごとを1つ選び、方法も1つにする|Choose one problem, and one method
+担当者に全部任せる|Leaving everything to the person in charge
+使うお金と、やめる日は社長が決める|The owner decides the budget and the date to stop
+1か月でやめる|Stopping after one month
+90日の計画を先に書き、途中で変えない|Write the 90-day plan first, and don’t change it midway
+最近のお客さま3人に、何で知ったかを聞く。|Ask your 3 most recent customers how they found you.
+90日の計画を書いた1枚と、問い合わせの数の記録。|One page with the 90-day plan, and a record of the number of enquiries.
+広告を出さなくても始められますか？|Can we start without running ads?
+始められます。地図の情報、返信の早さ、よくある質問のページは、お金をかけずに直せます。広告は、そのあとの方がむだになりにくくなります。|Yes. You can fix your map listing, your reply speed and your common-questions page without spending money. Ads waste less if you run them after that.
+SNSは必ずいりますか？|Do we need social media?
+必ずではありません。お客さまがSNSで探さない仕事なら、検索と地図を先にします。最近のお客さま3人に、何で知ったかを聞いて決めます。|Not always. If customers don’t look for your kind of work on social media, do search and the map first. Ask your 3 most recent customers how they found you, then decide.
+社長がするのと、担当がするのと、どちらがいいですか？|Should the owner do it, or a staff member?
+決めるのは社長、続けるのは担当に分けます。担当だけに任せると、値段や事例を出してよいかの判断で止まります。|Split it: the owner decides, the staff member keeps it going. If you leave it all to staff, it stops at decisions such as whether prices or examples may be shown.
+＞ 中小企業のデジタルマーケティング活用術。お金をかける前に直す3つと、90日の進め方|> Digital marketing for small companies: 3 things to fix before you spend, and a 90-day plan
+広告を始める前にそろえるものは、目標、送る先のページ、数える設定、アカウントと支払い、写真と文の5つです。設定の日に止まる原因の多くは、画面の使い方ではなく、この5つが足りないことです。下の表を埋めて、担当者や代理店にそのまま送れます。|Before you start ads, get 5 things ready: a goal, the page to send people to, the counting setup, the account and payment, and photos and text. When setup day stalls, the cause is usually not how to use the screens but one of these 5 missing. Fill in the sheet below and you can send it as is to your staff or agency.
+広告の設定の日に、いつも止まる|We always get stuck on setup day
+5つのものを、前の週にそろえる|Get the 5 things ready the week before
+代理店に何を渡せばよいか分からない|We don’t know what to give the agency
+下の表を埋めて、そのまま送る|Fill in the sheet below and send it as is
+ページがまだない|We don’t have a page yet
+広告より先に、1ページをつくる|Make one page before the ads
+広告を出す前にそろえる5つのもの|5 things to get ready before running ads
+足りないと、どこで困るか|Where you get stuck if one is missing
+だれが用意するかの分け方|Who prepares what
+足りないと、ここで止まる|If one is missing, you stop here
+1. 目標は、数と金額で書く|1. Write the goal as a number and an amount
+2. 送る先のページは、4つを見る|2. Check 4 points on the page
+3. 数える設定は、広告より先に入れる|3. Set up counting before the ads
+4. アカウントは、会社の名前で持つ|4. Hold the account in the company’s name
+5. 写真と文は、使ってよいかを確かめる|5. Check you may use the photos and text
+準備の表|Preparation sheet
+公開までの1週間|The week before going live
+5つがそろうと、広告は止まらない|With all 5 ready, your ads won’t stall
+広告を始められる|Ready to start ads
+1件の金額|Amount per result
+送る先|Where to send people
+支払いと権限|Payment and access
+写真と文|Photos and text
+使う許可|Permission to use
+いちばん足りないものを、今週そろえる|This week, get the one you lack most
+そろえるもの|What to get ready
+足りないと起きること|What happens if it is missing
+だれが用意するか|Who prepares it
+よかったのかを、だれも判断できない|No one can judge whether it went well
+社長か、責任者|The owner or manager
+送る先のページ|The page to send people to
+クリックされても、問い合わせがない|People click, but no one contacts you
+サイトの担当|Whoever looks after the website
+どの広告から来たか分からない|You can’t tell which ad they came from
+サイトの担当か、つくった会社|The website staff, or the company that built it
+アカウントと支払い|Account and payment
+設定の日に、入れない|No one can log in on setup day
+経理と、広告の担当|Accounting, and the ad staff
+ありもので出して、直しが増える|You run with whatever you have, and rework piles up
+商品にくわしい人|Someone who knows the product well
+「知ってもらいたい」だけでは、設定の画面で選べません。「問い合わせを月に5件、1件1万円まで」のように書きます。金額の決め方は、|“We want people to know us” is not enough to choose settings on the screen. Write it like “5 enquiries a month, up to 10,000 yen each.” For how to decide the amount, see_
+広告と同じ言葉が、最初の画面にある|The first screen uses the same words as the ad
+頼めることと、値段の目安がのっている|It shows what you do and a price guide
+スマホで、文字が読める大きさになっている|The text is large enough to read on a phone
+問い合わせの方法が、すぐに見つかる|How to contact you is easy to find
+あとから入れても、前の分は数えられません。問い合わせの完了を1件と数える設定を、公開の前に試します。しくみは、|If you add it later, you can’t count what came before. Set a completed enquiry to count as one, and test it before going live. For how it works, see_
+よい形|Good
+さける形|Avoid
+持ち主|Owner
+会社で使うメールアドレス|A company email address
+担当者個人のアカウント|A staff member’s personal account
+会社のカードか、請求書|Company card, or invoice
+担当者の立てかえ|A staff member pays first
+会社の人が2人以上|At least 2 people from your company
+代理店の人だけ|Only people at the agency
+頼む会社には、パスワードではなく権限を渡します。方法は、|Give the company you hire access, not a password. For how to do it, see_
+広告アカウントの権限の渡し方|How to give access to an ad account
+写っている人から、広告に使う許可をもらっている|The people in the photos agreed to their use in ads
+ほかの会社の写真や、キャラクターを使っていない|No photos or characters from other companies
+「必ず」「日本一」など、証明できない言葉を使っていない|No words you can’t prove, such as “guaranteed” or “No. 1 in Japan”
+健康、美容、お金の商品は、使えない表現を先に調べている|For health, beauty or money products, you checked which claims are not allowed
+業種によって決まりがちがいます。迷う言葉は、公開の前に専門家に確かめます。|Rules differ by industry. If you are unsure about a word, check with a specialist before going live.
+書けない所は「不明」と書いて進みます。不明が残った所が、最初の打ち合わせの議題になります。|Where you can’t answer, write “unknown” and move on. Those become the agenda for the first meeting.
+7日前|7 days before
+準備の表を埋めて、関係する人に送る|Fill in the sheet and send it to everyone involved
+5日前|5 days before
+ページを直し、数える設定を入れる|Fix the page and set up counting
+3日前|3 days before
+自分で1回問い合わせて、数えられたかを見る|Send one enquiry yourself and see if it was counted
+前の日|The day before
+支払い方法と、出す地域をもう一度見る|Check the payment method and the areas once more
+公開の日|The day you go live
+審査に出し、カレンダーに日付を書く|Submit for review and mark the date on your calendar
+準備の表を、担当者と一緒に埋めます。足りないページや写真は現場で集め、次からは社内だけで準備できる形にします。 FDMは、会社の中に入り、やり方を一緒につくって引き渡す仕事です。くわしくは|We fill in the preparation sheet together with your staff. We gather missing pages and photos on site, and shape the process so your team can prepare alone next time. An FDM joins your company, builds the way of working with you and hands it over. For details, see_
+へ進みます。|.
+公開の日に、カードの名義で止まる|Stopping on launch day because of the name on the card
+経理の人に、1週間前に聞く|Ask accounting one week ahead
+広告とページの言葉がちがう|The ad and the page use different words
+広告の見出しを、ページの最初にも入れる|Put the ad headline at the top of the page too
+数える設定を後回しにする|Leaving the counting setup for later
+公開の前に、自分で1回問い合わせる|Send one enquiry yourself before going live
+下の表のうち、すぐ書ける所だけを5分で埋める。|Fill in only what you can write right away in the sheet below, in 5 minutes.
+埋めた準備の表。次の広告でも、同じ表を使える。|The completed sheet. You can use the same one for your next ads.
+全部そろうまで、始められませんか？|Can’t we start until everything is ready?
+目標、送る先のページ、支払い方法、数える設定の4つは、なければ始められません。写真と文は、あとから足せます。|You can’t start without 4 of them: the goal, the page, the payment method and the counting setup. You can add photos and text later.
+ホームページのトップに送ってもいいですか？|Can we send people to our home page?
+さけます。広告で見た内容が、すぐに見つからないからです。頼めること、値段の目安、問い合わせの方法がのったページに送ります。|Avoid it, because people can’t quickly find what they saw in the ad. Send them to a page that shows what you do, a price guide and how to contact you.
+予算はいくらから始めますか？|What budget should we start with?
+1件の問い合わせに払える金額を先に決めます。その10倍ほどを、最初の30日で試す金額の目安にします。目安は、このメディアの考えです。|First decide how much you can pay for one enquiry. As a guide, try about 10 times that amount in the first 30 days. This is this site’s own rule of thumb.
+＞ 広告を始める前の準備リスト。設定の日に止まらない5つのもの|> Checklist before you start ads: 5 things that keep setup day moving
+広告アカウントは、パスワードを教えずに、相手のメールアドレスやビジネスのIDに権限を渡して使ってもらいます。だれが何をしたかが分かり、契約が終わったら、その人だけを外せます。自社の人を2人以上、管理者にしてから渡します。|To let someone use your ad account, don’t tell them your password. Give access to their email address or business ID instead. You can see who did what, and when the contract ends you can remove just that person. Make at least 2 people from your own company admins before you give access.
+代理店にパスワードを聞かれた|The agency asked for our password
+メールアドレスを聞き、権限を渡す|Ask for their email address and give access
+前の担当しか入れない|Only the previous person can log in
+会社の人を2人、管理者にする|Make 2 people from your company admins
+どの権限を選べばよいか分からない|We don’t know which access level to choose
+相手の仕事に合う、いちばん小さい権限にする|Choose the lowest level that fits their work
+パスワードを教えずに、入れる人を増やす方法|How to add people without sharing a password
+媒体ごとの画面の場所と、選ぶ権限|Where to find it on each platform, and which level to choose
+契約が終わったときに外すもの|What to remove when the contract ends
+パスワードを教えると困ること|What goes wrong when you share a password
+渡す前の3つの準備|3 steps before you give access
+Meta広告（Facebook、Instagram）|Meta ads (Facebook, Instagram)
+TikTok広告とX広告|TikTok ads and X ads
+計測の道具も、一緒に渡す|Give access to the measuring tools too
+契約が終わる日にすること|What to do on the day the contract ends
+パスワードではなく、権限を渡す|Give access, not a password
+パスワードを教える|Share a password
+権限を渡す|Give access
+作業した人|Who did the work
+分からない|Can’t tell
+人ごとに分かる|Shown for each person
+見せる範囲|What they can see
+全部見える|Everything
+仕事に合わせて選べる|You choose, to fit the work
+契約の終わり|When the contract ends
+パスワードを変える|Change the password
+その人だけを外す|Remove just that person
+管理者の一覧を開き、知らない人がいないかを見る|Open the list of admins and look for anyone you don’t know
+困ること|Problem
+権限で渡すと|If you give access
+だれが変えたか分からない|You can’t tell who changed what
+人ごとに記録が分かれる|Records are kept for each person
+契約が終わったあとも入れる|They can still log in after the contract ends
+その人の権限だけを外せる|You can remove just that person’s access
+支払いの情報まで見える|They can see your payment details
+見せる範囲を選べる|You can choose what they see
+管理者の一覧を見て、会社の人が2人以上いるかを確かめます。|Look at the list of admins and check that at least 2 are from your company.
+相手の仕事を聞く|Ask what work they will do
+設定をする人か、数字を見るだけの人かを聞きます。|Ask whether they will set things up, or only look at the numbers.
+いちばん小さい権限を選ぶ|Choose the lowest level
+足りなければ、あとから上げます。最初から管理者にはしません。|You can raise it later if it is not enough. Don’t make them an admin from the start.
+Google広告では、メールアドレスで招待する|In Google Ads, you invite by email address
+アクセスとセキュリティ|Access and security
+招待|Invite
+承諾|Accept
+メールアドレス|Email address
+頼む会社の担当者|The person at the company you hire
+権限|Access level
+標準|Standard
+管理者にする人|Admins
+自社の2人だけ|Only 2 people from your company
+招待状を送信|Send invitation
+相手の仕事を聞いてから、権限を選ぶ|Ask what work they will do, then choose the level
+画面を開く|Open the screen
+「管理者」のメニューから「アクセスとセキュリティ」を開きます。|From the “Admin” menu, open “Access and security”.
+招待する|Invite them
+＋を押し、相手のメールアドレスと、権限の種類を選びます。|Press +, then enter their email address and choose the access level.
+送る|Send
+「招待状を送信」を押します。相手が受けると使えます。|Press “Send invitation”. They can use the account once they accept.
+合う人|Who it fits
+管理者|Admin
+人を増やす、外す。すべての設定|Add and remove people. All settings
+自社の責任者|The person responsible at your company
+広告をつくる、直す|Create and edit ads
+設定を頼む会社|The company you hire to set it up
+読み取り専用|Read only
+広告と数字を見る|View ads and numbers
+報告を受ける人|People who receive reports
+請求|Billing
+支払いを見る、直す|View and edit payments
+経理の人|Accounting staff
+メールのみ|Email only
+お知らせのメールを受け取る|Receive notification emails
+数字だけ知りたい人|People who only want the numbers
+アクセス権の種類（Google、英語）|Types of access levels (Google, English)
+アクセスを管理する（Google、英語）|Manage access (Google, English)
+相手のIDを聞く|Ask for their ID
+頼む会社の、ビジネスポートフォリオのIDを教えてもらいます。|Ask the company you hire for its business portfolio ID.
+パートナーに足す|Add them as a partner
+自社のビジネス設定の「パートナー」から、相手のIDを入れます。|In your own business settings, open “Partners” and enter their ID.
+渡すものを選ぶ|Choose what to share
+広告アカウント、Facebookページ、Instagramのうち、いるものだけを選びます。|Choose only what they need: the ad account, the Facebook Page or Instagram.
+Metaの公式ヘルプは、ログインしないと細かい手順を読めません。上の手順は、公式の案内と、代理店向けの解説をもとにまとめました。画面の言葉がちがうときは、公式ヘルプを先に見てください。|Meta’s official help shows the detailed steps only after you log in. We put these steps together from Meta’s public guidance and an explanation written for agencies. If the words on your screen differ, check the official help first.
+パートナーに権限を渡す（Meta、英語）|Give a partner access (Meta, English)
+パートナーの権限の解説（Chatfuel、英語）|Partner access explained (Chatfuel, English)
+開く場所|Where to open
+ビジネスセンターの「パートナー」|“Partners” in Business Center
+ads.x.com の右上の、アカウントの名前|The account name at the top right of ads.x.com
+相手のビジネスセンターのID|The ID of their Business Center
+相手のXのユーザー名|Their X username
+設定を頼む人|The person who sets it up
+オペレーター|Operator
+広告マネージャー|Ad manager
+数字を見るだけの人|Someone who only views the numbers
+アナリスト|Analyst
+キャンペーンアナリスト|Campaign analyst
+気をつけること|Watch out for
+相手が招待を受けるまで、使えない|They can’t use it until they accept the invitation
+権限を渡せるのは、アカウント管理者だけ|Only an account administrator can give access
+パートナーを追加する（TikTok、英語）|Add a partner (TikTok, English)
+権限の種類（TikTok、英語）|Types of access (TikTok, English)
+複数の人で使う（X、英語）|Use with several people (X, English)
+道具|Tool
+「管理」の「プロパティのアクセス管理」|“Property access management” under “Admin”
+編集者|Editor
+「設定」の「ユーザーと権限」|“Users and permissions” under “Settings”
+フルユーザー|Full user
+Googleビジネスプロフィール|Google Business Profile
+設定の「ユーザーとアクセス権」|“People and access” in the settings
+アクセス権の管理（Googleアナリティクス）|Manage access (Google Analytics)
+所有者、ユーザー、権限（Search Console）|Owners, users and permissions (Search Console)
+オーナーと管理者（Googleビジネスプロフィール）|Owners and managers (Google Business Profile)
+数字と設定の内容を、1枚で受け取る|Receive the numbers and the settings on one page
+相手の権限を外す|Remove their access
+支払い方法が、自社のものになっているかを見る|Check that the payment method is your own company’s
+自社の管理者が、2人とも入れるかを試す|Test that both of your own admins can log in
+今だれが入れるかを一覧にするところから始めます。FDMも、パスワードではなく権限を受け取って作業し、終わる日に外してもらいます。 FDMは、会社の中に入り、やり方を一緒につくって引き渡す仕事です。くわしくは|We start by listing who can log in now. An FDM also works with granted access, not passwords, and has that access removed on the last day. An FDM joins your company, builds the way of working with you and hands it over. For details, see_
+頼む会社だけが管理者になる|Only the company you hire is an admin
+自社の人を2人、先に管理者にする|First make 2 of your own people admins
+全員を管理者にする|Making everyone an admin
+見るだけの人は、読み取り専用にする|People who only look get read-only access
+契約のあとも、権限が残る|Access stays after the contract
+終わる日に外すと、カレンダーに書く|Write “remove access” on the calendar for the last day
+広告アカウントを開き、管理者がだれかを見る。|Open your ad account and see who the admins are.
+入れる人の一覧と、契約が終わる日にすることの表。|A list of who can log in, and a list of what to do on the day the contract ends.
+代理店のアカウントで広告を出してもらってもいいですか？|Is it OK if the agency runs ads from its own account?
+契約が終わったときに、過去の数字が残るかを先に聞きます。自社でアカウントを持ち、代理店に権限を渡す形なら、数字は自社に残ります。|First ask whether you will keep the past numbers when the contract ends. If your company owns the account and gives the agency access, the numbers stay with you.
+前の担当が辞めて、だれも入れません。|The previous person left and no one can log in.
+まず、その人に連絡して、権限を渡してもらいます。連絡できないときは、各社の公式の窓口に相談します。会社の書類を求められることがあります。|First contact that person and ask them to give you access. If you can’t reach them, contact the platform’s official support. They may ask for company documents.
+管理者は、何人にすればいいですか？|How many admins should we have?
+会社の人を2人以上にします。1人だけだと、辞めたときや、スマホをなくしたときに入れなくなります。|At least 2 people from your company. With only one, you lose access if they leave or lose their phone.
+＞ 広告アカウントの権限の渡し方。パスワードを教えずに頼む方法|> How to give access to an ad account without sharing your password
+コンバージョンとは、問い合わせ、予約、購入など、広告を見た人にしてほしい行動のことです。計測タグは、その行動が起きたことを広告の会社や解析の道具に知らせる、短い印です。サイトに一度入れると、どの広告から何件来たかを数えられます。|A conversion is the action you want people to take after seeing your ad, such as an enquiry, a booking or a purchase. A tracking tag is a short marker that tells the ad platform or analytics tool that the action happened. Put it on your site once, and you can count how many came from which ad.
+広告が効いているのか分からない|We can’t tell if our ads work
+問い合わせの完了を数える|Count completed enquiries
+タグを入れてと言われたが、意味が分からない|We were told to add a tag but don’t know what it is
+ページに入れる短い印だと考える|Think of it as a short marker you put on a page
+数えた件数と、本当の件数が合わない|The counted number doesn’t match the real one
+月に1回、受付の記録と見比べる|Once a month, compare it with your own enquiry log
+コンバージョンと計測タグの意味|What conversions and tracking tags mean
+何を数えるかの決め方|How to decide what to count
+入れたあとに確かめること|What to check after you add it
+どの困りごとを減らせるのか|Which problems it can reduce
+数えられるまでの流れ|How something gets counted
+何を1件と数えるか|What to count as one
+タグの種類と、入れる場所|Types of tags and where they go
+Google広告で、コードを書かずに数える|Count in Google Ads without writing code
+原因|Cause
+数えると分かること|What you learn by counting
+クリックまでしか見ていない|You only look as far as clicks
+問い合わせになった広告|Which ads led to enquiries
+どの広告をやめるか決められない|We can’t decide which ads to stop
+1件の費用が分からない|You don’t know the cost of one enquiry
+広告ごとの、1件の費用|The cost per enquiry for each ad
+代理店の報告が正しいか分からない|We can’t tell if the agency’s report is right
+同じ数字を見ていない|You are not looking at the same numbers
+受付の記録とのちがい|The gap from your own enquiry log
+問い合わせが終わったページで、1件と数える|One is counted on the page shown after an enquiry is sent
+広告を押す|Clicks the ad
+検索やSNSから|From search or social media
+ページを見る|Views the page
+タグが動く|The tag runs
+問い合わせる|Contacts you
+フォームを送る|Sends the form
+完了のページ|Thank-you page
+ここで1件と数える|Counted as one here
+広告の画面|Ads screen
+件数と費用が出る|Shows the number and the cost
+自社のフォームに、完了のページがあるかを見る|Check whether your form has a thank-you page
+広告を押した人がサイトに来て、問い合わせを終えると、「ありがとうございました」のページが開きます。そのページのタグが動き、1件と記録されます。だれが押したかの名前は、ふつう記録されません。|When someone clicks your ad, comes to your site and finishes an enquiry, a “Thank you” page opens. The tag on that page runs and one conversion is recorded. The name of the person who clicked is normally not recorded.
+大事な1件は、いちばん最後の行動にする|Make the final action your one key conversion
+ページを見た|Viewed a page
+1,000人|1,000 people
+数えると多すぎる|Too many to count
+料金を見た|Viewed prices
+300人|300 people
+フォームを開いた|Opened the form
+60人|60 people
+問い合わせた|Contacted you
+20件|20
+これを1件と数える|Count this as one
+数えるものを、1つか2つに決める|Decide on just 1 or 2 things to count
+いちばん大事な1件|The one that matters most
+参考に見る行動|Actions to watch for reference
+問い合わせの完了|Enquiry completed
+資料の請求、料金のページを見た|Document request, viewed the price page
+予約の完了|Booking completed
+地図や電話番号を押した|Tapped the map or phone number
+通販|Online shop
+購入の完了|Purchase completed
+カートに入れた|Added to cart
+応募の完了|Application completed
+仕事の説明を最後まで見た|Read the job description to the end
+大事な1件は、1つか2つにします。ページを見ただけの人まで数えると、広告の自動の機能が、見るだけの人を集めてしまいます。|Keep key conversions to 1 or 2. If you count people who only viewed a page, the ad platform’s automatic features will gather people who only look.
+だれが使うか|Who uses it
+Googleタグ|Google tag
+Google広告、GA4|Google Ads, GA4
+すべてのページに入れる|Put it on every page
+Metaピクセル|Meta Pixel
+Facebook、Instagramの広告|Facebook and Instagram ads
+TikTokピクセル|TikTok Pixel
+Googleタグマネージャー|Google Tag Manager
+タグが増えた会社|Companies with many tags
+いくつものタグを1か所で管理する|Manages many tags in one place
+最初は、使う広告のタグだけで足ります。3つより増えたら、タグマネージャーでまとめると直しやすくなります。3つは、このメディアの目安です。|At first, the tags for the ads you use are enough. Once you have more than 3, put them in Tag Manager and they become easier to fix. The number 3 is this site’s guide.
+「目標」の「概要」で、コンバージョン アクションを作成します。|Under “Goals”, open “Summary” and create a conversion action.
+サイトを調べる|Scan your site
+サイトのドメインを入れて「スキャン」を押します。|Enter your site’s domain and press “Scan”.
+ページで決める|Set it by page
+「コードなしで自動的に作成する」を選び、完了のページのURLを入れます。|Choose to create it automatically without code, and enter the URL of your thank-you page.
+終える|Finish
+内容を見て「同意して完了」を押します。|Check the details and press “Agree and finish”.
+完了のページがないフォームでは、この方法は使えません。サイトをつくった会社に、完了のページをつくれるかを聞きます。|This method doesn’t work for a form with no thank-you page. Ask the company that built your site whether it can make one.
+自分で1回問い合わせる|Send one enquiry yourself
+次の日までに、1件増えている|The count has gone up by one by the next day
+コンバージョンの「ステータス」|The “Status” of the conversion
+二重に数えていないか|Is anything counted twice?
+1回の問い合わせで、1件だけ増える|One enquiry adds only one
+月に1回、受付の記録と比べる|Compare with your enquiry log once a month
+ちがいの理由を説明できる|You can explain why they differ
+数字は、ぴったり同じにはなりません。記録を断る人や、別のスマホから問い合わせる人がいるからです。|The numbers will not match exactly. Some people refuse tracking, and some contact you from a different phone.
+タグそのものは無料です。かかるのは、入れる人の時間です。頼むときは、「何を1件と数えるか」「入れたあとの試し方」「記録を残す場所」を見積もりに書いてもらいます。|The tag itself is free. What it costs is the time of the person who adds it. When you hire someone, ask them to write in the quote “what counts as one”, “how to test it” and “where the record is kept”.
+何を1件と数えるかを、営業の人と一緒に決めます。受付の記録と見比べる表をつくり、毎月の確認を社内に残します。 FDMは、会社の中に入り、やり方を一緒につくって引き渡す仕事です。くわしくは|We decide with your sales staff what counts as one. We make a table to compare with your enquiry log, so the monthly check stays in your company. An FDM joins your company, builds the way of working with you and hands it over. For details, see_
+次は、来た人の動きを見る|Next, to see what visitors do, read_
+GA4とは|What is GA4?
+を読むと、数字がつながります。|_and connect the numbers.
+ページを見ただけで1件と数える|Counting a page view as one
+問い合わせの完了だけを数える|Count only completed enquiries
+タグを2回入れて、件数が倍になる|The tag is added twice and the count doubles
+入れた場所を書き、1回だけ試す|Write down where you put it, and test it once
+入れた人しか場所を知らない|Only the person who added it knows where it is
+入れた日、場所、入れた人を1枚に残す|Keep the date, place and person on one page
+自分で問い合わせフォームを1回送り、完了のページが出るかを見る。|Send your own enquiry form once and see whether a thank-you page appears.
+数えるものの一覧と、タグを入れた日と場所の記録。|A list of what you count, and a record of when and where the tag was added.
+タグを入れると、ページは壊れますか？|Can adding a tag break my page?
+決まった場所に入れれば、見た目は変わりません。心配なときは、入れる前の状態を残してから進めます。サイトをつくった会社に頼むのも安全です。|If you put it in the right place, the look does not change. If you are worried, keep a copy of the page before you start. Asking the company that built your site is also safe.
+電話の問い合わせも数えられますか？|Can phone enquiries be counted too?
+スマホで電話番号を押した回数は数えられます。押したあとに話したかまでは分からないので、受けた電話の記録と合わせて見ます。|You can count how many times the phone number was tapped on a phone. It doesn’t show whether they actually talked, so check it together with your log of calls received.
+個人の情報を集めることになりませんか？|Does this collect personal information?
+名前や電話番号を送らない設定で使います。そのうえで、アクセスの記録を使っていることを、サイトのプライバシーポリシーに書きます。書き方は専門家に確かめます。|Use settings that do not send names or phone numbers. Also state in your site’s privacy policy that you use access records. Check the wording with a specialist.
+＞ 計測タグとコンバージョンとは？広告の成果を数えるしくみ|> What are tracking tags and conversions? How ad results are counted
+GA4（Googleアナリティクス）とは、サイトに来た人の数、どこから来たか、どのページを見たかを記録する、無料の道具です。アカウントをつくり、サイトにタグを入れると、入れた日からの数字がたまります。広告を出す1か月前には入れておきます。|GA4 (Google Analytics) is a free tool that records how many people came to your site, where they came from and which pages they viewed. Create an account and add the tag to your site, and numbers build up from that day. Add it at least one month before you run ads.
+サイトを何人が見たか分からない|We don’t know how many people see our site
+GA4を入れて、30日ためる|Add GA4 and collect 30 days of data
+入れたが、画面を開いていない|We added it but never open it
+月に1回、3つの数字だけを見る|Look at just 3 numbers, once a month
+前の会社がつくったまま|It is still the way the previous company left it
+会社の人が編集できるかを確かめる|Check that someone at your company can edit it
+GA4で分かることと、分からないこと|What GA4 tells you and what it doesn’t
+アカウントづくりから、数え始めるまでの手順|Steps from creating an account to starting to count
+最初に変えておく3つの設定|3 settings to change first
+GA4で分かること、分からないこと|What GA4 tells you, and what it doesn’t
+手順1：アカウントとプロパティをつくる|Step 1: Create an account and a property
+手順2：サイトをつなぐ|Step 2: Connect your site
+手順3：タグを入れる|Step 3: Add the tag
+キーイベントとコンバージョンのちがい|Key events and conversions: the difference
+月に1回、3つだけ見る|Look at just 3 things once a month
+来る前はSearch Console、来たあとはGA4|Search Console before they arrive, GA4 after
+検索される|People search
+どんな言葉か|With what words
+結果に出る|You appear in results
+何回出たか|How many times
+サイトを見る|They view your site
+どのページか|Which pages
+何件か|How many
+2つを、同じ日に入れる|Add both on the same day
+分かる|It tells you
+来る前|Before they arrive
+検索、広告、SNSなど、来た道|How they came: search, ads, social media and so on
+検索された言葉のくわしい一覧|A detailed list of the words they searched
+来たあと|After they arrive
+見たページと、いた時間|Pages viewed, and how long they stayed
+その人の名前や会社名|That person’s name or company
+完了した数|How many completed it
+受注になったか|Whether it became an order
+検索された言葉は、|See the words people searched in_
+で見ます。受注は、自社の記録で見ます。|. See orders in your own records.
+会社で使うGoogleアカウント|A Google Account used by the company
+サイトのURL|Your site’s URL
+サイトにタグを入れられる人。つくった会社か、自社の担当|Someone who can add a tag to the site: the company that built it, or your own staff
+問い合わせの完了のページのURL|The URL of the page shown after an enquiry
+始める|Start
+analytics.google.com を開き、「測定を開始」を押します。|Open analytics.google.com and press “Start measuring”.
+名前を入れる|Enter names
+アカウントには会社の名前、プロパティにはサイトの名前を入れます。|Use your company name for the account and your site name for the property.
+時間とお金の単位|Time zone and currency
+タイムゾーンは日本、通貨は日本円にします。|For a business in Japan, set the time zone to Japan and the currency to Japanese yen.
+仕事の種類|Type of business
+業種と、会社の大きさ、使う目的を選びます。|Choose your industry, company size and what you will use it for.
+最後に、利用規約が出ます。会社として同意してよい人が、読んでから進めます。|At the end, the terms of service appear. Someone who may agree on behalf of the company should read them before going on.
+ウェブを選ぶ|Choose Web
+「データ ストリーム」で「ウェブ」を選びます。|In “Data streams”, choose “Web”.
+URLを入れる|Enter the URL
+サイトのURLと、分かりやすい名前を入れます。|Enter your site’s URL and a name that is easy to understand.
+そのまま進む|Leave it as it is
+「拡張計測機能」は、入れたままにします。|Keep “Enhanced measurement” turned on.
+IDを控える|Note the ID
+「G-」で始まる測定IDが出ます。|A measurement ID starting with “G-” appears.
+サイトの種類|Type of site
+入れ方|How to add it
+WordPress、Shopifyなど|WordPress, Shopify and others
+設定の画面に、測定IDを入れる|Enter the measurement ID in the settings screen
+タグマネージャーを使っている|You use Tag Manager
+Googleタグとして、測定IDを足す|Add the measurement ID as a Google tag
+どちらでもない|Neither
+タグを、すべてのページの head の始まりのすぐ後に入れる|Add the tag right after the opening head tag on every page
+記録が始まるまで、30分ほどかかることがあります。「リアルタイム」の画面を開き、自分のスマホでサイトを見て確かめます。|It can take about 30 minutes for recording to start. Open the “Realtime” screen and view your site on your own phone to check.
+新しいサイトの設定を行う（Google）|Set up a new site (Google)
+残す期間を、2か月から14か月に変える|Change data retention from 2 months to 14 months
+管理|Admin
+データの保持|Data retention
+保存|Save
+イベントデータの保持|Event data retention
+14か月|14 months
+変えられる人|Who can change it
+編集者より上の権限|Editor or higher
+入れた日のうちに、変えておく|Change it on the day you add GA4
+データを残す期間|How long data is kept
+「データの保持」|“Data retention”
+2か月を、14か月に変える|Change 2 months to 14 months
+大事な行動|Key actions
+「イベント」|“Events”
+問い合わせの完了に、キーイベントの印をつける|Mark a completed enquiry as a key event
+「アクセス管理」|“Access management”
+会社の人を2人以上、管理者にする|Make at least 2 people from your company admins
+残す期間は、「データ探索」という、くわしく調べる画面に関係します。ふつうのレポートには影響しません。キーイベントの印は、つけた時からの分だけが数えられます。|The retention period affects “Explorations”, the screen for detailed analysis. It does not affect the standard reports. Key events are counted only from the time you mark them.
+データの保持（Google）|Data retention (Google)
+キーイベントの印をつける（Google）|Mark events as key events (Google)
+キーイベントは、GA4の中で「大事」と印をつけた行動です。コンバージョンは、それをもとにGoogle広告で使う数です。数え方の設定がちがうので、2つの数字は同じにならないことがあります。|A key event is an action you mark as important inside GA4. A conversion is the number used in Google Ads based on it. The counting settings differ, so the two numbers may not match.
+コンバージョンとキーイベント（Google）|Conversions and key events (Google)
+リアルタイムの画面|Realtime screen
+自分の訪問が出る|Your own visit appears
+キーイベントが1件増える|Key events go up by one
+測定ID|Measurement ID
+サイトに入れたものと同じ|It is the same as the one on your site
+設定を頼まれた人は、アカウントの名前、測定ID、変えた設定の3つを担当者に返します。|If you were asked to set it up, give back 3 things: the account name, the measurement ID and the settings you changed.
+来た人の数。前の月と比べる|How many people came. Compare with last month
+どこから来たか。いちばん増えた道と、減った道を見る|Where they came from. Look at what grew most and what fell
+問い合わせの数。多かったページを1つ見つける|How many enquiries. Find the one page that brought the most
+最初の1か月は、数字を一緒に見る時間を週に1回つくります。見る所を3つにしぼり、社内の人が自分で気づける形にして渡します。 FDMは、会社の中に入り、やり方を一緒につくって引き渡す仕事です。くわしくは|For the first month, we set a time once a week to look at the numbers together. We narrow it to 3 things to look at, and hand it over once your own staff can spot changes themselves. An FDM joins your company, builds the way of working with you and hands it over. For details, see_
+入れたまま、見ていない|You added it but never look
+自分たちの訪問も数えている|Your own visits are counted too
+社内からの訪問をのぞく設定を、担当に頼む|Ask the person in charge to exclude visits from inside the company
+個人のアカウントでつくる|Creating it with a personal account
+会社で使うGoogleアカウントでつくる|Create it with a company Google Account
+「リアルタイム」の画面で、自分のスマホからの訪問が出るかを見る。|Open the “Realtime” screen and see whether a visit from your own phone appears.
+アカウントの名前、入れる人、変えた設定の記録。|A record of the account name, who can log in and the settings you changed.
+お金はかかりますか？|Does it cost money?
+ふつうの会社は、無料の標準版で足ります。大きな会社向けに、有料の版があります。|For most companies the free standard version is enough. There is a paid version for large companies.
+入れる前の数字も見られますか？|Can I see numbers from before I added it?
+見られません。入れた日からの記録になります。広告を出す予定があるなら、1か月前には入れておきます。|No. It records from the day you add it. If you plan to run ads, add it at least one month before.
+GA4とSearch Consoleは、どちらを先に入れますか？|Which should we add first, GA4 or Search Console?
+同じ日に両方入れます。Search Consoleはサイトに来る前、GA4は来たあとを見る道具です。|Add both on the same day. Search Console shows what happens before people reach your site, and GA4 shows what happens after.
+＞ GA4とは？はじめての設定方法と、最初に変える3つの設定|> What is GA4? First-time setup, and 3 settings to change first
+Search Consoleとは、Googleの検索で、自社のサイトがどう見られているかを調べる無料の道具です。検索された言葉、出た回数、押された回数、登録されていないページが分かります。サイトを加え、持ち主だと確かめると使えます。|Search Console is a free tool that shows how your site appears in Google Search. You can see the words people searched, how often you appeared, how often you were clicked and which pages are not registered. Add your site and verify that you own it to start.
+検索に自社のページが出ない|Our pages don’t show up in search
+登録されているかを調べる|Check whether they are registered
+どんな言葉で来ているか分からない|We don’t know which words bring people
+検索された言葉の一覧を見る|See the list of words searched
+新しいページを早く見つけてほしい|We want a new page found quickly
+そのページの登録を頼む|Ask Google to register that page
+Search Consoleで分かること|What Search Console tells you
+登録と、持ち主の確認の方法|How to register and verify ownership
+登録した日にすることと、月に1回見る所|What to do on the day you register, and what to see once a month
+登録の方法は、2つから選ぶ|Choose one of 2 ways to register
+登録の手順|How to register
+確認に使ったものは、消さない|Don’t delete what you used to verify
+登録した日にする3つのこと|3 things to do on the day you register
+月に1回、この順番で見る|Once a month, look in this order
+検索に出てこない|You don’t appear in search
+ページのインデックス登録|Page indexing
+登録されていないページと、理由|Pages that are not registered, and why
+出ているのに、来ない|You appear, but no one comes
+検索パフォーマンス|Performance
+出た回数と、押された割合|How often you appeared, and the share clicked
+どんな人が来るか分からない|You don’t know who is coming
+検索パフォーマンスの「クエリ」|“Queries” in Performance
+検索された言葉|The words people searched
+AIの答えに出ているか知りたい|You want to know if you appear in AI answers
+生成AIのレポート|Generative AI report
+AIによる概要とAIモードに出た回数|How often you appeared in AI Overviews and AI Mode
+表示回数、掲載順位、クリック数とは（Google）|What are impressions, position and clicks? (Google)
+生成AIパフォーマンス レポート（Google）|Generative AI performance report (Google)
+ドメインの設定を直せるかで、方法を選ぶ|Choose by whether you can edit your domain settings
+ドメインの設定（DNS）を直せますか|Can you edit your domain settings (DNS)?
+直せる|Yes
+ドメインで登録|Register by domain
+サイトだけ直せる|Only the site
+URLプレフィックスで登録|Register by URL prefix
+どちらも分からない|Not sure
+つくった会社に聞く|Ask the company that built it
+ドメインを買った会社の画面に入れるかを試す|Try logging in where you bought your domain
+ドメイン|Domain
+URLプレフィックス|URL prefix
+入る範囲|What it covers
+www や http もまとめて全部|Everything, including www and http
+入れたURLで始まるページだけ|Only pages that start with the URL you entered
+DNSの設定だけ|DNS settings only
+ファイル、タグ、GA4などから選べる|Choose from a file, a tag, GA4 and others
+ドメインの設定を直せる人がいる|Someone can edit the domain settings
+サイトのファイルかタグだけ直せる|You can only edit the site’s files or tags
+迷ったら、ドメインを選びます。あとからページやサイトが増えても、登録し直さずに済みます。|If you are unsure, choose Domain. You won’t need to register again when you add pages or sites later.
+プロパティを追加する（Google）|Add a property (Google)
+開く|Open it
+Search Consoleに、会社で使うGoogleアカウントで入ります。|Log in to Search Console with a Google Account used by the company.
+加える|Add your site
+「プロパティを追加」を押し、ドメインかURLプレフィックスを選びます。|Press “Add property” and choose Domain or URL prefix.
+印を受け取る|Get the marker
+DNSに入れる文字か、確認用のファイルが出ます。|You get text to add to your DNS, or a verification file.
+サイトに入れる|Put it on your site
+ドメインを買った会社の画面か、サイトに、そのまま入れます。|Add it unchanged, either where you bought your domain or on your site.
+「確認」を押します。DNSは、反映に2、3日かかることがあります。|Press “Verify”. DNS changes can take 2 to 3 days to appear.
+すぐにできないときは、「後で確認」を選ぶと続きから始められます。|If you can’t do it right away, choose “Verify later” and continue from there another time.
+確かめ終わったあとも、DNSの文字やファイルは残します。Googleが時々見直すので、消すと持ち主と認められなくなります。サイトを新しくするときに消えやすいので、制作会社にも伝えます。|Keep the DNS text or the file even after you are verified. Google checks from time to time, and if it is gone you are no longer treated as the owner. It is easily lost when a site is rebuilt, so tell your web company too.
+サイトの所有権を確認する（Google）|Verify your site ownership (Google)
+サイトマップを送る|Send a sitemap
+「サイトマップ」に、ページの一覧のURLを入れて送ります。小さなサイトでは、なくても困りません。|In “Sitemaps”, enter the URL of your page list and send it. A small site is fine without one.
+大事なページを調べる|Check your important pages
+上の窓にURLを入れます。登録されていなければ「インデックス登録をリクエスト」を押します。|Enter the URL in the box at the top. If it is not registered, press “Request indexing”.
+人を足す|Add people
+「設定」の「ユーザーと権限」で、会社の人を足します。|Add people from your company under “Settings”, “Users and permissions”.
+頼んでも、必ず登録されるわけではありません。1日で済むことも、1、2週間かかることもあります。数字が出るまでにも、数日かかります。|A request does not guarantee registration. It may take a day, or a week or two. The numbers also take a few days to appear.
+サイトマップを管理する（Google）|Manage sitemaps (Google)
+URL検査ツール（Google）|URL Inspection tool (Google)
+止まっている所で、直すことが決まる|Where people stop tells you what to fix
+出た回数|Times shown
+押された数|Clicks
+直すこと|What to fix
+見つからない|Not found
+少ない|Few
+ページをつくる|Make a page
+選ばれない|Not chosen
+多い|Many
+題名を直す|Fix the title
+決まらない|No decision
+中身を足す|Add to the content
+出た回数がいちばん多い言葉を、1つ選ぶ|Pick the one word with the most impressions
+見た結果|What you see
+考えられる理由|Likely reason
+出た回数が少ない|Shown only a few times
+その言葉のページがない|You have no page for that word
+お客さまの言葉で、1ページつくる|Make one page in your customers’ own words
+出ているが、押されない|Shown, but not clicked
+題名で内容が伝わらない|The title doesn’t tell people what is inside
+題名に、答えと相手を入れる|Put the answer and who it is for in the title
+押されているが、問い合わせがない|Clicked, but no enquiries
+ページの中身が足りない|The page lacks content
+料金の目安と、頼み方を足す|Add a price guide and how to order
+持ち主の確認|Ownership check
+「確認済み」になっている|It says “Verified”
+大事なページ|Important pages
+「URLはGoogleに登録されています」と出る|It says “URL is on Google”
+設定を頼まれた人は、確かめた方法と、消してはいけないものを担当者に返します。|If you were asked to set it up, tell the person in charge how you verified it and what must not be deleted.
+検索された言葉と、営業で聞かれる言葉を並べるところから始めます。足りないページを一緒につくり、月に1回の見直しを社内に残します。 FDMは、会社の中に入り、やり方を一緒につくって引き渡す仕事です。くわしくは|We start by putting the words people search next to the words your sales staff hear. We make the missing pages together and leave a monthly review in your company. An FDM joins your company, builds the way of working with you and hands it over. For details, see_
+AIの答えに出る準備は、|For how to prepare to appear in AI answers, see_
+AI検索対策とは|What is AI search optimization?
+確認用のファイルを消す|Deleting the verification file
+消してはいけないものとして、制作会社にも伝える|Tell your web company too that it must not be deleted
+毎日順位を見て、一喜一憂する|Checking your position every day and worrying
+月に1回、28日分をまとめて見る|Look at 28 days together, once a month
+全部のページの登録を頼む|Requesting registration for every page
+大事なページから、1つずつ頼む|Request them one at a time, important pages first
+検索の窓に「site:自社のURL」と入れて、出るページの数を見る。|Type “site:your URL” in the search box and see how many pages appear.
+確認の方法と、消してはいけないファイルや設定の記録。|A record of how you verified, and which files or settings must not be deleted.
+登録すると、検索の順位は上がりますか？|Will registering raise our search position?
+上がりません。今の状態を知るための道具です。どの言葉で見られ、どこで止まっているかが分かるので、直す順番を決められます。|No. It is a tool for knowing where you stand. It shows which words you appear for and where people stop, so you can decide what to fix first.
+無料で使えます。Googleアカウントがいります。|It is free. You need a Google Account.
+AIの答えに出た回数も分かりますか？|Can we also see how often we appear in AI answers?
+分かります。Google検索のAIによる概要とAIモードについて、出た回数を見られるレポートがあります。ChatGPTなど、ほかのAIの分は入りません。|Yes. There is a report showing how often you appeared in AI Overviews and AI Mode in Google Search. Other AI services, such as ChatGPT, are not included.
+＞ Search Consoleとは？登録の方法と、最初に見る所|> What is Search Console? How to register, and where to look first
+Googleビジネスプロフィールとは、Googleの検索と地図に、会社や店の名前、営業時間、電話番号、写真、口コミを出す無料のしくみです。登録したあと、本人の確認が終わると、情報を自分で直せます。近くのお客さまが来る店や、訪問する仕事に向いています。|Google Business Profile is a free service that shows your company or shop’s name, opening hours, phone number, photos and reviews on Google Search and Maps. After you register and are verified, you can edit the information yourself. It suits shops with nearby customers and businesses that visit customers.
+地図で探しても、自社が出ない|We don’t appear when people search the map
+登録して、本人の確認をする|Register and get verified
+営業時間がまちがっている|Our opening hours are wrong
+自社で管理できるようにして直す|Take over the listing, then correct it
+悪い口コミがついた|We got a bad review
+落ち着いて、事実と対応を返事に書く|Stay calm, and reply with the facts and what you did
+地図と検索に、会社の情報を出すしくみ|How your company’s information gets onto the map and search
+登録と、本人の確認の進め方|How to register and get verified
+口コミの頼み方で、してはいけないこと|What you must not do when asking for reviews
+順番は、3つのことで決まる|3 things decide the order
+本人の確認で、つまずかない準備|Prepare so verification goes smoothly
+最初に入れる5つ|5 things to enter first
+口コミの頼み方|How to ask for reviews
+近くの人に見つからない|People nearby don’t find you
+地図に登録がない|You are not registered on the map
+登録して、業種と地域を入れる|Register, and enter your category and area
+来たら閉まっていた、と言われる|Customers say, “I came and you were closed”
+営業時間が古い|The opening hours are out of date
+休みの日まで、自分で直す|Correct them yourself, including days off
+ほかの店と比べられて負ける|You lose when compared with other shops
+写真と口コミが少ない|Few photos and reviews
+店の様子と、返事を見せる|Show what the shop is like, and your replies
+近くて、内容が合い、知られている店が出やすい|Shops that are near, relevant and well known appear first
+関連性|Relevance
+距離|Distance
+知名度|Prominence
+地図で見つかる|Found on the map
+探した言葉に合う|Fits the search
+探した人から近い|Near the person
+口コミやサイトがある|Has reviews and a site
+業種とサービスの説明を、今日見直す|Review your category and service description today
+決まり方|How it is decided
+探した言葉と、店の内容が合うか|Does your shop match the words searched?
+業種とサービスをくわしく書く|Describe your category and services in detail
+探した人から近いか|Are you near the person searching?
+住所を正しくする。距離は変えられない|Get the address right. You can’t change the distance
+どれだけ知られているか|How well known are you?
+口コミに返事をし、サイトも整える|Reply to reviews, and keep your site in order too
+お金を払って、この順番を上げることはできません。|You can’t pay to move up in this order.
+ローカル検索のランキングを改善するヒント（Google）|Tips to improve your local ranking (Google)
+地図で調べる|Look yourself up on the map
+自社の名前が、もう出ているかを見ます。|See whether your company’s name is already there.
+出ていたら|If it is there
+「ビジネス オーナーですか？」を押し、管理を始めます。|Press “Own this business?” and start managing it.
+出ていなければ|If it is not
+business.google.com/add を開き、名前、業種、住所を入れます。|Open business.google.com/add and enter your name, category and address.
+本人の確認をする|Get verified
+画面に出た方法で進めます。方法は、Googleが決めます。|Follow the method shown on the screen. Google decides which method you get.
+プロフィールを追加、確認する（Google）|Add or claim your profile (Google)
+準備しておくこと|What to prepare
+電話、メール|Phone or email
+その番号やアドレスを、すぐに受け取れる人が操作する|Have someone who can receive that call or email right away do it
+外の看板や道、仕事の道具、かぎを開ける所を、続けて写せるようにする|Be ready to film in one take: the outside sign and street, your work tools, and you unlocking the door
+ビデオ通話|Video call
+営業時間の中で、店にいる日に始める|Start it during opening hours on a day you are at the shop
+はがき|Postcard
+届くまで、名前と住所を変えない|Don’t change the name or address until it arrives
+審査は、5営業日ほどかかります。はがきは、ふつう14日以内に届き、30日で使えなくなります。確認の番号は、だれにも教えません。Googleから聞かれることもありません。|The review takes about 5 business days. A postcard usually arrives within 14 days and its code expires in 30 days. Never tell anyone the verification code. Google will not ask you for it either.
+オーナー確認を行う（Google）|Verify your business (Google)
+営業時間と、休みの日|Opening hours and days off
+業種。いちばん近いものを1つ目にする|Category. Put the closest one first
+電話番号と、サイトのURL|Phone number and site URL
+外の看板、入り口、中の様子、仕事の写真|Photos of the sign, the entrance, the inside and your work
+頼めることと、値段の目安|What you do, and a price guide
+してよいこと|OK to do
+してはいけないこと|Do not do
+使った人に、QRコードやリンクを渡す|Give a QR code or link to people who used your service
+割引や品物と引きかえに頼む|Ask in exchange for a discount or gift
+思ったとおりに書いてもらう|Ask them to write what they really think
+高い点をつけるように頼む|Ask for a high score
+悪い口コミ|A bad review
+事実と、直したことを返事に書く|Reply with the facts and what you fixed
+お金やサービスで、消してもらう|Pay or offer a service to have it removed
+割引と引きかえの口コミは、Googleの決まりで禁止されています。日本の法律でも、広告だと分からない投稿の問題になることがあります。|Google’s rules forbid reviews given in exchange for discounts. Under Japanese law, too, posts that hide the fact that they are advertising can be a problem.
+クチコミを増やすためのヒント（Google）|Tips to get more reviews (Google)
+口コミは、頼んでよい。お礼と引きかえにしない|You may ask for reviews, but not in exchange for a reward
+してはいけない|Not allowed
+してよい|Allowed
+割引と引きかえ|In exchange for a discount
+QRコードを渡す|Give a QR code
+高い点を頼む|Ask for a high score
+思ったとおりに書く|Write what they think
+お金で消す|Pay to remove it
+返事を書く|Write a reply
+会計のときに渡す、QRコードを用意する|Prepare a QR code to hand over at the register
+お客さま|Customers
+近くから来る、または訪問する|Come from nearby, or you visit them
+全国に、ネットだけで売る|You sell nationwide, online only
+情報|Information
+営業時間を直す人が決まっている|Someone is in charge of updating the hours
+休みがよく変わり、だれも直さない|Days off change often and no one updates them
+登録も、使うことも無料です。かかるのは、写真を足し、口コミに返事をする時間です。月に1時間ほどを、このメディアでは目安にしています。|Registering and using it are both free. What it takes is time to add photos and reply to reviews. This site’s guide is about one hour a month.
+写真を撮る日と、口コミに返事をする人を一緒に決めます。返事の型を3つつくり、店の人だけで続けられる形にします。 FDMは、会社の中に入り、やり方を一緒につくって引き渡す仕事です。くわしくは|We decide together on the day to take photos and who replies to reviews. We make 3 reply templates so the shop’s own staff can keep going. An FDM joins your company, builds the way of working with you and hands it over. For details, see_
+店に来た人にまた来てもらう方法は、|For how to bring visitors back, see_
+の「一度きりで終わる」で説明しています。|, under “They buy once and never return”.
+会社の名前に、宣伝の言葉を足す|Adding advertising words to your company name
+看板と同じ名前だけを入れる|Enter only the name on your sign
+はがきを待つ間に、住所を直す|Changing the address while waiting for the postcard
+確認が終わってから直す|Change it after you are verified
+悪い口コミに、怒って返す|Replying angrily to a bad review
+1日おいて、別の人に読んでもらってから返す|Wait a day, and have someone else read it before you post
+自社の名前をGoogleマップで調べ、営業時間が正しいかを見る。|Look up your company on Google Maps and check that the opening hours are right.
+入れる人の一覧と、口コミへの返事の型。|A list of who can log in, and templates for replying to reviews.
+店がない会社でも登録できますか？|Can a company without a shop register?
+お客さまの所へ行って仕事をする会社は、登録できます。インターネットだけで商売をしていて、お客さまと直接会わない会社は対象になりません。|Yes, if you go to your customers to do the work. Companies that sell only online and never meet customers in person are not eligible.
+お金を払えば、上に出ますか？|Can we pay to appear higher?
+出ません。Googleは、順位を上げるためのお金は受け取らないと案内しています。「必ず1位にします」という営業には気をつけます。|No. Google says it does not accept money to raise your ranking. Be careful with sales pitches that promise to make you No. 1.
+悪い口コミは消せますか？|Can we have a bad review removed?
+決まりに反する口コミは、報告できます。意見が合わないだけの口コミは、ふつう消えません。返事は、これから見る人に向けて書きます。|You can report reviews that break the rules. A review that simply disagrees with you will normally stay. Write your reply for the people who will read it later.
+＞ Googleビジネスプロフィールとは？登録の方法と、口コミの頼み方|> What is Google Business Profile? How to register, and how to ask for reviews
+デジタルマーケティングの言葉は、「見られる」「押される」「問い合わせが来る」「お金」の4つに分けると覚えやすくなります。最初は、表示、クリック、CV、CPA、予算の5つで足ります。ほかの言葉は、出てきたときにこのページで調べてください。|Digital marketing words are easier to remember in 4 groups: being seen, being clicked, getting enquiries, and money. At first, 5 are enough: impressions, clicks, CV, CPA and budget. Look up the others on this page when they come up.
+会議の言葉が分からない|We don’t understand the words used in meetings
+30の言葉の、短い意味を見る|See short meanings of 30 words
+CVRとCTRを取りちがえる|I mix up CVR and CTR
+どの段の割合かで覚える|Remember which stage each rate belongs to
+報告書が読めない|I can’t read the report
+見られた数から順番に読む|Read in order, starting from how many saw it
+広告や解析の報告に出てくる言葉|Words used in ad and analytics reports
+似ている言葉のちがい|How similar words differ
+分からない言葉を聞き返す言い方|How to ask about a word you don’t know
+報告書は、見られた数から順番に読む|Read a report in order, starting from how many saw it
+見られる、押される|Being seen and clicked
+問い合わせが来る|Getting enquiries
+お金の言葉|Money words
+広告と検索の言葉|Ad and search words
+解析と、お客さまの言葉|Analytics and customer words
+まちがえやすい言葉|Words that are easy to confuse
+分からないときの聞き方|How to ask when you don’t understand
+CPAは、費用をCVで割って出す|CPA is the cost divided by CV
+100,000円|100,000 yen
+1か月の広告費|Ad cost for one month
+10件|10
+1件に使ったお金|Spent per enquiry
+先月の費用とCVの数で、CPAを計算する|Work out your CPA from last month’s cost and CV
+報告書は、上から下へ読む|Read a report from top to bottom
+回数|Times
+見て、押した割合|Saw it and clicked
+来て、問い合わせた割合|Came and contacted you
+減り方がいちばん大きい段を、1つ見つける|Find the one stage with the biggest drop
+形は、段ごとに減る様子を表しています。実際の割合ではありません。|The shape shows that numbers fall at each stage. It does not show real rates.
+広告の報告は、見られた数から始まり、問い合わせで終わります。どの段の話をしているかが分かると、知らない言葉が出ても迷いません。|An ad report starts with how many saw it and ends with enquiries. If you know which stage people are talking about, a new word won’t confuse you.
+短い意味|Short meaning
+インプレッション（表示回数）|Impressions
+広告やページが画面に出た回数|How many times an ad or page appeared on a screen
+同じ人に2回出たら、2回と数える|Shown twice to the same person counts as 2
+リーチ|Reach
+見た人の数|How many people saw it
+同じ人に2回出ても、1人と数える|Shown twice to the same person counts as 1
+押された回数|How many times it was clicked
+広告からサイトに来た|Came to your site from an ad
+CTR（クリック率）|CTR (click-through rate)
+見られたうち、押された割合|Of the times shown, the share clicked
+1,000回出て20回押されたら、2％|Shown 1,000 times, clicked 20 times: 2%
+PV（ページビュー）|PV (page views)
+ページが開かれた回数|How many times pages were opened
+1人が3ページ見たら、3|One person views 3 pages: 3
+セッション|Session
+1回の訪問|One visit
+朝と夜に来たら、2回|Came in the morning and at night: 2
+CV（コンバージョン）|CV (conversions)
+してほしい行動が起きた数|How many times the action you want happened
+問い合わせ、予約、購入|Enquiry, booking, purchase
+CVR（コンバージョン率）|CVR (conversion rate)
+来た人のうち、行動した割合|Of the people who came, the share who acted
+100人来て3人が問い合わせたら、3％|100 people came, 3 contacted you: 3%
+LP（ランディングページ）|LP (landing page)
+広告を押した人が、最初に見るページ|The first page people see after clicking an ad
+1つの商品だけを説明したページ|A page that explains just one product
+これからお客さまになりそうな人|Someone who may become a customer
+資料を請求した会社|A company that requested a brochure
+直帰、離脱|Bounce, exit
+ほかのページを見ずに帰る、途中で帰る|Leave without seeing another page, or leave partway
+料金のページで帰られる|People leave at the price page
+フォーム|Form
+名前や用件を入れる欄|Boxes for entering a name and message
+問い合わせの画面|The contact screen
+CPC（クリック単価）|CPC (cost per click)
+1回押されるのに使ったお金|Money spent for one click
+費用 ÷ クリック|Cost ÷ clicks
+1,000回見せるのに使ったお金|Money spent to be shown 1,000 times
+費用 ÷ 表示 × 1,000|Cost ÷ impressions × 1,000
+1件の問い合わせに使ったお金|Money spent for one enquiry
+費用 ÷ CV|Cost ÷ CV
+広告費の何倍売れたか|How many times the ad cost you sold
+売上 ÷ 広告費|Sales ÷ ad cost
+使ったお金に対して、残った利益|Profit left compared with the money spent
+利益 ÷ 使ったお金|Profit ÷ money spent
+1人のお客さまが、長い間に払ってくれる金額|What one customer pays you over a long time
+1回の金額 × 回数|Amount per purchase × number of purchases
+ROASが高くても、利益が残るとは限りません。仕入れと送料を引いた数も見ます。|A high ROAS does not always leave a profit. Also look at the number after subtracting purchase and shipping costs.
+くわしい記事|Article
+検索した言葉に合わせて出る広告|Ads shown to match the words searched
+ほかのサイトやアプリに出る、画像の広告|Image ads shown on other sites and apps
+リターゲティング|Retargeting
+一度来た人に、もう一度出す広告|Ads shown again to people who came once
+クリエイティブ|Creative
+広告に使う画像、動画、文|The images, videos and text used in ads
+検索の結果に出やすくすること|Making your pages easier to find in search results
+インデックス|Index
+検索にページが登録されること|A page being registered in search
+Search Consoleとは|What is Search Console?
+タグ|Tag
+行動を知らせるために、サイトに入れる印|A marker put on a site to report actions
+サイトに来た人の動きを見る道具|A tool that shows what visitors do on your site
+目標に近づいているかを見る、途中の数字|A number along the way that shows whether you are nearing the goal
+ペルソナ|Persona
+いちばん来てほしいお客さまを、1人に決めた姿|The customer you want most, described as one person
+会社に売る、個人に売る|Selling to companies, selling to individuals
+売り方別の記事|Articles by sales type
+会社の現場に入るマーケター|A marketer who works inside your company
+左の言葉|Word on the left
+右の言葉|Word on the right
+表示とリーチ|Impressions and reach
+CTRとCVR|CTR and CVR
+押された割合|The share clicked
+問い合わせた割合|The share who contacted you
+CPCとCPA|CPC and CPA
+1回押されるお金|Money per click
+1件問い合わせが来るお金|Money per enquiry
+ROASとROI|ROAS and ROI
+売上で見る|Looks at sales
+利益で見る|Looks at profit
+「うちの場合だと、何の数ですか」|“In our case, what number is that?”
+「先月と比べて、よいのですか」|“Is that good compared with last month?”
+「この数字が変わったら、次に何をしますか」|“If this number changes, what do we do next?”
+この3つを聞くと、言葉の意味だけでなく、次にすることまで分かります。|Ask these 3 and you learn not only what a word means but what to do next.
+言葉が分かったら、|Once you know the words, see the whole picture in_
+で全体の流れを見てください。|.
+分からないまま、うなずく|Nodding without understanding
+「うちの場合だと、何の数ですか」と聞く|Ask, “In our case, what number is that?”
+会社ごとにちがう意味で話す|Each company uses the word with a different meaning
+何を1件と数えるかを、最初に決める|Decide at the start what counts as one
+言葉を全部覚えようとする|Trying to learn every word
+5つだけ覚えて、残りは調べる|Learn just 5, and look up the rest
+手元の報告書から、分からない言葉を3つ選んで調べる。|Pick 3 words you don’t know from a report you have, and look them up.
+自社で「1件」と数えるものを決めた1文。|One sentence that says what your company counts as “one”.
+全部覚えないといけませんか？|Do I have to learn them all?
+いりません。最初は、表示、クリック、CV、CPA、予算の5つで足ります。ほかは、出てきたときにこのページを見ます。|No. At first, impressions, clicks, CV, CPA and budget are enough. For the rest, check this page when they come up.
+会社によって意味がちがう言葉はありますか？|Do some words mean different things at different companies?
+あります。とくに「CV」と「リード」は、資料の請求を入れるかどうかがちがいます。最初の打ち合わせで、何を1件と数えるかを決めます。|Yes. “CV” and “lead” in particular differ on whether brochure requests are included. Decide at the first meeting what counts as one.
+知らないと言うのが、はずかしいです。|I’m embarrassed to say I don’t know.
+「うちの場合だと、何の数ですか」と聞くと、自然に確かめられます。言葉の意味より、自社の数字で話してもらう方が役に立ちます。|Ask, “In our case, what number is that?” and you can check naturally. Hearing about your own company’s numbers helps more than a definition.
+＞ デジタルマーケティングの用語集。はじめての人のための30の言葉|> Digital marketing glossary: 30 words for beginners
+かかった費用|Money spent
+頼むとき|When you ask
+書いてもらうこと|What they write
+その人ができること|What they can do
+自分でできること|What you can do
+タグの名前|Tag name
+入力するもの|What to enter
