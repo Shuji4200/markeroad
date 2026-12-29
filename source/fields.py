@@ -4,7 +4,7 @@ ICO=dict(marketing='sign',ads='chart',ai='ai',line='chat',btob='cards',saiyo='jo
 # 記事の分野（はじめに書いた分野から変えたもの）
 MOVE=dict(ai=['ai-shikumi','ai-search','ai-reply','geo-llmo'],marketing=['where-to-ask','handover'],btob=['estimate-followup','tiktok-shop'])
 # ほかの分野のページにも出す記事
-ALSO=dict(line=['influencer-marketing','after-exhibition','influencer','after-influencer'],ads=[],saiyo=[])
+ALSO=dict(marketing=['company-setup','llc-kk','collaboration','alliance','business-ma'],line=['influencer-marketing','after-exhibition','influencer','after-influencer'],ads=[],saiyo=[])
 # コラム（MICHINARIのサイト）の分野。業種別のコラムは入れない
 COL=dict(ai=['aio-aeo-llmo','ai-gyomu'],marketing=['first-3-months','hp-no-inquiry','external-cmo','cmo-vs-agency','inhouse-marketing','inquiry-response','new-service'],
  ads=['web-ad-types','agency-not-working'],line=['sns-marketing','car-inspection-repeat'],btob=['btob-strategy','factory-inquiry','abm-pmf'],

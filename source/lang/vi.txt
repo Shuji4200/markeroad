@@ -5232,3 +5232,824 @@ WEBマーケティングの戦略づくりだけをお手伝いします。決�
 運営：株式会社MICHINARI|Vận hành: MICHINARI Inc.
 経営者の方へ|Dành cho chủ doanh nghiệp
 担当者の方へ|Dành cho người phụ trách marketing
+〔日本での/会社設立の方法〕|〔Cách thành lập/công ty tại Nhật〕
+日本での会社設立の方法。形の選び方、順番、かかるお金|Cách thành lập công ty tại Nhật: chọn hình thức, các bước và chi phí
+海外の会社がつくるときの書類と、決めることの表つき|Kèm giấy tờ công ty nước ngoài cần có và bảng những điều phải quyết định
+〔日本で売る前に/確かめる規制〕|〔Quy định cần xem/trước khi bán ở Nhật〕
+日本で売る前に確かめる規制。外為法、許可、輸入、通販の表示|Quy định cần kiểm tra trước khi bán ở Nhật: luật ngoại hối, giấy phép, nhập khẩu, thông tin bán hàng online
+商品ごとの窓口と、最近の変更の表つき|Kèm bảng nơi hỏi theo từng loại hàng và các thay đổi gần đây
+〔日本で起業するときの/在留資格〕|〔Tư cách lưu trú/khi khởi nghiệp ở Nhật〕
+海外の人が日本で起業するときの在留資格。経営・管理とスタートアップビザ|Tư cách lưu trú khi người nước ngoài khởi nghiệp ở Nhật: Quản lý kinh doanh và visa khởi nghiệp
+2025年10月からの条件と、確かめる順番つき|Kèm điều kiện áp dụng từ tháng 10/2025 và thứ tự kiểm tra
+手を動かしてお手伝いするのは、WEBマーケティングの戦略づくりです。会社の設立、協業、M&Aに関するお問い合わせもお待ちしております。|Phần việc chúng tôi trực tiếp làm là xây dựng chiến lược web marketing. Chúng tôi cũng sẵn sàng nhận câu hỏi về thành lập công ty, hợp tác và M&A.
+登記、許可、在留資格、税、契約の手続き。ご相談は受け、手続きは専門家が行います|Thủ tục đăng ký, giấy phép, tư cách lưu trú, thuế, hợp đồng. Chúng tôi nhận tư vấn, còn thủ tục do chuyên gia thực hiện
+合同会社とは？株式会社とのちがいと、選び方|LLC (godo kaisha) là gì? Khác công ty cổ phần thế nào và cách chọn
+〔合同会社とは？/株式会社とのちがい〕|〔Godo kaisha là gì?/Khác công ty cổ phần〕
+7つのちがいの表と、定款で決めておくことつき|Kèm bảng 7 điểm khác nhau và những điều cần ghi trong điều lệ
+〔協業とは？/始める前に決めること〕|〔Hợp tác là gì?/Điều cần chốt trước〕
+協業とは？相手の探し方と、始める前に決める7つのこと|Hợp tác kinh doanh là gì? Cách tìm đối tác và 7 điều cần chốt trước khi bắt đầu
+そのまま使える、最初の提案のひな形つき|Kèm mẫu đề xuất đầu tiên dùng được ngay
+〔アライアンスとは？/4つの形の選び方〕|〔Liên minh là gì?/Chọn trong 4 hình thức〕
+アライアンスとは？業務提携と資本提携のちがいと、選び方|Liên minh doanh nghiệp là gì? Hợp tác nghiệp vụ, hợp tác vốn và cách chọn
+4つの形の比べ方と、別れるときの決め方つき|Kèm so sánh 4 hình thức và cách thỏa thuận khi chia tay
+〔事業のM&Aとは？/買う、売るの順番〕|〔M&A là gì?/Các bước mua và bán〕
+事業のM&Aとは？会社や事業を買う、売るときの順番|M&A là gì? Các bước mua hoặc bán công ty, mảng kinh doanh
+2つの買い方の比べ方と、契約の前に聞くことつき|Kèm so sánh 2 cách mua và điều cần hỏi trước khi ký
+会社をつくる前に決めることの表|Bảng những điều cần quyết định trước khi lập công ty
+【1. 形】⏎・駐在員事務所、支店、株式会社、合同会社のどれか：⏎・その形を選んだ理由：⏎⏎【2. 基本の項目】⏎・会社の名前：⏎・本店の住所：⏎・仕事の目的（これからする仕事も）：⏎・資本金：　　　円⏎・お金を出す人と、出す額：⏎・代表者（日本に住んでいるか）：⏎・決算の月：⏎⏎【3. 先に確かめること】⏎・許可や届け出がいる仕事か：⏎・日本で働く人の在留資格：⏎・外為法の届け出がいるか：⏎⏎【4. 頼む専門家】⏎・登記（司法書士か弁護士）：⏎・税金（税理士）：⏎・在留資格や許可（行政書士か弁護士）：|【1. Hình thức】⏎- Văn phòng đại diện, chi nhánh, công ty cổ phần hay LLC:⏎- Lý do chọn:⏎⏎【2. Mục cơ bản】⏎- Tên công ty:⏎- Địa chỉ trụ sở:⏎- Mục đích kinh doanh (cả việc sẽ làm sau này):⏎- Vốn: ... yên⏎- Người góp vốn và số tiền:⏎- Người đại diện (có sống ở Nhật không):⏎- Tháng quyết toán:⏎⏎【3. Kiểm tra trước】⏎- Công việc có cần giấy phép hay khai báo không:⏎- Tư cách lưu trú của người làm việc ở Nhật:⏎- Có cần khai báo theo luật ngoại hối không:⏎⏎【4. Chuyên gia cần nhờ】⏎- Đăng ký (chuyên viên tư pháp hoặc luật sư):⏎- Thuế (kế toán thuế):⏎- Tư cách lưu trú, giấy phép (chuyên viên hành chính hoặc luật sư):
+協業の相手に送る、最初の提案|Đề xuất đầu tiên gửi đối tác
+〇〇株式会社⏎〇〇様⏎⏎はじめまして。〇〇（会社名）の〇〇と申します。⏎（仕事の内容を1文で）をしています。⏎⏎ご連絡した理由は、（相手の会社の、具体的な仕事や発表）を拝見したからです。⏎⏎一緒にできると考えていることは、1つです。⏎・すること：⏎・貴社の役に立つこと：⏎・当社が出せるもの：⏎・最初に試す期間：30日⏎⏎ご興味があれば、30分お話しする時間をいただけますか。⏎候補の日は、〇日、〇日、〇日です。|Kính gửi anh/chị [tên], công ty [tên công ty]⏎⏎Xin chào, tôi là [tên], công ty [tên công ty].⏎Chúng tôi (mô tả công việc trong 1 câu).⏎⏎Tôi liên hệ vì đã xem (công việc hoặc thông báo cụ thể của công ty đối tác).⏎⏎Có 1 việc tôi nghĩ hai bên có thể cùng làm.⏎- Việc sẽ làm:⏎- Lợi ích cho quý công ty:⏎- Điều chúng tôi đóng góp:⏎- Thời gian thử đầu tiên: 30 ngày⏎⏎Nếu quan tâm, anh/chị có thể dành 30 phút trao đổi không?⏎Ngày đề xuất: [ngày], [ngày], [ngày].
+M&Aの相談の前に書く1枚|1 trang cần viết trước khi tư vấn M&A
+【1. したいこと】⏎・買う、売る、どちらか：⏎・いちばんほしいもの、残したいもの（1つ）：⏎⏎【2. 条件】⏎・業種と地域：⏎・使えるお金、希望の値段：⏎・いつまでに：⏎⏎【3. 仲介会社などに聞くこと】⏎・いちばん低い手数料の額：⏎・手数料は、いつ、何に対してかかるか：⏎・相手の会社からも手数料をもらうか：⏎・契約の間、ほかの会社に相談できるか：⏎・契約が終わったあとも、手数料がかかる期間：⏎⏎【4. 調べてもらう専門家】⏎・お金と税金（公認会計士、税理士）：⏎・契約と法律（弁護士）：|【1. Điều muốn làm】⏎- Mua hay bán:⏎- Điều muốn có hoặc muốn giữ nhất (1 điều):⏎⏎【2. Điều kiện】⏎- Ngành và khu vực:⏎- Số tiền có thể dùng, hoặc giá mong muốn:⏎- Thời hạn:⏎⏎【3. Điều cần hỏi công ty môi giới】⏎- Mức phí tối thiểu:⏎- Phí tính khi nào, trên số tiền nào:⏎- Có thu phí cả bên kia không:⏎- Trong thời gian hợp đồng có được hỏi công ty khác không:⏎- Sau khi hết hợp đồng, phí còn áp dụng bao lâu:⏎⏎【4. Chuyên gia kiểm tra】⏎- Tiền và thuế (kiểm toán viên, kế toán thuế):⏎- Hợp đồng và pháp luật (luật sư):
+会社をつくる、組む、買う|Lập công ty, hợp tác hay mua lại
+会社をつくる|Lập công ty
+調べるだけか、売るのか|Chỉ tìm hiểu hay sẽ bán hàng
+会社設立の方法|Cách thành lập công ty
+日本に住んで経営する|Sống ở Nhật và điều hành công ty
+どの在留資格を使うか|Dùng tư cách lưu trú nào
+起業するときの在留資格|Tư cách lưu trú khi khởi nghiệp
+日本の会社と組む|Hợp tác với công ty Nhật
+相手が得をすること|Lợi ích cho đối tác
+協業とは|Hợp tác là gì
+会社や事業を買う|Mua công ty hoặc mảng kinh doanh
+いちばんほしいもの|Điều muốn có nhất
+事業のM&Aとは|M&A là gì
+MICHINARIでは、こちらに関するお問い合わせもお待ちしております|MICHINARI cũng sẵn sàng nhận câu hỏi của bạn về chủ đề này
+会社の設立、合同会社、協業、アライアンス、M&Aの進め方を、一緒に整理します。登記、許可、在留資格、税、契約の手続きは、司法書士、行政書士、税理士、弁護士などの専門家が行います。|Chúng tôi cùng bạn sắp xếp cách tiến hành việc lập công ty, LLC, hợp tác, liên minh, M&A. Thủ tục đăng ký, giấy phép, tư cách lưu trú, thuế và hợp đồng do các chuyên gia như chuyên viên tư pháp, chuyên viên hành chính, kế toán thuế, luật sư thực hiện.
+MICHINARIに問い合わせる|Liên hệ MICHINARI
+新しく会社をつくりたい|Muốn lập công ty mới
+お金を集める予定があるかで、株式会社か合同会社かを選びます。|Chọn công ty cổ phần hay LLC tùy việc có định gọi vốn không.
+ほかの会社と組みたい|Muốn hợp tác với công ty khác
+相手が得をすることを1文で書き、30日の小さな仕事から試します。|Viết 1 câu về lợi ích cho đối tác, rồi thử từ một việc nhỏ trong 30 ngày.
+事業を買いたい、ゆずりたい|Muốn mua hoặc chuyển nhượng mảng kinh doanh
+ほしいもの、残したいものを1つ決めてから、公的な窓口に相談します。|Chọn 1 điều muốn có hoặc muốn giữ, rồi hỏi cơ quan tư vấn công.
+日本に会社がいるのか分からない|Không biết có cần công ty ở Nhật không
+調べるだけか、売るのかで分けます。会社の形と、つくる順番が分かります。|Tùy bạn chỉ tìm hiểu hay sẽ bán. Bạn sẽ biết các hình thức công ty và thứ tự thành lập.
+どんな規制があるか分からない|Không biết có những quy định nào
+商品と売り方で変わります。在庫を用意する前に、窓口に聞きます。|Tùy hàng hóa và cách bán. Hãy hỏi cơ quan phụ trách trước khi chuẩn bị hàng.
+日本の会社と組みたい、買いたい|Muốn hợp tác hoặc mua công ty Nhật
+小さな協業で試してから、出資やM&Aを考えます。|Thử hợp tác nhỏ trước, rồi mới tính đến góp vốn hay M&A.
+手を動かしてお手伝いするのは、WEBマーケティングの戦略づくりです。会社の設立、協業、M&Aに関するお問い合わせもお待ちしております。決めた内容は、日本で実際に作業をする会社に、そのまま渡せる形にします。|Phần việc chúng tôi trực tiếp làm là xây dựng chiến lược web marketing. Chúng tôi cũng sẵn sàng nhận câu hỏi về thành lập công ty, hợp tác và M&A. Nội dung đã chốt được viết để bạn giao thẳng cho công ty thực hiện tại Nhật.
+日本で会社をつくる順番は、形を選ぶ、基本の項目を決める、定款をつくる、資本金を払い込む、登記をする、の5つです。株式会社は定款に公証人の認証がいり、合同会社はいりません。登記の税金は、株式会社が15万円から、合同会社が6万円からです。|Lập công ty ở Nhật gồm 5 bước: chọn hình thức, quyết định mục cơ bản, soạn điều lệ, góp vốn, đăng ký. Điều lệ công ty cổ phần phải được công chứng viên chứng nhận, còn LLC thì không. Thuế đăng ký từ 150.000 yên với công ty cổ phần và từ 60.000 yên với LLC.
+どの形にすればよいか分からない|Không biết nên chọn hình thức nào
+日本で売るか、調べるだけかで分ける|Chia theo việc bán ở Nhật hay chỉ tìm hiểu
+何か月かかるのか知りたい|Muốn biết mất mấy tháng
+海外の会社の子会社は、約2〜3か月が目安|Công ty con của công ty nước ngoài mất khoảng 2 đến 3 tháng
+設立のあとに、何をするか分からない|Không biết phải làm gì sau khi thành lập
+税務署と年金事務所への届け出を先に見る|Xem trước các khai báo với cơ quan thuế và cơ quan lương hưu
+日本で選べる4つの形|4 hình thức có thể chọn ở Nhật
+株式会社と合同会社の、設立の順番|Các bước lập công ty cổ phần và LLC
+設立にかかる税金と手数料|Thuế và phí khi thành lập
+先に、4つの形から選ぶ|Trước hết, chọn trong 4 hình thức
+設立の5つの順番|5 bước thành lập
+かかる税金と手数料|Các loại thuế và phí
+海外の会社や、海外に住む人がつくるとき|Khi công ty nước ngoài hoặc người sống ở nước ngoài thành lập
+登記のあとにすること|Việc cần làm sau khi đăng ký
+専門家に会う前に、書いておく表|Bảng cần điền trước khi gặp chuyên gia
+日本で売るかどうかで、つくる形が決まる|Có bán ở Nhật hay không sẽ quyết định hình thức
+日本で商品やサービスを売りますか|Bạn có bán hàng hóa hay dịch vụ ở Nhật không?
+調べるだけ|Chỉ tìm hiểu
+駐在員事務所|Văn phòng đại diện
+本国の会社として売る|Bán với tư cách công ty mẹ
+支店|Chi nhánh
+日本の会社として売る|Bán với tư cách công ty Nhật
+株式会社か合同会社|Công ty cổ phần hoặc LLC
+売るか、調べるだけかを先に決める|Quyết định trước: bán hàng hay chỉ tìm hiểu
+登記|Đăng ký
+もしものときの責任|Trách nhiệm khi có sự cố
+調べる、知らせる。売ることはできない|Tìm hiểu, giới thiệu. Không được bán hàng
+いらない|Không cần
+本国の会社|Công ty mẹ
+売ることができる|Được bán hàng
+いる|Cần
+本国の会社が、すべて負う|Công ty mẹ chịu toàn bộ
+株式会社|Công ty cổ phần (KK)
+出した資本金まで|Trong phạm vi vốn đã góp
+合同会社|LLC (godo kaisha)
+日本で売るかがまだ決まっていないなら、会社をつくる前に反応を見ます。方法は、|Nếu chưa chắc sẽ bán ở Nhật, hãy xem phản ứng trước khi lập công ty. Cách làm, xem_
+日本で売れるかを小さく確かめる方法|cách thử nhỏ xem có bán được ở Nhật không
+外国企業の日本への進出形態（ジェトロ）|Hình thức vào Nhật của doanh nghiệp nước ngoài (JETRO, tiếng Nhật)
+進出形態の比較（ジェトロ）|So sánh các hình thức (JETRO, tiếng Nhật)
+株式会社だけ、公証人の認証がいる|Chỉ công ty cổ phần cần công chứng viên
+形と基本の項目|Hình thức và mục cơ bản
+定款をつくる|Soạn điều lệ
+株式会社は認証|Công ty cổ phần cần chứng nhận
+払い込む|Góp tiền
+資本金|Vốn
+登記をする|Đăng ký công ty
+法務局|Cục Pháp vụ
+名前、目的、資本金の案を1枚に書く|Viết dự kiến tên, mục đích, vốn vào 1 trang
+1. 決める|1. Quyết định
+名前、住所、目的、資本金、株主、役員|Tên, địa chỉ, mục đích, vốn, cổ đông, ban giám đốc
+名前、住所、目的、資本金、社員|Tên, địa chỉ, mục đích, vốn, thành viên góp vốn
+2. 定款をつくる|2. Soạn điều lệ
+公証人の認証を受ける|Được công chứng viên chứng nhận
+認証はいらない|Không cần chứng nhận
+3. 払い込む|3. Góp vốn
+資本金を、発起人などの口座に入れる|Chuyển vốn vào tài khoản của người sáng lập
+資本金を、代表になる人などの口座に入れる|Chuyển vốn vào tài khoản của người sẽ làm đại diện
+4. 役員を決める|4. Chọn người điều hành
+取締役などを選び、手続きを調べる|Chọn giám đốc và kiểm tra thủ tục
+代表になる社員を決める|Chọn thành viên đại diện
+5. 登記をする|5. Đăng ký
+本店の場所を担当する法務局に申請する|Nộp cho Cục Pháp vụ phụ trách nơi đặt trụ sở
+同じ|Như bên trái
+登記を申請した日が、会社の設立の日になります。定款は、会社の名前や目的などの、基本の決まりを書いたものです。|Ngày nộp đăng ký là ngày thành lập công ty. Điều lệ ghi các quy định cơ bản như tên và mục đích công ty.
+株式会社の設立手続（法務省）|Thủ tục lập công ty cổ phần (Bộ Tư pháp Nhật, tiếng Nhật)
+合同会社の設立手続（法務省）|Thủ tục lập LLC (Bộ Tư pháp Nhật, tiếng Nhật)
+かかるもの|Khoản phải trả
+登録免許税|Thuế đăng ký
+資本金の0.7％。15万円より少なければ15万円|0,7% vốn, tối thiểu 150.000 yên
+資本金の0.7％。6万円より少なければ6万円|0,7% vốn, tối thiểu 60.000 yên
+定款の認証の手数料|Phí chứng nhận điều lệ
+資本金300万円以上は5万円、100万円以上は4万円、100万円未満は1万5,000円か3万円|Vốn từ 3 triệu yên: 50.000 yên; từ 1 triệu yên: 40.000 yên; dưới 1 triệu yên: 15.000 hoặc 30.000 yên
+かからない|Không mất
+専門家に払うお金|Phí trả chuyên gia
+頼む内容で変わる|Tùy nội dung nhờ
+支店の登記は6万円です。海外の会社が子会社をつくるときは、専門家に払うお金も入れて、約100万円がジェトロの目安です。市区町村の創業の支援を受けて証明書をもらうと、登録免許税が半分になる場合があります。|Đăng ký chi nhánh mất 60.000 yên. Khi công ty nước ngoài lập công ty con, JETRO ước tính khoảng 1 triệu yên gồm cả phí chuyên gia. Nếu nhận hỗ trợ khởi nghiệp của thành phố, quận và có giấy chứng nhận, thuế đăng ký có thể giảm một nửa.
+登録免許税の税額表（国税庁）|Bảng thuế đăng ký (Cơ quan Thuế Quốc gia Nhật, tiếng Nhật)
+定款認証の手数料（日本公証人連合会）|Phí chứng nhận điều lệ (Hiệp hội Công chứng viên Nhật, tiếng Nhật)
+登録免許税の軽減（中小企業庁）|Giảm thuế đăng ký (Cơ quan Doanh nghiệp vừa và nhỏ Nhật, tiếng Nhật)
+拠点設立のよくある質問（ジェトロ）|Câu hỏi thường gặp khi lập cơ sở (JETRO, tiếng Nhật)
+本国の書類|Giấy tờ từ nước sở tại
+会社の登記の証明書や、本国の公証人が認証した宣誓供述書など。日本語の訳もつける|Giấy chứng nhận đăng ký công ty, bản tuyên thệ được công chứng ở nước sở tại, v.v. Kèm bản dịch tiếng Nhật
+署名の証明|Chứng minh chữ ký
+印鑑証明書がない人は、本国の役所や公証人などのサイン証明書を使う|Người không có giấy chứng nhận con dấu dùng giấy xác nhận chữ ký của cơ quan hoặc công chứng viên nước mình
+払い込む口座|Tài khoản góp vốn
+日本にある銀行の口座など。全員が海外にいるときの方法も、先に専門家に聞く|Tài khoản ngân hàng ở Nhật, v.v. Nếu mọi người đều ở nước ngoài, hãy hỏi chuyên gia trước về cách làm
+外為法の届け出|Khai báo theo luật ngoại hối
+業種や国によって、設立の前に届け出がいる|Tùy ngành và quốc gia, phải khai báo trước khi thành lập
+日本で働く人|Người làm việc ở Nhật
+会社の設立とは別に、在留資格がいる|Cần tư cách lưu trú, tách riêng với việc lập công ty
+期間は、子会社で約2〜3か月、支店で約2か月が目安です。本国の書類を集める時間で変わります。届け出は|Công ty con mất khoảng 2 đến 3 tháng, chi nhánh khoảng 2 tháng, tùy thời gian chuẩn bị giấy tờ ở nước sở tại. Về khai báo, xem_
+日本で売る前に確かめる規制|quy định cần xem trước khi bán ở Nhật
+、在留資格は|; về tư cách lưu trú, xem_
+海外の人が日本で起業するときの在留資格|tư cách lưu trú khi khởi nghiệp ở Nhật
+日本法人の設立（ジェトロ）|Thành lập pháp nhân Nhật (JETRO, tiếng Nhật)
+届け出|Khai báo
+出す所|Nơi nộp
+期限|Thời hạn
+法人設立届出書|Thông báo thành lập pháp nhân
+税務署|Cơ quan thuế
+設立の日から2か月以内|Trong 2 tháng từ ngày thành lập
+青色申告の承認申請書|Đơn xin khai thuế mẫu xanh
+設立の日から3か月を過ぎた日か、最初の決算の日の、早い方の前の日|Trước ngày đến sớm hơn: tròn 3 tháng từ ngày thành lập hoặc ngày quyết toán đầu tiên
+健康保険と厚生年金の新規適用届|Đăng ký mới bảo hiểm y tế và lương hưu phúc lợi
+年金事務所|Cơ quan lương hưu
+事実があった日から5日以内|Trong 5 ngày từ khi phát sinh
+会社の銀行口座|Tài khoản ngân hàng công ty
+銀行|Ngân hàng
+期限はない。審査がある|Không có thời hạn, nhưng có xét duyệt
+都道府県や市区町村への届け出もあります。口座は、審査で断られたり、時間がかかったりすることがあります。仕事の内容が分かる資料を用意します。|Còn phải khai báo với tỉnh và thành phố. Việc mở tài khoản có thể bị từ chối hoặc mất thời gian, nên hãy chuẩn bị tài liệu giải thích công việc.
+新設法人の届出書類（国税庁）|Giấy tờ khai báo cho pháp nhân mới (Cơ quan Thuế Quốc gia Nhật, tiếng Nhật)
+新規適用の手続き（日本年金機構）|Thủ tục đăng ký mới (Cơ quan Lương hưu Nhật, tiếng Nhật)
+全部を決めなくても相談できます。決まっていない所は「まだ」と書きます。|Chưa quyết hết vẫn có thể hỏi. Chỗ chưa quyết thì ghi "chưa".
+決めることの表をコピー|Sao chép bảng quyết định
+この記事は、しくみを知るための一般の説明です。決まりは変わります。進める前に、もとの情報のページと専門家に確かめてください。|Bài này giải thích chung để hiểu cơ chế. Quy định có thể thay đổi. Trước khi làm, hãy xem trang nguồn và hỏi chuyên gia.
+形で迷ったら、次は|Nếu còn phân vân về hình thức, hãy đọc tiếp_
+合同会社と株式会社のちがい|LLC khác công ty cổ phần thế nào
+会社をつくってから、許可がいると知る|Lập công ty xong mới biết cần giấy phép
+目的を決める前に、窓口に聞く|Hỏi cơ quan phụ trách trước khi chốt mục đích
+資本金を1円にして、口座の審査で困る|Để vốn 1 yên rồi gặp khó khi xét duyệt tài khoản
+数か月分の費用を資本金の目安にする|Lấy chi phí vài tháng làm mức vốn tham khảo
+在留資格を、あとで考える|Để tư cách lưu trú tính sau
+日本で働く人がいるなら、設立と同時に相談する|Nếu có người làm việc ở Nhật, hỏi luôn khi lập công ty
+下の表に、会社の名前、目的、住所、資本金の案を書く。|Viết dự kiến tên, mục đích, địa chỉ, vốn vào bảng dưới.
+決めた項目を書いた1枚と、専門家に聞いた答えの記録。|1 trang ghi các mục đã quyết và câu trả lời của chuyên gia.
+資本金はいくらいりますか？|Cần bao nhiêu vốn?
+会社をつくるだけなら、1円からできます。ただし、海外の人が「経営・管理」の在留資格で働くときは、3,000万円以上が条件になります。許可のいる仕事にも、別の条件があります。|Chỉ lập công ty thì từ 1 yên cũng được. Nhưng nếu người nước ngoài làm việc với tư cách "Quản lý kinh doanh" thì điều kiện là từ 30 triệu yên. Ngành cần giấy phép cũng có điều kiện riêng.
+日本に住んでいなくても、社長になれますか？|Không sống ở Nhật có làm giám đốc được không?
+なれます。日本に住む代表者がいなくても、株式会社と合同会社はつくれます。支店の場合は、日本に住所がある代表者が1人以上いります。|Được. Không cần người đại diện sống ở Nhật vẫn lập được công ty cổ phần và LLC. Riêng chi nhánh cần ít nhất 1 đại diện có địa chỉ ở Nhật.
+設立の手続きは、だれに頼めますか？|Có thể nhờ ai làm thủ tục thành lập?
+登記の申請を代わりにできるのは、司法書士と弁護士です。税金の届け出は税理士、在留資格や許可の書類は行政書士や弁護士に相談します。|Chỉ chuyên viên tư pháp và luật sư được nộp đăng ký thay bạn. Khai thuế thì hỏi kế toán thuế; giấy tờ lưu trú, giấy phép thì hỏi chuyên viên hành chính hoặc luật sư.
+＞ 日本での会社設立の方法。形の選び方、順番、かかるお金|> Cách thành lập công ty tại Nhật: chọn hình thức, các bước và chi phí
+合同会社とは、お金を出した人が、そのまま会社の仕事も決める形の会社です。株式会社とちがい、定款の認証、役員の任期、決算の公告がいりません。少ない人数で早く決めたい会社に合い、株で多くの人からお金を集めたい会社には合いません。|LLC (godo kaisha) là loại công ty mà người góp tiền cũng trực tiếp quyết định công việc. Khác công ty cổ phần, LLC không cần chứng nhận điều lệ, không có nhiệm kỳ, không phải công bố quyết toán. Hợp với nhóm ít người muốn quyết nhanh, không hợp với công ty muốn gọi vốn từ nhiều người bằng cổ phần.
+合同会社は、信用が低いのではと心配|Lo LLC kém uy tín
+しくみのちがいを、取引先に説明できるようにする|Chuẩn bị để giải thích sự khác nhau cho đối tác
+安い方を選んでよいか分からない|Không biết chọn loại rẻ hơn có ổn không
+お金を集める予定があるかで決める|Quyết theo việc có định gọi vốn không
+あとから変えられるか知りたい|Muốn biết sau này có đổi được không
+株式会社に変えられる|Có thể đổi sang công ty cổ phần
+合同会社のしくみ|LLC hoạt động thế nào
+株式会社との7つのちがい|7 điểm khác công ty cổ phần
+定款で、先に決めておく4つのこと|4 điều cần chốt trước trong điều lệ
+あとから株式会社に変える|Đổi sang công ty cổ phần sau này
+税金は、形ではあまり変わらない|Thuế ít thay đổi theo hình thức
+同じ人が決めるか、分かれるか|Cùng một người quyết hay tách ra
+お金を出す人|Người góp tiền
+社員|Thành viên góp vốn
+株主|Cổ đông
+仕事を決める人|Người quyết định công việc
+同じ社員|Chính các thành viên đó
+取締役|Giám đốc
+少ない人数で早く決める|Ít người, quyết nhanh
+多くの人からお金を集める|Gọi vốn từ nhiều người
+お金を出す人と、決める人を書き出す|Ghi ra ai góp tiền, ai quyết định
+お金を出した人を「社員」と呼びます。社員は、出したお金の範囲で責任を負います。そのうえで、会社の仕事を自分たちで決めます。株主と経営者が分かれる株式会社とは、ここがちがいます。|Người góp tiền gọi là "thành viên". Thành viên chỉ chịu trách nhiệm trong số tiền đã góp và tự quyết định công việc công ty. Đây là điểm khác với công ty cổ phần, nơi cổ đông và người điều hành tách riêng.
+登記の税金|Thuế khi đăng ký
+6万円から|Từ 60.000 yên
+15万円から|Từ 150.000 yên
+定款の認証|Chứng nhận điều lệ
+お金を出した社員|Thành viên góp tiền
+株主総会と取締役|Đại hội cổ đông và giám đốc
+役員の任期|Nhiệm kỳ người điều hành
+ない|Không có
+ある|Có
+決算の公告|Công bố quyết toán
+利益の分け方|Cách chia lợi nhuận
+定款で自由に決められる|Tự quyết trong điều lệ
+持っている株の数に合わせるのが基本|Thường theo số cổ phần nắm giữ
+持ち分をゆずる|Chuyển nhượng phần góp
+ほかの社員全員の同意がいる|Cần tất cả thành viên khác đồng ý
+原則は自由。定款で制限もできる|Về nguyên tắc tự do. Có thể hạn chế trong điều lệ
+もう1つ、大事なちがいがあります。合同会社は、株式を市場に公開できません。|Còn 1 điểm khác quan trọng: LLC không thể niêm yết cổ phiếu trên thị trường.
+お金を集める予定があるかで選ぶ|Chọn theo việc có định gọi vốn không
+外の人に株を渡して、お金を集めますか|Bạn có bán cổ phần cho người ngoài để gọi vốn không?
+集める|Có gọi vốn
+集めない|Không gọi vốn
+合同会社も選べる|LLC cũng chọn được
+まだ分からない|Chưa biết
+専門家に、あとで変える費用を聞く|Hỏi chuyên gia chi phí đổi sau này
+3年のうちの予定で答える|Trả lời theo kế hoạch trong 3 năm
+合同会社が合う|Hợp với LLC
+株式会社が合う|Hợp với công ty cổ phần
+1人か、信頼できる少ない人数|1 người hoặc vài người tin cậy
+これから増える|Sẽ tăng thêm
+お金の集め方|Cách huy động tiền
+自分たちのお金と借り入れ|Tiền của mình và vay
+投資家に株を渡して集める|Bán cổ phần cho nhà đầu tư
+海外の会社の子会社|Công ty con của công ty nước ngoài
+親会社が1社で全部決める|Một công ty mẹ quyết tất cả
+日本の会社にも株を持ってもらう|Để công ty Nhật cùng nắm cổ phần
+取引先|Đối tác giao dịch
+会社の形を気にしない|Không để ý hình thức công ty
+株式会社であることを求められる|Yêu cầu phải là công ty cổ phần
+社員が多いときは、だれが仕事を決めるかを書きます。|Nếu có nhiều thành viên, ghi rõ ai quyết định công việc.
+出したお金とちがう割合にするなら、その割合を書きます。|Nếu chia khác tỷ lệ góp vốn, ghi rõ tỷ lệ đó.
+意見が分かれたとき|Khi ý kiến khác nhau
+2人で半分ずつだと、決まらないことがあります。決め方を書きます。|Hai người mỗi bên một nửa có thể không quyết được. Hãy ghi cách quyết định.
+やめるとき|Khi rút lui
+社員がやめるときに、出したお金をどう返すかを書きます。|Ghi cách hoàn lại tiền góp khi một thành viên rút.
+4つ目を決めずに始めると、仲が悪くなったときに、会社のお金が足りなくなることがあります。|Nếu bắt đầu mà chưa chốt điều thứ 4, khi mâu thuẫn công ty có thể thiếu tiền.
+合同会社は、あとから株式会社に変えられます。変えるときは、社員の同意、お金を貸している人へのお知らせ、登記がいります。1年のうちに投資を受ける予定があるなら、最初から株式会社にする方が、手間が少なくなります。1年は、このメディアの目安です。|LLC có thể đổi sang công ty cổ phần sau này. Khi đổi cần thành viên đồng ý, thông báo cho chủ nợ và đăng ký. Nếu định nhận đầu tư trong 1 năm thì lập công ty cổ phần ngay sẽ đỡ công hơn. Mốc 1 năm là gợi ý của trang này.
+日本では、合同会社にも株式会社と同じように法人税がかかります。「合同会社なら税金が安い」とは言えません。本国での税金の扱いは国によってちがうので、本国の税の専門家にも聞きます。|Ở Nhật, LLC cũng chịu thuế pháp nhân như công ty cổ phần. Không thể nói "LLC thì thuế rẻ hơn". Cách tính thuế ở nước bạn mỗi nơi mỗi khác, nên hãy hỏi cả chuyên gia thuế nước mình.
+設立の順番と書類は、|Thứ tự và giấy tờ thành lập, xem_
+日本での会社設立の方法|cách thành lập công ty tại Nhật
+2人で半分ずつ出し、決まらなくなる|Hai người góp mỗi bên một nửa rồi không quyết được
+意見が分かれたときの決め方を定款に書く|Ghi trong điều lệ cách quyết khi ý kiến khác nhau
+税金の安さだけで選ぶ|Chọn chỉ vì thuế đăng ký rẻ
+3年のうちにお金を集めるかで選ぶ|Chọn theo việc có gọi vốn trong 3 năm không
+やめるときの決まりがない|Không có quy định khi rút lui
+出したお金の返し方を先に書く|Ghi trước cách hoàn tiền góp
+「3年のうちに、外の人からお金を集めるか」を、はい、いいえで答える。|Trả lời có hoặc không: "Trong 3 năm có gọi vốn từ người ngoài không?"
+どちらを選んだかと、その理由を書いた1文。|1 câu ghi đã chọn loại nào và vì sao.
+合同会社の「社員」は、働く人のことですか？|"Thành viên" của LLC có phải là người làm việc không?
+ちがいます。ここでの社員は、お金を出した人のことです。働く人は、従業員と呼んで分けます。|Không. Thành viên ở đây là người góp tiền. Người làm việc được gọi là nhân viên.
+合同会社から、株式会社に変えられますか？|LLC có đổi thành công ty cổ phần được không?
+変えられます。登記などの手続きと費用がいるので、数年後の予定も考えて選びます。|Được. Cần thủ tục đăng ký và chi phí, nên khi chọn hãy tính cả kế hoạch vài năm tới.
+会社が、合同会社の社員になれますか？|Công ty có thể là thành viên của LLC không?
+なれます。海外の会社が社員になる形もあります。会社が代表になるときは、実際に仕事をする人を1人以上決めます。|Được. Công ty nước ngoài cũng có thể là thành viên. Khi công ty làm đại diện, phải chỉ định ít nhất 1 người thực hiện công việc.
+＞ 合同会社とは？株式会社とのちがいと、選び方|> LLC (godo kaisha) là gì? Khác công ty cổ phần thế nào và cách chọn
+海外の人が日本で会社を経営するには、会社の設立とは別に、在留資格がいります。中心になるのは「経営・管理」です。2025年10月16日から、3,000万円以上の資本金と、1人以上の常勤の職員などが条件になりました。準備の期間には、スタートアップビザを使える自治体があります。|Để điều hành công ty ở Nhật, người nước ngoài cần tư cách lưu trú, tách riêng với việc lập công ty. Chủ yếu là "Quản lý kinh doanh". Từ 16/10/2025, điều kiện gồm vốn từ 30 triệu yên và ít nhất 1 nhân viên toàn thời gian. Trong giai đoạn chuẩn bị, một số địa phương có visa khởi nghiệp.
+会社をつくれば、日本に住めると思っていた|Tưởng lập công ty là được sống ở Nhật
+会社と在留資格は、別の手続きだと知る|Công ty và tư cách lưu trú là hai thủ tục khác nhau
+昔の500万円の条件を見て準備している|Đang chuẩn bị theo điều kiện cũ 5 triệu yên
+2025年10月からの条件で見直す|Xem lại theo điều kiện từ tháng 10/2025
+まだ条件がそろわない|Chưa đủ điều kiện
+スタートアップビザを使える自治体を探す|Tìm địa phương có visa khởi nghiệp
+会社をつくることと、日本で働くことのちがい|Khác nhau giữa lập công ty và làm việc ở Nhật
+「経営・管理」の今の条件|Điều kiện hiện nay của "Quản lý kinh doanh"
+準備のためのスタートアップビザ|Visa khởi nghiệp cho giai đoạn chuẩn bị
+会社をつくることと、日本で働くことは別|Lập công ty và làm việc ở Nhật là hai việc riêng
+条件がそろう前に、できること|Việc làm được khi chưa đủ điều kiện
+専門家に相談するときに持っていくもの|Cần mang gì khi gặp chuyên gia
+自分に在留資格がいるかを、先に確かめる|Kiểm tra trước xem mình có cần tư cách lưu trú không
+日本に住んで、会社を経営しますか|Bạn có sống ở Nhật và điều hành công ty không?
+住まない|Không sống ở Nhật
+会社の設立だけを進める|Chỉ cần làm thủ tục lập công ty
+仕事の制限がない資格がある|Có tư cách không giới hạn công việc
+今の資格のまま経営できる|Điều hành được với tư cách hiện tại
+資格がない、制限がある|Chưa có, hoặc bị giới hạn
+経営・管理などを調べる|Tìm hiểu "Quản lý kinh doanh"...
+今の在留資格のカードを見る|Xem thẻ lưu trú hiện tại
+いるもの|Thứ cần có
+日本に住まずに、会社を持つ|Sở hữu công ty mà không sống ở Nhật
+会社の設立の手続き|Thủ tục lập công ty
+日本に住んで、自分の会社を経営する|Sống ở Nhật và điều hành công ty của mình
+会社の設立と、「経営・管理」などの在留資格|Lập công ty và tư cách như "Quản lý kinh doanh"
+日本に住んで、これから起業の準備をする|Sống ở Nhật để chuẩn bị khởi nghiệp
+スタートアップビザなど|Visa khởi nghiệp, v.v.
+永住者、日本人の配偶者など、仕事の制限がない在留資格の人は、今の資格のまま経営できます。|Người vĩnh trú, vợ/chồng người Nhật và người có tư cách không giới hạn công việc có thể điều hành với tư cách hiện tại.
+お金、人、計画と経験が、そろって必要になる|Cần đủ cả tiền, người, kế hoạch và kinh nghiệm
+経営・管理|Quản lý kinh doanh
+お金|Tiền
+3,000万円以上|Từ 30 triệu yên
+働く人|Người làm việc
+常勤の職員が1人以上|Ít nhất 1 nhân viên toàn thời gian
+計画と経験|Kế hoạch và kinh nghiệm
+日本語、事務所の条件も見る|Xét cả tiếng Nhật và văn phòng
+足りないものに、いつまでにそろえるかを書く|Ghi thời hạn bổ sung từng phần còn thiếu
+2025年10月16日からの条件|Điều kiện từ 16/10/2025
+資本金などが3,000万円以上|Vốn hoặc tương đương từ 30 triệu yên
+常勤の職員が1人以上。日本人や永住者など、決まった在留資格の人|Ít nhất 1 nhân viên toàn thời gian là người Nhật, người vĩnh trú hoặc có tư cách lưu trú theo quy định
+申請する人か、常勤の職員のどちらかが、B2に当たる力を持つ|Người nộp đơn hoặc 1 nhân viên toàn thời gian có tiếng Nhật tương đương B2
+経験か学歴|Kinh nghiệm hoặc học vấn
+経営か管理の経験が3年以上。または、関係する分野の修士などの学位|Từ 3 năm kinh nghiệm quản lý, hoặc bằng thạc sĩ... thuộc lĩnh vực liên quan
+事業の計画|Kế hoạch kinh doanh
+中小企業診断士、公認会計士、税理士のだれかの確認を受ける|Được chuyên gia tư vấn doanh nghiệp vừa và nhỏ, kiểm toán viên hoặc kế toán thuế xác nhận
+仕事をする場所がある。自宅といっしょの事務所は、原則認められない|Có nơi làm việc. Về nguyên tắc không chấp nhận văn phòng chung với nhà ở
+B2の例は、日本語能力試験のN2以上です。前は500万円が1つの目安でした。古い記事や動画の条件で準備しないように気をつけます。|Ví dụ của B2 là JLPT N2 trở lên. Trước đây mốc tham khảo là 5 triệu yên, nên cẩn thận đừng chuẩn bị theo bài viết hay video cũ.
+経営・管理の許可基準の改正（出入国在留管理庁）|Sửa đổi tiêu chuẩn Quản lý kinh doanh (Cục Quản lý Xuất nhập cảnh Nhật, tiếng Nhật)
+自治体などの確認を受けると、起業の準備のために、最長2年まで日本にいられるしくみです。2025年1月から、全国で使えるようになりました。使えるかどうかは、受けつけている自治体や団体があるかで決まります。|Khi được địa phương hoặc tổ chức xác nhận, bạn có thể ở Nhật tối đa 2 năm để chuẩn bị khởi nghiệp. Từ tháng 1/2025 áp dụng trên toàn quốc. Dùng được hay không tùy có địa phương hoặc tổ chức nhận hồ sơ.
+自治体などを選ぶ|Chọn địa phương hoặc tổ chức
+東京都、横浜市、愛知県、大阪市、福岡市など。対象の業種は、場所によってちがいます。|Tokyo, Yokohama, Aichi, Osaka, Fukuoka, v.v. Ngành được nhận khác nhau theo nơi.
+計画書を出す|Nộp bản kế hoạch
+起業の準備の計画を出し、確認の証明書を受け取ります。|Nộp kế hoạch chuẩn bị khởi nghiệp và nhận giấy xác nhận.
+入管に申請する|Nộp đơn cho cục xuất nhập cảnh
+証明書をつけて、在留資格の申請をします。|Kèm giấy xác nhận và xin tư cách lưu trú.
+進み方を報告する|Báo cáo tiến độ
+期間の中で、会社の設立や場所の準備を進めます。|Trong thời hạn, tiến hành lập công ty và chuẩn bị địa điểm.
+2025年10月16日からは、1年以内に3,000万円以上のお金と、常勤の職員をそろえる見込みなども見られます。|Từ 16/10/2025, họ còn xét khả năng có từ 30 triệu yên và nhân viên toàn thời gian trong 1 năm.
+外国人起業活動促進事業（ジェトロ）|Chương trình hỗ trợ người nước ngoài khởi nghiệp (JETRO, tiếng Nhật)
+スタートアップビザの改正（経済産業省）|Sửa đổi visa khởi nghiệp (Bộ Kinh tế Nhật METI, tiếng Nhật)
+短い出張で、取引先の候補に会う。できることの範囲は、先に確かめる|Gặp đối tác tiềm năng trong chuyến công tác ngắn. Kiểm tra trước phạm vi được làm
+日本語のページを1枚つくり、海外から反応を見る|Làm 1 trang tiếng Nhật và theo dõi phản ứng từ nước ngoài
+日本の会社と組み、売る仕事をまかせる|Hợp tác với công ty Nhật và giao việc bán hàng
+会社や在留資格の前に、日本で売れるかを確かめます。組み方は、|Trước khi lo công ty và tư cách lưu trú, hãy kiểm tra có bán được ở Nhật không. Cách hợp tác, xem_
+経歴と学歴が分かるもの|Giấy tờ về kinh nghiệm và học vấn
+使えるお金と、その出どころが分かるもの|Giấy tờ về số tiền có thể dùng và nguồn gốc
+だれに、何を売るかを書いた1枚|1 trang ghi bán gì, cho ai
+日本で働く予定の人と、場所の案|Người dự kiến làm việc ở Nhật và địa điểm dự kiến
+会社の形と順番は、|Về hình thức và thứ tự lập công ty, đọc_
+500万円の古い条件で準備する|Chuẩn bị theo điều kiện cũ 5 triệu yên
+公式のページで、今の条件を見る|Xem điều kiện hiện nay trên trang chính thức
+事務所を借りてから、認められないと知る|Thuê văn phòng rồi mới biết không được chấp nhận
+借りる前に、専門家に場所の条件を聞く|Hỏi chuyên gia về điều kiện địa điểm trước khi thuê
+許可の前に、日本で経営の仕事を始める|Bắt đầu điều hành ở Nhật trước khi được cấp phép
+できることの範囲を、先に確かめる|Kiểm tra trước phạm vi được làm
+自分に在留資格がいるかを、下の3つの質問で確かめる。|Dùng 3 câu dưới đây để kiểm tra mình có cần tư cách lưu trú không.
+条件ごとに、そろったもの、足りないものを書いた表。|Bảng ghi từng điều kiện: đã có gì, còn thiếu gì.
+日本に住まずに、会社だけを持てますか？|Có thể sở hữu công ty mà không sống ở Nhật không?
+持てます。日本に住まずに会社を持つだけなら、「経営・管理」の在留資格はいりません。日本で経営の仕事をするときは、在留資格を確かめます。|Được. Nếu chỉ sở hữu mà không sống ở Nhật thì không cần tư cách "Quản lý kinh doanh". Khi làm công việc điều hành ở Nhật, hãy kiểm tra tư cách lưu trú.
+もう「経営・管理」で日本にいる人は、どうなりますか？|Người đang ở Nhật với tư cách "Quản lý kinh doanh" thì sao?
+2028年10月16日までの更新は、新しい条件に届いていなくても、経営の状況などを見て判断されます。早めに専門家に相談します。|Với các lần gia hạn đến 16/10/2028, dù chưa đạt điều kiện mới, cơ quan sẽ xét tình hình kinh doanh, v.v. Hãy hỏi chuyên gia sớm.
+申請は、だれに相談できますか？|Có thể hỏi ai về hồ sơ?
+入管への申請を取り次げる行政書士や、弁護士に相談します。許可されるかどうかを決めるのは、入管です。|Hỏi chuyên viên hành chính được phép nộp hồ sơ xuất nhập cảnh hoặc luật sư. Việc cấp phép do cục xuất nhập cảnh quyết định.
+＞ 海外の人が日本で起業するときの在留資格。経営・管理とスタートアップビザ|> Tư cách lưu trú khi người nước ngoài khởi nghiệp ở Nhật: Quản lý kinh doanh và visa khởi nghiệp
+日本で売る前に見る決まりは、投資の届け出（外為法）、仕事の許可、輸入の手続き、通販の表示、製品の安全の5つです。どれが当てはまるかは、商品と売り方で変わります。会社や在庫を用意する前に、担当の窓口で確かめます。|Có 5 nhóm quy định cần xem trước khi bán ở Nhật: khai báo đầu tư (luật ngoại hối), giấy phép kinh doanh, thủ tục nhập khẩu, thông tin bán hàng online và an toàn sản phẩm. Áp dụng gì tùy hàng hóa và cách bán. Hãy hỏi cơ quan phụ trách trước khi lập công ty hay chuẩn bị hàng.
+自分の商品に許可がいるか分からない|Không biết hàng của mình có cần giấy phép không
+商品の表から、近いものを探す|Tìm loại gần nhất trong bảng hàng hóa
+海外から直接売れば、関係ないと思っていた|Tưởng bán thẳng từ nước ngoài thì không liên quan
+日本の人に売るなら、当てはまる決まりを見る|Nếu bán cho người ở Nhật, hãy xem quy định áp dụng
+売り始めてから止められるのがこわい|Sợ bán rồi bị dừng
+会社や在庫より先に、窓口に聞く|Hỏi cơ quan phụ trách trước khi lập công ty hay nhập hàng
+日本で売る前に見る5つの決まり|5 nhóm quy định cần xem trước khi bán ở Nhật
+商品ごとに、確かめる窓口|Nơi cần hỏi theo từng loại hàng
+2025年から2027年に変わる所|Những thay đổi từ 2025 đến 2027
+売り方で、見る決まりが変わる|Cách bán khác nhau thì quy định khác nhau
+外為法。会社をつくる、出資するとき|Luật ngoại hối: khi lập công ty hoặc góp vốn
+海外から直接売る会社も、対象になる|Công ty bán thẳng từ nước ngoài cũng thuộc diện
+通販のページにのせること|Thông tin phải có trên trang bán hàng online
+確かめる順番|Thứ tự kiểm tra
+5つの決まりから、当てはまるものを選ぶ|Chọn nhóm áp dụng cho bạn trong 5 nhóm
+日本で売る|Bán ở Nhật
+投資の届け出|Khai báo đầu tư
+外為法|Luật ngoại hối
+仕事の許可|Giấy phép kinh doanh
+お酒、化粧品など|Rượu, mỹ phẩm, v.v.
+輸入の手続き|Thủ tục nhập khẩu
+食品、食器など|Thực phẩm, bát đĩa, v.v.
+通販の表示|Thông tin bán hàng online
+値段、住所、返品|Giá, địa chỉ, đổi trả
+製品の安全|An toàn sản phẩm
+電気製品、おもちゃ|Đồ điện, đồ chơi
+売りたい商品を1つにしぼる|Chọn 1 sản phẩm muốn bán
+先に見る決まり|Quy định xem trước
+日本に会社をつくる、日本の会社に出資する|Lập công ty ở Nhật hoặc góp vốn vào công ty Nhật
+外為法の届け出、仕事の許可|Khai báo ngoại hối, giấy phép kinh doanh
+日本の会社に売ってもらう|Nhờ công ty Nhật bán
+輸入する会社がどちらか、仕事の許可|Bên nào nhập khẩu, giấy phép kinh doanh
+海外から、日本の人に直接売る|Bán thẳng từ nước ngoài cho người ở Nhật
+通販の表示、製品の安全、輸入の手続き|Thông tin bán online, an toàn sản phẩm, thủ tục nhập khẩu
+お店やイベントで売る|Bán ở cửa hàng hoặc sự kiện
+仕事の許可、表示|Giấy phép kinh doanh, nhãn thông tin
+2027年の始めに、投資の届け出が変わる|Đầu năm 2027, khai báo đầu tư thay đổi
+2026年6月5日|5/6/2026
+改正法が公布された|Công bố luật sửa đổi
+2027年1月4日|4/1/2027
+改正法が始まる|Luật sửa đổi có hiệu lực
+2027年2月3日|3/2/2027
+全部が新しい決まりになる|Áp dụng toàn bộ quy định mới
+出資の日が1月から3月なら、先に専門家に聞く|Nếu góp vốn từ tháng 1 đến tháng 3, hãy hỏi chuyên gia trước
+場合|Trường hợp
+国の安全などに関わる、決まった業種をふくむ|Có ngành được chỉ định, như ngành liên quan an ninh quốc gia
+始める前に届け出る。受けつけから原則30日は始められない|Khai báo trước khi bắt đầu. Về nguyên tắc phải chờ 30 ngày từ khi tiếp nhận
+出資する人の国が、決まった一覧にない|Nước của người góp vốn không có trong danh sách
+同じく、前に届け出る|Cũng phải khai báo trước
+決まった業種をふくまず、10％以上の株を持つ|Không có ngành chỉ định và nắm từ 10% cổ phần
+原則、45日以内にあとで報告する|Về nguyên tắc, báo cáo sau trong vòng 45 ngày
+決まった業種には、ソフトウエアや通信など、身近な仕事も入ることがあります。海外にいる人は、日本に住む代理の人を通して、日本銀行に出します。|Ngành chỉ định có thể gồm cả công việc quen thuộc như phần mềm, viễn thông. Người ở nước ngoài nộp cho Ngân hàng Nhật Bản qua người đại diện sống ở Nhật.
+改正された法律が、2027年1月4日に始まります。2月3日からは、新しい決まりが全部当てはまります。海外の会社どうしの取引でも、日本の会社に関わる場合が対象に加わります。|Luật sửa đổi có hiệu lực từ 4/1/2027. Từ 3/2, mọi quy định mới được áp dụng. Giao dịch giữa các công ty nước ngoài cũng có thể thuộc diện nếu liên quan đến công ty Nhật.
+対内直接投資等のQ&A（日本銀行）|Hỏi đáp về đầu tư trực tiếp vào Nhật (Ngân hàng Nhật Bản, tiếng Nhật)
+改正外為法の施行（財務省）|Hiệu lực luật ngoại hối sửa đổi (Bộ Tài chính Nhật, tiếng Nhật)
+改正の内容（財務省）|Nội dung sửa đổi (Bộ Tài chính Nhật, tiếng Nhật)
+聞く所|Nơi hỏi
+食品、食器、赤ちゃん用のおもちゃ|Thực phẩm, bát đĩa, đồ chơi cho em bé
+輸入の届け出|Khai báo nhập khẩu
+厚生労働省の検疫所|Trạm kiểm dịch của Bộ Y tế Nhật
+化粧品|Mỹ phẩm
+製造販売業の許可と、商品ごとの届け出|Giấy phép kinh doanh sản xuất và khai báo từng sản phẩm
+都道府県の薬務の担当|Bộ phận dược của tỉnh
+お酒|Rượu bia
+売る相手と売り方に合う免許|Giấy phép phù hợp với người mua và cách bán
+電気製品|Đồ điện
+PSEの届け出、技術の基準、マーク|Khai báo PSE, tiêu chuẩn kỹ thuật, dấu
+経済産業省、経済産業局|METI và các cục khu vực
+3歳になる前の子ども向けのおもちゃ|Đồ chơi cho trẻ dưới 3 tuổi
+2025年12月25日から、国の基準とマーク|Từ 25/12/2025, tiêu chuẩn và dấu của nhà nước
+中古品、飲食店、宿、旅行、建設、人の紹介などの仕事にも、許可や届け出がいります。|Đồ cũ, nhà hàng, lưu trú, du lịch, xây dựng, giới thiệu việc làm cũng cần giấy phép hoặc khai báo.
+食品等の輸入手続（厚生労働省）|Thủ tục nhập khẩu thực phẩm (Bộ Y tế Nhật, tiếng Nhật)
+化粧品の輸入（ジェトロ）|Nhập khẩu mỹ phẩm (JETRO, tiếng Nhật)
+輸入した酒類の販売（国税庁）|Bán rượu nhập khẩu (Cơ quan Thuế Quốc gia Nhật, tiếng Nhật)
+電気用品の輸入（ジェトロ）|Nhập khẩu đồ điện (JETRO, tiếng Nhật)
+2025年12月25日から、電気製品などの決まった製品を、海外からネットで日本の人に直接売る会社も、届け出の対象になりました。日本の中で連絡を受ける「国内管理人」を選ぶ必要があります。|Từ 25/12/2025, công ty bán thẳng qua mạng từ nước ngoài cho người ở Nhật các sản phẩm quy định như đồ điện cũng phải khai báo. Cần chỉ định "người quản lý trong nước" nhận liên lạc tại Nhật.
+製品安全4法の改正（九州経済産業局）|Sửa đổi 4 luật an toàn sản phẩm (Cục METI Kyushu, tiếng Nhật)
+値段と送料|Giá và phí vận chuyển
+支払いの時期と方法|Thời điểm và cách thanh toán
+届く時期|Thời gian giao hàng
+返品できるか、できる場合の条件|Có được trả hàng không và điều kiện
+会社の名前、住所、電話番号、責任者の名前|Tên công ty, địa chỉ, điện thoại, tên người phụ trách
+海外の会社が日本の人に向けて売るときも、同じです。注文の最後の画面にも、数、値段、解約の方法などを出します。返品の条件を書いていないと、届いてから8日の間は、お客さまが送料を払って返品できます。|Công ty nước ngoài bán cho người ở Nhật cũng vậy. Màn hình đặt hàng cuối cùng cũng phải hiện số lượng, giá, cách hủy, v.v. Nếu không ghi điều kiện trả hàng, khách có thể trả trong 8 ngày từ khi nhận và tự trả phí gửi.
+通信販売（消費者庁）|Bán hàng từ xa (Cơ quan Người tiêu dùng Nhật, tiếng Nhật)
+海外の事業者についてのQ&A（消費者庁）|Hỏi đáp cho bên bán ở nước ngoài (Cơ quan Người tiêu dùng Nhật, tiếng Nhật)
+商品を1つにしぼる|Chọn 1 sản phẩm
+材料、使い方、使う人の年齢を書きます。|Ghi nguyên liệu, cách dùng, tuổi người dùng.
+売り方を決める|Quyết định cách bán
+だれが輸入し、だれの名前で売るかを決めます。|Quyết định ai nhập khẩu và bán dưới tên ai.
+窓口に聞く|Hỏi cơ quan phụ trách
+上の表の窓口に、商品の資料を見せて聞きます。|Đưa tài liệu sản phẩm cho cơ quan trong bảng trên và hỏi.
+記録する|Ghi lại
+聞いた日、答えた窓口、答えを残します。|Lưu ngày hỏi, nơi trả lời, câu trả lời.
+日本の会社に売ってもらうときは、|Khi nhờ công ty Nhật bán, có thể dùng thêm_
+海外の商品を扱う前に聞く10のこと|10 câu hỏi trước khi phân phối hàng ngoại
+も使えます。|.
+海外の許可があるから大丈夫だと思う|Nghĩ có giấy phép nước ngoài là đủ
+日本の窓口に、商品の資料を見せて聞く|Đưa tài liệu sản phẩm cho cơ quan Nhật và hỏi
+在庫を日本に送ってから調べる|Gửi hàng sang Nhật rồi mới tìm hiểu
+送る前に、輸入の手続きを確かめる|Kiểm tra thủ tục nhập khẩu trước khi gửi
+古い記事だけを見て決める|Chỉ xem bài cũ rồi quyết định
+役所のページで、日付を見る|Xem ngày trên trang của cơ quan nhà nước
+売りたい商品が、下の表のどれに近いかを1つ選ぶ。|Chọn 1 loại trong bảng dưới gần nhất với hàng muốn bán.
+商品ごとに、窓口、必要な届け出、確かめた日を書いた表。|Bảng theo từng hàng: nơi hỏi, khai báo cần có, ngày kiểm tra.
+小さく試すだけでも、許可はいりますか？|Chỉ thử nhỏ thôi cũng cần giấy phép à?
+数が少なくても、許可や届け出がいる商品があります。食品、化粧品、お酒、電気製品、小さな子ども向けの商品は、売る前に窓口で確かめます。|Có loại hàng dù số lượng ít vẫn cần giấy phép hoặc khai báo. Thực phẩm, mỹ phẩm, rượu, đồ điện, hàng cho trẻ nhỏ thì hãy hỏi trước khi bán.
+Amazonなどで売れば、店が全部してくれますか？|Bán trên Amazon thì họ lo hết phải không?
+売り場が代わりにすることと、売る会社の責任は別です。輸入する人と、表示にのせる会社の名前を先に決めます。|Việc sàn làm thay và trách nhiệm của công ty bán là khác nhau. Hãy quyết trước ai nhập khẩu và tên công ty nào ghi trên nhãn.
+決まりが変わったことは、どこで分かりますか？|Xem thay đổi quy định ở đâu?
+担当の役所のページで分かります。このページは2026年12月29日に確かめた内容です。売る前に、もう一度開いて見ます。|Trên trang của cơ quan phụ trách. Trang này được kiểm tra ngày 29/12/2026. Trước khi bán, hãy mở xem lại.
+＞ 日本で売る前に確かめる規制。外為法、許可、輸入、通販の表示|> Quy định cần kiểm tra trước khi bán ở Nhật: luật ngoại hối, giấy phép, nhập khẩu, thông tin bán hàng online
+協業とは、別々の会社が、それぞれの得意なことを出し合って、1つの仕事を一緒にすることです。お金を払って作業を頼む外注とちがい、結果と責任を分け合います。始めるときは、相手が得をすることを1文で書き、30日で終わる小さな仕事から試します。|Hợp tác là khi các công ty riêng biệt cùng góp thế mạnh để làm chung một việc. Khác thuê ngoài là trả tiền để làm việc, hai bên chia sẻ kết quả và trách nhiệm. Khi bắt đầu, hãy viết 1 câu về lợi ích cho đối tác và thử một việc nhỏ xong trong 30 ngày.
+組みたい会社はあるが、何を話せばよいか分からない|Có công ty muốn hợp tác nhưng không biết nói gì
+相手が得をすることを、先に1文で書く|Viết trước 1 câu về lợi ích cho đối tác
+話は盛り上がったが、進まない|Nói chuyện vui vẻ nhưng không tiến triển
+30日で終わる小さな仕事を1つ決める|Chọn 1 việc nhỏ xong trong 30 ngày
+あとでもめるのが心配|Lo sau này tranh cãi
+やめるときの決まりを、始める前に書く|Ghi quy tắc khi dừng trước lúc bắt đầu
+協業の意味と、外注とのちがい|Ý nghĩa của hợp tác và khác gì thuê ngoài
+相手に最初に見せるもの|Cần đưa gì cho đối tác trước
+始める前に決める7つのこと|7 điều cần chốt trước khi bắt đầu
+協業と、外注のちがい|Hợp tác và thuê ngoài khác nhau thế nào
+よくある協業の形|Các hình thức hợp tác thường gặp
+相手の探し方|Cách tìm đối tác
+気をつける2つの決まり|2 quy định cần chú ý
+30日の試し方|Cách thử trong 30 ngày
+2社の得意が重なる所から始める|Bắt đầu từ chỗ thế mạnh hai bên giao nhau
+自社の得意|Thế mạnh của bạn
+相手の得意|Thế mạnh của đối tác
+1社では届かないお客さま|Khách mà 1 công ty không với tới
+商品、技術|Sản phẩm, kỹ thuật
+お客さま、売り場|Khách hàng, kênh bán
+相手が得をすることを、1文で書く|Viết 1 câu về lợi ích cho đối tác
+協業|Hợp tác
+外注|Thuê ngoài
+2社で、1つの結果を出す|Hai công ty cùng tạo 1 kết quả
+決めた作業をしてもらう|Nhờ làm việc đã định
+出すもの|Thứ đóng góp
+人、技術、お客さま、場所|Người, kỹ thuật, khách, địa điểm
+うまくいかないとき|Khi không suôn sẻ
+2社で分け合う|Hai bên cùng chịu
+契約の内容で決まる|Theo nội dung hợp đồng
+向いている場面|Hợp khi
+1社では届かないお客さまに売る|Bán cho khách mà mình không với tới
+やることが、はっきり決まっている|Việc cần làm đã rõ ràng
+一緒に売る|Cùng bán
+同じお客さまに、2社の商品を1つの提案で見せる|Giới thiệu sản phẩm hai bên cho cùng khách trong 1 đề xuất
+相手の技術と、自社の商品を合わせる|Kết hợp kỹ thuật của đối tác với sản phẩm của mình
+売り場を借りる|Mượn chỗ bán
+相手の店やサイトに、商品を置いてもらう|Đặt sản phẩm ở cửa hàng hoặc trang của đối tác
+お客さまを紹介し合う|Giới thiệu khách cho nhau
+自社で受けられない仕事を、相手に紹介する|Giới thiệu việc mình không nhận được cho đối tác
+売り上げの分け方がかんたんなのは、紹介と売り場です。最初の1回に向いています。|Giới thiệu khách và mượn chỗ bán dễ chia doanh thu nhất, nên hợp cho lần đầu.
+小さな仕事から、少しずつ長くする|Từ việc nhỏ, kéo dài dần
+話を聞く|Lắng nghe
+相手の困りごと|Vấn đề của đối tác
+30日試す|Thử 30 ngày
+お客さま3社|3 khách hàng
+3か月続ける|Tiếp tục 3 tháng
+毎月、数を見る|Xem số liệu hằng tháng
+長い約束にする|Thành cam kết dài hạn
+アライアンス|Liên minh
+最初は30日で終わる仕事を1つ選ぶ|Đầu tiên chọn 1 việc xong trong 30 ngày
+今のお客さまに聞く|Hỏi khách hàng hiện tại
+ほかに、どんな会社に頼んでいるかを3人に聞きます。|Hỏi 3 khách xem họ còn thuê công ty nào.
+同じお客さまを持つ会社を探す|Tìm công ty có cùng khách hàng
+売るものがちがい、お客さまが同じ会社を10社書きます。|Ghi 10 công ty bán thứ khác nhưng cùng khách.
+小さな接点をつくる|Tạo tiếp xúc nhỏ
+展示会や紹介で会い、相手の困りごとを聞きます。|Gặp ở triển lãm hoặc qua giới thiệu và hỏi vấn đề của họ.
+1枚の提案を送る|Gửi đề xuất 1 trang
+下のひな形で、相手が得をすることを先に書きます。|Dùng mẫu dưới, viết lợi ích cho đối tác trước.
+最初の提案をコピー|Sao chép đề xuất đầu tiên
+書き方の例|Ví dụ cách ghi
+1. 目的|1. Mục đích
+新しいお客さまを10社つくる|Có 10 khách mới
+2. 分担|2. Phân công
+商品の説明は自社、紹介は相手|Mình giải thích sản phẩm, đối tác giới thiệu
+3. お金|3. Tiền
+かかった費用と、売り上げの分け方|Cách chia chi phí và doanh thu
+4. お客さまの情報|4. Thông tin khách hàng
+どちらが持ち、何に使ってよいか|Bên nào giữ, được dùng vào việc gì
+5. つくったものの権利|5. Quyền với sản phẩm làm ra
+名前、写真、技術をどちらが使えるか|Bên nào được dùng tên, ảnh, kỹ thuật
+6. 期間と見直す日|6. Thời hạn và ngày xem lại
+3か月。毎月1回、数を見る|3 tháng. Mỗi tháng xem số liệu 1 lần
+7. やめるとき|7. Khi dừng
+1か月前に伝える。お客さまへの説明はどちらがするか|Báo trước 1 tháng. Bên nào giải thích với khách
+企業間の提携の進め方（J-Net21）|Cách tiến hành liên kết doanh nghiệp (J-Net21, tiếng Nhật)
+決まり|Quy định
+取適法（前の下請法）|Luật Toritekiho (trước là luật thầu phụ)
+つくる仕事などを頼むとき、会社の大きさによって、内容を書いて渡す、受け取りから60日以内に払う、話し合わずに値段を決めない、などの決まりがある|Khi đặt làm sản phẩm..., tùy quy mô công ty phải ghi nội dung bằng văn bản, trả tiền trong 60 ngày từ khi nhận, không tự ý định giá khi chưa bàn
+独占禁止法|Luật chống độc quyền
+売ってくれる店に、売る値段を守らせると、原則として違反になる|Bắt cửa hàng bán giữ đúng giá, về nguyên tắc là vi phạm
+取適法は、2026年1月1日に始まりました。「協業」と呼んでいても、中身が作業の依頼なら、対象になることがあります。|Luật Toritekiho có hiệu lực từ 1/1/2026. Dù gọi là "hợp tác", nếu thực chất là đặt làm việc thì vẫn có thể thuộc diện.
+取適法の解説（政府広報オンライン）|Giải thích luật Toritekiho (Cổng thông tin Chính phủ Nhật, tiếng Nhật)
+流通・取引慣行ガイドライン（公正取引委員会）|Hướng dẫn về phân phối (Ủy ban Thương mại Công bằng Nhật, tiếng Nhật)
+目的と分担を決め、契約を確かめる|Chốt mục đích, phân công, xem hợp đồng
+7つを書いた表|Bảng ghi 7 điều
+お客さま3社に、一緒に提案する|Cùng đề xuất cho 3 khách
+聞かれたことの記録|Ghi lại câu khách hỏi
+続ける、直す、やめるを決める|Quyết: tiếp tục, sửa hay dừng
+決めた理由の1文|1 câu nêu lý do quyết định
+長く組むことになったら、|Nếu hợp tác lâu dài, hãy đọc_
+アライアンスとは|liên minh là gì
+を読んで、形を選んでください。|_và chọn hình thức.
+「何か一緒に」で、話が終わる|Dừng ở câu "cùng làm gì đó nhé"
+30日で終わる仕事を1つ出す|Đưa ra 1 việc xong trong 30 ngày
+お客さまの情報を、先に渡す|Đưa thông tin khách hàng trước
+使ってよい範囲を決めてから渡す|Chốt phạm vi được dùng rồi mới đưa
+担当の人どうしの約束で進める|Tiến hành chỉ bằng lời hứa giữa nhân viên
+決める立場の人に、1枚で確かめる|Xác nhận bằng 1 trang với người có quyền quyết
+組みたい会社を1社選び、相手が得をすることを1文で書く。|Chọn 1 công ty muốn hợp tác và viết 1 câu về lợi ích cho họ.
+始める前に決めた7つと、試した結果の記録。|7 điều đã chốt và kết quả thử.
+契約書は、いつつくりますか？|Khi nào làm hợp đồng?
+お客さまの情報や、公開前の商品を見せる前に、秘密を守る契約を結びます。お金や権利が動く前に、協業の契約を結びます。中身は弁護士に見てもらいます。|Ký thỏa thuận bảo mật trước khi cho xem thông tin khách hoặc sản phẩm chưa công bố. Ký hợp đồng hợp tác trước khi tiền hay quyền lợi dịch chuyển. Nhờ luật sư xem nội dung.
+海外の会社と日本の会社でも、協業できますか？|Công ty nước ngoài và công ty Nhật có hợp tác được không?
+できます。どちらの国の法律を使うか、どの言葉の契約書を正しいものとするかも決めます。|Được. Cần chốt thêm áp dụng luật nước nào và bản hợp đồng tiếng nào là bản chính.
+大きな会社と組むときに、気をつけることは？|Hợp tác với công ty lớn cần chú ý gì?
+相手が決めるまでの順番と、担当の人が代わったときの引き継ぎを聞いておきます。まかせる仕事の値段は、一方的に決められていないかを見ます。|Hỏi trước quy trình ra quyết định và cách bàn giao khi đổi người phụ trách. Xem giá công việc có bị một bên tự định không.
+＞ 協業とは？相手の探し方と、始める前に決める7つのこと|> Hợp tác kinh doanh là gì? Cách tìm đối tác và 7 điều cần chốt trước khi bắt đầu
+アライアンスとは、別々の会社が、会社のままで長く力を合わせる約束です。大きく分けると、株やお金を動かさない業務提携と、相手の株を持つ資本提携があります。資本提携は、やめるのがむずかしくなります。先に業務提携で試し、続ける理由ができてから考えます。|Liên minh là cam kết hợp tác lâu dài giữa các công ty vẫn giữ tư cách riêng. Có 2 loại chính: hợp tác nghiệp vụ, không dịch chuyển cổ phần hay tiền, và hợp tác vốn, nắm cổ phần của nhau. Hợp tác vốn khó dừng hơn. Hãy thử hợp tác nghiệp vụ trước, có lý do tiếp tục rồi mới tính.
+業務提携と資本提携のちがいが分からない|Không rõ hợp tác nghiệp vụ và hợp tác vốn khác gì
+株やお金が動くかどうかで分ける|Phân theo việc cổ phần hay tiền có dịch chuyển không
+いきなり出資の話が来た|Đột nhiên có đề nghị góp vốn
+先に、出資なしの形で1つ試す|Thử 1 việc không góp vốn trước
+海外の会社と、日本で会社をつくりたい|Muốn cùng công ty nước ngoài lập công ty ở Nhật
+出す割合と、決め方を先に話す|Bàn trước tỷ lệ góp và cách quyết định
+アライアンスの意味と、4つの形|Ý nghĩa của liên minh và 4 hình thức
+お金を出す形と、出さない形の選び方|Cách chọn giữa có góp vốn và không góp vốn
+別れるときに困らない決め方|Cách thỏa thuận để chia tay không rắc rối
+4つの形|4 hình thức
+協業、アライアンス、M&Aのちがい|Hợp tác, liên minh, M&A khác nhau thế nào
+形の選び方|Cách chọn hình thức
+海外の会社と、日本の会社が組むとき|Khi công ty nước ngoài và công ty Nhật hợp tác
+別れるときのことを、最初に決める|Chốt chuyện chia tay ngay từ đầu
+月に1回、3つだけ確かめる|Mỗi tháng 1 lần, chỉ kiểm tra 3 điều
+つながりが強いほど、やめにくい|Gắn kết càng chặt càng khó dừng
+販売や生産の提携|Hợp tác bán hàng, sản xuất
+契約だけ|Chỉ hợp đồng
+技術の提携|Hợp tác kỹ thuật
+権利が残る|Quyền lợi còn lại
+資本提携|Hợp tác vốn
+株を持つ|Nắm cổ phần
+合弁会社|Công ty liên doanh
+新しい会社をつくる|Lập công ty mới
+まず、1の形で試す|Thử hình thức 1 trước
+やめやすさ|Độ dễ dừng
+売り場、工場、運ぶ仕事を分け合う|Chia sẻ kênh bán, nhà máy, vận chuyển
+契約の終わりで、やめられる|Dừng được khi hết hợp đồng
+特許や作り方を使わせる、一緒に研究する|Cho dùng bằng sáng chế, bí quyết; cùng nghiên cứu
+つくったものの権利が残る|Quyền với thứ đã làm vẫn còn
+相手の株を持つ。お金を出す|Nắm cổ phần của đối tác. Bỏ tiền vào
+株を買い取る相手がいる|Cần người mua lại cổ phần
+2社以上でお金を出し、新しい会社をつくる|Từ 2 công ty góp tiền lập công ty mới
+会社をどうするかまで決めがいる|Phải quyết cả việc xử lý công ty đó
+下に行くほど、つながりは強くなり、やめるのがむずかしくなります。|Càng xuống dưới, gắn kết càng chặt và càng khó dừng.
+1つの仕事が終わるまで|Đến khi xong 1 việc
+数年|Vài năm
+ずっと|Lâu dài
+仕事ごとに2社で|Hai bên, theo từng việc
+2社で|Hai bên
+買った会社|Bên mua
+株|Cổ phần
+動かない|Không dịch chuyển
+動くことがある|Có thể dịch chuyển
+会社か事業が移る|Công ty hoặc mảng kinh doanh đổi chủ
+会社によって、言葉の使い方はちがいます。話し合いでは、言葉ではなく、期間、決める人、株の3つを確かめます。|Mỗi công ty dùng từ một kiểu. Khi bàn, đừng dựa vào từ ngữ mà xác nhận 3 điều: thời hạn, ai quyết, cổ phần.
+ほしいものを1つ決める|Chọn 1 điều muốn có
+売り場、技術、お金、人のうち、いちばん足りないものを選びます。|Trong kênh bán, kỹ thuật, tiền, người, chọn thứ thiếu nhất.
+契約だけで足りるかを見る|Xem chỉ hợp đồng có đủ không
+売り場や技術は、契約だけで足りることが多くあります。|Với kênh bán và kỹ thuật, thường chỉ cần hợp đồng.
+試す期間を決める|Chốt thời gian thử
+まず半年から1年、契約の形で進めます。|Trước hết làm theo hợp đồng từ nửa năm đến 1 năm.
+株の話をする|Rồi bàn về cổ phần
+相手が続ける約束を、お金でも示す必要が出たときに考えます。|Tính đến khi cần thể hiện cam kết bằng cả tiền.
+半年から1年は、このメディアの目安です。|Mốc nửa năm đến 1 năm là gợi ý của trang này.
+契約の前に決めると、もめにくい|Chốt trước khi ký thì ít tranh cãi
+あとで困る|Sau này rắc rối
+困らない|Không rắc rối
+売る地域|Khu vực bán
+日本で売ってよい、とだけ書く|Chỉ ghi "được bán ở Nhật"
+地域と期間を書く|Ghi rõ khu vực và thời hạn
+売る値段|Giá bán
+守らせる|Bắt giữ giá
+すすめる値段を伝える|Đưa giá đề xuất
+決めずに始める|Bắt đầu khi chưa chốt
+引き継ぐ人を決める|Chốt người tiếp nhận
+下の3つを、最初の話し合いで聞く|Hỏi 3 điều dưới ở buổi bàn đầu tiên
+日本で売る権利の範囲|Phạm vi quyền bán ở Nhật
+地域、期間、ほかの会社にも頼めるかで、もめやすい|Dễ tranh cãi về khu vực, thời hạn, có được giao công ty khác không
+すすめる値段は出せる。守らせると、原則として違反になる|Được đưa giá đề xuất. Bắt giữ giá về nguyên tắc là vi phạm
+最低限買う数|Lượng mua tối thiểu
+決めてもよい。届かなかったときの扱いも書く|Được quy định. Ghi cả cách xử lý khi không đạt
+出資の届け出|Khai báo góp vốn
+業種と割合によって、外為法の届け出がいる|Tùy ngành và tỷ lệ, cần khai báo theo luật ngoại hối
+契約の言葉と法律|Ngôn ngữ và luật của hợp đồng
+訳がちがったときに、どちらを正しいとするか|Khi bản dịch khác nhau thì theo bản nào
+届け出のしくみは、|Cơ chế khai báo, xem_
+どうなったら、やめる話し合いをするか。例は、半年続けて目標の半分に届かないとき|Khi nào thì bàn chuyện dừng. Ví dụ: sau nửa năm chưa đạt một nửa mục tiêu
+お客さまと、お客さまの情報を、どちらが引き継ぐか|Bên nào tiếp nhận khách và thông tin khách
+一緒につくった商品や名前を、どちらが使い続けるか|Bên nào tiếp tục dùng sản phẩm, tên làm chung
+株を持っているとき、だれが、いくらで買い取るか|Nếu nắm cổ phần, ai mua lại và giá bao nhiêu
+最初に話すと、相手を疑っているように感じるかもしれません。仲がよいときに決める方が、早く、公平に決まります。|Nói ngay từ đầu có thể khiến bạn thấy như nghi ngờ đối tác. Nhưng chốt khi quan hệ đang tốt sẽ nhanh và công bằng hơn.
+見る数|Số cần xem
+一緒に提案した数|Số đề xuất chung
+現場が動いているか|Bộ phận thực hiện có hoạt động không
+決まった数と金額|Số đơn chốt và giá trị
+お客さまに合っているか|Có hợp với khách không
+止まっている仕事と、その理由|Việc đang dừng và lý do
+だれが決めないと進まないか|Phải chờ ai quyết mới tiến được
+会社や事業そのものを引き継ぎたいときは、|Nếu muốn tiếp nhận cả công ty hay mảng kinh doanh, xem_
+発表だけして、何も始まらない|Chỉ công bố rồi không có gì bắt đầu
+最初の3か月の仕事と担当を決める|Chốt việc và người phụ trách 3 tháng đầu
+最初から株を持ち合う|Nắm cổ phần của nhau ngay từ đầu
+契約の形で、半年試してから考える|Thử nửa năm bằng hợp đồng rồi hãy tính
+海外の会社に、日本の権利を全部渡す|Giao hết quyền ở Nhật cho đối tác
+地域、期間、最低限の数を決める|Chốt khu vực, thời hạn, lượng tối thiểu
+相手に求めるものを、売り場、技術、お金、人のうち1つにしぼる。|Chọn 1 điều cần ở đối tác: kênh bán, kỹ thuật, tiền hay người.
+4つの形のうち、選んだ形と、見直す日の記録。|Ghi lại hình thức đã chọn trong 4 loại và ngày xem lại.
+アライアンスと協業は、何がちがいますか？|Liên minh và hợp tác khác nhau thế nào?
+言葉の決まりはありません。このメディアでは、1つの仕事を一緒にすることを協業、会社どうしの長い約束をアライアンスと呼び分けています。|Không có định nghĩa cố định. Trang này gọi việc cùng làm 1 việc là hợp tác, còn cam kết lâu dài giữa các công ty là liên minh.
+出資の割合は、いくつにすればよいですか？|Nên góp tỷ lệ bao nhiêu?
+割合で、決められることが変わります。株式会社では、議決権の3分の2以上があると、大事なことを1社で決められます。割合は弁護士と相談して決めます。|Tỷ lệ khác nhau thì quyền quyết khác nhau. Ở công ty cổ phần, có từ 2/3 quyền biểu quyết là tự quyết được việc quan trọng. Hãy bàn tỷ lệ với luật sư.
+海外の会社が日本の会社に出資するとき、届け出はいりますか？|Công ty nước ngoài góp vốn vào công ty Nhật có cần khai báo không?
+いる場合があります。業種や、出資する割合によって、先に届け出るもの、あとで報告するものがあります。|Có trường hợp cần. Tùy ngành và tỷ lệ góp, có loại phải khai báo trước, có loại báo cáo sau.
+＞ アライアンスとは？業務提携と資本提携のちがいと、選び方|> Liên minh doanh nghiệp là gì? Hợp tác nghiệp vụ, hợp tác vốn và cách chọn
+M&Aとは、会社や事業を、買ったり売ったりして引き継ぐことです。小さな会社では、会社の株を買う「株式譲渡」と、事業だけを買う「事業譲渡」がよく使われます。相手探しだけで数か月から1年ほどかかります。無料の公的な相談窓口もあります。|M&A là việc mua bán để tiếp nhận công ty hoặc mảng kinh doanh. Công ty nhỏ thường dùng "chuyển nhượng cổ phần", tức mua cổ phần công ty, và "chuyển nhượng kinh doanh", tức chỉ mua mảng kinh doanh. Riêng tìm đối tác đã mất vài tháng đến khoảng 1 năm. Có cả nơi tư vấn công miễn phí.
+会社をつくるより、買う方が早いか知りたい|Mua lại có nhanh hơn lập công ty không?
+ほしいものが、お客さま、許可、人のどれかを決める|Xác định bạn cần khách, giấy phép hay người
+手数料がいくらになるか不安|Lo không biết phí bao nhiêu
+いちばん低い手数料の額を、先に聞く|Hỏi trước mức phí tối thiểu
+買ったあとに、借金が見つかるのがこわい|Sợ mua xong mới thấy nợ
+契約の前に、専門家に会社を調べてもらう|Nhờ chuyên gia kiểm tra công ty trước khi ký
+会社ごと買う形と、事業だけ買う形のちがい|Khác nhau giữa mua cả công ty và chỉ mua mảng kinh doanh
+相談から引き継ぎまでの順番|Các bước từ tư vấn đến bàn giao
+仲介会社と契約する前に見る所|Cần xem gì trước khi ký với công ty môi giới
+2つの買い方|2 cách mua
+つくる、組む、買うを比べる|So sánh: tự lập, hợp tác, mua lại
+始めてから引き継ぐまでの順番|Các bước từ khi bắt đầu đến bàn giao
+相談する所|Nơi tư vấn
+仲介会社と契約する前に見る5つの所|5 điểm cần xem trước khi ký với công ty môi giới
+海外の会社が、日本の会社を買うとき|Khi công ty nước ngoài mua công ty Nhật
+引き継いだあとの100日|100 ngày sau khi tiếp nhận
+会社ごとか、事業だけか|Cả công ty hay chỉ mảng kinh doanh
+会社ごと買う|Mua cả công ty
+事業だけ買う|Chỉ mua mảng kinh doanh
+契約と人|Hợp đồng và người
+原則、続く|Về nguyên tắc tiếp tục
+1つずつ同意|Đồng ý từng cái
+許可|Giấy phép
+取り直しが多い|Thường phải xin lại
+見えない借金|Nợ ẩn
+引き継ぐ|Phải nhận
+さけやすい|Dễ tránh hơn
+ほしいものを1つ決めてから選ぶ|Xác định 1 điều muốn có rồi chọn
+会社ごと買う（株式譲渡）|Mua cả công ty (chuyển nhượng cổ phần)
+事業だけ買う（事業譲渡）|Chỉ mua mảng kinh doanh (chuyển nhượng kinh doanh)
+買うもの|Thứ được mua
+会社の株|Cổ phần công ty
+店、商品、設備、契約など、選んだもの|Phần đã chọn: cửa hàng, sản phẩm, thiết bị, hợp đồng...
+契約と働く人|Hợp đồng và nhân viên
+原則、そのまま続く|Về nguyên tắc giữ nguyên
+1つずつ同意がいる|Cần đồng ý từng trường hợp
+取り直しになることが多い|Thường phải xin lại từ đầu
+いっしょに引き継ぐ|Phải nhận cùng
+合う場合|Hợp khi
+会社を丸ごと続けたい|Muốn duy trì toàn bộ công ty
+ほしいものが決まっている|Đã biết rõ muốn gì
+M&Aの手法（中小企業庁）|Các cách M&A (Cơ quan Doanh nghiệp vừa và nhỏ Nhật, tiếng Nhật)
+自分でつくる|Tự lập
+組む|Liên kết
+始まるまで|Thời gian đến khi bắt đầu
+会社の設立で約2〜3か月|Lập công ty khoảng 2 đến 3 tháng
+早ければ1か月|Sớm nhất 1 tháng
+相手探しだけで数か月から1年|Riêng tìm đối tác đã vài tháng đến 1 năm
+手に入るもの|Thứ có được
+自由に決められる会社|Công ty tự mình quyết định
+相手の力を借りる|Mượn sức đối tác
+お客さま、人、許可、場所|Khách, người, giấy phép, địa điểm
+お客さまは、0から|Khách bắt đầu từ 0
+決めるのに時間がかかる|Mất thời gian để quyết
+見えない問題も引き継ぐ|Nhận cả vấn đề chưa thấy
+日本で早く始めたいという理由だけなら、買う前に|Nếu chỉ muốn bắt đầu nhanh ở Nhật, trước khi mua hãy thử_
+を試す方が、小さく確かめられます。|_để kiểm tra ở quy mô nhỏ hơn.
+相談から引き継ぎまで、6つの段がある|6 bước từ tư vấn đến bàn giao
+ほしいものを1つ|1 điều muốn có
+公的な窓口|Cơ quan công
+相手を探す|Tìm đối tác
+数か月から1年|Vài tháng đến 1 năm
+条件を話す|Bàn điều kiện
+基本合意|Thỏa thuận cơ bản
+会社を調べる|Kiểm tra công ty
+専門家|Chuyên gia
+契約、引き継ぎ|Ký, bàn giao
+お金と株|Tiền và cổ phần
+まず、無料の公的な窓口に電話する|Trước hết, gọi cho nơi tư vấn công miễn phí
+ほしいもの、残したいものを1つに決めます。|Chọn 1 điều muốn có hoặc muốn giữ.
+公的な窓口や、登録された支援の会社に相談します。|Hỏi cơ quan công hoặc công ty hỗ trợ đã đăng ký.
+会社の名前を出さない資料から見て、秘密を守る契約のあとに、くわしい資料を見ます。|Xem tài liệu ẩn tên công ty trước, ký thỏa thuận bảo mật rồi mới xem chi tiết.
+会って話し、大まかな条件を書いた基本合意を結びます。|Gặp, trao đổi và ký thỏa thuận cơ bản ghi điều kiện chính.
+お金、契約、働く人、許可を、専門家に調べてもらいます。|Nhờ chuyên gia kiểm tra tiền, hợp đồng, nhân viên, giấy phép.
+契約し、引き継ぐ|Ký và bàn giao
+最後の契約を結び、お金を払い、株や事業を移します。|Ký hợp đồng cuối, trả tiền, chuyển cổ phần hoặc mảng kinh doanh.
+契約のあとの引き継ぎも、M&Aの一部です。前の社長にしばらく残ってもらうかも、契約の前に決めます。|Bàn giao sau khi ký cũng là một phần của M&A. Chốt trước khi ký xem chủ cũ có ở lại một thời gian không.
+中小M&Aハンドブック（中小企業庁）|Sổ tay M&A doanh nghiệp vừa và nhỏ (Cơ quan DNVVN Nhật, tiếng Nhật)
+中小M&Aガイドライン（中小企業庁）|Hướng dẫn M&A doanh nghiệp vừa và nhỏ (Cơ quan DNVVN Nhật, tiếng Nhật)
+事業承継・引継ぎ支援センター|Trung tâm hỗ trợ kế thừa kinh doanh
+最初の相談。国の窓口で、全都道府県にある。無料|Tư vấn đầu tiên. Dịch vụ của nhà nước, có ở mọi tỉnh, miễn phí
+M&A支援機関登録制度の会社|Công ty trong danh sách hỗ trợ M&A đã đăng ký
+仲介や、助言をする会社を探す。国の一覧で調べられる|Tìm công ty môi giới hoặc cố vấn. Tra được trong danh sách nhà nước
+弁護士|Luật sư
+契約書と、法律の問題を見てもらう|Xem hợp đồng và vấn đề pháp lý
+公認会計士、税理士|Kiểm toán viên, kế toán thuế
+会社の値段、借金、税金を調べてもらう|Kiểm tra giá công ty, nợ, thuế
+経済産業省は、2026年度に「中小企業M&A実務能力・倫理検定試験」を行うと発表しています。頼む会社を選ぶとき、担当の人の経験や資格も聞きます。|METI đã công bố tổ chức kỳ thi về năng lực thực hành và đạo đức M&A cho doanh nghiệp vừa và nhỏ trong năm tài chính 2026. Khi chọn công ty, hãy hỏi cả kinh nghiệm và chứng chỉ của người phụ trách.
+検定試験の実施（経済産業省）|Tổ chức kỳ thi (METI, tiếng Nhật)
+いちばん低い手数料|Phí tối thiểu
+会社の値段が小さくても、決まった額がかかることがある|Giá công ty thấp vẫn có thể phải trả mức cố định
+手数料のもと|Cơ sở tính phí
+何の金額に割合をかけるかで、大きく変わる|Tính phần trăm trên số tiền nào sẽ khác nhau nhiều
+相手からの手数料|Phí từ bên kia
+売る側と買う側の、両方からもらうかを聞く|Hỏi có thu cả bên bán và bên mua không
+ほかの会社への相談|Hỏi công ty khác
+契約の間、ほかに相談できない条件がないか|Xem có điều khoản cấm hỏi nơi khác trong thời gian hợp đồng không
+契約が終わったあと|Sau khi hết hợp đồng
+終わったあとも手数料がかかる期間は、長くても2〜3年が目安|Thời gian còn tính phí sau khi kết thúc tối đa khoảng 2 đến 3 năm
+相談の前に書く1枚をコピー|Sao chép trang viết trước khi tư vấn
+業種や割合によって、外為法の届け出がいります。先の届け出がいる場合は、受けつけから原則30日は買えないので、日程に入れておきます。2027年1月4日から、改正された法律が始まります。くわしくは、|Tùy ngành và tỷ lệ, cần khai báo theo luật ngoại hối. Nếu phải khai báo trước, về nguyên tắc 30 ngày sau khi tiếp nhận chưa được mua, nên hãy tính vào lịch. Luật sửa đổi có hiệu lực từ 4/1/2027. Chi tiết, xem_
+最初の1週間|Tuần đầu tiên
+働く人とお客さまに、変わること、変わらないことを自分の言葉で伝える|Tự mình nói với nhân viên và khách điều gì thay đổi, điều gì không
+30日まで|Đến ngày 30
+大きく変えずに、仕事の流れとお客さまの声を聞く|Không thay đổi lớn, tìm hiểu quy trình và ý kiến khách
+100日まで|Đến ngày 100
+直すことを1つ決め、数字で結果を見る|Chọn 1 điều cần sửa và xem kết quả bằng số
+100日は、このメディアの目安です。|Mốc 100 ngày là gợi ý của trang này.
+仲介会社の言う値段で決める|Quyết theo giá công ty môi giới đưa ra
+別の専門家にも、値段を見てもらう|Nhờ chuyên gia khác xem giá
+早く決めないと、と急がされる|Bị hối phải quyết nhanh
+会社を調べる日数を、先に約束する|Thỏa thuận trước số ngày kiểm tra công ty
+買ったあと、すぐに全部変える|Mua xong đổi hết ngay
+最初の30日は、話を聞くことを先にする|30 ngày đầu ưu tiên lắng nghe
+ほしいものを、お客さま、人、許可、場所、商品のうち1つにしぼる。|Chọn 1 điều muốn có: khách, người, giấy phép, địa điểm hay sản phẩm.
+相手に聞いたことと、専門家が調べた結果の記録。|Ghi lại điều đã hỏi đối tác và kết quả chuyên gia kiểm tra.
+小さな会社や、店1つでもできますか？|Công ty nhỏ hay chỉ 1 cửa hàng có làm được không?
+できます。国の事業承継・引継ぎ支援センターは、小さな会社や個人の店の相談も受けています。相談は無料です。|Được. Trung tâm hỗ trợ kế thừa kinh doanh của nhà nước cũng tư vấn cho công ty nhỏ và cửa hàng cá nhân, miễn phí.
+許可も、そのまま引き継げますか？|Giấy phép có được giữ nguyên không?
+会社の株を買う形では、許可は原則そのまま続きます。事業だけを買う形では、取り直しになることが多いので、先に役所に聞きます。|Nếu mua cổ phần công ty, về nguyên tắc giấy phép giữ nguyên. Nếu chỉ mua mảng kinh doanh, thường phải xin lại, nên hãy hỏi cơ quan trước.
+海外の会社が、日本の会社を買えますか？|Công ty nước ngoài có mua được công ty Nhật không?
+買えます。業種や割合によって、外為法の届け出がいります。先の届け出がいる場合、受けつけられてから原則30日は買えません。|Được. Tùy ngành và tỷ lệ, cần khai báo theo luật ngoại hối. Nếu phải khai báo trước, về nguyên tắc 30 ngày sau khi tiếp nhận chưa được mua.
+＞ 事業のM&Aとは？会社や事業を買う、売るときの順番|> M&A là gì? Các bước mua hoặc bán công ty, mảng kinh doanh
+会社の形|Loại hình công ty
+日本でできる仕事|Việc có thể làm tại Nhật
+協業の形|Hình thức hợp tác
+提携の形|Hình thức liên minh
+何をするか|Làm gì
+窓口に相談する|Hỏi ý kiến cơ quan tư vấn

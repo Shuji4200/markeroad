@@ -2,7 +2,14 @@
 表紙の題名は T に「行/行」で書く（2行。1行は11文字までがきれい）。訳は lang/*.txt の 〔 〕 の行。"""
 import re,html
 from cv import SC
-T={'sme-digital':'お金をかける前に/直す3つのこと',
+T={'company-setup':'日本での/会社設立の方法',
+'llc-kk':'合同会社とは？/株式会社とのちがい',
+'startup-visa':'日本で起業するときの/在留資格',
+'japan-rules':'日本で売る前に/確かめる規制',
+'collaboration':'協業とは？/始める前に決めること',
+'alliance':'アライアンスとは？/4つの形の選び方',
+'business-ma':'事業のM&Aとは？/買う、売るの順番',
+'sme-digital':'お金をかける前に/直す3つのこと',
 'ads-checklist':'広告を始める前の/準備リスト',
 'account-access':'広告アカウントの/権限の渡し方',
 'conversion-tag':'計測タグと/コンバージョンとは？',

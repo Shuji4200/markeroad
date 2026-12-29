@@ -136,7 +136,8 @@ def S(k,a,v=0):
     'talkai':lambda:blob(320,112,2.2,B)+robot(196,112,A,'smile',L=(-74,40,-88,-4),Rr=(68,72,88,40))+P1(452,120,'happy',L=(-72,82,-94,54,'f',-30))+bub(262,8,120,52,A,1)+lines(280,28,2,84,15,W)+lap(330,206,A,.9)+hill(A,18),
     }[k]()
 SC={}
-for l in '''sme-digital grow b 2|ads-checklist sheet r 3|account-access hand y 1|conversion-tag result b 3|ga4 numbers g 2|search-console find b 5|google-business house r 2|glossary ask g 1
+for l in '''company-setup build b 1|llc-kk fork g 5|startup-visa world y 2|japan-rules sheet b 5|collaboration hand b 4|alliance trade g 3|business-ma house b 4
+sme-digital grow b 2|ads-checklist sheet r 3|account-access hand y 1|conversion-tag result b 3|ga4 numbers g 2|search-console find b 5|google-business house r 2|glossary ask g 1
 marketing-toha interview b 5|digital-marketing start2 r 2|online-marketing world g 4|geo-llmo talkai b 0|tiktok-shop film r 1|influencer-marketing influ y 0|google-ads find g 1|meta-ads influ b 1|tiktok-ads result r 1|x-ads news b 0|google-ads-setup setup g 2|meta-ads-setup setup b 6|tiktok-ads-setup film r 6|x-ads-setup setup y 3
 ai-shikumi ai r 0|ads-numbers numbers b 1|lead-leak leak g 0|fdm-fde duo r 0|fdm-jobs job y 1|genba-cases before r 3|ads-2026 news b 4|target-cpa money y 2|pmax-start reach b 0|customer-interview interview g 1|case-study-making case g 6|after-exhibition cards r 0
 where-to-ask fork b 0|estimate-followup follow r 0|first-30-days start y 1|first-month month r 6|five-questions ask b 5|ai-reply line b 3|influencer influ r 2|ai-search find b 0|japan-test world r 6|handover hand r 0|after-influencer result g 4|search-record read y 0|distributor-questions trade b 0

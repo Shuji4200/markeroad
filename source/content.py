@@ -166,3 +166,6 @@ import content_more as M_
 X.update(M_.X);NEWT.update(M_.NEWT);NEWB.update(M_.NEWB);NEWTT=NEWTT+M_.NEWTT;ORDER=ORDER[:2]+M_.ORDER+ORDER[2:]
 import content_second as N_
 X.update(N_.X);NEWT.update(N_.NEWT);NEWB.update(N_.NEWB);NEWTT=NEWTT+N_.NEWTT;ORDER=ORDER[:6]+N_.ORDER+ORDER[6:]
+import content_company as K_
+X.update(K_.X);NEWT.update(K_.NEWT);NEWB.update(K_.NEWB);NEWTT=NEWTT+K_.NEWTT;ORDER=ORDER+K_.ORDER
+for k in K_.ORDER: X[k]['dt']=K_.DT

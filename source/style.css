@@ -256,3 +256,5 @@ a:hover>.ec>img{transform:scale(1.03)}.ec>img{transition:transform .5s var(--eas
 @media(min-width:761px){.who.ab a:first-child img{height:230px;min-height:0;padding:30px}.who.ab a:not(:first-child)>span{align-self:center}}
 @media(max-width:380px){html:not(:lang(ja)) .top .brand b{font-size:12.500px;padding-right:4px}}@media(max-width:350px){html:lang(vi) .top .tl{display:none}}
 .mr .al{flex:0 1 auto;max-width:100%}
+.ask.co7{margin:36px 0}.ask.co7 h3{font-size:22px;line-height:1.6;margin:0 0 8px}
+.wq section{min-width:0}
