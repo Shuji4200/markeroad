@@ -65,14 +65,14 @@ LINE='https://lin.ee/5DKzvf8P'
 def boxes(): return f'<div class="bx2"><section>{rank}</section><section class="bc"><h2>どこから直すかを、60秒で決める</h2><p>8つの質問に答えると、最初に直す所と読む記事が出ます。</p>{im("img/hd-fdm.svg",390,340)}<a class="btn ol" href="@check">診断を始める</a></section></div>'
 cta=''
 def ends(): return f'<div class="ends"><div class="in"><section><div><h2>どこから直すかを、60秒で決める</h2><p>8つの質問に答えると、最初に直す所と読む記事が出ます。</p><a class="btn" href="@check">診断を始める</a></div>{im("img/hd-fdm.svg",390,340)}</section><section class="dk"><div><h2>相談と問い合わせ</h2><p>頼むことが決まっていなくても大丈夫です。相談は無料で、{OP}がお答えします。</p><a class="btn" href="@contact">無料で相談する</a></div>{im("img/hd-btob.svg",224,182)}</section></div></div>'
-TAGS=[['AI検索','SNS','インフルエンサー','Web広告','Google広告'],['ホームページ','顧客インタビュー'],['返信','見積もり','導入事例','展示会'],['引き継ぎ','AI'],['費用','外部CMO','採用','求人','代理店'],[]]
+TAGS=[['AI検索','SNS','インフルエンサー','Web広告','Google広告','Meta広告','TikTok広告','X広告'],['ホームページ','顧客インタビュー'],['返信','見積もり','導入事例','展示会'],['引き継ぎ','AI'],['費用','外部CMO','採用','求人','代理店'],[]]
 GP=['検索、AI、SNS、広告','ホームページ、フォーム、応募','返信、見積もり、そのあとの連絡','引き継ぎ、AIのルール、育て方','費用、会社の選び方、始める順番','海外の商品と、日本の協力先']
 IN={};[IN.__setitem__(n,IN.get(n,0)+1) for r in ALL for n in r[3].split(',') if n]
 P={}  # id: (title, desc, html, nav, lang)
 def slots(): return f'<div class="g4">'+J(f'<section class="sl">{th("s-"+s[3])}<span class="k">{s[0]}・{s[1]}</span><h3>{s[2]}</h3><a class="btn" href="@contact">取材を受ける</a></section>' for s in D['SL'])+'</div><p class="nt" style="margin-top:16px">どれも募集中の枠です。写真はイメージで、取材先の会社ではありません。</p>'
 START=['first-30-days','five-questions','first-month','estimate-followup','ai-reply','handover']
 # ---- トップ
-NEW=['ads-numbers','ai-shikumi','lead-leak','ads-2026','fdm-jobs','customer-interview','target-cpa','genba-cases','case-study-making','pmax-start'];NEWX=['japan-test','ads-numbers','ai-shikumi','lead-leak','ads-2026','fdm-jobs','customer-interview','target-cpa','genba-cases','distributor-questions']
+NEW=['marketing-toha','google-ads-setup','meta-ads-setup','ads-numbers','ai-shikumi','lead-leak','ads-2026','fdm-jobs','customer-interview','target-cpa','genba-cases','case-study-making','pmax-start'];NEWX=['japan-test','ads-numbers','ai-shikumi','lead-leak','ads-2026','fdm-jobs','customer-interview','target-cpa','genba-cases','distributor-questions']
 COL=['ryokan-direct-booking','factory-inquiry','car-inspection-repeat','construction-direct-orders','vacant-house-consultation']
 ENT={e['id']:e for e in EN}
 HE={'新着記事':'New','まずはこの6本から。':'Start here','5つの入り口':'Fields','学びたいことから探す':'Search','そのまま使えるひな形':'Templates','業種別のコラム':'Column','無料の資料':'Document'}
@@ -87,11 +87,11 @@ def hero():  # 手描きふうの街。上に小さな町、下にビルの街
 def cat():  # 記事を言葉から探す。4列の一覧
     l=[f'<a href="@{i}">{n}</a>' for i,n in c.P.items()]+[filt('g:'+g,g) for g in c.G]+[filt('k:'+k,k) for k in ('コラム','資料')]+[filt('n:'+n,n) for n in sorted(IN,key=lambda n:-IN[n])]+[filt('q:'+t,t) for t in dict.fromkeys(QT+sum(TAGS,[]))]
     return f'<section class="cat"><div class="in"><h2>学びたいことから探す</h2><ul>{J(f"<li>{x}</li>" for x in l)}</ul></div></section>'
-QT=['AI検索','SNS','インフルエンサー','Web広告','返信','費用']
+QT=['Google広告','Meta広告','TikTok広告','AI検索','SNS','返信','費用']
 def goals(): return '<div class="rows">'+J(f'<div><h3>{filt("g:"+g,g)}</h3><div class="tg">{tags(TAGS[n])}{J(filt("n:"+x,x) for x in dict.fromkeys(y for r in ALL if n in r[2] for y in r[3].split(",") if y))}{"""<a href="@japan">日本市場参入</a>""" if n==5 else ""}</div></div>' for n,g in enumerate(c.G))+'</div>'
 WAY=[('fdm','FDM','FDMって何？','会社の現場に入り、集客の仕組みを一緒につくる。新しいマーケターの働き方です。'),('ads','広告運用','広告を動かす','いくら使うか、どの広告から始めるか。自分で計算して決められるようになります。'),('btob','BtoBマーケ','会社に売る','顧客インタビュー、導入事例、展示会。営業と一緒に受注まで進める手順です。'),('marketing','マーケティング','施策を知る','AI検索、広告、SNS、インフルエンサー。それぞれの始め方と、見る数字が分かります。'),('japan','日本市場参入','日本で売ってみる','会社をつくる前に、小さく試す。海外の商品を日本に届けるときの順番です。')]
 def wide(a,k=''): return f'<a class="wide{k}" href="@{a["id"]}">{ea(a)}<div class="bd"><span class="k">{goal(a["g"],c.G[a["g"]],a["k"])}</span><h3>{a["h"]}</h3><p>{a["d"]}</p>{chip(c.P[a["p"]],a.get("dt",DATE))}</div></a>'
-newest=lambda p='':[a for a in sorted(A,key=lambda a:(a.get('dt',DATE),a['id'] in c.Q_.ORDER),reverse=True) if not p or a['p']==p]
+newest=lambda p='':[a for a in sorted(A,key=lambda a:(a.get('dt',DATE),a['id'] in c.Q_.ORDER,-A.index(a)),reverse=True) if not p or a['p']==p]
 al=lambda i,t:f'<a class="al" href="@{i}">{t}</a>'
 hx=lambda t,l='',cl='':f'<div class="hx{cl}"><h2>{t}</h2>{l}</div>'
 def sh(e,t,p=''): return f'<div class="sh"><p class="eh" aria-hidden="true">{e}</p><h2>{t}</h2>'+(f'<p class="lead">{p}</p>' if p else '')+'</div>'
@@ -172,7 +172,8 @@ def ahead(i,en,k,h,ds,dt):
     a=AI[i[3:] if en else i]
     return f'<header class="ah"><p class="fo"><span class="ch">{k}</span></p><h1>{h}</h1><div class="dt">{by(en)}<div>{dt}</div></div>{ea(a)}<p class="ds">{ds}</p></header>'
 def figs(i,s):  # 図解を、決めた見出しのすぐ下に入れる
-    n=[0];l=dict((k,J(h for q,h in FG.FIG.get(i,[]) if q==k)) for k,_ in FG.FIG.get(i,[]))
+    n=[0];md=FG.MD.get(i.replace('-setup',''));fx=lambda h:h.replace('<figcaption>',f'<p class="md">{md}</p><figcaption>',1) if md else h # 媒体の札
+    l=dict((k,J(fx(h) for q,h in FG.FIG.get(i,[]) if q==k)) for k,_ in FG.FIG.get(i,[]))
     def f(m): n[0]+=1;return m[0]+l.get(n[0],'')
     assert max(l,default=0)<=s.count('</h2>'),i
     return re.sub('</h2>',f,s)
@@ -186,7 +187,7 @@ def art(i,h,desc,body,a=None):
     ext={}
     for m in re.finditer(r'<a href="(https?://(?!michinari|lin\.ee)[^"]+)">(.*?)</a>',rest): ext.setdefault(m[1],re.sub('<.*?>','',m[2]))
     src=''
-    if ext: src=f'<div class="src"><b>{"Sources, checked on 27 December 2026" if en else f"出典（2026年12月{28 if a.get('dt') else 27}日に確認）"}</b><ul>{J(f"""<li><a href="{u}">{t}</a>（{U.urlparse(u).netloc}）</li>""" for u,t in ext.items())}</ul></div>'
+    if ext: src=f'<div class="src"><b>{"Sources, checked on 27 December 2026" if en else f"出典（2026年12月{a.get('dt',DATE)[-2:]}日に確認）"}</b><ul>{J(f"""<li><a href="{u}">{t}</a>（{U.urlparse(u).netloc}）</li>""" for u,t in ext.items())}</ul></div>'
     if en:
         rel=[e for e in EN if e['id']!=i];pl=AI[i[3:]]['p']
         return f'''<div class="ar"><div class="ahw"><div class="in">{ahead(i,1,en_.T[c.P[AI[i[3:]]['p']]],h,desc,'Updated 27 December 2026')}</div></div><div class="in artg"><article class="body">{ans}{toc(hs,1)}{rest}{src}<div class="fb">{ex(DOC['japan-entry-guide'],'Guide')}<div><h3>Where should you start in Japan?</h3><p>Tell us what you sell and who you want to reach.</p><a class="btn go" href="{OPU}en/contact/">Talk to MICHINARI</a></div></div><h2 id="{i}-next">Read next</h2><div class="g2 rel">{J(f"""{bx('@'+e['id'],EC_.ec(e['id'][3:]),'Guide',e['h'])}""" for e in rel)}</div><p class="crumb cb"><a href="@en">{NAME_EN}</a> &gt; <a href="@en-{pl}">{en_.T[c.P[pl]]}</a> &gt; {h}</p></article></div></div>'''

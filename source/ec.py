@@ -2,7 +2,17 @@
 表紙の題名は T に「行/行」で書く（2行。1行は11文字までがきれい）。訳は lang/*.txt の 〔 〕 の行。"""
 import re,html
 from cv import SC
-T={'ai-shikumi':'社内でAIを使う/4週間の進め方',
+T={'marketing-toha':'マーケティングとは？/最初に知ること',
+'digital-marketing':'デジタルマーケティング/何から始める？',
+'google-ads':'Google広告とは？/しくみと費用',
+'meta-ads':'Meta広告とは？/しくみと6つの目的',
+'tiktok-ads':'TikTok広告とは？/しくみと費用',
+'x-ads':'X広告とは？/出すための条件',
+'google-ads-setup':'Google広告の設定方法/公開までの6手順',
+'meta-ads-setup':'Meta広告の設定方法/公開までの6手順',
+'tiktok-ads-setup':'TikTok広告の設定方法/公開までの6手順',
+'x-ads-setup':'X広告の設定方法/公開までの6手順',
+'ai-shikumi':'社内でAIを使う/4週間の進め方',
 'ads-numbers':'広告の成果が落ちた！/5つの数字で原因を探す',
 'lead-leak':'商談にならない理由は/どの段にある？',
 'fdm-fde':'FDEとは？/FDMとのちがい',

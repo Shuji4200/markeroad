@@ -160,3 +160,5 @@ X.update(F.X);NEWT.update(F.NEWT);NEWB.update(F.NEWB);NEWTT+=F.NEWTT;ORDER+=F.OR
 import content_pro as Q_
 X.update(Q_.X);NEWT.update(Q_.NEWT);NEWB.update(Q_.NEWB);NEWTT+=Q_.NEWTT;ORDER=Q_.ORDER+ORDER
 for k in Q_.ORDER: X[k]['dt']=F.DT
+import content_start as B_
+X.update(B_.X);NEWT.update(B_.NEWT);NEWB.update(B_.NEWB);NEWTT=B_.NEWTT+NEWTT;ORDER=B_.ORDER+ORDER

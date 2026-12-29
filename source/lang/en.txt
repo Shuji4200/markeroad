@@ -2488,3 +2488,929 @@ TVerやABEMAなど、テレビで見る配信に出す|Ads on streaming watched 
 アフィリエイト広告|Affiliate ads
 紹介から売れた分だけ費用を払う|Pay only for sales that come from a referral
 いちばん安い費用で、作業だけを頼みたい|You want only the task done, at the lowest price
+Google広告とは？出る場所、費用のしくみ、向いている会社|What are Google Ads? Where they show, what they cost and who they suit
+Meta広告とは？InstagramとFacebookに出す広告のしくみ|What are Meta ads? How ads on Instagram and Facebook work
+TikTok広告とは？費用のしくみと、向いている会社|What are TikTok ads? What they cost and who they suit
+マーケティングとは？中小企業の担当になった人が最初に知ること|What is marketing? The first things to know if you are new to the job at a small company
+デジタルマーケティングとは？中小企業が始める順番|What is digital marketing? The order in which a small company should start
+Meta広告|Meta ads
+TikTok広告|TikTok ads
+ひな形をすべて見る（30点）|See all templates (30)
+X広告|X ads
+〔マーケティングとは？/最初に知ること〕|〔What is marketing?/The first things to know〕
+営業や広告とのちがいと、最初に決める4つのこと|How it differs from sales and ads, and the four things to decide first
+〔デジタルマーケティング/何から始める？〕|〔Digital marketing:/where do you start?〕
+7つの方法の比べ方と、最初の30日の進め方|Seven methods compared, and how to run the first 30 days
+〔Google広告とは？/しくみと費用〕|〔What are Google Ads?/How they work, what they cost〕
+検索広告から始める理由つき|With the reasons to start from search ads
+〔Meta広告とは？/しくみと6つの目的〕|〔What are Meta ads?/How they work, 6 objectives〕
+6つの目的と、向いている会社の表つき|With a table of the six objectives and who they suit
+〔TikTok広告とは？/しくみと費用〕|〔What are TikTok ads?/How they work, what they cost〕
+年代別の利用率と、動画の条件つき|With usage by age group and video requirements
+〔X広告とは？/出すための条件〕|〔What are X ads?/What you need to run them〕
+X広告とは？出すための条件と、向いている会社|What are X ads? What you need to run them and who they suit
+広告を出す前に必要な認証の説明つき|Explains the verification you need before advertising
+〔Google広告の設定方法/公開までの6手順〕|〔How to set up Google Ads/6 steps to going live〕
+Google広告の設定方法。検索広告を公開するまでの6つの手順|How to set up Google Ads: 6 steps to publishing a search ad
+準備の表と、公開前の確認つき|With a preparation sheet and a pre-launch check
+〔Meta広告の設定方法/公開までの6手順〕|〔How to set up Meta ads/6 steps to going live〕
+Meta広告の設定方法。公開するまでの6つの手順|How to set up Meta ads: 6 steps to going live
+準備の表と、7日間の見方つき|With a preparation sheet and how to read the first 7 days
+〔TikTok広告の設定方法/公開までの6手順〕|〔How to set up TikTok ads/6 steps to going live〕
+TikTok広告の設定方法。公開するまでの6つの手順|How to set up TikTok ads: 6 steps to going live
+準備の表と、動画の大きさの表つき|With a preparation sheet and a table of video sizes
+〔X広告の設定方法/公開までの6手順〕|〔How to set up X ads/6 steps to going live〕
+X広告の設定方法。公開するまでの6つの手順|How to set up X ads: 6 steps to going live
+準備の表と、認証の条件つき|With a preparation sheet and the verification rules
+だれに売るかを決める1枚|One page to decide who you sell to
+【だれに】⏎・どんな会社、どんな人：⏎・何に困っているか：⏎⏎【何を】⏎・その人が、うちを選ぶ理由：⏎・ほかの会社との、いちばんのちがい：⏎⏎【どこで】⏎・その人が探す場所（検索、SNS、紹介、展示会）：⏎⏎【いくらで】⏎・値段：⏎・受注1件で残る金額（粗利）：⏎⏎【確かめること】⏎・今月、お客さまに聞く人の名前：|[Who]⏎- What kind of company or person:⏎- What they struggle with:⏎⏎[What]⏎- Why they choose us:⏎- Our biggest difference from others:⏎⏎[Where]⏎- Where they look (search, social media, referrals, trade shows):⏎⏎[How much]⏎- Price:⏎- What is left per order (gross profit):⏎⏎[To check]⏎- The customer I will ask this month:
+Google広告 準備の表|Google Ads preparation sheet
+【用意するもの】⏎・会社で使うGoogleアカウント：⏎・サイトのURL：⏎・支払い方法（会社名義）：⏎・会社の登記の書類と、担当者の身分証：⏎⏎【決めること】⏎・数えたいこと（問い合わせ、電話、予約）：⏎・1日の予算：　　　円（1か月で約　　　円）⏎・出す地域：⏎・最初の言葉（10個まで）：⏎・出したくない言葉（求人、無料、使い方など）：⏎⏎【入れる人】⏎・管理できる人（2人以上）：⏎・見るだけの人：|[Have ready]⏎- Company Google account:⏎- Website URL:⏎- Payment method (in the company name):⏎- Company registration document and ID of the person in charge:⏎⏎[Decide]⏎- What to count (enquiries, calls, bookings):⏎- Daily budget: ____ yen (about ____ yen a month)⏎- Areas to show in:⏎- First keywords (up to 10):⏎- Words to avoid (jobs, free, how to, etc.):⏎⏎[Who has access]⏎- Admins (2 or more):⏎- View only:
+Meta広告 準備の表|Meta ads preparation sheet
+【用意するもの】⏎・Facebookページ（会社のもの）：⏎・Instagramのアカウント：⏎・サイトのURL：⏎・支払い方法（会社名義のカード）：⏎・写真か動画（3つ以上）：⏎⏎【決めること】⏎・目的（認知度／トラフィック／エンゲージメント／リード／アプリの宣伝／売上）：⏎・数えたいこと（問い合わせ、購入、予約）：⏎・1日の予算：　　　円⏎・出す地域と年齢：⏎・はじめる日と、見直す日（7日後）：⏎⏎【入れる人】⏎・管理できる人（2人以上）：⏎・見るだけの人：|[Have ready]⏎- Facebook Page (the company's):⏎- Instagram account:⏎- Website URL:⏎- Payment method (a company card):⏎- Photos or videos (3 or more):⏎⏎[Decide]⏎- Objective (awareness / traffic / engagement / leads / app promotion / sales):⏎- What to count (enquiries, purchases, bookings):⏎- Daily budget: ____ yen⏎- Areas and ages:⏎- Start date and review date (7 days later):⏎⏎[Who has access]⏎- Admins (2 or more):⏎- View only:
+TikTok広告 準備の表|TikTok ads preparation sheet
+【用意するもの】⏎・会社のメールアドレス：⏎・正しい会社名（登記の書類と同じもの）：⏎・電話番号、住所：⏎・支払い方法：⏎・縦長の動画（9:16、500MBまで）：⏎⏎【決めること】⏎・目的（知ってもらう／サイトに来てもらう／買ってもらう）：⏎・数えたいこと：⏎・1日の予算：　　　円⏎・出す地域と年齢：⏎・はじめる日と、見直す日：⏎⏎【入れる人】⏎・管理できる人（2人以上）：|[Have ready]⏎- Company email address:⏎- Exact company name (as on the registration document):⏎- Phone number and address:⏎- Payment method:⏎- Vertical video (9:16, up to 500MB):⏎⏎[Decide]⏎- Objective (be known / site visits / purchases):⏎- What to count:⏎- Daily budget: ____ yen⏎- Areas and ages:⏎- Start date and review date:⏎⏎[Who has access]⏎- Admins (2 or more):
+X広告 準備の表|X ads preparation sheet
+【始める前の条件】⏎・認証（会社は認証済み組織、個人はX Premium）：⏎・投稿を公開しているか：⏎・プロフィールに、会社のサイトのリンクがあるか：⏎⏎【決めること】⏎・国、時間帯（あとから変えられない）：⏎・目的：⏎・数えたいこと：⏎・1日の予算：　　　円⏎・キーワード（25個くらい）：⏎・広告にする投稿（3つ）：⏎・はじめる日と、見直す日：⏎⏎【返信の決まり】⏎・答える人：⏎・答えない内容：|[Before you start]⏎- Verification (Verified Organizations for companies, X Premium for individuals):⏎- Are posts public:⏎- Does the profile link to the company site:⏎⏎[Decide]⏎- Country and time zone (cannot be changed later):⏎- Objective:⏎- What to count:⏎- Daily budget: ____ yen⏎- Keywords (about 25):⏎- Posts to use as ads (3):⏎- Start date and review date:⏎⏎[Rules for replies]⏎- Who answers:⏎- What we do not answer:
+マーケティングとは、お客さまに選ばれる理由をつくり、それが届いて続くようにする仕事です。広告や宣伝は、その一部です。最初に「だれに、何を、どこで、いくらで」の4つを決めます。|Marketing is the work of creating reasons for customers to choose you, and making sure those reasons reach them and keep doing so. Ads and promotion are one part of it. Start by deciding four things: who, what, where and how much.
+言葉の意味から知りたい|I want to know what the word means
+「選ばれる理由をつくる仕事」と覚える|Remember it as "creating reasons to be chosen"
+何から手をつけるか分からない|I don't know where to begin
+だれに売るかを1文で書く|Write who you sell to in one sentence
+広告を出せばよいと思っていた|I thought running ads was enough
+広告は4つのうちの1つと知る|Ads are only one of the four
+マーケティングと、営業や広告とのちがい|How marketing differs from sales and advertising
+中小企業が最初に決める4つのこと|The four things a small company decides first
+今日から始める小さな1歩|A small step you can take today
+マーケティングとは、選ばれる理由をつくる仕事|Marketing is creating reasons to be chosen
+営業、広告、ブランドとのちがい|How it differs from sales, ads and branding
+最初に決める4つのこと|Four things to decide first
+会社に売るか、個人に売るかで進め方が変わる|Selling to companies or to individuals changes how you work
+4つを1枚に書く|Write all four on one page
+広告は、4つのうちの「どこで」だけ|Ads are only the "where" of the four
+だれに|Who
+困っている人|People with a problem
+何を|What
+選ぶ理由|Reasons to choose you
+どこで|Where
+検索、SNS、広告|Search, social, ads
+いくらで|How much
+値段と粗利|Price and gross profit
+広告を考える前に、だれに売るかを1文で書く|Before thinking about ads, write who you sell to in one sentence
+よい商品でも、知られていなければ買ってもらえません。知られていても、選ぶ理由がなければほかの会社に行きます。マーケティングは、この間をつなぐ仕事です。|A good product will not sell if nobody knows it. Even if people know it, they go elsewhere without a reason to choose you. Marketing closes that gap.
+日本マーケティング協会は、2024年1月に定義を34年ぶりに新しくしました。売ることだけでなく、お客さまや社会と一緒に価値をつくり、関係を育てることまでを含めています。|In January 2024 the Japan Marketing Association renewed its definition for the first time in 34 years. It covers not only selling but also creating value together with customers and society and building relationships.
+日本マーケティング協会の新しい定義（アドタイ）|The Japan Marketing Association's new definition (AdverTimes, Japanese)
+たとえば|For example
+選ばれる理由をつくり、届く形にする|Create reasons to be chosen and make them reach people
+だれに売るかを決め、サイトと広告をそろえる|Decide who to sell to, then align the site and ads
+1人ひとりのお客さまに合わせて提案する|Propose what fits each customer
+相談を聞いて、見積もりを出す|Listen to the request and send a quote
+広告・宣伝|Ads and promotion
+お金を払って、知ってもらう|Pay to become known
+検索広告、チラシ、看板|Search ads, flyers, signs
+ブランド|Branding
+思い出してもらえる印象を育てる|Build an impression people remember
+「早く直してくれる会社」と覚えてもらう|Be remembered as "the company that fixes it fast"
+広告から始めると、来た人に伝える内容が決まっていないまま、お金だけが出ていくことがあります。|If you start with ads, money can go out before you have decided what to tell the people who come.
+困りごとが分かるくらい、せまく決めます。「地域の会社」より「社員20人くらいの、人が足りない建設会社」です。|Narrow it until you can see the problem. Not "local companies" but "a construction company of about 20 people that is short of staff".
+商品の説明ではなく、その人の困りごとがどう減るかを書きます。|Do not describe the product. Write how it reduces that person's problem.
+その人が探す場所を選びます。検索、SNS、紹介、展示会のどれかです。|Choose where that person looks: search, social media, referrals or trade shows.
+値段と一緒に、受注1件で残る粗利を書きます。使える広告費が決まります。|Along with the price, write the gross profit left per order. That tells you how much you can spend on ads.
+会社に売る（BtoB）|Selling to companies (BtoB)
+個人に売る（BtoC）|Selling to individuals (BtoC)
+決める人|Who decides
+担当、上司、社長など何人か|Several people: staff, manager, president
+本人か、家族|The person, or their family
+決まるまで|Time to decide
+数週間から数か月|A few weeks to a few months
+その場から数日|On the spot to a few days
+効きやすいもの|What tends to work
+導入事例、資料、早い返信|Case studies, documents, fast replies
+写真、口コミ、買いやすさ|Photos, reviews, ease of buying
+来店、購入、もう一度買った人|Visits, purchases, repeat customers
+日数は目安です。高い買いものは、個人でも長く迷います。|The times are only a guide. Individuals also take a long time over expensive purchases.
+会社に売る場合は、|If you sell to companies, the
+BtoBマーケの記事|BtoB marketing articles
+に手順があります。|walk you through the steps.
+きれいに書く必要はありません。社長と担当が別々に書き、ちがった所を話します。|It does not need to be neat. Have the president and the person in charge each write one, then talk about where they differ.
+1枚の型をコピー|Copy the one-page form
+書けたら、次は|When you have written it, go on to
+デジタルマーケティングの始め方|how to start digital marketing
+に進みます。|.
+最初に広告やSNSを決める|Choosing ads or social media first
+だれに売るかを先に1文で書く|First write who you sell to in one sentence
+「みんな」に売ろうとする|Trying to sell to "everyone"
+今いちばん喜んでいるお客さまに似た人にしぼる|Narrow to people like your happiest customer today
+担当者に任せきりにする|Leaving it all to the person in charge
+月に1回、社長と一緒に数字を見る|Look at the numbers with the president once a month
+今のお客さま1人に「なぜうちを選びましたか」と聞く。|Ask one current customer, "Why did you choose us?"
+だれに、何を、どこで、いくらでを書いた1枚。|One page stating who, what, where and how much.
+営業とは何がちがいますか？|How is it different from sales?
+営業は、目の前のお客さまに合わせて提案する仕事です。マーケティングは、その前に「この会社に聞いてみよう」と思ってもらう準備をします。2つはつながっているので、同じ数字を見ます。|Sales proposes what fits the customer in front of you. Marketing does the preparation that makes people think, "Let's ask this company." The two are connected, so look at the same numbers.
+小さな会社にも必要ですか？|Does a small company need it?
+はい。人もお金も限られているからこそ、だれに売るかを決める意味があります。まず今のお客さまに、選んだ理由を聞くところから始めます。|Yes. Because people and money are limited, it matters who you decide to sell to. Start by asking current customers why they chose you.
+専門の部署がいりますか？|Do we need a dedicated department?
+最初はいりません。週に2時間の担当を1人決め、社長と月に1回、数字を見れば始められます。|Not at first. Name one person for two hours a week and look at the numbers with the president once a month. That is enough to start.
+出典（2026年12月29日に確認）|Sources (checked 29 December 2026)
+＞ マーケティングとは？中小企業の担当になった人が最初に知ること|> What is marketing? The first things to know if you are new to the job at a small company
+デジタルマーケティングとは、検索、SNS、広告、メールなどを使って集客し、結果を数えて直す仕事です。はじめての会社は、返信とサイトを整え、次に検索で見つけてもらい、そのあとで広告を1つ試します。|Digital marketing uses search, social media, ads and email to bring in customers, then counts the results and improves. If you are new, fix your replies and website first, then get found in search, and only then try one ad.
+ホームページしかない|We only have a website
+問い合わせを数えることから|Begin by counting enquiries
+SNSと広告のどちらか迷う|Social media or ads?
+今すぐ客なら検索、知ってほしいならSNS|Search for people ready to buy, social to be known
+全部やるように言われた|I was told to do everything
+1つだけ選んで30日続ける|Pick just one and keep at it for 30 days
+デジタルマーケティングでできること|What digital marketing can do
+チラシや看板とのちがい|How it differs from flyers and signs
+中小企業が始める順番|The order for a small company
+チラシや看板とのちがいは、数えられること|Unlike flyers and signs, you can count it
+広告費の半分は、もうデジタル|Half of ad spending is already digital
+7つの方法を、目的で選ぶ|Choose among seven methods by goal
+AIは、下書きと整理から使う|Use AI first for drafts and sorting
+チラシ・看板|Flyers and signs
+デジタル|Digital
+届く相手|Who it reaches
+その場所にいる人|People who are there
+調べている人、興味が近い人|People searching or with similar interests
+始める金額|Cost to start
+印刷や掲示の費用が先にいる|Printing and posting costs come first
+1日の予算を決めて始められる|Start by setting a daily budget
+はっきり分からないことが多い|Often hard to know clearly
+見た人、押した人、問い合わせた人を数えられる|You can count who saw, clicked and enquired
+直す早さ|Speed of changes
+次に刷るとき|At the next print run
+その日のうちに直せる|The same day
+チラシが悪いわけではありません。近所の人に来てほしい店では、今もよく効くことがあります。|Flyers are not bad. For a shop that wants people from the neighbourhood, they can still work well.
+2025年に、インターネットが広告費の半分をこえた|In 2025, the internet passed half of all ad spending
+インターネット|Internet
+テレビ、新聞、チラシなど|TV, newspapers, flyers, etc.
+自社のお客さまが、どこで探すかを先に聞く|First ask where your own customers look
+電通「2025年 日本の広告費」から作成。2つ目は、全体からの引き算です。|Based on Dentsu, "2025 Advertising Expenditures in Japan". The second figure is the total minus the first.
+電通の調べでは、2025年の日本の広告費は8兆623億円でした。そのうちインターネットは4兆459億円で、全体の50.2％です。はじめて半分をこえました。|According to Dentsu, ad spending in Japan in 2025 was 8.0623 trillion yen. The internet took 4.0459 trillion yen of it, or 50.2%, passing half for the first time.
+2025年 日本の広告費（電通）|2025 Advertising Expenditures in Japan (Dentsu, Japanese)
+方法|Method
+向いていること|Good for
+最初の1歩|First step
+来た人に、頼む理由を伝える|Telling visitors why to hire you
+サービスと連絡先を1ページにまとめる|Put your service and contact details on one page
+地図検索|Map search
+近くで探している人に来てもらう|Bringing in people searching nearby
+Googleマップの営業時間を直す|Correct your hours on Google Maps
+SEO・AI検索|SEO and AI search
+調べている人に見つけてもらう|Being found by people researching
+よく聞かれる質問に答えるページをつくる|Make a page that answers common questions
+今すぐ探している人に来てもらう|Bringing in people looking right now
+サービス名に近い言葉を10個選ぶ|Choose 10 words close to your service name
+まだ知らない人に知ってもらう|Reaching people who do not know you yet
+写真か短い動画を3つ用意する|Prepare three photos or short videos
+SNSの投稿|Social media posts
+続けて思い出してもらう|Staying in people's minds
+週に1回、続けられる題材を決める|Choose a topic you can keep up once a week
+LINE・メール|LINE and email
+一度来た人に、また来てもらう|Bringing back past customers
+お知らせを送る日を決める|Decide the day you send news
+広告のくわしい説明は、|For more on ads, see
+広告は、受け止める準備ができてから|Run ads only when you are ready to receive people
+数える|Count
+返信とサイト|Replies and website
+地図と質問のページ|Map and Q&A page
+広告を1つ試す|Try one ad
+30日だけ|For 30 days only
+まず、先月の問い合わせを数える|First, count last month's enquiries
+先月の問い合わせを、電話、メール、紹介に分けて数えます。|Count last month's enquiries by phone, email and referral.
+サイトの連絡先を直し、返信する人と時間を決めます。|Correct the contact details on your site, and decide who replies and when.
+Googleマップと、よくある質問のページを整えます。|Tidy up Google Maps and your FAQ page.
+検索広告かSNS広告を、30日だけ試します。|Try search ads or social ads for just 30 days.
+続ける形にする|Make it last
+やり方を1枚に残し、次の1つを決めます。|Write how you did it on one page and choose the next thing.
+順番を逆にすると、広告で来た人への返信が遅れて、のがす数が増えます。|Do it the other way round and you will reply late to people who come from ads, and lose more of them.
+文章の下書き、質問の整理、数字のまとめは、AIに手伝ってもらえます。事実の確認と、送る判断は人がします。お客さまの名前や連絡先は入れません。|AI can help with drafting text, sorting questions and summarising numbers. People check the facts and decide what to send. Do not enter customer names or contact details.
+くわしくは|Read more in
+社内でAIを使う仕組みのつくり方|how to set up AI use inside your company
+、最初の1か月の動き方は|, and for how to spend the first month, see
+最初の30日でやること|what to do in the first 30 days
+全部を同時に始める|Starting everything at once
+1つだけ選び、30日続ける|Choose one and keep at it for 30 days
+見られた数だけを追う|Chasing only views
+問い合わせと受注まで数える|Count through to enquiries and orders
+つくった人しか入れない|Only the person who built it can log in
+管理画面に、会社の人を2人以上入れる|Give two or more people at the company access
+自社の名前を、スマホで検索してみる。|Search your company name on a phone.
+見つけてもらう場所の一覧と、それぞれの担当者。|A list of the places you can be found, and who looks after each.
+Webマーケティングと同じですか？|Is it the same as web marketing?
+Webマーケティングは、サイトを中心にした集客を指すことが多い言葉です。デジタルマーケティングは、アプリ、LINE、メール、店のデータなども含む、もう少し広い言葉です。会社によって使い方がちがいます。|Web marketing usually means bringing in customers around a website. Digital marketing is a little wider and includes apps, LINE, email and shop data. Companies use the words differently.
+いくらから始められますか？|How much do we need to start?
+Googleマップの情報を直す、返信を早くするなどは、費用をかけずに始められます。広告は、1日の予算を自分で決めて出せます。|Correcting your Google Maps details or replying faster costs nothing. With ads, you set the daily budget yourself.
+パソコンが苦手です。|I am not good with computers.
+まずスマホで、自社の名前とサービス名を検索します。お客さまが見ている画面を知ることが、最初の仕事です。|Start by searching your company and service names on your phone. Knowing the screen your customers see is the first job.
+＞ デジタルマーケティングとは？中小企業が始める順番|> What is digital marketing? The order in which a small company should start
+Google広告とは、Googleの検索結果、YouTube、地図、ニュースなどのサイトに出せる広告です。検索広告は、押されたときに費用がかかる形が基本です。今すぐ探している人に届くので、はじめての会社は検索広告から始めます。|Google Ads can show on Google search results, YouTube, maps, news sites and more. With search ads you normally pay when someone clicks. They reach people looking right now, so if you are new, start with search ads.
+今すぐ探している人に来てほしい|We want people who are looking right now
+まだ知られていない|Nobody knows us yet
+YouTubeやほかの広告も考える|Think about YouTube and other ads too
+費用が心配|I worry about the cost
+1日の予算を決めて始める|Set a daily budget, then start
+Google広告が出る場所|Where Google Ads show
+お金がかかるしくみ|How you are charged
+向いている会社と、向いていない会社|Who it suits and who it does not
+広告が出る順番は、金額だけでは決まらない|The order of ads is not decided by money alone
+費用は、1日の予算で決める|Control the cost with a daily budget
+始める前に決めること|What to decide before you start
+同じ管理画面から、いろいろな場所に出せる|One screen, many places to show
+今すぐ探している人|People looking right now
+動きや使い方を見せる|Show movement and use
+ショッピング|Shopping
+通販の商品を売る|Sell online products
+ニュースやアプリ|News and apps
+思い出してもらう|Be remembered
+はじめは「検索」だけを選ぶ|Start with "Search" only
+Googleの検索結果|Google search results
+ディスプレイ|Display
+ニュースやアプリの画面|News sites and app screens
+見た人に思い出してもらう|Reminding people who saw you
+動画|Video
+検索結果の商品の写真|Product photos in search results
+デマンド ジェネレーション|Demand Gen
+YouTubeやGmailなど|YouTube, Gmail and more
+興味が近い人に知ってもらう|Reaching people with similar interests
+上の場所をまとめて|All of the above together
+成果を数える設定ができている会社|Companies that already count results
+効果的なキャンペーンを作成するための8つの手順（Google）|8 steps to an effective campaign (Google, Japanese)
+検索されるたびに、広告どうしの順番が決め直されます。見られるのは、おもに次の点です。|The order is decided again at every search. These are the main things it looks at.
+1回のクリックに払える金額|The most you will pay per click
+広告とページの内容の良さ|The quality of the ad and the page
+検索した言葉、場所、時間、使っている機械|The words searched, place, time and device
+電話番号やリンクなどの追加の情報|Extra details such as phone number and links
+検索した言葉とページの内容が合っていると、同じ金額でも出やすくなります。|When the search words match your page, your ad shows more easily at the same price.
+広告ランクについて（Google）|About Ad Rank (Google, Japanese)
+1か月の上限は、1日の予算の30.4倍|The monthly limit is 30.4 times your daily budget
+1日の予算|Daily budget
+1か月の日数の平均|Average days in a month
+1か月の上限|Monthly limit
+1,000円|1,000 yen
+30,400円|30,400 yen
+1か月に使える金額から、1日の予算を出す|Work out the daily budget from what you can spend a month
+多くのキャンペーンに当てはまる計算です。|This applies to most campaigns.
+1日の平均予算を入れます。よく検索される日は、その約2倍まで使われることがあります。多くの場合、1か月の合計は1日の予算の30.4倍までです。|You enter an average daily budget. On busy search days, up to about twice that can be spent. In most cases the month's total stays within 30.4 times the daily budget.
+たとえば1日1,000円なら、1日に使われるのは2,000円くらいまで、1か月では30,400円くらいまでです。|For example, at 1,000 yen a day, up to about 2,000 yen is spent in one day and up to about 30,400 yen in a month.
+1日の平均予算について（Google）|About average daily budgets (Google, Japanese)
+自社がいくらまで使えるかは、|To work out how much your company can spend, use
+目標CPAの決め方|how to set a target CPA
+で計算できます。|.
+向いている|A good fit
+先にほかを整える|Fix other things first
+探され方|How people search
+サービス名や困りごとで検索される|They search the service name or their problem
+まだ名前のない新しい商品|A new product with no common name yet
+受け止め方|How you receive them
+電話やフォームにすぐ返せる|You answer calls and forms at once
+返信が2日より遅い|Replies take more than two days
+ページ|Page
+頼めることと値段の目安がある|It shows what you do and rough prices
+会社の紹介だけのページ|Only a company introduction
+何が増えたら成功か。問い合わせ、電話、予約のどれか1つ|What counts as success: enquiries, calls or bookings. Choose one
+1日の予算と、見直す日|The daily budget and the review date
+お客さまが検索しそうな言葉を10個|Ten words your customers are likely to search
+決まったら、|Once decided, go to
+Google広告の設定方法|how to set up Google Ads
+P-MAXやディスプレイから始める|Starting from P-MAX or Display
+検索広告を1つだけ出す|Run just one search ad
+会社の紹介ページに送る|Sending people to the company page
+頼めることと値段の目安があるページに送る|Send them to a page with services and rough prices
+予算を毎日変える|Changing the budget every day
+30日は同じにして比べる|Keep it the same for 30 days and compare
+お客さまが検索しそうな言葉を、10個書き出す。|Write down 10 words your customers are likely to search.
+言葉の一覧と、1日の予算を決めた理由。|The list of words, and why you chose the daily budget.
+いくらから出せますか？|What is the minimum cost?
+1日の平均予算を自分で決めます。金額は途中で変えられます。日によって予算の約2倍まで使われることがありますが、多くの場合、1か月の合計は1日の予算の30.4倍までにおさまります。|You set the average daily budget yourself and can change it at any time. Some days up to about twice the budget is spent, but in most cases the month stays within 30.4 times the daily budget.
+お金を多く払えば、いちばん上に出ますか？|If we pay more, do we come first?
+それだけでは決まりません。金額のほかに、広告とページの内容の良さや、検索した人の状況も見て決まります。|Not on money alone. The quality of the ad and page and the situation of the person searching also count.
+自分で運用できますか？|Can we run it ourselves?
+検索広告を1つだけなら、週に1回の確認で始められます。言葉が増えてきたら、頼む先を考えます。|If it is one search ad, you can start with one check a week. When the keywords grow, think about who to ask.
+＞ Google広告とは？出る場所、費用のしくみ、向いている会社|> What are Google Ads? Where they show, what they cost and who they suit
+Meta広告とは、Instagram、Facebook、Messengerなどに出せる広告です。年齢、地域、興味から相手を選び、写真や動画で知ってもらいます。まだ自社を知らない人に、見て分かる良さを伝えたい会社に向いています。|Meta ads show on Instagram, Facebook, Messenger and more. You choose people by age, area and interest and reach them with photos and video. They suit companies whose strengths can be seen, and who want to reach people who do not know them yet.
+写真や動画で良さが伝わる|Our strengths show in photos and video
+Instagramを中心に出す|Focus on Instagram
+会社の人に届けたい|We want to reach people at companies
+Facebookも合わせて試す|Test Facebook as well
+今すぐ買う人だけに出したい|Only people buying right now
+検索広告を先に始める|Start with search ads first
+Meta広告が出る場所|Where Meta ads show
+選べる6つの目的|The six objectives
+向いている会社と、用意するもの|Who it suits, and what to have ready
+使っている人は、年代でちがう|Who uses it changes with age
+検索広告とのちがい|How it differs from search ads
+始める前に用意するもの|What to have ready before you start
+場所|Place
+見られ方|How it is seen
+向いているもの|Good for
+Instagramのフィード|Instagram feed
+写真や動画を順に見る|Scrolling photos and videos in order
+商品、店、作品の写真|Photos of products, shops and work
+ストーリーズ・リール|Stories and Reels
+縦の画面いっぱいに見る|Full vertical screen
+短い動画、使う場面|Short videos, scenes of use
+仕事や地域の情報を読む|Reading about work and the local area
+会社向けの資料、地域のお知らせ|Documents for companies, local news
+会話の画面|The chat screen
+質問を受けるサービス|Services that take questions
+ほかのアプリの中|Inside other apps
+同じ広告を広く見せる|Showing the same ad widely
+Meta広告の案内（Meta）|Guide to Meta ads (Meta, Japanese)
+Instagramは20代で8割、50代でも半分以上|In Japan, 8 in 10 people in their 20s use Instagram, and over half of those in their 50s
+20代|20s
+30代|30s
+40代|40s
+50代|50s
+60代|60s
+売りたい相手の年代で、使っている人が多いかを見る|Check whether the age group you sell to uses it
+Instagramを使っている人の割合。総務省の令和7年度の調査から作成。|Share of people who use Instagram. Based on a survey by Japan's Ministry of Internal Affairs and Communications (fiscal 2025).
+総務省の調査では、Instagramを使う人は全体の54.8％、Facebookは27.0％でした。20代ではInstagramが82.6％、50代でも54.4％です。Facebookは30代と40代で多く使われています。|In the ministry's survey, 54.8% of people use Instagram and 27.0% use Facebook. Instagram reaches 82.6% of those in their 20s and still 54.4% in their 50s. Facebook is used most in the 30s and 40s.
+令和7年度の利用時間の調査（総務省）|FY2025 survey on media use (Ministry of Internal Affairs and Communications, Japanese)
+目的は、ほしい結果にいちばん近いものを選ぶ|Choose the objective closest to the result you want
+何が増えたら成功ですか|What should grow to call it a success?
+知っている人|People who know you
+認知度|Awareness
+リード|Leads
+売れた数|Number sold
+売上|Sales
+サイトに来た人|Site visitors
+トラフィック|Traffic
+問い合わせがほしいなら「リード」を選ぶ|If you want enquiries, choose "Leads"
+最初に目的を1つ選びます。Metaは、その目的に合う行動をしそうな人を探して広告を見せます。|You choose one objective first. Meta then looks for people likely to do that and shows them the ad.
+増やしたいもの|What you want to grow
+知ってくれる人|People who get to know you
+新しい店の開店|A new shop opening
+サイトに来る人|People who visit the site
+記事や特集のページ|Articles and feature pages
+エンゲージメント|Engagement
+いいね、コメント、メッセージ|Likes, comments, messages
+投稿の反応を増やす|Getting more reactions to posts
+問い合わせ、資料の申し込み|Enquiries, document requests
+相談の受付|Taking consultation requests
+アプリの宣伝|App promotion
+アプリを入れる人|People who install the app
+予約アプリ|A booking app
+買う人|People who buy
+通販、予約|Online shop, bookings
+問い合わせがほしいのに「トラフィック」を選ぶと、見るだけの人が増えやすくなります。ほしい結果に、いちばん近いものを選びます。|If you want enquiries but choose "Traffic", you tend to get people who only look. Choose the one closest to the result you want.
+今、言葉で探している人|People searching with words now
+まだ探していない人|People not looking yet
+届け方|How it reaches them
+検索した言葉に合わせる|Matches the words searched
+年齢、地域、興味に合わせる|Matches age, area and interest
+大事なもの|What matters
+言葉とページの内容|The words and the page
+写真、動画、最初のひとこと|Photo, video and the first line
+結果が出るまで|Time to results
+比べる段階なので早め|Sooner, as they are already comparing
+知るところからなので長め|Longer, as they start by getting to know you
+会社のFacebookページと、Instagramのアカウント|The company's Facebook Page and Instagram account
+写真か動画を3つ以上|Three or more photos or videos
+サイトに入れる計測の部品（ピクセル）|The tracking code for your site (the pixel)
+会社名義の支払い方法|A payment method in the company's name
+そろったら、|When you have everything, go to
+Meta広告の設定方法|how to set up Meta ads
+文字だらけの画像を使う|Using images full of text
+使う場面が分かる写真にする|Use photos that show it in use
+相手をせまくしすぎる|Narrowing the audience too much
+地域と年齢だけで始める|Start with area and age only
+いいねの数で判断する|Judging by likes
+問い合わせや購入の数で見る|Judge by enquiries and purchases
+自社の商品が伝わる写真を、3枚選ぶ。|Pick three photos that show what your product is.
+反応がよかった写真と、言葉の記録。|A record of the photos and words that worked.
+Instagram広告とはちがうものですか？|Is this different from Instagram ads?
+同じ道具から出します。Metaの広告マネージャで、Instagram、Facebook、Messengerなどをまとめて選べます。|They run from the same tool. In Meta Ads Manager you can choose Instagram, Facebook, Messenger and others together.
+Instagramの投稿を広告にするのとは、どうちがいますか？|How is it different from boosting an Instagram post?
+アプリから投稿を広告にする方法は、早くて簡単です。広告マネージャを使うと、目的や、数える成果、相手をくわしく決められます。|Boosting a post from the app is quick and easy. Ads Manager lets you set the objective, the results you count and the audience in detail.
+最低いくらですか？|What is the minimum?
+Metaの案内では、最低の予算は決まっていないとされています。目的ごとにおすすめの金額が画面に出ます。1日の予算を決め、7日間は続けて見ます。|Meta says there is no set minimum budget. The screen suggests an amount for each objective. Set a daily budget and watch it for seven days in a row.
+＞ Meta広告とは？InstagramとFacebookに出す広告のしくみ|> What are Meta ads? How ads on Instagram and Facebook work
+TikTok広告とは、短い動画のアプリTikTokに出せる広告です。ふつうの投稿の間に動画で出ます。若い人に多く見られていますが、40代でも4割をこえる人が使っています。動画で使う場面を見せられる商品に向いています。|TikTok ads show in TikTok, the short-video app. They appear as videos between ordinary posts. Young people watch most, but in Japan over 40% of people in their 40s use it too. They suit products you can show in use on video.
+若い人に知ってほしい|We want young people to know us
+縦の短い動画で試す|Try short vertical videos
+動画をつくれる人がいない|Nobody here can make videos
+スマホで撮った使い方の動画から|Start with a how-to shot on a phone
+予算が少ない|Our budget is small
+最低の予算を先に確かめる|Check the minimum budget first
+TikTok広告が出る場所|Where TikTok ads show
+課金のしくみと、最低の予算|How you are charged, and the minimum budget
+向いている会社と、動画の条件|Who it suits, and video requirements
+使っている人は、若い人だけではない|It is not only young people
+費用のかかり方は4つ|Four ways of being charged
+動画の条件|Video requirements
+出し方|Format
+おすすめの動画の間|Between recommended videos
+投稿と同じように流れてくる|Flows past like any post
+知らない人に知ってもらう|Being known by strangers
+アプリの中で調べた人に出る|Shows to people searching in the app
+言葉で探している人に届ける|Reaching people who search with words
+投稿を広告にする（Spark Ads）|Turning posts into ads (Spark Ads)
+ふだんの投稿をそのまま使う|Uses your normal posts as they are
+反応のよい動画を広げる|Spreading videos that did well
+ウェブサイトキャンペーンの設定方法（TikTok）|How to set up a website campaign (TikTok, Japanese)
+In-Feed広告（TikTok）|In-Feed ads (TikTok, Japanese)
+40代でも、4割をこえる人が使っている|In Japan, over 40% of people in their 40s use it
+10代|Teens
+若い人だけと決めずに、相手の年代を見る|Do not assume only the young. Check your buyers' age group
+TikTokを使っている人の割合。総務省の令和7年度の調査から作成。|Share of people who use TikTok. Based on a survey by Japan's Ministry of Internal Affairs and Communications (fiscal 2025).
+総務省の調査では、10代の67.9％、20代の61.5％が使っています。30代は44.7％、40代は42.6％、50代は32.2％です。|In the ministry's survey, 67.9% of teens and 61.5% of people in their 20s use it. It is 44.7% in the 30s, 42.6% in the 40s and 32.2% in the 50s.
+呼び名|Name
+お金がかかるとき|When you pay
+使う場面|When to use it
+見られたとき（1,000回あたりで計算）|When seen (priced per 1,000 views)
+広く知ってもらう|Being widely known
+見られたとき。行動しそうな人を選んで出す|When seen, shown to people likely to act
+問い合わせや購入を増やす|Getting more enquiries and purchases
+6秒以上見られたときなど|When watched for 6 seconds or more, etc.
+動画を見てもらう|Getting the video watched
+押されたとき|When clicked
+サイトに来てもらう|Bringing people to the site
+入札方法（TikTok）|Bidding methods (TikTok, Japanese)
+1日の予算は、キャンペーンで50米ドル以上、広告セットで20米ドル以上と案内されています。円の金額は、設定の画面で確かめます。|TikTok states a minimum daily budget of 50 US dollars per campaign and 20 US dollars per ad set. Check the amount in yen on the setup screen.
+予算について（TikTok）|About budgets (TikTok, Japanese)
+商品|Product
+動きや変化が、見て分かる|You can see it move or change
+説明を読まないと分からない|It needs reading to understand
+月に数本、撮れる人がいる|Someone can shoot a few a month
+同じ動画を1本だけ使い続ける|You will reuse a single video
+知ってもらう、来店や通販につなげる|Being known, then visits or online sales
+今月中に数件の契約がほしい|You want a few contracts this month
+内容|Details
+形|Shape
+縦長の9:16がすすめられている|Vertical 9:16 is recommended
+大きさ|Size
+縦長なら540×960ピクセル以上|At least 540×960 pixels if vertical
+長さ|Length
+10分まで。最初は15秒から30秒で試す|Up to 10 minutes. Start with 15 to 30 seconds
+容量|File size
+500MBまで|Up to 500MB
+名前|Name shown
+日本語は10文字まで表示される|Up to 10 Japanese characters are shown
+秒数の目安は、つくりやすさから決めたこのメディアの提案です。|The seconds are our own suggestion, based on how easy it is to make.
+動画が用意できたら、|When your video is ready, go to
+TikTok広告の設定方法|how to set up TikTok ads
+テレビの広告をそのまま流す|Running a TV ad as it is
+スマホで撮った縦の動画でも試す|Also test vertical video shot on a phone
+1本の動画を使い続ける|Using one video forever
+最初の3秒を変えたものを足す|Add versions with a different first 3 seconds
+流行の音楽を勝手に使う|Using popular music without permission
+広告に使えると書かれた音を選ぶ|Choose sounds marked for use in ads
+スマホで、商品を使う場面を15秒撮ってみる。|Film 15 seconds of your product in use on a phone.
+最初の3秒の見せ方と、最後まで見られた割合の記録。|A record of the first 3 seconds and the share who watched to the end.
+若い人しか見ていませんか？|Do only young people watch?
+10代と20代で多く使われていますが、総務省の調査では40代の42.6％、50代の32.2％も使っています。売りたい相手が見ているかを、先に確かめます。|Teens and people in their 20s use it most, but the ministry's survey shows 42.6% of those in their 40s and 32.2% in their 50s use it too. First check whether the people you sell to are watching.
+アカウントがなくても出せますか？|Can we advertise without an account?
+広告のためのアカウントは必要です。ふだんの投稿を広告に使う方法もあり、そのときは投稿したアカウントとつなぎます。|You need an account for ads. You can also use normal posts as ads, in which case you link the account that posted them.
+どんな動画がいいですか？|What kind of video works?
+広告らしく見せるより、使っている場面や、つくっている様子を見せます。最初の数秒で、何の動画かが分かるようにします。|Rather than looking like an ad, show it in use or being made. Make the subject clear within the first few seconds.
+＞ TikTok広告とは？費用のしくみと、向いている会社|> What are TikTok ads? What they cost and who they suit
+X広告とは、X（旧Twitter）のタイムライン、検索結果、プロフィール、返信の間に投稿の形で出せる広告です。今の話題や言葉に合わせて届けられます。出すには、認証を受けたアカウントが必要です。|X ads show as posts in the timeline, search results, profiles and between replies on X (formerly Twitter). You can match them to current topics and words. You need a verified account to run them.
+話題やイベントに合わせたい|We want to match a topic or event
+キーワードで届ける|Reach people by keyword
+もう投稿を続けている|We already post regularly
+反応のよい投稿を広告にする|Turn posts that did well into ads
+アカウントが新しい|Our account is new
+先にプロフィールと投稿を整える|Set up the profile and posts first
+X広告が出る場所|Where X ads show
+広告を出すために必要な認証|The verification you need to advertise
+向いている会社と、使い方|Who it suits, and how to use it
+広告を出すための条件|What you need to run ads
+使っている人は、20代と30代が多い|In Japan, most users are in their 20s and 30s
+キーワードで届ける使い方|Reaching people by keyword
+ホームのタイムライン|Home timeline
+投稿の間に出る。必ず選ばれる|Between posts. Always included
+検索結果|Search results
+言葉を調べた人に出る|Shows to people who search a word
+話題やイベントに合わせる|Matching topics and events
+プロフィール|Profile
+だれかのページを見ている人に出る|Shows to people viewing someone's page
+近い興味の人に届ける|Reaching people with similar interests
+返信の間|Between replies
+会話を読んでいる人に出る|Shows to people reading a conversation
+話題の近くで知ってもらう|Being known near a topic
+サイトに来てもらうキャンペーン（X、英語）|Campaigns for website visits (X)
+広告の前に、アカウントの準備がいる|Before the ad, the account needs work
+認証を受ける|Get verified
+会社か個人のプラン|A company or personal plan
+投稿を公開する|Make posts public
+だれでも読める状態|Anyone can read them
+プロフィールを整える|Tidy the profile
+説明とリンク|Description and link
+広告をつくる|Create the ad
+認証の料金も、広告の費用に足して考える|Count the verification fee as part of the ad cost
+会社は認証済み組織、個人はX Premiumの対象のプランです。料金は、申し込みの画面で確かめます。|Companies use Verified Organizations and individuals an eligible X Premium plan. Check the price on the application screen.
+非公開のアカウントでは出せません。|Private accounts cannot advertise.
+会社やサービスが分かる文と、開けるリンクを入れます。動くGIF画像は、写真に使えません。|Add text that shows what your company or service is and a link that opens. Animated GIFs cannot be used as the photo.
+決まりを守る|Follow the rules
+広告の内容と、日本の広告の法律を確かめます。|Check what the ad says and Japan's advertising laws.
+X広告を出せる条件（X、英語）|Eligibility for X ads (X)
+この条件は、4つの広告の中でもXに特有です。費用を考えるときは、認証の料金も足します。|Of the four platforms here, this condition is particular to X. When you work out the cost, add the verification fee.
+Xを使う人は、20代と30代に多い|In Japan, X is used most by people in their 20s and 30s
+売りたい相手の年代を確かめる|Check the age group you sell to
+Xを使っている人の割合。総務省の令和7年度の調査から作成。|Share of people who use X. Based on a survey by Japan's Ministry of Internal Affairs and Communications (fiscal 2025).
+総務省の調査では、Xを使う人は全体の44.7％です。20代は73.4％、30代は67.7％、40代は57.0％、50代は40.2％でした。|In the ministry's survey, 44.7% of all people use X: 73.4% in their 20s, 67.7% in their 30s, 57.0% in their 40s and 40.2% in their 50s.
+投稿や検索に出てくる言葉を選び、その話題の近くに広告を出せます。Xの案内では、1つの広告グループに25個以上の言葉を入れることがすすめられています。|You choose words that appear in posts and searches and show ads near those topics. X recommends 25 or more keywords per ad group.
+選ぶ言葉の例|Example words
+広告にする投稿|Post to use as an ad
+イベント会社|Event company
+イベント名、会場の名前|Event and venue names
+当日の見どころ|Highlights of the day
+会社向けのサービス|Service for companies
+業務の名前、困りごと|Task names, problems
+使い方の短い動画|A short how-to video
+地名、料理の名前|Place and dish names
+今週のメニュー|This week's menu
+キーワード広告の作成（X）|Creating keyword ads (X, Japanese)
+話題|Topic
+イベント、新商品、ニュースがある|You have events, new products or news
+伝える出来事が年に1回ほど|Something to say about once a year
+アカウント|Account
+投稿と返信を続けている|You keep posting and replying
+つくったばかりで投稿がない|Just created, no posts
+答える人が決まっている|Someone is named to answer
+だれも見ていない|Nobody is watching
+条件がそろったら、|Once you meet the conditions, go to
+X広告の設定方法|how to set up X ads
+アカウントをつくってすぐ広告を出す|Advertising right after creating the account
+認証と、何の会社か分かる投稿を先に用意する|First get verified and post what your company does
+返信を見ていない|Not reading replies
+答える人と時間を決める|Decide who answers and when
+暗い話題の近くに出てしまう|Appearing next to gloomy topics
+出したくない言葉を登録する|Register words you want to avoid
+自社の商品名と業種の言葉を、Xで検索して読む。|Search X for your product name and industry words, and read.
+よく出てくる言葉と、返信の決まり。|The words that come up often, and your rules for replies.
+だれでもすぐに出せますか？|Can anyone start right away?
+いいえ。Xの決まりでは、認証を受けたアカウントであることが必要です。会社は認証済み組織、個人はX Premiumの対象のプランを使います。|No. X's rules require a verified account. Companies use Verified Organizations and individuals an eligible X Premium plan.
+毎日投稿していないと出せませんか？|Do we have to post every day?
+投稿の回数は、条件に書かれていません。ただし広告を見た人はプロフィールも見るので、何の会社かが分かる投稿を先に置きます。|The conditions do not mention how often you post. But people who see the ad also look at the profile, so first put up posts that show what your company does.
+悪い反応が心配です。|I worry about negative reactions.
+返信がつきやすい場所です。答える人と、答えない内容を先に決めてから始めます。|Replies come easily here. Decide who answers and what you will not answer before you begin.
+＞ X広告とは？出すための条件と、向いている会社|> What are X ads? What you need to run them and who they suit
+用意するものをそろえ、アカウントをつくり、問い合わせを数える設定をしてから、検索広告を1つ公開します。数える設定より先に広告を出すと、よかったのかを判断できません。|Gather what you need, create the account, set up counting for enquiries, then publish one search ad. If you advertise before you can count, you cannot tell whether it worked.
+はじめて管理画面を開く|Opening the screen for the first time
+用意するものを先にそろえる|Gather what you need first
+種類が多くて選べない|Too many types to choose from
+「検索」を1つだけ選ぶ|Choose "Search" only
+公開したのに出ない|It is published but not showing
+審査と支払いの状態を見る|Check the review and payment status
+問い合わせを数える設定|Setting up counting for enquiries
+検索広告を公開するまでの手順|The steps to publishing a search ad
+手順1：アカウントをつくる|Step 1: Create the account
+手順2：問い合わせを数えられるようにする|Step 2: Make enquiries countable
+手順3：検索キャンペーンをつくる|Step 3: Create a Search campaign
+手順4：言葉と広告文を入れる|Step 4: Enter keywords and ad text
+手順5：予算を入れる|Step 5: Enter the budget
+手順6：確かめて公開する|Step 6: Check and publish
+終わったら、確かめて返すもの|When done: what to check and send back
+公開したあとの30日|The 30 days after publishing
+この表を先に埋めると、画面の前で止まりません。クライアントや上司に送って、書いてもらうこともできます。|Fill this in first and you will not get stuck at the screen. You can also send it to a client or your manager to fill in.
+準備の表をコピー|Copy the preparation sheet
+会社で使うGoogleアカウントで、Google広告のページを開く|Open the Google Ads page with the company's Google account
+ビジネスの名前とサイトのURLを入れる|Enter the business name and site URL
+請求先の国、タイムゾーンを確かめる|Check the billing country and time zone
+支払い方法を入れる|Enter a payment method
+担当者個人のアカウントでつくると、辞めたときに入れなくなります。あとで、広告主がだれかを確かめる手続きを求められることがあります。日本の会社は、登記の書類と担当者の身分証を使います。|If it is made with one person's private account, you are locked out when they leave. Later you may be asked to verify who the advertiser is. A company in Japan uses its registration document and the ID of the person in charge.
+アカウントを作成する（Google）|Create an account (Google, Japanese)
+広告主の確認に必要な書類、日本（Google）|Documents for advertiser verification, Japan (Google, Japanese)
+「目標」の「概要」を開き、コンバージョン アクションを作成する|Open "Summary" under "Goals" and create a conversion action
+サイトのドメインを入れて「スキャン」を押す|Enter your site's domain and press "Scan"
+問い合わせ、電話など、数えたいものに近い種類を選ぶ|Choose the type closest to what you count, such as enquiries or calls
+「ありがとうございました」のページのURLを入れる|Enter the URL of your "Thank you" page
+ページのURLで数える方法なら、コードを書かずに設定できます。サイトにGoogleタグが入っていないときは、サイトをつくった会社に頼みます。|Counting by page URL needs no code. If the Google tag is not on your site yet, ask the company that built it.
+ウェブ コンバージョンを設定する（Google）|Set up web conversions (Google, Japanese)
+検索だけに出すために、変えるところは2つ|To show in search only, change two things
+キャンペーン|Campaign
+広告グループ|Ad group
+目標|Goal
+見込み顧客の獲得|Leads (get customer enquiries)
+キャンペーン タイプ|Campaign type
+入札単価|Bidding
+クリック数|Clicks
+ディスプレイ ネットワーク|Display Network
+チェックを外す|Untick the box
+地域|Locations
+仕事を受けられる場所|Where you can take work
+保存して次へ|Save and continue
+ディスプレイ ネットワークのチェックを外す|Untick the Display Network box
+画面を簡単にした図です。実際の画面とは、並びや言葉がちがうことがあります。|This is a simplified picture of the screen. The real order and wording may differ.
+画面の項目|Setting
+最初に選ぶもの|Choose first
+理由|Reason
+問い合わせを増やす広告になる|It becomes an ad that brings enquiries
+探している人だけに出せる|It shows only to people searching
+クリック数。数えられたらコンバージョン数|Clicks. Conversions once you can count them
+成果がたまるまでは、来る人を増やす|Bring people in until results build up
+検索以外に広がらないようにする|So it does not spread beyond search
+仕事を受けられる場所だけ|Only where you can take work
+遠い人のクリックを減らす|Fewer clicks from people far away
+日本語|Japanese
+右の2列は、はじめての会社に向けたこのメディアの提案です。|The two right-hand columns are our own suggestions for a company new to this.
+1つの広告グループに、1つのサービスだけを入れる|Put one service only in one ad group
+言葉は10個ほど。「地名＋サービス名」から始める|About 10 keywords. Start from "place + service name"
+「求人」「無料」など、出したくない言葉を除外する|Exclude words you do not want, such as "jobs" and "free"
+見出しは1つ15文字まで、説明文は45文字まで。見出し3つ、説明文2つから出せる|In Japanese, up to 15 full-width characters per headline and 45 per description. You can start with 3 headlines and 2 descriptions
+レスポンシブ検索広告について（Google）|About responsive search ads (Google, Japanese)
+言葉を「 " 」で囲むと、その意味を含む検索に出ます。「 [ ] 」で囲むと、同じ意味の検索にしぼれます。費用をおさえたいときは、囲んだ形から始めます。|Put a keyword in " " to show for searches that include its meaning. Put it in [ ] to narrow to searches with the same meaning. To hold costs down, start with these enclosed forms.
+1日の予算を入れます。1日1,000円なら、1か月で30,400円くらいまでが目安です。|Enter the daily budget. At 1,000 yen a day, expect up to about 30,400 yen a month.
+広告を押した先のページが、スマホで開けるか|Does the page behind the ad open on a phone
+電話番号と営業時間が正しいか|Are the phone number and hours correct
+出す地域がまちがっていないか|Are the locations right
+支払い方法にエラーが出ていないか|Is the payment method free of errors
+審査は、ふつう1営業日以内に終わります。公開した日を、カレンダーに書いておきます。|The review usually finishes within one business day. Note the publishing date in your calendar.
+検索キャンペーンを作成する（Google）|Create a Search campaign (Google, Japanese)
+画面の言葉や順番は、変わることがあります。ちがっていたら、もとの情報のページを先に見てください。|The wording and order on screen can change. If it differs, look at the source page first.
+確かめること|Check
+よい状態|Good state
+問い合わせのテスト|Test enquiry
+自分で1回送り、数えられている|You sent one yourself and it was counted
+出す場所|Where it shows
+「検索」だけになっている|"Search" only
+支払い|Payment
+エラーが出ていない|No errors
+入れる人|Who has access
+会社の人が2人以上いる|Two or more people at the company
+設定を頼まれた人は、次のものを担当者に返します。|If you were asked to do the setup, send these back to the person in charge.
+広告アカウントの番号|The ad account number
+入れる人の一覧|The list of people with access
+広告を押した先のページのURL|The URL of the page behind the ad
+公開した日と、1日の予算|The publishing date and the daily budget
+パスワードは送りません。管理画面の「アクセスとセキュリティ」から、相手のメールアドレスに使う権利を渡します。|Never send a password. From "Access and security" in the admin screen, give access to the other person's email address.
+翌日|Next day
+広告が出ているか|Is the ad showing
+出ていなければ、審査と支払いを見る|If not, check the review and payment
+7日後|After 7 days
+実際に検索された言葉|The words people really searched
+関係のない言葉を除外する|Exclude unrelated words
+14日後|After 14 days
+クリック率と問い合わせ|Click rate and enquiries
+見出しを1つだけ変える|Change just one headline
+30日後|After 30 days
+続けるか、直すかを決める|Decide whether to continue or fix
+数字の見方は、|For how to read the numbers, see
+5つの数字のたどり方|how to trace the five numbers
+数える設定をしないで公開する|Publishing before counting is set up
+テストの問い合わせが数えられてから出す|Run ads after a test enquiry is counted
+担当者個人のアカウントでつくる|Creating it with a personal account
+会社のアカウントでつくり、2人以上が入れるようにする|Use a company account and let two or more people in
+全国に出してしまう|Showing it all over the country
+仕事を受けられる地域だけにする|Limit it to areas where you can take work
+会社のメールアドレスでログインし、アカウントだけつくる。|Log in with a company email address and just create the account.
+設定の表と、変えた日の記録。|The settings sheet and a record of the days you changed things.
+公開したら、すぐに出ますか？|Does it show right after publishing?
+広告の審査は、ふつう1営業日以内に終わります。出始めるまでに数日かかることもあります。|The ad review usually finishes within one business day. It can take a few days before the ad begins to show.
+キーワードは何個入れますか？|How many keywords should we enter?
+最初は1つのサービスにつき、近い言葉を10個ほどにします。多すぎると、どの言葉がよかったのかが分かりません。|Start with about 10 close words per service. With too many, you cannot tell which one worked.
+代理店に頼む場合も、自分でつくりますか？|If we hire an agency, do we still create it ourselves?
+アカウントは会社の名前でつくり、代理店には使う権利だけを渡します。契約が終わっても、記録が手元に残ります。|Create the account in your company's name and give the agency access only. The records stay with you after the contract ends.
+＞ Google広告の設定方法。検索広告を公開するまでの6つの手順|> How to set up Google Ads: 6 steps to publishing a search ad
+用意するものをそろえ、ピクセルを入れてから、広告マネージャで「キャンペーン、広告セット、広告」の順に決めます。最初は1つの目的、1つの相手、3つの写真か動画で始めます。|Gather what you need and install the pixel, then decide in order in Ads Manager: campaign, ad set, ad. Start with one objective, one audience and three photos or videos.
+何をどの順番で決めるか分からない|I don't know what to decide first
+キャンペーン、広告セット、広告の順|Campaign, ad set, then ad
+相手の設定で迷う|Unsure about the audience
+地域と年齢だけにして、広めに出す|Use area and age only, and keep it broad
+成果が数えられていない|Results are not being counted
+ピクセルを先に入れる|Install the pixel first
+3つの段で決めること|What to decide at each of the three levels
+公開したあと、7日間の見方|How to read the 7 days after publishing
+3つの段で決めることがちがう|Each of the three levels decides something different
+手順1：入る場所と支払いを整える|Step 1: Prepare access and payment
+手順2：ピクセルを入れる|Step 2: Install the pixel
+手順3：キャンペーンで目的を選ぶ|Step 3: Choose the objective in the campaign
+手順4：広告セットで相手と予算を決める|Step 4: Set audience and budget in the ad set
+手順5：広告をつくる|Step 5: Create the ads
+手順6：公開して、7日間は待つ|Step 6: Publish and wait 7 days
+上から順に、だんだん細かく決める|From the top down, decide in finer detail
+1つ|One
+広告セット|Ad set
+相手、予算、期間|Audience, budget, period
+写真、動画、文|Photo, video, text
+3つ|Three
+最初は、1つ、1つ、3つでつくる|Start with one, one and three
+段|Level
+決めること|What to decide
+数|How many
+数える成果、相手、場所、予算、期間|Result to count, audience, placement, budget, period
+最初は1つ|One at first
+写真や動画、文、リンク先|Photo or video, text, link
+3つほど|About three
+会社のFacebookページをつくり、Instagramとつなぐ|Create the company's Facebook Page and connect Instagram
+広告マネージャ（adsmanager.facebook.com）を開く|Open Ads Manager (adsmanager.facebook.com)
+広告アカウントの時間帯を日本、通貨を円にする|Set the ad account's time zone to Japan and currency to yen
+会社名義のカードを支払い方法に入れる|Add a company card as the payment method
+管理できる人を2人以上にする|Have two or more admins
+時間帯と通貨は、あとから変えられないと案内されています。最初に確かめます。|The guides say time zone and currency cannot be changed later. Check them first.
+ピクセルは、広告を見た人がサイトで何をしたかを数える部品です。サイトのすべてのページに入れ、問い合わせが終わったページで「リード」を数えるようにします。|The pixel is a piece of code that counts what people do on your site after seeing the ad. Put it on every page and have it count a "Lead" on the page shown after an enquiry.
+入れたあとは、自分のスマホで問い合わせを1回送り、数えられているかを見ます。プライバシーポリシーに、広告のための計測をしていることも書きます。|Afterwards, send one enquiry from your own phone and see whether it is counted. State in your privacy policy that you measure for advertising.
+左上の「＋作成」を押す|Press "+ Create" at the top left
+6つの目的から1つを選ぶ。問い合わせなら「リード」、通販なら「売上」|Choose one of six objectives. "Leads" for enquiries, "Sales" for an online shop
+名前に、日付と目的を入れる|Put the date and objective in the name
+目的は、あとから変えられないと案内されています。|The guides say the objective cannot be changed later.
+相手は広く、予算は1日ごとに決める|Keep the audience broad and budget by the day
+コンバージョンの場所|Conversion location
+ウェブサイト|Website
+予算|Budget
+期間|Period
+7日より長く|Longer than 7 days
+オーディエンス|Audience
+地域と年齢|Area and age
+配置|Placements
+自動（Advantage+）|Automatic (Advantage+)
+次へ|Next
+地域と年齢だけを選び、7日間は変えない|Choose area and age only, and leave it for 7 days
+ピクセルで数えられる|The pixel can count it
+使いすぎを防ぐ|Prevents overspending
+学ぶ時間がいる|It needs time to learn
+地域と年齢だけ|Area and age only
+せまくしすぎると届かない|Too narrow and it reaches no one
+出る場所をMetaが選ぶ|Meta chooses where to show it
+右の2列は、はじめての会社に向けた提案です。配置と期間は、Metaの案内でもすすめられています。|The two right-hand columns are our suggestions for a company new to this. Meta also recommends these placements and this period.
+写真か動画を3つ入れる。使う場面、つくる人、前と後など、見せ方を変える|Add three photos or videos. Vary them: in use, the maker, before and after
+最初の1行に、だれのどんな困りごとかを書く|In the first line, say whose problem you solve
+リンク先とボタンを選ぶ|Choose the link and button
+スマホの見え方を、プレビューで確かめる|Check how it looks on a phone in the preview
+「公開」を押すと審査が始まります。最初の7日は、設定を変えずに見ます。毎日変えると、Metaが合う人を学び直します。|Press "Publish" and the review begins. Leave the settings alone for the first 7 days. If you change them daily, Meta has to learn again who fits.
+審査で止まっていれば、理由を読む|If the review stopped it, read the reason
+広告ごとのクリック率|Click rate of each ad
+いちばん低い1つを止める|Stop the lowest one
+写真か言葉を1つ足す|Add one new photo or line
+受注になった数|The number that became orders
+自分で1回送り、「リード」に数えられている|You sent one yourself and it was counted as a "Lead"
+時間帯と通貨|Time zone and currency
+日本の時間と円になっている|Japan time and yen
+会社名義になっている|In the company's name
+パスワードは送りません。ビジネスの設定で、相手に使う権利を渡します。|Never send a password. In the business settings, give the other person access.
+広告マネージャの使い方、2026年12月更新（クルミ）|How to use Ads Manager, updated December 2026 (Curumi, Japanese)
+広告マネージャの使い方、2026年12月更新（KEIZOU）|How to use Ads Manager, updated December 2026 (KEIZOU, Japanese)
+Metaのヘルプはログインしないと読めない部分があるため、公式の案内と、広告会社2社の解説で確かめました。画面の言葉や順番は、変わることがあります。|Parts of Meta's help cannot be read without logging in, so we checked against Meta's public guide and articles by two ad agencies. The wording and order on screen can change.
+目的を「トラフィック」のままにする|Leaving the objective as "Traffic"
+問い合わせなら「リード」を選ぶ|For enquiries, choose "Leads"
+7日間は見るだけにする|Only watch for 7 days
+見せ方のちがうものを3つ入れる|Add three with different approaches
+Facebookページを開き、会社の名前と住所が正しいか見る。|Open your Facebook Page and check that the company name and address are right.
+入れる人の一覧と、設定の表。|The list of people with access and the settings sheet.
+個人のFacebookアカウントがいりますか？|Do we need a personal Facebook account?
+広告マネージャに入るために使います。会社のページと広告アカウントは会社のものとして分け、2人以上が入れるようにします。|You use it to enter Ads Manager. Keep the company Page and ad account separate as company property, and let two or more people in.
+途中で目的を変えられますか？|Can we change the objective later?
+あとから変えられないと案内されています。目的がちがったときは、新しいキャンペーンをつくります。|The guides say it cannot be changed later. If the objective was wrong, create a new campaign.
+会社の認証は必要ですか？|Does the company have to be verified?
+2026年12月29日の時点で、日本の全員に必要だという発表は確かめられませんでした。求められることがあるので、会社の登記の書類をすぐ出せるようにしておきます。|As of 29 December 2026, we could not confirm any announcement that everyone in Japan must do so. You may be asked, so keep your company registration document at hand.
+＞ Meta広告の設定方法。公開するまでの6つの手順|> How to set up Meta ads: 6 steps to going live
+会社の書類と同じ名前でアカウントをつくり、承認を待つ間に動画と計測を用意します。そのあと「キャンペーン、広告セット、広告」の順に設定します。最初は手動キャンペーンで1つだけ出します。|Create the account under the same name as your company documents, and prepare the video and tracking while you wait for approval. Then set campaign, ad set and ad in order. Start with a single manual campaign.
+アカウントの審査が心配|Worried about the account review
+会社名を書類と同じにする|Use the same company name as your documents
+手動キャンペーンで1つだけ|Just one manual campaign
+動画の形が分からない|I don't know what shape of video
+縦長の9:16でつくる|Make it vertical, 9:16
+アカウントをつくるときの注意|What to watch when creating the account
+広告を公開するまでの手順|The steps to publishing an ad
+動画の大きさと、最低の予算|Video sizes and the minimum budget
+手順2：計測の部品をサイトに入れる|Step 2: Put the tracking code on your site
+手順3：キャンペーンをつくる|Step 3: Create the campaign
+手順5：動画と文を入れる|Step 5: Add the video and text
+手順6：送信して、審査を待つ|Step 6: Submit and wait for review
+登録のページで、会社のメールアドレスとパスワードを入れる|Enter the company email and a password on the sign-up page
+届いた認証コードを入れる|Enter the verification code you receive
+国、業種、会社名、時間帯、電話番号、通貨を入れる|Enter country, industry, company name, time zone, phone number and currency
+請求先の住所と、支払い方法を入れる|Enter the billing address and payment method
+会社名は、実際の会社の名前と同じにします。ちがうと、承認されないことがあります。審査は、ふつう24時間以内に終わります。|Use your real company name. If it differs, you may not be approved. The review usually finishes within 24 hours.
+アカウントの設定（TikTok）|Setting up an account (TikTok, Japanese)
+企業認証について（TikTok）|About business verification (TikTok, Japanese)
+TikTok Pixelという部品をサイトに入れると、問い合わせや購入を数えられます。サイトをつくった会社に頼むときは、「TikTok Pixelを全部のページに入れ、問い合わせが終わったページを数えたい」と伝えます。|Put a piece of code called TikTok Pixel on your site and you can count enquiries and purchases. When you ask the company that built your site, say: "Please put TikTok Pixel on every page. We want to count the page shown after an enquiry."
+最初は、手動キャンペーンを1つだけつくる|First, create just one manual campaign
+販売|Sales
+誘導先|Destination
+手動キャンペーン|Manual campaign
+キャンペーン予算|Campaign budget
+上限の金額を入れる|Enter an upper limit
+続行|Continue
+種類で「手動キャンペーン」を選ぶ|Choose "Manual campaign" as the type
+売りたいなら「販売」、来てほしいならサイトへの誘導|"Sales" to sell, website traffic to bring visitors
+ほしい結果に近いものを選ぶ|Choose what is closest to the result you want
+自社のページで受け止める|Receive people on your own page
+何が効いたかを自分で分かる|You can tell for yourself what worked
+キャンペーンの上限を入れる|Enter the campaign limit
+キャンペーンを設定する方法（TikTok）|How to set up a campaign (TikTok, Japanese)
+プレースメント（出す場所）は、TikTokだけにする|Set placements (where it shows) to TikTok only
+地域と年齢を決める。興味は、最初は入れすぎない|Set area and age. Do not add too many interests at first
+1日の予算と、始める日、終わる日を入れる|Enter the daily budget, start date and end date
+入札と最適化で、数えたい成果を選ぶ|In bidding and optimisation, choose the result to count
+1日の予算は、広告セットで20米ドル以上、キャンペーンで50米ドル以上です。|The daily budget must be at least 20 US dollars per ad set and 50 US dollars per campaign.
+広告セットの作成方法（TikTok）|How to create an ad set (TikTok, Japanese)
+条件|Requirement
+縦長（すすめられている形）|Vertical (recommended)
+9:16、540×960ピクセル以上|9:16, 540×960 pixels or more
+正方形|Square
+1:1、640×640ピクセル以上|1:1, 640×640 pixels or more
+横長|Horizontal
+16:9、960×540ピクセル以上|16:9, 960×540 pixels or more
+表示される名前|Name shown
+日本語は10文字まで|Up to 10 characters in Japanese
+動画、カバーの画像、説明の文、ボタン、リンク先を入れます。広告の説明の文には、リンク、@、ハッシュタグを入れられません。|Add the video, cover image, ad text, button and link. The ad text cannot contain links, @ or hashtags.
+広告を設定する方法（TikTok）|How to set up an ad (TikTok, Japanese)
+プレビューで見え方を確かめ、「送信」を押します。審査の結果は、広告マネージャーで見られます。|Check the look in the preview and press "Submit". You can see the review result in Ads Manager.
+審査の状態|Review status
+止まっていれば、理由を読んで直す|If it stopped, read the reason and fix it
+最後まで見られた割合|Share who watched to the end
+最初の3秒を変えた動画を足す|Add a video with a different first 3 seconds
+クリックと問い合わせ|Clicks and enquiries
+リンク先のページを見直す|Review the page behind the link
+アカウントの審査|Account review
+承認されている|Approved
+会社名|Company name
+登記の書類と同じになっている|Same as the registration document
+計測|Tracking
+問い合わせのテストが数えられている|A test enquiry is counted
+スマホの画面で、文字が隠れていない|No text is hidden on a phone screen
+パスワードは送りません。広告マネージャーの設定から、相手をメンバーとして招きます。|Never send a password. Invite the other person as a member from the Ads Manager settings.
+会社名を略して登録する|Registering a shortened company name
+登記の書類と同じ名前を入れる|Enter the name exactly as on the registration document
+横長の動画だけを使う|Using horizontal video only
+縦長の9:16も用意する|Prepare a vertical 9:16 version too
+最後の日を決めない|Not setting an end date
+始める日と終わる日を入れる|Enter both start and end dates
+会社の登記の書類で、正しい会社名を確かめる。|Check the exact company name on your registration document.
+設定の表と、使った動画の一覧。|The settings sheet and the list of videos you used.
+審査はどのくらいかかりますか？|How long does the review take?
+アカウントの審査は、ふつう24時間以内に終わると案内されています。審査中も準備はできますが、承認されるまで広告は出ません。|The account review is said to finish within 24 hours in most cases. You can prepare in the meantime, but ads do not show until it is approved.
+予算はいくらから入れられますか？|What is the smallest budget we can enter?
+公式の案内では、1日の予算はキャンペーンで50米ドル以上、広告セットで20米ドル以上です。円で使うときの金額は、画面に出る数字で確かめます。|TikTok states a minimum of 50 US dollars a day per campaign and 20 US dollars per ad set. If you pay in yen, check the figure on the screen.
+画像だけでも出せますか？|Can we use images only?
+何枚かの画像を並べる形があります。まずは動画を1本用意する方が、TikTokの見られ方に合います。|There is a format that shows several images in a row. Still, one video first suits the way people watch TikTok.
+＞ TikTok広告の設定方法。公開するまでの6つの手順|> How to set up TikTok ads: 6 steps to going live
+先に認証を受け、プロフィールを整えます。次に広告アカウントをつくり、「ウェブサイトのトラフィック」のキャンペーンを1つ公開します。国、時間帯、通貨はあとから変えられないので、最初に確かめます。|First get verified and tidy your profile. Then create the ad account and publish one "Website traffic" campaign. Country, time zone and currency cannot be changed later, so check them at the start.
+広告の画面に入れない|I cannot enter the ads screen
+認証とプロフィールを確かめる|Check verification and profile
+課金の選び方で迷う|Unsure how to be charged
+最初は「自動入札」にする|Start with "Automatic bid"
+相手の選び方が分からない|I don't know how to choose the audience
+キーワードから始める|Start with keywords
+アカウントをつくる前の条件|What you need before creating the account
+サイトに来てもらう広告の設定手順|Steps for ads that bring people to your site
+あとから変えられない設定|Settings that cannot be changed later
+手順1：広告を出せる状態にする|Step 1: Get ready to advertise
+手順2：広告アカウントをつくる|Step 2: Create the ad account
+手順4：広告グループを決める|Step 4: Set up the ad group
+手順5：相手と出す場所を選ぶ|Step 5: Choose audience and placement
+手順6：投稿を選んで公開する|Step 6: Choose posts and publish
+会社は認証済み組織、個人はX Premiumの対象のプランで認証を受ける|Get verified: Verified Organizations for companies, an eligible X Premium plan for individuals
+投稿を公開にする|Make your posts public
+プロフィールに、会社の説明と、開けるリンクを入れる|Put a company description and a working link in the profile
+写真とヘッダーに、動くGIF画像を使わない|Do not use animated GIFs for the photo or header
+広告に使うアカウントで、Xにログインする|Log in to X with the account you will advertise from
+ads.x.com を開く|Open ads.x.com
+国と時間帯を選ぶ。日本を選ぶと、請求の通貨も決まる|Choose the country and time zone. Choosing Japan also sets the billing currency
+国、時間帯、通貨は、あとから変えられません。|Country, time zone and currency cannot be changed later.
+広告アカウントの作成（X、英語）|Creating an ad account (X)
+支払いの基本（X、英語）|Billing basics (X)
+右上の「キャンペーンを作成」を押す|Press "Create campaign" at the top right
+目的で「ウェブサイトのトラフィック」を選ぶ|Choose "Website traffic" as the objective
+名前と支払い方法を選ぶ|Choose a name and a payment method
+キャンペーンの予算を自動で分ける設定は、最初は切っておく|Leave automatic budget splitting off at first
+迷ったら、すすめられている設定のままにする|If unsure, keep the recommended settings
+投稿|Post
+サイト訪問|Site visits
+入札|Bidding
+自動入札|Automatic bid
+インプレッション|Impressions
+期間と予算|Period and budget
+30日、1日の予算|30 days, daily budget
+期間は30日にして、終わる日を決める|Set 30 days and fix the end date
+すすめられている設定。Xの計測の部品（ピクセル）がいる|The recommended setting. Needs X's tracking code (pixel)
+すすめられている設定|The recommended setting
+最初から選ばれている設定|The default setting
+終わる日を決めておく|Fix the end date in advance
+計測の部品をまだ入れられないときは、目標で「リンクのクリック」を選びます。|If you cannot add the tracking code yet, choose "Link clicks" as the goal.
+地域と言語を選ぶ|Choose area and language
+キーワードを25個ほど入れる。短い言葉を選ぶ|Enter about 25 keywords. Choose short words
+出す場所を選ぶ。ホームのタイムラインは外せない|Choose placements. The home timeline cannot be removed
+イベントのときは、会場や出演者の名前も入れる|For an event, add the names of the venue and performers
+広告にする投稿を3つ選び、内容を確かめて公開します。公開したあとは、返信がついていないかを毎日見ます。|Choose three posts to use as ads, check them and publish. After that, look every day for replies.
+毎日|Every day
+返信と引用|Replies and quotes
+決めた人が、決めた範囲で答える|The named person answers within the agreed scope
+投稿ごとのクリック率|Click rate of each post
+キーワードごとの結果|Results by keyword
+よかった言葉に近いものを足す|Add words close to the ones that worked
+認証|Verification
+プロフィールに印が出ている|The mark shows on your profile
+国と時間帯|Country and time zone
+日本になっている|Set to Japan
+テストで、サイト訪問が数えられている|In a test, the site visit was counted
+パスワードは送りません。広告アカウントの設定から、相手のアカウントに使う権利を渡します。|Never send a password. From the ad account settings, give access to the other person's account.
+認証の前に、広告の日を決める|Fixing the ad date before you are verified
+認証が終わってから日を決める|Set the date after verification is done
+国や時間帯をまちがえる|Choosing the wrong country or time zone
+選ぶ前に、2人で画面を見る|Have two people look at the screen before choosing
+長い文をキーワードにする|Using long sentences as keywords
+短い言葉を25個ほど入れる|Enter about 25 short words
+プロフィールに、会社のサイトのリンクがあるか見る。|Check that your profile links to the company site.
+設定の表と、キーワードの一覧。|The settings sheet and the list of keywords.
+国や通貨は、あとで変えられますか？|Can we change the country or currency later?
+変えられません。まちがえたときは、新しい広告アカウントを頼むことになります。支払い方法も別のものが必要です。|No. If it is wrong, you have to request a new ad account. You also need a different payment method.
+支払いには何が使えますか？|How can we pay?
+Visa、Mastercard、American Expressなどのカードです。JCBは、円か米ドルで使えます。|Cards such as Visa, Mastercard and American Express. JCB works for yen or US dollars.
+どの投稿を広告にすればいいですか？|Which posts should we use as ads?
+ふだんの投稿で反応がよかったものを選びます。リンク先と内容が合っているかも確かめます。|Choose ordinary posts that got a good response. Also check that the link matches what the post says.
+＞ X広告の設定方法。公開するまでの6つの手順|> How to set up X ads: 6 steps to going live
+問い合わせの数|Number of enquiries
