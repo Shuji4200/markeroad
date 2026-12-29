@@ -23,7 +23,7 @@ EN=D['EN']
 utm=lambda u,pg:u+('&' if '?' in u else '?')+U.urlencode(dict(utm_source='media',utm_medium='referral',utm_campaign=pg))
 SVG=dict(p='<circle cx="12" cy="8" r="4.5"/><path d="M3 22c0-6 4-8.500 9-8.500s9 2.500 9 8.500z"/>',s='<path d="M4 11a7 7 0 1 0 14 0 7 7 0 1 0-14 0M16.5 16.5L21 21"/>',m='<path d="M3 6h18M3 12h18M3 18h18"/>',x='<path d="M5 5l14 14M19 5L5 19"/>',r='<path d="M9 5l7 7-7 7"/>')
 ic=lambda k:f'<svg viewBox="0 0 24 24" aria-hidden="true">{SVG[k]}</svg>'
-LOGO='<svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="9"/><path d="M13 33C13 22 27 22 27 8"/><path d="M13 33C13 22 27 22 27 8" class="d"/></svg>'
+import mark;LOGO=mark.svg(' aria-hidden="true"').replace(' xmlns="http://www.w3.org/2000/svg"','')
 AL=' class="al"'
 def filt(f,t,cl=''): 
     h='#articles' if S else 'articles.html?f='+U.quote(f)
@@ -291,7 +291,7 @@ def frame(f,l,i,*a):
     h=h.replace('<!--lang-->',f'<details class="lg"><summary aria-label="{T("言語を選ぶ")}">{GLOBE}<span class="n">{l.name}</span><span class="s">{l.short}</span></summary>{ul}</details>')
     return h.replace('<!--langs-->',f'<nav class="lgs" aria-label="{T("言語")}">{GLOBE}{ul}</nav>')
 FAM=lambda l:('family=Zen+Kaku+Gothic+New:wght@500;700;900&' if l.ja else f'family=Noto+Sans+{l.font}:wght@500;700;900&') if l.font else ''
-def font(*ls): return '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;600;700;900&'+J(map(FAM,ls))+'display=swap">'
+def font(*ls): return '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;600;700;900&'+('family=Archivo:wdth,wght@112,850&' if any(not l.ja for l in ls) else '')+J(map(FAM,ls))+'display=swap">'
 ICON='<link rel="icon" href="favicon.ico" sizes="32x32"><link rel="icon" href="img/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="img/apple-touch-icon.png"><meta name="theme-color" content="#0b1423">'  # 元の絵は icon.py
 css,js=open('style.css').read(),open('site.js').read().replace('/*I18N*/{}',json.dumps({l.x:l.ui() for l in L_.ALL},ensure_ascii=False)).replace('/*LANGS*/{}',json.dumps({l.code:l.tag for l in L_.ALL}))
 shutil.rmtree(OUT,ignore_errors=True);os.makedirs(OUT+'/photo');os.makedirs(OUT+'/img')
