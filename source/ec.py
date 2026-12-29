@@ -1,19 +1,73 @@
-"""記事の表紙（アイキャッチ）と、下の階層の頭。表紙は「分野の札＋大きな言葉＋絵」。絵は il.py にある。
-表紙の言葉は T に「行/行」で書く（2行まで。1行は2〜4文字がきれい）。訳は lang/*.txt の 〔 〕 の行。"""
+"""記事の表紙（アイキャッチ）と、下の階層の頭。表紙は「分野の札＋大きな題名＋線画の人物と道具」。絵は cv.py にある。
+表紙の題名は T に「行/行」で書く（2行。1行は11文字までがきれい）。訳は lang/*.txt の 〔 〕 の行。"""
 import re,html
-from il import USE
-T={'ai-shikumi':'4週間/AI','ads-numbers':'5つの/数字','lead-leak':'漏れ/4段','fdm-fde':'FDM/FDE','fdm-jobs':'求人/3件','genba-cases':'4社','ads-2026':'2026/広告','target-cpa':'いくら/まで？','pmax-start':'P-MAX','customer-interview':'聞く/10問','case-study-making':'事例','after-exhibition':'名刺の/あと',
-'where-to-ask':'どこに/頼む？','estimate-followup':'3回/連絡','first-30-days':'30日','first-month':'1か月','five-questions':'5問','ai-reply':'線引き','influencer':'3つ/決める','ai-search':'AIに/出る？','japan-test':'売れる？','handover':'残す','after-influencer':'投稿の/あと','search-record':'27本','distributor-questions':'10問',
-'aio-aeo-llmo':'AIO/LLMO','fdm-cost':'費用/10社','fdm-companies':'8社','inquiry-response':'早く/返す','fdm-handover':'引き継ぐ','reform-followup':'リフォーム','construction-direct-orders':'直接/受注','staffing-application-response':'3日','video-production-orders':'動画','factory-inquiry':'町工場','ryokan-direct-booking':'直接/予約','vacant-house-consultation':'空き家','car-inspection-repeat':'車検','fdm-work-example':'FDM','abm-pmf':'PMF/ABM','btob-strategy':'1枚に','web-ad-types':'広告','sns-marketing':'SNS','first-3-months':'3か月','inhouse-marketing':'育てる','agency-not-working':'数字/5つ','hp-no-inquiry':'原因/7つ','ai-gyomu':'減らす','new-service':'5手順','before-hiring-marketer':'採用？/外注？','external-cmo':'CMO','cmo-vs-agency':'ちがい',
-'growth-checklist':'集客/点検','fdm-guide':'FDM/資料','btob-strategy-sheet':'戦略','hp-checklist':'サイト/点検','marketing-3months':'3か月','ai-task-sheet':'書き出す','media-guide':'早見表','ai-search-guide':'AI/検索','japan-entry-guide':'日本/進出'}
-# 表紙の型 0=赤いわく 1=赤 2=方眼 3=紺 4=桃色 5=上に色の帯。となり同じにならないように並べる
-VAR={k:v for v,l in enumerate(("customer-interview ads-numbers japan-test estimate-followup search-record factory-inquiry fdm-cost hp-checklist cmo-vs-agency sns-marketing","ads-2026 five-questions fdm-fde case-study-making reform-followup growth-checklist aio-aeo-llmo first-3-months","fdm-jobs first-month influencer distributor-questions car-inspection-repeat fdm-companies btob-strategy-sheet hp-no-inquiry web-ad-types","target-cpa lead-leak where-to-ask after-exhibition ai-search ryokan-direct-booking marketing-3months external-cmo abm-pmf japan-entry-guide","genba-cases ai-shikumi ai-reply first-30-days after-influencer staffing-application-response media-guide inhouse-marketing agency-not-working","pmax-start handover construction-direct-orders fdm-guide vacant-house-consultation btob-strategy inquiry-response ai-gyomu")) for k in l.split()}
+from cv import SC
+T={'ai-shikumi':'社内でAIを使う/4週間の進め方',
+'ads-numbers':'広告の成果が落ちた！/5つの数字で原因を探す',
+'lead-leak':'商談にならない理由は/どの段にある？',
+'fdm-fde':'FDEとは？/FDMとのちがい',
+'fdm-jobs':'FDMの求人/3件を読み比べ',
+'genba-cases':'現場を直して/数字が変わった4社',
+'ads-2026':'2026年の広告/変わったことまとめ',
+'target-cpa':'広告費はいくらまで？/目標CPAの決め方',
+'pmax-start':'はじめてのP-MAX/始める前に決めること',
+'customer-interview':'決め手が分かる/顧客インタビュー',
+'case-study-making':'商談で使える/導入事例のつくり方',
+'after-exhibition':'展示会の名刺/だれから連絡する？',
+'where-to-ask':'集客はどこに頼む？/6つの頼み先を比較',
+'estimate-followup':'見積もりの返事が来ない/催促のメールはいつ？',
+'first-30-days':'急に集客の担当に！/最初の30日',
+'first-month':'FDMは最初の/1か月で何を見る？',
+'five-questions':'問い合わせのあとを見直す/5つの質問',
+'ai-reply':'AIに返信を任せる前の/3つの線引き',
+'influencer':'インフルエンサーに/頼む前に決めること',
+'ai-search':'ChatGPTに/自社が出てこない？',
+'japan-test':'日本で売れるか/小さく確かめる',
+'handover':'外注が終わっても/社内に残す方法',
+'after-influencer':'投稿が終わったら/見る数字と残すもの',
+'search-record':'コラム27本/最初の月の検索結果',
+'distributor-questions':'海外の商品を扱う前に/聞く10のこと',
+'aio-aeo-llmo':'AIO・AEO・/LLMOって何？',
+'fdm-cost':'FDMの費用、/10社を比べる',
+'fdm-companies':'FDMの会社/8社を比べる',
+'inquiry-response':'問い合わせ返信を/早くする',
+'fdm-handover':'外注から/社内へ引き継ぐ',
+'reform-followup':'リフォームの集客は/見積もりのあと',
+'construction-direct-orders':'建設会社の/直接受注',
+'staffing-application-response':'応募から/3日間の動き方',
+'video-production-orders':'動画制作会社の/受注',
+'factory-inquiry':'町工場の/新しい取引先',
+'ryokan-direct-booking':'旅館・ホテルの/直接予約',
+'vacant-house-consultation':'空き家の/相談を増やす',
+'car-inspection-repeat':'車検の/入庫を増やす',
+'fdm-work-example':'FDMは/何をする人？',
+'abm-pmf':'PMFとABM、/どちらから？',
+'btob-strategy':'BtoB戦略を/1枚にまとめる',
+'web-ad-types':'Web広告の/種類と選び方',
+'sns-marketing':'SNSの/選び方',
+'first-3-months':'最初の3か月で/やること',
+'inhouse-marketing':'担当を育てる/6か月',
+'agency-not-working':'代理店に聞く/5つの数字',
+'hp-no-inquiry':'問い合わせが/来ない7つの原因',
+'ai-gyomu':'AIで減らせる/業務',
+'new-service':'新サービスを/つくる5手順',
+'before-hiring-marketer':'採用か、/外注か',
+'external-cmo':'外部CMOって/何？',
+'cmo-vs-agency':'CMO、顧問、/代理店の違い',
+'growth-checklist':'集客とAIの/チェックリスト',
+'fdm-guide':'FDM/サービス資料',
+'btob-strategy-sheet':'BtoB/戦略シート',
+'hp-checklist':'ホームページ/チェックリスト',
+'marketing-3months':'最初の3か月/ガイド',
+'ai-task-sheet':'AIで減らす業務/書き出しシート',
+'media-guide':'Web広告・SNS/早見表 2026',
+'ai-search-guide':'AI検索の/基本',
+'japan-entry-guide':'日本進出/サービス資料'}
 PL=lambda c='',st='':f'<svg class="pl{c}" viewBox="0 0 100 100" aria-hidden="true"{st}><path d="M22 12 88 50 22 88Z"/></svg>'
 LAB={}  # 表紙の札。build.py が分野と種類を入れる
 def ec(i,v=None):
-    if v is None: v=VAR.get(i,sum(map(ord,i))%6)
-    p,k,*s=LAB.get(i,('','資料'))
-    return f'<span class="ec v{v}" aria-hidden="true"><span class="ew"><span class="el">{f"<b>{p}</b>" if p else ""}<i>{k}</i></span><span class="et">〔{T[i]}〕</span>{f'<span class="es">{s[0]}</span>' if s else ''}</span><img src="img/il-{USE[i]}.svg" alt="" width="224" height="182" loading=lazy></span>'
+    p,k,*s=LAB.get(i,('','資料'));n=list(SC).index(i)%3
+    return f'<span class="ec c{SC[i][1]} m{n}" aria-hidden="true"><span class="ew"><span class="el">{f"<b>{p}</b>" if p else ""}<i>{k}</i></span><span class="et">〔{T[i]}〕</span></span><img src="img/cv-{i}.svg" alt="" width="640" height="230" loading=lazy></span>'
 def pc(p,v): return f'<span class="ec v{v} pc" aria-hidden="true"><img src="img/il-{p}.svg" alt="" width="224" height="182" loading=lazy></span>'  # 言葉のない絵だけの枠
 wid=lambda s:sum(1.04 if ord(c)>0x2e80 else .34 if c in " Iil1'.-" else .76 if c.isupper() else .66 for c in s)
 # 下の階層の頭に出す英語（見出しは、そのすぐ下に各言語で出る）
@@ -22,6 +76,8 @@ big=lambda e:f'<span class="en" aria-hidden="true" data-a="{e[0]}" data-b="{e[1:
 def fit(h):
     """訳したあとの表紙の言葉を、枠に合う大きさにする"""
     def cover(m):
-        l=re.sub(r'(?<=[ぁ-ん])/|/(?=[ぁ-ん])','',html.unescape(m[1])).split('/');n=max(4.2,sum(map(wid,l))+.3*(len(l)-1))
-        return f'<span class="et" style="--n:{n:.2f};--l:{max(len(l),1.35)}">'+''.join(f'<span>{html.escape(x.strip())}</span>' for x in l)+'</span>'
+        l=[x.strip() for x in html.unescape(m[1]).split('/')]
+        cj=any(ord(c)>0x2e80 for c in m[1]);jn=lambda q:('' if cj and not re.search('[가-힣]',m[1]) else ' ').join(q)
+        if len(l)>2: k=min(range(1,len(l)),key=lambda k:max(wid(jn(l[:k])),wid(jn(l[k:]))));l=[jn(l[:k]),jn(l[k:])]  # 3行の言葉は2行にまとめる
+        return f'<span class="et" style="--n:{max(5,*map(wid,l)):.2f}">'+''.join(f'<span>{html.escape(x)}</span>' for x in l)+'</span>'
     return re.sub(r'<span class="et">〔?([^<]*?)〕?</span>',cover,h)

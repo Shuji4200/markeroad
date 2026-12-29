@@ -1,0 +1,43 @@
+import re
+T=dict(re.findall(r'^@@(\w+)\n(.*?)\n(?=@@|\Z)',open('new_parts.txt').read()+'\n',re.S|re.M))
+s=open('build_old.py').read()
+def cut(a,b,new,inc=0):
+    global s
+    i=s.index(a);j=s.index(b,i+1);s=s[:i]+new+s[j:]
+def R(a,b):
+    global s
+    assert a in s,a[:90]
+    s=s.replace(a,b)
+R('import content as c\n','import content as c,photos as ph_\n')
+cut("im=lambda n","RANK=",T['CARDS']+'\n')
+cut("rank=f'","crumb=",T['RANK']+'\n')
+cut("def slots(","START=",T['SLOTS']+'\n')
+cut("L4=","# ---- 記事を探す",T['TOP']+'\n')
+R('<div class="g3 cl" id="arts">','<div class="g2" id="arts">');R('style="margin-top:28px"><details class="fl"','style="margin-top:32px"><details class="fl"')
+R('g3 cl','g3');R('g2 cl','g2')
+s=re.sub(r'<div class="band dk" style="padding-top:0"><div class="in"><p class="crumb" style="color:#fff"><a href="@top">トップ</a> ＞ (ひな形|勉強会)</p>',r'<div class="band" style="padding-top:0"><div class="in">{crumb("\1")}',s)
+R('''<div class="band soft" style="padding-top:0"><div class="in">{crumb('社長の話')}''','''<div class="band" style="padding-top:0"><div class="in">{crumb('社長の話')}''')
+cut("    return f'''<div class=\"band {dict(fdm=","P['fdm']=",T['PIL']+'\n')
+R('''<a class="card" style="margin-bottom:20px" href="@{a}">{th(a)}<div class="mt">{kk(AI[a])}</div><h3>{AI[a]["h"]}</h3></a>''','''{card(AI[a])}''')
+R('<span class="k o">準備中</span><span>{e[0]}</span>','<span class="k">{e[0]}</span><span class="ch">準備中</span>')
+R(' style="background:var(--pink);color:#1d232d"','')
+R('''<a class="card" href="@{e['id']}">{th(e['id'])}<div class="mt"><span class="k o">{e['k']}</span></div><h3>{e['h']}</h3><p>{e['p']}</p></a>''','''{bx('@'+e['id'],th(e['id']),'Guide',e['h'],e['p'])}''')
+R('''<a class="card" href="@{e['id']}">{th(e['id'])}<div class="mt"></div><h3>{e['h']}</h3></a>''','''{bx('@'+e['id'],th(e['id']),'Guide',e['h'])}''')
+R('def art(i,h,desc',T['ART']+'\ndef art(i,h,desc')
+cut('<p class="crumb"><a href="@en">Guides</a></p>','{ans}','''{ahead(i,1,'Guide',h,desc,'Updated 27 December 2026')}{by(1)}<p class="crumb"><a href="@en">Guides</a> &gt; {h}</p>''')
+cut('''<p class="crumb"><a href="@top">トップ</a> ＞ <a href="@{a['p']}">''','{ans}','''{ahead(i,0,c.P[a['p']],h,a['d'],f'<span>{DATE} 更新</span><span class="ch">{a["k"]}</span>')}{by(0)}<p class="crumb"><a href="@top">{E(NAME)}</a> &gt; <a href="@{a['p']}">{c.P[a['p']]}</a> &gt; {h}</p>''')
+R('<aside class="side">{rank}{toc(hs,0,','<aside class="side">{rank}{promo}{toc(hs,0,')
+R('{J(map(card,rel))}','{J(map(sa,rel))}')
+R('<div><dt>取材先の許可</dt>','<div><dt>うまくいかなかったこと</dt><dd>やめたことや、やり直したことも書きます。</dd></div><div><dt>取材先の許可</dt>')
+R("''','about','ja')",T['CRED']+"''','about','ja')")
+cut("NAV=[","again=",T['FRAME']+'\n')
+cut("shutil.rmtree(OUT","if S:",T['COPY']+'\n')
+R("ogi=f'thumb/{i}.webp' if i in c.X or i in c.EN_TH else 'thumb/first-month.webp'","ogi=f'photo/{i}.webp' if i in c.X or i in c.EN_TH else 'photo/influencer.webp'")
+R('白い紙面に、赤・墨・桃色の大きな文字のサムネイルが並ぶ。','赤い帯のメニュー、切りかわる大きな写真、角の丸い写真カードが並ぶ、街歩き雑誌のような見た目。')
+open('build.py','w').write(s)
+s=open('site_old.js').read()
+R("if($('hf'))$('hf')",open('menu.js').read()+"if($('hf'))$('hf')")
+R("if(SINGLE){setF(f);location.hash='articles'}","if(SINGLE){setF(f);menu(0);if(location.hash==='#articles')scrollTo(0,0);location.hash='articles'}")
+R("all('.sm',d=>d.open=false);all('.mn a',a=>","all('.mn a,.bar a',a=>a.dataset.f||");R("\nelse all('.sm nav a',a=>a.addEventListener('click',()=>all('.sm',d=>d.open=false)))}","}")
+R("a.dataset.f||a.getAttribute","a.dataset.f?0:a.getAttribute");R('innerWidth<760','innerWidth<1000')
+open('site.js','w').write(s)

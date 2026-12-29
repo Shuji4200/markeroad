@@ -2393,3 +2393,98 @@ FDMとは？FDEをマーケティングに広げた仕事|What is an FDM? The FD
 FDEとFDMのちがい|How FDE and FDM differ
 FDMはForward Deployed Marketerの略です。FDEの働き方をマーケティングに広げた呼び名で、まだ新しく、決まった定義はありません。|FDM stands for Forward Deployed Marketer. The name extends the FDE way of working to marketing. It is still new and has no fixed definition.
 ＞ FDEとは？FDMとのちがいと、どちらに頼むかの決め方|> What is an FDE? How it differs from an FDM, and which to hire
+〔社内でAIを使う/4週間の進め方〕|〔Using AI in-house:/a 4-week plan〕
+〔広告の成果が落ちた！/5つの数字で原因を探す〕|〔Ad results fell?/Check these 5 numbers〕
+〔商談にならない理由は/どの段にある？〕|〔Leads not turning into/meetings? Find the leak〕
+〔FDEとは？/FDMとのちがい〕|〔What is an FDE?/FDE vs. FDM〕
+〔FDMの求人/3件を読み比べ〕|〔FDM job posts:/3 compared〕
+〔現場を直して/数字が変わった4社〕|〔Fix the front line:/4 firms that did〕
+〔2026年の広告/変わったことまとめ〕|〔Online ads in 2026:/what changed〕
+〔広告費はいくらまで？/目標CPAの決め方〕|〔How much to spend on ads?/Set your target CPA〕
+〔はじめてのP-MAX/始める前に決めること〕|〔Your first P-MAX:/decide this first〕
+〔決め手が分かる/顧客インタビュー〕|〔Why did they buy?/Customer interviews〕
+〔商談で使える/導入事例のつくり方〕|〔Case studies/that help you sell〕
+〔展示会の名刺/だれから連絡する？〕|〔Trade show cards:/who to contact first?〕
+〔集客はどこに頼む？/6つの頼み先を比較〕|〔Who can help you/win customers? 6 options〕
+〔見積もりの返事が来ない/催促のメールはいつ？〕|〔No reply to your quote?/When to follow up〕
+〔急に集客の担当に！/最初の30日〕|〔Suddenly in charge of/marketing: first 30 days〕
+〔FDMは最初の/1か月で何を見る？〕|〔An FDM's first month:/what they look at〕
+〔問い合わせのあとを見直す/5つの質問〕|〔After the inquiry:/5 questions to ask〕
+〔AIに返信を任せる前の/3つの線引き〕|〔Before AI replies for you:/draw 3 lines〕
+〔インフルエンサーに/頼む前に決めること〕|〔Before you hire/an influencer〕
+〔ChatGPTに/自社が出てこない？〕|〔Not showing up/in ChatGPT?〕
+〔日本で売れるか/小さく確かめる〕|〔Will it sell in Japan?/Start with a small test〕
+〔外注が終わっても/社内に残す方法〕|〔When outsourcing ends,/keep the know-how〕
+〔投稿が終わったら/見る数字と残すもの〕|〔After the post:/what to check and keep〕
+〔コラム27本/最初の月の検索結果〕|〔27 columns:/month one in search〕
+〔海外の商品を扱う前に/聞く10のこと〕|〔Before you distribute/a foreign product: 10 asks〕
+〔AIO・AEO・/LLMOって何？〕|〔What are AIO,/AEO and LLMO?〕
+〔FDMの費用、/10社を比べる〕|〔FDM prices:/10 firms compared〕
+〔FDMの会社/8社を比べる〕|〔8 FDM firms/compared〕
+〔問い合わせ返信を/早くする〕|〔Reply faster/to enquiries〕
+〔外注から/社内へ引き継ぐ〕|〔From outsourced/to in-house〕
+〔リフォームの集客は/見積もりのあと〕|〔Renovation leads:/after the quote〕
+〔建設会社の/直接受注〕|〔Direct orders for/construction firms〕
+〔応募から/3日間の動き方〕|〔The 3 days after/an application〕
+〔動画制作会社の/受注〕|〔Winning work for/video studios〕
+〔町工場の/新しい取引先〕|〔New clients for/small factories〕
+〔旅館・ホテルの/直接予約〕|〔Direct bookings/for hotels〕
+〔空き家の/相談を増やす〕|〔More enquiries on/empty homes〕
+〔車検の/入庫を増やす〕|〔More vehicle/inspections〕
+〔FDMは/何をする人？〕|〔What does/an FDM do?〕
+〔PMFとABM、/どちらから？〕|〔PMF or ABM:/which first?〕
+〔BtoB戦略を/1枚にまとめる〕|〔B2B strategy/on one page〕
+〔Web広告の/種類と選び方〕|〔Online ads:/types and choices〕
+〔SNSの/選び方〕|〔Choosing your/social media〕
+〔最初の3か月で/やること〕|〔What to do in/your first 3 months〕
+〔担当を育てる/6か月〕|〔Train a marketer/in 6 months〕
+〔代理店に聞く/5つの数字〕|〔5 numbers to ask/your agency〕
+〔問い合わせが/来ない7つの原因〕|〔7 reasons for/no enquiries〕
+〔AIで減らせる/業務〕|〔Work AI can/take off you〕
+〔新サービスを/つくる5手順〕|〔New service/in 5 steps〕
+〔採用か、/外注か〕|〔Hire/or outsource?〕
+〔外部CMOって/何？〕|〔What is an/outside CMO?〕
+〔CMO、顧問、/代理店の違い〕|〔CMO, adviser,/agency: compared〕
+〔集客とAIの/チェックリスト〕|〔Marketing and AI/checklist〕
+〔FDM/サービス資料〕|〔FDM/service guide〕
+〔BtoB/戦略シート〕|〔B2B/strategy sheet〕
+〔ホームページ/チェックリスト〕|〔Website/checklist〕
+〔最初の3か月/ガイド〕|〔Your first/3 months: a guide〕
+〔AIで減らす業務/書き出しシート〕|〔Work for AI:/worksheet〕
+〔Web広告・SNS/早見表 2026〕|〔Ads and social/at a glance 2026〕
+〔AI検索の/基本〕|〔AI search:/the basics〕
+〔日本進出/サービス資料〕|〔Entering Japan:/service guide〕
+MICHINARIに頼める広告とPRを見る|See the ads and PR MICHINARI can handle
+戦略PR、デジタル広告、AI検索対策、返信の仕組みづくりなど、運営会社MICHINARIに相談できる施策の一覧です。|The services you can ask our publisher, MICHINARI, about: strategic PR, digital ads, AI search and faster replies.
+運営会社の株式会社MICHINARIが提供する支援の、短い一覧です。今受けられるのは37施策、準備中が10施策です。一部だけでも、まとめてでも相談できます。|A short list of the support our publisher, MICHINARI Inc., provides. 37 services are available now and 10 are in preparation. You can ask about one or several.
+知ってもらうところから、また来てもらうところまで|From first hearing of you to coming back
+戦略PR・発信|Strategic PR and content
+デジタル広告|Digital ads
+知ってもらう|Get known
+プレスリリース|Press releases
+PR・イベント|PR and events
+コネクテッドTV（TVer、ABEMAなど）|Connected TV (TVer, ABEMA and more)
+タクシー広告|Taxi ads
+興味を持ってもらう|Spark interest
+YouTube広告|YouTube ads
+SNS広告|Social ads
+ディスプレイ広告|Display ads
+調べてもらう|Be looked up
+オウンドメディア|Your own media
+SEO・MEO対策|SEO and map search
+検索連動型広告|Search ads
+申し込んでもらう|Win sign-ups
+アフィリエイト|Affiliates
+また来て、<br>広めてもらう|Come back<br>and share
+広告を出す|Run ads
+知ってほしい人と、探している人に届ける|Reach people you want to know you, and people already looking
+調べている言葉に合わせて出す|Shown to match the words people search
+Instagram、LINEなどで、合う人に見せる|Shown to the right people on Instagram, LINE and more
+ニュースやアプリの画面に、画像で出す|Image ads on news sites and in apps
+動画で、使う場面まで伝える|Video that shows how it is used
+コネクテッドTV広告|Connected TV ads
+TVerやABEMAなど、テレビで見る配信に出す|Ads on streaming watched on a TV, such as TVer and ABEMA
+移動中の人に、後部座席の画面で見せる|Shown on the back-seat screen to people on the move
+アフィリエイト広告|Affiliate ads
+紹介から売れた分だけ費用を払う|Pay only for sales that come from a referral
+いちばん安い費用で、作業だけを頼みたい|You want only the task done, at the lowest price

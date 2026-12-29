@@ -2475,3 +2475,98 @@ FDMとは？FDEをマーケティングに広げた仕事|FDM là gì? Cách là
 FDEとFDMのちがい|FDE và FDM khác nhau thế nào
 FDMはForward Deployed Marketerの略です。FDEの働き方をマーケティングに広げた呼び名で、まだ新しく、決まった定義はありません。|FDM là viết tắt của Forward Deployed Marketer. Tên này mở rộng cách làm việc của FDE sang marketing, còn mới và chưa có định nghĩa cố định.
 ＞ FDEとは？FDMとのちがいと、どちらに頼むかの決め方|> FDE là gì? Khác FDM ở đâu và nên thuê bên nào
+〔社内でAIを使う/4週間の進め方〕|〔Dùng AI trong công ty:/lộ trình 4 tuần〕
+〔広告の成果が落ちた！/5つの数字で原因を探す〕|〔Quảng cáo giảm hiệu quả?/Tìm lý do qua 5 con số〕
+〔商談にならない理由は/どの段にある？〕|〔Khách không đến bước gặp:/kẹt ở bậc nào?〕
+〔FDEとは？/FDMとのちがい〕|〔FDE là gì?/Khác FDM ở đâu〕
+〔FDMの求人/3件を読み比べ〕|〔Tin tuyển dụng FDM:/so sánh 3 tin〕
+〔現場を直して/数字が変わった4社〕|〔Sửa từ hiện trường:/4 công ty đổi số liệu〕
+〔2026年の広告/変わったことまとめ〕|〔Quảng cáo 2026:/những điều đã đổi〕
+〔広告費はいくらまで？/目標CPAの決め方〕|〔Chi bao nhiêu cho quảng cáo?/Cách đặt CPA mục tiêu〕
+〔はじめてのP-MAX/始める前に決めること〕|〔Lần đầu chạy P-MAX:/cần chốt gì trước〕
+〔決め手が分かる/顧客インタビュー〕|〔Vì sao khách chọn?/Phỏng vấn khách hàng〕
+〔商談で使える/導入事例のつくり方〕|〔Làm case study/giúp chốt khách〕
+〔展示会の名刺/だれから連絡する？〕|〔Danh thiếp sau hội chợ:/liên hệ ai trước?〕
+〔集客はどこに頼む？/6つの頼み先を比較〕|〔Nhờ ai tìm khách?/So sánh 6 lựa chọn〕
+〔見積もりの返事が来ない/催促のメールはいつ？〕|〔Báo giá chưa hồi âm?/Khi nào nên nhắc〕
+〔急に集客の担当に！/最初の30日〕|〔Bỗng phụ trách marketing!/30 ngày đầu tiên〕
+〔FDMは最初の/1か月で何を見る？〕|〔Tháng đầu của FDM:/xem những gì?〕
+〔問い合わせのあとを見直す/5つの質問〕|〔Sau khi khách hỏi:/5 câu cần xem lại〕
+〔AIに返信を任せる前の/3つの線引き〕|〔Trước khi để AI trả lời:/vạch 3 ranh giới〕
+〔インフルエンサーに/頼む前に決めること〕|〔Trước khi mời influencer:/cần chốt điều gì〕
+〔ChatGPTに/自社が出てこない？〕|〔ChatGPT không nhắc/đến công ty bạn?〕
+〔日本で売れるか/小さく確かめる〕|〔Bán được ở Nhật không?/Thử nhỏ trước〕
+〔外注が終わっても/社内に残す方法〕|〔Hết thuê ngoài,/vẫn giữ được cách làm〕
+〔投稿が終わったら/見る数字と残すもの〕|〔Sau khi bài đăng xong:/xem gì, giữ lại gì〕
+〔コラム27本/最初の月の検索結果〕|〔27 bài viết:/kết quả tìm kiếm tháng đầu〕
+〔海外の商品を扱う前に/聞く10のこと〕|〔Trước khi phân phối/hàng ngoại: 10 câu hỏi〕
+〔AIO・AEO・/LLMOって何？〕|〔AIO, AEO,/LLMO là gì?〕
+〔FDMの費用、/10社を比べる〕|〔Chi phí FDM:/so sánh 10 công ty〕
+〔FDMの会社/8社を比べる〕|〔So sánh/8 công ty FDM〕
+〔問い合わせ返信を/早くする〕|〔Trả lời khách/nhanh hơn〕
+〔外注から/社内へ引き継ぐ〕|〔Bàn giao từ/thuê ngoài về nội bộ〕
+〔リフォームの集客は/見積もりのあと〕|〔Ngành sửa nhà:/sau khi báo giá〕
+〔建設会社の/直接受注〕|〔Đơn trực tiếp cho/công ty xây dựng〕
+〔応募から/3日間の動き方〕|〔3 ngày sau khi/có người ứng tuyển〕
+〔動画制作会社の/受注〕|〔Tìm đơn cho/studio video〕
+〔町工場の/新しい取引先〕|〔Khách mới cho/xưởng nhỏ〕
+〔旅館・ホテルの/直接予約〕|〔Đặt phòng trực tiếp/cho khách sạn〕
+〔空き家の/相談を増やす〕|〔Thêm khách hỏi/về nhà bỏ trống〕
+〔車検の/入庫を増やす〕|〔Thêm xe đến/kiểm định〕
+〔FDMは/何をする人？〕|〔FDM/làm những gì?〕
+〔PMFとABM、/どちらから？〕|〔PMF hay ABM,/làm gì trước?〕
+〔BtoB戦略を/1枚にまとめる〕|〔Chiến lược B2B/trên một trang〕
+〔Web広告の/種類と選び方〕|〔Quảng cáo online:/loại và cách chọn〕
+〔SNSの/選び方〕|〔Chọn mạng xã hội/phù hợp〕
+〔最初の3か月で/やること〕|〔Việc cần làm trong/3 tháng đầu〕
+〔担当を育てる/6か月〕|〔6 tháng đào tạo/người phụ trách〕
+〔代理店に聞く/5つの数字〕|〔5 con số cần/hỏi đại lý〕
+〔問い合わせが/来ない7つの原因〕|〔7 lý do/không có khách hỏi〕
+〔AIで減らせる/業務〕|〔Việc AI có thể/làm bớt〕
+〔新サービスを/つくる5手順〕|〔5 bước tạo/dịch vụ mới〕
+〔採用か、/外注か〕|〔Tuyển người/hay thuê ngoài?〕
+〔外部CMOって/何？〕|〔CMO thuê ngoài/là gì?〕
+〔CMO、顧問、/代理店の違い〕|〔CMO, cố vấn,/đại lý khác gì?〕
+〔集客とAIの/チェックリスト〕|〔Marketing và AI:/danh sách kiểm tra〕
+〔FDM/サービス資料〕|〔FDM:/tài liệu dịch vụ〕
+〔BtoB/戦略シート〕|〔B2B:/bảng chiến lược〕
+〔ホームページ/チェックリスト〕|〔Website:/danh sách kiểm tra〕
+〔最初の3か月/ガイド〕|〔3 tháng đầu:/hướng dẫn〕
+〔AIで減らす業務/書き出しシート〕|〔Việc giao cho AI:/bảng liệt kê〕
+〔Web広告・SNS/早見表 2026〕|〔Quảng cáo, mạng xã hội/tra nhanh 2026〕
+〔AI検索の/基本〕|〔AI search:/kiến thức cơ bản〕
+〔日本進出/サービス資料〕|〔Vào thị trường Nhật:/tài liệu dịch vụ〕
+MICHINARIに頼める広告とPRを見る|Xem các dịch vụ quảng cáo và PR của MICHINARI
+戦略PR、デジタル広告、AI検索対策、返信の仕組みづくりなど、運営会社MICHINARIに相談できる施策の一覧です。|Danh sách dịch vụ có thể nhờ công ty vận hành MICHINARI: PR chiến lược, quảng cáo số, tìm kiếm AI, quy trình trả lời khách.
+運営会社の株式会社MICHINARIが提供する支援の、短い一覧です。今受けられるのは37施策、準備中が10施策です。一部だけでも、まとめてでも相談できます。|Đây là danh sách ngắn các hỗ trợ của công ty vận hành MICHINARI Inc. Hiện nhận 37 hạng mục, 10 hạng mục đang chuẩn bị. Có thể nhờ một phần hoặc trọn gói.
+知ってもらうところから、また来てもらうところまで|Từ lúc biết đến, tới khi quay lại
+戦略PR・発信|PR chiến lược và nội dung
+デジタル広告|Quảng cáo số
+知ってもらう|Được biết đến
+プレスリリース|Thông cáo báo chí
+PR・イベント|PR và sự kiện
+コネクテッドTV（TVer、ABEMAなど）|TV kết nối (TVer, ABEMA…)
+タクシー広告|Quảng cáo trên taxi
+興味を持ってもらう|Gợi hứng thú
+YouTube広告|Quảng cáo YouTube
+SNS広告|Quảng cáo mạng xã hội
+ディスプレイ広告|Quảng cáo hiển thị
+調べてもらう|Được tìm kiếm
+オウンドメディア|Kênh nội dung riêng
+SEO・MEO対策|SEO và tìm trên bản đồ
+検索連動型広告|Quảng cáo tìm kiếm
+申し込んでもらう|Khách đăng ký
+アフィリエイト|Tiếp thị liên kết
+また来て、<br>広めてもらう|Quay lại<br>và giới thiệu
+広告を出す|Chạy quảng cáo
+知ってほしい人と、探している人に届ける|Tiếp cận người bạn muốn họ biết và người đang tìm
+調べている言葉に合わせて出す|Hiện theo từ khóa khách tìm
+Instagram、LINEなどで、合う人に見せる|Hiện cho đúng người trên Instagram, LINE…
+ニュースやアプリの画面に、画像で出す|Quảng cáo hình ảnh trên trang tin và ứng dụng
+動画で、使う場面まで伝える|Dùng video để cho thấy cảnh sử dụng
+コネクテッドTV広告|Quảng cáo TV kết nối
+TVerやABEMAなど、テレビで見る配信に出す|Quảng cáo trên dịch vụ xem qua TV như TVer, ABEMA
+移動中の人に、後部座席の画面で見せる|Hiện trên màn hình ghế sau cho người đang di chuyển
+アフィリエイト広告|Quảng cáo liên kết
+紹介から売れた分だけ費用を払う|Chỉ trả phí cho đơn bán được nhờ giới thiệu
+いちばん安い費用で、作業だけを頼みたい|Chỉ muốn thuê làm việc vặt với giá thấp nhất
