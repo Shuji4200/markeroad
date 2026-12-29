@@ -5,7 +5,7 @@ import json,re,html,os,shutil,sys,urllib.parse as U
 import content as c,figs as FG,photos as ph_,langs as L_,ec as EC_
 CF=json.load(open('config.json'));NAME,NAME_EN,OP,OPU,BASE=CF['name'],CF['name_en'],CF['operator'],CF['operator_url'],CF['base_url'].rstrip('/');DIV=CF['division']+'事業部';en_=L_.BY['en']
 S=len(sys.argv)>1 and sys.argv[1]=='single';OUT='single' if S else CF.get('out','site')
-D=json.load(open('data.json'));DATE='2026.12.27';ISO='2026-12-28'
+D=json.load(open('data.json'));DATE='2026.12.27';ISO='2026-12-29'
 E=html.escape;J=''.join
 TT=[dict(a=t['a'],n=t['n'],g=t['g'],x=t['x']) for t in c.NEWTT+D['TT']]
 TX={t['a']:t['x'] for t in TT}
@@ -159,7 +159,7 @@ P['about']=('運営と記事の約束',f'{NAME}の運営会社、読んでほし
 P['contact']=('相談と問い合わせ','集客の相談、取材、協賛、記事のまちがいの連絡を受けつけています。',f'''<div class="band" style="padding-top:0"><div class="in">{crumb('相談と問い合わせ')}<h1>うちなら何から？を相談する</h1><p class="lead">頼むことが決まっていなくても大丈夫です。相談には{OP}がお答えします。ご提案とお見積もりまでは無料です。</p><div class="g3" style="margin-top:28px"><section class="tp"><h3 style="font-size:21px">フォームで相談する</h3><p>MICHINARIの相談ページに進みます。取材、協賛、記事のまちがいの連絡もここで受けます。</p><p style="margin-top:auto"><a class="btn go" href="{OPU}contact/">相談ページへ</a></p></section><section class="tp"><h3 style="font-size:21px">LINEで相談する</h3><p>短い質問だけでも大丈夫です。</p><p style="margin-top:auto"><a class="btn go" href="{LINE}">LINEを開く</a></p></section><section class="tp" lang="en"><h3 style="font-size:21px">Talk to us in English</h3><p>For companies planning to sell in Japan.</p><p style="margin-top:auto"><a class="btn go" href="{OPU}en/contact/">Contact MICHINARI</a></p></section></div><h2 style="margin-top:52px">先に書いておくと早いこと</h2><ul style="padding-left:1.4em;margin-top:12px"><li>今、いちばん困っていること（<a href="@check">60秒診断</a>の結果でも大丈夫です）</li><li>問い合わせや注文が、月に何件くらいか</li><li>集客をしている人と、使える時間</li></ul></div></div>''','contact','ja')
 # ---- 記事ページ
 def toc(hs,en,t=''): return f'<nav class="toc" aria-label="{"Contents" if en else "目次"}{t}"><b>{"Contents" if en else "目次"}</b>{J(f"""<a href="#{i}" data-go="{i}">{h}</a>""" for i,h in hs)}</nav>'
-LD={}
+LD={};UP={k:'2026.12.29' for k in ('ai-search','estimate-followup','fdm-fde')}  # あとから直した記事の更新日
 def ahead(i,en,k,h,ds,dt):
     a=AI[i[3:] if en else i]
     return f'<header class="ah"><p class="fo"><span class="ch">{k}</span></p><h1>{h}</h1><div class="dt">{by(en)}<div>{dt}</div></div>{ea(a)}<p class="ds">{ds}</p></header>'
@@ -186,8 +186,8 @@ def art(i,h,desc,body,a=None):
     if i in FG.NG: hs.append((f'{i}-ng','よくある失敗と、避け方'));ng=f'<h2 id="{i}-ng">よくある失敗と、避け方</h2><div class="ng">'+J(f'<div><p><b>失敗</b>{x}</p><p><b>避け方</b>{y}</p></div>' for x,y in FG.NG[i])+'</div>'
     fid=f'{i}-faq';hs.append((fid,'よくある質問'));d=DOC[a['mid']]
     rel=sorted([x for x in A if x['id']!=i],key=lambda x:-(2*(x['p']==a['p'])+3*(x['g']==a['g'])))[:4]
-    LD[i]=[{"@context":"https://schema.org","@type":"Article","headline":h,"description":desc,"dateModified":a.get("dt",DATE).replace(".","-"),"author":{"@type":"Organization","name":OP,"url":OPU},"publisher":{"@type":"Organization","name":OP}},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q_,"acceptedAnswer":{"@type":"Answer","text":t}} for q_,t in a['faq']]}]
-    return f'''<div class="ar"><div class="ahw"><div class="in">{ahead(i,0,c.P[a['p']],h,a['d'],f'<span>{a.get("dt",DATE)} 更新</span><span class="ch">{a["k"]}</span>')}</div></div><div class="in artg"><article class="body {a['p']}">{ans}
+    LD[i]=[{"@context":"https://schema.org","@type":"Article","headline":h,"description":desc,"dateModified":UP.get(i,a.get("dt",DATE)).replace(".","-"),"author":{"@type":"Organization","name":OP,"url":OPU},"publisher":{"@type":"Organization","name":OP}},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q_,"acceptedAnswer":{"@type":"Answer","text":t}} for q_,t in a['faq']]}]
+    return f'''<div class="ar"><div class="ahw"><div class="in">{ahead(i,0,c.P[a['p']],h,a['d'],f'<span>{UP.get(i,a.get("dt",DATE))} 更新</span><span class="ch">{a["k"]}</span>')}</div></div><div class="in artg"><article class="body {a['p']}">{ans}
 <div class="pk"><b>こんな悩みに答えます</b>{J(f'<div><i>{ic("p")}</i><span>{x}</span><b>{y}</b></div>' for x,y in a['pick'])}</div><div class="lr"><b>この記事で分かること</b><ul>{J(f'<li>{x}</li>' for x in a['learn'])}</ul></div>{toc(hs,0)}{rest}{ng}
 <div class="keep"><div><b>小さく試す</b>{a['tr']}</div><div><b>社内に残す</b>{a['ke']}</div></div><h2 id="{fid}">よくある質問</h2><div class="fq">{J(f'<details{" open" if n==0 else ""}><summary>{x}</summary><p>{y}</p></details>' for n,(x,y) in enumerate(a['faq']))}</div>{src}
 <div class="fb">{ex(d,'資料')}<div><h3>うちなら何から始める？</h3><p>記事の内容を自社に当てはめて、最初の1つを一緒に決めます。相談は無料です。</p><p class="row" style="margin:0"><a class="btn go" href="@contact">無料で相談する</a><a class="btn ol" href="{OPU}{d['u']}">先に資料を読む</a></p></div></div>

@@ -2377,3 +2377,19 @@ AIを使う方針を決めた会社は、約7割まで増えた|About 70% of com
 答えられる|Can answer
 答えられない|Cannot answer
 人|People
+FDEとは？FDMとのちがいと、どちらに頼むかの決め方|What is an FDE? How it differs from an FDM, and which to hire
+ChatGPTに自社が出てこないときの確かめ方と、最初に直す4つのこと|Does AI search recommend you when people ask in Japanese?
+当日、3日後、10日後のメールの文例つき|Includes three emails you can copy, for the first day, day 3 and day 10
+見積もりの返事が来ないとき、催促のメールはいつ、何を送る？|No reply to your quote? When to send a follow-up email, and what to say
+比較表と、3つの質問つき|With a comparison table of the work and three questions to decide
+2026.12.29 更新|Updated 29 December 2026
+見積もりの返事が来ないのは、断られたからとは限らない|No reply to a quote doesn’t always mean no
+催促のメールを送る日は、当日、3日後、10日後|Send follow-up emails on the first day, day 3 and day 10
+そのまま使えるメールの文例|Email examples you can copy
+＞ 見積もりの返事が来ないとき、催促のメールはいつ、何を送る？|> No reply to your quote? When to send a follow-up email, and what to say
+FDEは、相手の会社の現場に入り、その場で使えるシステムをつくる技術者です。FDMは同じように現場に入り、集客と営業の仕事を進めます。足りないのが判断ならFDM、開発ならFDEに頼みます。|An FDE is an engineer who goes inside a client’s company and builds systems it can use on the spot. An FDM goes inside in the same way, but handles marketing and sales work. If you lack judgment, hire an FDM. If you lack development, hire an FDE.
+FDEとは？意味と、生まれた会社|What is an FDE? The meaning, and where it began
+FDMとは？FDEをマーケティングに広げた仕事|What is an FDM? The FDE idea applied to marketing
+FDEとFDMのちがい|How FDE and FDM differ
+FDMはForward Deployed Marketerの略です。FDEの働き方をマーケティングに広げた呼び名で、まだ新しく、決まった定義はありません。|FDM stands for Forward Deployed Marketer. The name extends the FDE way of working to marketing. It is still new and has no fixed definition.
+＞ FDEとは？FDMとのちがいと、どちらに頼むかの決め方|> What is an FDE? How it differs from an FDM, and which to hire
