@@ -3414,3 +3414,517 @@ Visa、Mastercard、American Expressなどのカードです。JCBは、円か�
 ふだんの投稿で反応がよかったものを選びます。リンク先と内容が合っているかも確かめます。|Choose ordinary posts that got a good response. Also check that the link matches what the post says.
 ＞ X広告の設定方法。公開するまでの6つの手順|> How to set up X ads: 6 steps to going live
 問い合わせの数|Number of enquiries
+オンラインマーケティングとは？オフラインとのちがいと、つなげ方|What is online marketing? How it differs from offline, and how to connect the two
+ひな形をすべて見る（32点）|See all templates (32)
+〔オンラインマーケティング/どうつなげる？〕|〔Online marketing/How do you connect it?〕
+お客さまの5つの段階で方法を選ぶ表つき|With a table for choosing methods by the customer's 5 stages
+〔AI検索対策とは？/GEOとLLMO〕|〔What is AI search optimisation?/GEO and LLMO〕
+AI検索対策（GEO・LLMO）とは？検索対策とのちがいと、最初にすること|What is AI search optimisation (GEO, LLMO)? How it differs from SEO, and what to do first
+やることと、いらないことの表つき|With a table of what to do and what you can skip
+〔TikTok Shopとは？/手数料と始め方〕|〔What is TikTok Shop?/Fees and how to start〕
+TikTok Shopとは？手数料、出店の条件、始め方|What is TikTok Shop in Japan? Fees, seller requirements and how to start
+手元に残る金額の計算と、準備の表つき|With a calculation of what you keep, and a preparation sheet
+〔インフルエンサー/マーケティングとは？〕|〔What is influencer/marketing?〕
+インフルエンサーマーケティングとは？進め方、費用、PR表示の決まり|What is influencer marketing? Steps, costs and Japan's rules on "PR" labels
+4つの頼み方の比べ方つき|With a comparison of 4 ways to hire
+お客さまの段階と、方法を書く1枚|One page for customer stages and methods
+【お客さま】⏎・どんな人、どんな会社：⏎⏎【段階ごとの方法】⏎・知る：⏎・調べる：⏎・比べる：⏎・決める：⏎・また来る：⏎⏎【今、いちばん止まっている段階】⏎・段階：⏎・そう思う理由（数字か、お客さまの言葉）：⏎⏎【今月、直すこと（1つだけ）】⏎・すること：⏎・担当と、いつまでに：|[Customer]⏎・What kind of person or company:⏎⏎[Method for each stage]⏎・Find out:⏎・Look into:⏎・Compare:⏎・Decide:⏎・Come back:⏎⏎[The stage where most people stop now]⏎・Stage:⏎・Why we think so (a number, or a customer's words):⏎⏎[What to fix this month (one thing only)]⏎・Task:⏎・Who, and by when:
+TikTok Shop 準備の表|TikTok Shop preparation sheet
+【商品】⏎・最初に売る1品：⏎・売値：　　　円⏎・仕入れと送料：　　　円⏎・販売手数料（売値の　　％）：　　　円⏎・紹介する人への報酬（売値の　　％）：　　　円⏎・手元に残る金額：　　　円⏎⏎【用意するもの】⏎・登記の書類か、印鑑証明書（会社の場合）：⏎・代表者の身分証：⏎・主な担当者の住所が分かる書類：⏎・店の名前と、問い合わせの電話番号：⏎⏎【決めること】⏎・動画を撮る人と、月の本数：⏎・注文を送る人と、送るまでの日数：⏎・返品と質問に答える人：⏎・続けるかを決める日：|[Product]⏎・First item to sell:⏎・Price: ___ yen⏎・Purchase cost and shipping: ___ yen⏎・Sales fee (___% of price): ___ yen⏎・Reward for people who promote it (___% of price): ___ yen⏎・What you keep: ___ yen⏎⏎[What you need]⏎・Company registration certificate or seal certificate (for companies):⏎・ID of the representative:⏎・Proof of address of the main contact:⏎・Shop name and customer service phone number:⏎⏎[What to decide]⏎・Who films, and how many videos a month:⏎・Who ships orders, and within how many days:⏎・Who answers returns and questions:⏎・Date to decide whether to continue:
+オンラインマーケティングとは、サイト、検索、SNS、メール、ネット広告など、インターネットの上で集客する仕事です。チラシや展示会などのオフラインと分けずに、お客さまが「知る」から「また来る」までの流れでつなげると、効果が出やすくなります。|Online marketing is the work of attracting customers on the internet: your website, search, social media, email and online ads. It works better when you do not separate it from offline methods such as flyers and trade shows, but connect both along the customer's path from "find out" to "come back".
+紹介とチラシだけで集客している|We rely only on referrals and flyers
+チラシの行き先になるページをつくる|Make a page for the flyer to lead to
+SNSもサイトもあるが、問い合わせがない|We have social media and a website, but no enquiries
+比べる段階の情報を足す|Add information for the compare stage
+方法が多くて選べない|There are too many methods to choose from
+お客さまが止まる段階を1つ直す|Fix the one stage where customers stop
+オンラインとオフラインのちがい|How online and offline differ
+お客さまの段階に合う方法の選び方|How to choose methods that fit each customer stage
+チラシや展示会とのつなげ方|How to connect with flyers and trade shows
+オンラインマーケティングで減らせる困りごと|Problems online marketing can reduce
+方法は、お客さまの段階で選ぶ|Choose methods by the customer's stage
+SNSや動画は、買うきっかけになっている|Social media and video prompt people to buy
+オフラインとつなげる4つの方法|4 ways to connect with offline
+合う会社と、先にほかを整える会社|Good fit, and what to sort out first
+費用は、つくるお金と続けるお金に分ける|Split costs into making and continuing
+始め方は、いちばん止まっている段階を1つ直すこと|To start, fix the one stage where most people stop
+FDMと進める場合|If you work with an FDM
+よくある原因|Common cause
+オンラインでできること|What online can do
+新しいお客さまが増えない|New customers are not increasing
+紹介だけに頼っている|Relying only on referrals
+検索とSNSで、はじめての人に見つけてもらう|Let new people find you through search and social media
+サイトを見ても連絡が来ない|People see the site but do not contact us
+値段や事例がなく、比べられない|No prices or case studies, so they cannot compare
+比べる材料をページに足す|Add material for comparing to the page
+一度きりで終わる|They buy once and never return
+買ったあとの連絡がない|No contact after the purchase
+LINEやメールで、次のきっかけを送る|Send the next prompt by LINE or email
+オフライン|Offline
+サイト、検索、SNS、メール、ネット広告|Website, search, social media, email, online ads
+チラシ、看板、展示会、店、電話|Flyers, signs, trade shows, shops, phone
+遠くの人に届く。結果を数えやすい|Reaches people far away. Results are easy to count
+会って信用してもらう。近所の人に届く|Builds trust face to face. Reaches people nearby
+苦手なこと|Weak at
+顔が見えず、信用されるまで時間がいる|No face to see, so trust takes time
+数えにくく、直すのに日数がかかる|Hard to count, and slow to change
+どちらがよいかではなく、得意なことがちがいます。言葉の広さのちがいは、|Neither is better; they are good at different things. For how broad each term is, see_
+デジタルマーケティングとは|What is digital marketing?
+で説明しています。|.
+方法は、お客さまが止まっている段階で選ぶ|Choose methods by the stage where customers stop
+知る|Find out
+SNS、動画|Social media, video
+検索、AI|Search, AI
+事例、料金|Cases, prices
+相談、返信|Advice, replies
+また来る|Come back
+LINE、メール|LINE, email
+5つのうち、いちばん止まっている段階を1つ直す|Of the 5 stages, fix the one where most people stop
+「流行っているから」で選ぶと、続きません。お客さまがどこで止まっているかを見て、その段階の方法を1つ選びます。|If you choose something because it is popular, it will not last. See where customers stop, and choose one method for that stage.
+段階|Stage
+お客さまの気持ち|What the customer thinks
+合う方法|Methods that fit
+こんな商品があるんだ|"I didn't know this existed"
+SNSの投稿、動画、SNS広告、チラシ|Social posts, video, social ads, flyers
+どう選べばいいのだろう|"How should I choose?"
+検索に出る記事、AI検索、検索広告|Articles that show in search, AI search, search ads
+ほかの会社と何がちがう？|"How are they different from others?"
+料金の目安、導入事例、口コミ|Price guide, case studies, reviews
+頼んで失敗しないかな|"What if I regret it?"
+電話、相談の予約、返信の早さ|Phone, booking a consultation, fast replies
+次もここでいいかな|"Shall I use them again?"
+LINE、メール、お礼の連絡|LINE, email, a thank-you message
+10代と20代では、半分以上がSNSをきっかけに買っている|More than half of people in their teens and 20s bought because of social media
+10代と20代|Teens and 20s
+全体|Everyone
+50代以上|50 and over
+売りたい相手の年代で、SNSを使うかを決める|Use your buyers' age group to decide on social media
+この1年に、SNSの投稿がきっかけで買った人の割合。シード「SNSと動画の利用実態調査2026」から作成。|Share of people who bought something in the past year because of a social post. Based on Seed's 2026 survey of social media and video use in Japan.
+2026年10月から11月の調査では、この1年にSNSの投稿がきっかけで買いものをした人は44.4％でした。10代と20代では57.7％、50代以上でも31.6％です。|In a survey in Japan from October to November 2026, 44.4% had bought something in the past year because of a social post. It was 57.7% for teens and 20s, and 31.6% even for people aged 50 and over.
+SNSと動画の利用実態調査2026（ECのミカタ）|Survey of social media and video use 2026 (EC no Mikata, Japanese)
+ただし、きっかけになった場所と、買った場所は同じとは限りません。見たあとに検索されることも考えて、サイトと地図の情報を先に直します。|The place that prompted them is not always the place where they bought. People may search after seeing you, so fix your site and map information first.
+会って話したことを、オンラインで続ける|Continue face-to-face talks online
+展示会で話す|Talk at a trade show
+困りごとを書く|Note the problem
+メールで送る|Send an email
+話に合う資料|Material that fits the talk
+サイトで比べる|Compare on the site
+事例と料金|Cases and prices
+会って決める|Meet and decide
+電話か訪問|By phone or a visit
+展示会の前に、翌日に送るメールをつくっておく|Before the show, write the email you will send the next day
+つなげ方|How to connect
+数えるもの|What to count
+専用のページに進むQRコードを入れる|Add a QR code that leads to a dedicated page
+そのページを見た人の数|People who viewed that page
+当日か翌日に、話した内容に合う資料をメールで送る|On the same or next day, email material that fits what you talked about
+返信と商談の数|Replies and sales meetings
+店|Shop
+会計のときに、LINEの登録を案内する|Invite people to add you on LINE at checkout
+登録した人と、また来た人の数|People who added you, and people who came back
+電話|Phone
+「何で知りましたか」と聞いて書く|Ask "How did you hear about us?" and write it down
+知った場所ごとの件数|Number for each source
+合う|Good fit
+お客さまの探し方|How customers search
+スマホやパソコンで調べてから決める|They look things up on a phone or computer before deciding
+決まった数社とだけ取引している|We deal only with a few fixed companies
+その日か翌日に返せる|We can reply the same or next day
+返信に3日以上かかる|Replies take 3 days or more
+担当|Person in charge
+週に2時間を使える人がいる|Someone can spend 2 hours a week
+だれも決まっていない|Nobody is assigned
+つくるお金：サイト、写真、動画。最初にまとめてかかる|Making: website, photos, video. Paid mostly at the start
+届けるお金：広告費。1日の予算で止められる|Reaching: ad spend. A daily budget lets you stop
+続けるお金：更新と返信をする人の時間。いちばん忘れやすい|Continuing: the time of the people who update and reply. The easiest to forget
+広告費だけを決めると、更新と返信が止まります。人の時間も、時給で計算して入れます。|If you decide only on ad spend, updates and replies stop. Include people's time as an hourly cost.
+流れを書く|Write down the path
+下の1枚に、5つの段階で今していることを書きます。|On the page below, write what you do now at each of the 5 stages.
+止まっている所を探す|Find where people stop
+何もない段階か、数がいちばん減る段階に印をつけます。|Mark the stage with nothing in it, or where the number drops most.
+30日で終わる大きさにします。|Keep it small enough to finish in 30 days.
+数えて、次を決める|Count, then decide the next step
+前の月と同じ数え方で比べます。|Count the same way as last month and compare.
+5つの段階のどこで止まっているかを、社内の人と一緒に数えるところから始めます。広告、サイト、返信の担当がばらばらな会社では、つなぐ役を受け持ちます。 FDMは、会社の中に入り、やり方を一緒につくって引き渡す仕事です。くわしくは|We start by counting, together with your staff, where in the 5 stages people stop. In companies where ads, the website and replies are handled by different people, an FDM takes the role that connects them. An FDM joins your company, builds the way of working with you and hands it over. For details, see_
+にあります。作業だけを安く頼みたい会社には、合いません。|. It does not suit companies that only want tasks done cheaply.
+次は、お金をかけて試す方法として|Next, as a paid method to try, read_
+Google広告とは|What are Google Ads?
+を読むと、比べやすくなります。|_to make comparing easier.
+はやっている方法から始める|Starting with whatever is popular
+止まっている段階を先に見つける|First find the stage where people stop
+チラシにトップページのURLだけをのせる|Putting only the home page URL on a flyer
+チラシの内容に合うページへ進める|Lead to a page that matches the flyer
+方法ごとに担当が別で、話さない|Different people run each method and never talk
+月に1回、1枚の表を一緒に見る|Look at one table together once a month
+問い合わせのお客さまに「何で知りましたか」と聞く。|Ask people who enquire, "How did you hear about us?"
+お客さまの段階と、使う方法を書いた1枚。|One page listing customer stages and the methods you use.
+デジタルマーケティングとは、ちがうものですか？|Is it different from digital marketing?
+重なる部分が多い言葉です。デジタルは、店のデータやアプリまで含む広い言葉として使われます。オンラインは、インターネットでつながっている場所での集客を指します。社内では、どちらかにそろえれば十分です。|The two overlap a lot. "Digital" is used as a broad word that includes store data and apps. "Online" means attracting customers where people are connected to the internet. Inside your company, pick one word and use it.
+オフラインはやめてもいいですか？|Can we stop offline work?
+今のお客さまがチラシや紹介で来ているなら、続けます。やめる前に、何で知ったかを1か月聞いて、数えてから決めます。|If customers now come from flyers or referrals, keep going. Before you stop, ask for a month how people heard about you, count, and then decide.
+何人くらいの担当がいりますか？|How many people do we need?
+最初は1人で、週に2時間からでも始められます。その代わり、方法は1つにしぼります。|You can start with one person and 2 hours a week. In return, keep to one method.
+＞ オンラインマーケティングとは？オフラインとのちがいと、つなげ方|> What is online marketing? How it differs from offline, and how to connect the two
+AI検索対策とは、ChatGPTやGoogleのAIの答えに、自社の情報が正しく使われるようにする仕事です。GEOやLLMOとも呼ばれます。Googleは「AI検索のための対策も、検索対策（SEO）と同じ」と説明しています。特別なファイルより、検索に出る状態と、自社にしか書けない中身を先に整えます。|AI search optimisation is the work of getting your information used correctly in answers from ChatGPT and Google's AI. It is also called GEO or LLMO. Google explains that optimising for AI search is still SEO. Before any special files, make sure you can appear in search and have content only you can write.
+AI検索対策の営業を受けた|Someone tried to sell us AI search optimisation
+「いらないこと」の表と見比べる|Check it against the "you can skip" table
+AIに自社が出てこない|AI does not mention us
+まず、同じ質問で3回確かめる|First, ask the same question 3 times
+検索対策もまだしていない|We have not done SEO yet
+普通の検索対策から始める|Start with ordinary SEO
+GEOとLLMOという言葉の意味|What GEO and LLMO mean
+GoogleとChatGPTに出るための条件|What it takes to appear in Google and ChatGPT
+やらなくてよいことの見分け方|How to tell what you can skip
+AIで調べる人が、半分をこえた|More than half of people now search with AI
+どんな困りごとに効くのか|Which problems does it help?
+GEO、LLMO、AEO、SEOのちがい|GEO, LLMO, AEO and SEO compared
+AIの答えに使われるまでの流れ|How a page gets used in an AI answer
+することと、いらないこと|What to do, and what you can skip
+費用の考え方|How to think about costs
+始め方は、4週間で1周|Start with one 4-week round
+結果は、来た人の数で見る|Judge by how many people come
+検索に生成AIを使う人は、60代でも約4割|Even among people in their 60s, about 40% search with generative AI
+お客さまの年代に合わせて、AIでの見え方も確かめる|Check how AI describes you, based on your customers' age
+サイバーエージェント「生成AIのユーザー利用実態調査」（2026年8月）から作成。|Based on CyberAgent's survey of generative AI users in Japan (August 2026).
+2026年8月の調査では、検索に生成AIを使う人は52.3％でした。10代は80.6％、60代でも39.6％です。検索エンジンを使う人は86.9％なので、検索がなくなったわけではありません。両方で見つけてもらう必要があります。|In an August 2026 survey in Japan, 52.3% used generative AI to search. It was 80.6% for teens and 39.6% even for people in their 60s. Search engines were used by 86.9%, so search has not gone away. You need to be found in both.
+生成AIのユーザー利用実態調査（Web担当者Forum）|Survey of generative AI users (Web Tantosha Forum, Japanese)
+AIに聞いても、自社が出ない|We ask AI, but we do not come up
+自社のことが書かれたページが少ない|Few pages say anything about you
+だれに何をする会社かを、文章で書く|Write in sentences who you serve and what you do
+AIの答えの中身が古い|The AI answer is out of date
+サイトの情報が古い|Your site is out of date
+料金、住所、サービスを直し、更新日を書く|Correct prices, address and services, and show the update date
+検索から来る人が減った|Fewer people come from search
+答えを読んで、終わってしまう|They read the answer and stop there
+事例や比べ方など、くわしく見たくなる中身を足す|Add content people want to see in full, such as cases and comparisons
+検索の結果に出るようにする|Appear in search results
+役に立つページをつくり、検索に登録される状態にする|Make useful pages and get them indexed
+生成AIの答えに使われるようにする|Be used in generative AI answers
+SEOに加え、事実や事例をはっきり書く|On top of SEO, state facts and cases clearly
+ChatGPTなどのAIに正しく伝わるようにする|Be understood correctly by AI such as ChatGPT
+GEOとほぼ同じ意味で使われる|Used with almost the same meaning as GEO
+質問への答えとして選ばれるようにする|Be chosen as the answer to a question
+質問の形の見出しに、最初の1文で答える|Use question headings and answer in the first sentence
+呼び名は会社によってちがい、決まった定義はありません。Googleは、AEOもGEOも検索対策の一部として扱うと説明しています。|Companies use these names differently, and there is no fixed definition. Google says it treats both AEO and GEO as part of SEO.
+Google検索の生成AI機能のためのガイド（Google、英語）|Guide to generative AI features in Google Search (Google)
+AIは、検索して読んだページから答えをつくる|AI builds its answer from pages it searches and reads
+質問される|Someone asks
+お客さまの言葉|In the customer's words
+検索する|It searches
+関係する言葉で何度も|Many times, with related words
+ページを読む|It reads pages
+登録されたものだけ|Only indexed pages
+答える|It answers
+もとのページも出る|Source pages are shown too
+まず、自社のページが検索に登録されているかを見る|First, check that your pages are indexed
+Google検索のAIのしくみを、簡単にした図です。|A simplified picture of how AI in Google Search works.
+GoogleのAIは、質問に関係する言葉でいくつも検索し、見つけたページを読んで答えをつくります。つまり、検索に登録されていないページは使われません。|Google's AI runs several searches with words related to the question, then reads the pages it finds and builds an answer. In other words, a page that is not in the search index is not used.
+ChatGPTの検索では、OAI-SearchBotという名前のロボットがページを読みます。答えの中で要約や引用に使われるには、サイトの設定（robots.txt）でこのロボットを止めていないことが必要です。学習に使うGPTBotとは別なので、学習だけを断ることもできます。|For ChatGPT search, a robot called OAI-SearchBot reads pages. To be summarised or quoted in answers, your site settings (robots.txt) must not block it. It is separate from GPTBot, which is used for training, so you can refuse training alone.
+サイト運営者向けのよくある質問（OpenAI）|FAQ for publishers and developers (OpenAI)
+特別な設定より、自社にしか書けない中身|Content only you can write beats special settings
+いらないこと|You can skip
+ほかの記事の言いかえ|Rewording other articles
+自社の事例と数字|Your own cases and numbers
+書き方|Writing
+AI向けに細かく切る|Chopping text up for AI
+人が読みやすい段落|Paragraphs people find easy to read
+設定|Settings
+Googleのための llms.txt|llms.txt for Google
+検索に登録される|Getting indexed
+今週、お客さまによく聞かれる質問を1つ書く|This week, write down one question customers often ask
+自社の事例、数字、失敗など、自社にしか書けないこと|What only you can write: your cases, numbers and failures
+ほかのサイトにある説明を、言いかえただけの記事|Articles that only reword what other sites say
+人が読みやすい見出しと段落|Headings and paragraphs people find easy to read
+AI向けに、文を細かく切ること|Chopping sentences into small pieces for AI
+検索に登録される状態、正しい会社情報|Being indexed, and correct company information
+Googleのための llms.txt や、AI専用の特別な印|llms.txt for Google, or special tags just for AI
+評判|Reputation
+お客さまの本当の声|Real words from customers
+お金で増やした、中身のない紹介|Empty mentions bought with money
+「いらないこと」は、Googleの案内をもとにしています。ほかのAIのためにllms.txtを置くことは、止められていません。|The "you can skip" column is based on Google's guidance. Nothing stops you from adding llms.txt for other AI services.
+「おすすめの会社は？」と相談されやすい仕事|Work where people ask, "Which company do you recommend?"
+近所の人が、地図だけを見て来る店|A shop that neighbours find only on the map
+サービスごとのページがある|There is a page for each service
+トップページしかない|There is only a home page
+材料|Material
+事例や、よく聞かれる質問がたまっている|You have collected cases and common questions
+聞かれた質問を記録していない|Questions from customers are not recorded
+近所のお客さまが中心の店は、Googleマップの営業時間と写真を先に直します。|If most of your customers live nearby, fix your opening hours and photos on Google Maps first.
+質問をして記録し、会社情報を直すところまでは、社内の時間だけでできます。頼むときは、「何本のページを、どう直すか」と「何で成果を数えるか」を見積もりに書いてもらいます。順位や表示を約束する契約は、さけます。|Asking questions, recording answers and correcting company information takes only your own staff's time. If you hire someone, have the quote state how many pages will be changed and how, and what will be counted as results. Avoid contracts that promise a ranking or a mention.
+終わりの目安|Done when
+お客さまが聞きそうな質問を5つつくり、AIに聞く|Write 5 questions customers might ask, and ask an AI
+名前が出た回数の表がある|You have a table of how often your name appeared
+会社名、住所、サービス、料金の目安を直す|Correct the company name, address, services and price guide
+サイトとGoogleマップが同じ|The site and Google Maps match
+よく聞かれる質問に答えるページを1つつくる|Make one page that answers a common question
+最初の1文で答えている|The first sentence gives the answer
+ロボットを止めていないか確かめ、検索に登録する|Check that robots are not blocked, and get indexed
+Search Consoleで登録を見た|You saw it indexed in Search Console
+質問のつくり方と記録の表は、|How to write the questions, and the recording table, are explained in_
+ChatGPTに自社が出てこないときの確かめ方|how to check whether AI mentions you
+ChatGPTから来た人のURLには、「utm_source=chatgpt.com」という印が自動でつきます。Googleアナリティクスで、この印から来た人と、問い合わせの数を月に1回見ます。名前が出た回数だけで判断しません。|Links that people follow from ChatGPT automatically carry the tag "utm_source=chatgpt.com". Once a month, look in Google Analytics at the visitors with this tag and how many enquired. Do not judge only by how often your name appears.
+お客さまからの質問を営業の人から集め、自社にしか書けないページにする所を受け持ちます。最後は、社内の人だけで月に1回直せる形にします。 FDMは、会社の中に入り、やり方を一緒につくって引き渡す仕事です。くわしくは|We collect customers' questions from your sales staff and turn them into pages only you could write. In the end, your own staff can update them once a month. An FDM joins your company, builds the way of working with you and hands it over. For details, see_
+llms.txtを置いて終わりにする|Adding llms.txt and stopping there
+サービスと事例のページを先に直す|Fix your service and case pages first
+AIで記事をたくさんつくる|Mass-producing articles with AI
+お客さまの質問に、自社の答えを1つずつ書く|Write your own answer to each customer question, one by one
+1回聞いただけで判断する|Judging after asking once
+日を変えて3回聞き、表に残す|Ask 3 times on different days and keep a table
+お客さまが聞きそうな質問を1つ、AIに聞いてみる。|Ask an AI one question your customers might ask.
+質問と答えの記録、直したページの一覧。|A record of questions and answers, and a list of pages you changed.
+検索対策（SEO）は、もういりませんか？|Do we no longer need SEO?
+いります。Googleは、AIの答えも検索のしくみの上で動いていると説明しています。検索に出る状態にすることが、AI検索対策の土台です。|You still do. Google explains that its AI answers run on top of its search systems. Being able to appear in search is the base of AI search optimisation.
+llms.txtは置いた方がいいですか？|Should we add llms.txt?
+Googleの検索では使われていないと案内されています。置いても悪くはなりませんが、先にページの中身を直します。|Google says its search does not use it. Adding it does no harm, but improve your pages first.
+頼んだら、必ずAIに出るようになりますか？|If we hire someone, will AI definitely mention us?
+約束はできません。どの会社を答えに出すかは、AIの側が決めます。「必ず出ます」と言う会社には、根拠を聞いてください。|Nobody can promise that. The AI decides which companies it mentions. If a company says "you will definitely appear", ask for the basis.
+＞ AI検索対策（GEO・LLMO）とは？検索対策とのちがいと、最初にすること|> What is AI search optimisation (GEO, LLMO)? How it differs from SEO, and what to do first
+TikTok Shopとは、TikTokの動画やライブ配信を見ながら、アプリの中で商品を買えるしくみです。日本では2025年6月30日に始まりました。売れたときに、商品の種類によって7％から12％の販売手数料がかかります。見て良さが伝わる商品を持つ会社に向いています。|TikTok Shop lets people buy products inside the app while watching TikTok videos and live streams. It started in Japan on 30 June 2025. When something sells, a sales fee of 7% to 12% applies, depending on the type of product. It suits companies whose products show their value on sight.
+通販はあるが、知られていない|We sell online, but few people know us
+動画で見せやすい1品から試す|Try one item that is easy to show on video
+手数料が心配|We worry about the fees
+手元に残る金額を先に計算する|First calculate what you keep
+紹介してくれる人に頼む形を考える|Consider having others promote it
+TikTok Shopで買われるしくみ|How people buy on TikTok Shop
+販売手数料と、手元に残る金額|Sales fees, and what you keep
+出店の条件と、始め方の5つの手順|Seller requirements, and 5 steps to start
+買われるまでの流れが短い|The path to buying is short
+TikTok Shopで減らせる困りごと|Problems TikTok Shop can reduce
+販売手数料は、商品の種類で変わる|Sales fees depend on the type of product
+手元に残る金額を、先に計算する|First calculate what you keep
+出店の条件と、いる書類|Seller requirements and documents
+合う会社と、合わない会社|Good fit, and not a good fit
+始め方の5つの手順|5 steps to start
+店の名前を検索しなくても、動画から買える|People can buy from the video without searching for the shop
+ふつうの通販|Ordinary online shop
+見る|See
+動画や投稿を見る|Watch a video or post
+動画や配信を見る|Watch a video or live stream
+店の名前を検索する|Search for the shop name
+動画の商品を押す|Tap the item in the video
+買う|Buy
+サイトで買う|Buy on the website
+アプリの中で買う|Buy inside the app
+今の通販で、どこでやめる人が多いかを見る|See where most people give up in your current online shop
+ふつうの通販では、動画を見た人が店の名前を検索し、サイトを開いて買います。TikTok Shopでは、動画についた商品をそのまま買えるので、途中でやめる人を減らせます。|With an ordinary online shop, people who see a video search for the shop name, open the site and buy. On TikTok Shop they can buy the item attached to the video straight away, so fewer give up on the way.
+売り方|Way to sell
+ショッピング動画|Shopping videos
+おすすめの動画に、商品がついて流れる|Items appear with videos in the For You feed
+はじめての人に知ってもらい、買ってもらう|Reach new people and have them buy
+LIVE配信|LIVE streaming
+配信を見ながら買える|People buy while watching the stream
+質問に答えながら売る|Sell while answering questions
+商品ショーケース|Product showcase
+プロフィールに商品が並ぶ|Items are lined up on your profile
+気に入った人に、ほかの商品も見せる|Show more items to people who like you
+紹介してもらう（アフィリエイト）|Promotion by others (affiliate)
+ほかの人の動画で紹介される|Items are introduced in other people's videos
+自社で動画をたくさんつくれない|When you cannot make many videos yourself
+TikTok Shopを日本で提供開始（TikTok）|TikTok Shop launches in Japan (TikTok, Japanese)
+TikTok Shopでできること|What TikTok Shop can do
+通販サイトに人が来ない|Few people visit the online shop
+商品名で検索されない|Nobody searches for the product name
+おすすめの動画で、まだ知らない人に見せる|Show it to people who do not know it yet, in the For You feed
+動画は見られるが、売れない|Videos get views but do not sell
+買う場所まで遠い|The place to buy is too far away
+動画の中に商品をつける|Attach the item inside the video
+使い方が伝わらない|People do not understand how to use it
+写真と文だけで説明している|It is explained only with photos and text
+使っている様子を15秒で見せる|Show it being used, in 15 seconds
+手数料|Fee
+おもな商品|Main products
+食品・飲料、家電、スマホ、パソコン用品、家具、車・バイク用品|Food and drink, home appliances, phones, computer supplies, furniture, car and motorbike goods
+本、日用雑貨、キッチン用品、布製品、工具|Books, daily goods, kitchenware, textiles, tools
+美容、健康、ベビー用品、アクセサリー、靴、スポーツ、おもちゃ|Beauty, health, baby goods, accessories, shoes, sports, toys
+服、バッグ、ファッション小物、ペット用品|Clothes, bags, fashion accessories, pet goods
+2026年12月7日に更新された公式の表をまとめました。洗剤、粉ミルク、美容家電、犬と猫のえさは7％、ビールやワインは10％など、細かい例外があります。手数料は、送料も入れた支払いの金額にかかります。|This summarises the official table updated on 7 December 2026. There are small exceptions: detergent, infant formula, beauty appliances and dog and cat food are 7%, and beer and wine are 10%. The fee applies to the payment including shipping.
+TikTok Shopの販売手数料（TikTok Shop Academy）|TikTok Shop sales fees (TikTok Shop Academy, Japanese)
+売値の全部が、手元に残るわけではない|You do not keep the whole price
+売値|Price
+販売手数料|Sales fee
+紹介の報酬|Promoter reward
+仕入れと送料|Cost and shipping
+手元に残る|You keep
+3,000円|3,000 yen
+300円|300 yen
+1,500円|1,500 yen
+900円|900 yen
+最初の1品で、手元に残る金額を計算する|Calculate what you keep on your first item
+売値から、販売手数料、紹介する人への報酬、仕入れと送料を引きます。報酬の割合は、店が決めます。手元に残る金額が少なすぎる商品は、売れるほど苦しくなります。|From the price, subtract the sales fee, the reward for people who promote it, and your purchase cost and shipping. The shop sets the reward rate. If too little is left, the more you sell, the harder it gets.
+会社で登録|Register as a company
+個人で登録|Register as an individual
+国税庁に登録されている会社|A company registered with Japan's National Tax Agency
+18歳以上で、日本の国籍か、日本に住んでいて有効な身分証がある人|Aged 18 or over, and a Japanese citizen or a resident of Japan with valid ID
+店の数|Number of shops
+5つまで|Up to 5
+書類|Documents
+登記の書類か印鑑証明書、代表者の身分証、主な担当者の住所が分かる書類|Company registration or seal certificate, ID of the representative, and proof of address of the main contact
+身分証、住所が分かる書類|ID and proof of address
+書類は、期限が切れていないものを、PDFか画像で出します。1つ5MBより小さくします。登録の名前と住所は、書類と同じにします。|Submit documents that have not expired, as PDF or image files smaller than 5 MB each. The name and address you register must match the documents.
+セラーの登録方法（TikTok Shop Academy、英語）|Seller registration (TikTok Shop Academy)
+たばこ、医薬品、医療機器、やせるための商品、SIMカードなど、売れないものも決まっています。中古品は、招待された店だけと案内されています。商品を仕入れる前に、公式の一覧で確かめます。|Some things cannot be sold, such as tobacco, medicines, medical devices, weight-loss products and SIM cards. Used goods are said to be open only to invited shops. Check the official list before you buy stock.
+禁止商品と対象外商品（TikTok Shop Academy）|Prohibited and excluded products (TikTok Shop Academy)
+使うと変化が見える。数千円で試しやすい|You can see the change when it is used. Easy to try at a few thousand yen
+大きさや条件の相談がいる|Size and conditions must be discussed first
+利益|Profit
+手数料を引いても残る|Something is left after fees
+今の通販でも、ほとんど残らない|Almost nothing is left even in your current online shop
+動画、発送、返信の担当がいる|Someone handles videos, shipping and replies
+注文が増えると、送れなくなる|If orders increase, you cannot ship them
+値段の目安は、このメディアの考えです。|The price guide is this site's own view.
+1品を選び、計算する|Choose one item and calculate
+下の準備の表で、手元に残る金額を出します。|Use the preparation sheet below to work out what you keep.
+店を登録する|Register the shop
+セラーセンター（seller-jp.tiktok.com）で書類を出します。審査は、ふつう1日から5日です。|Submit documents in Seller Center (seller-jp.tiktok.com). Review usually takes 1 to 5 days.
+商品をのせる|List the item
+写真、大きさ、送る日数、返品の決まりを書きます。|Write photos, size, days to ship and the return policy.
+動画を5本出す|Post 5 videos
+使う場面、つくる様子、よくある質問など、見せ方を変えます。|Vary what you show: how it is used, how it is made, common questions.
+30日で見直す|Review after 30 days
+売れた数だけでなく、手元に残った金額と返品の数を見ます。|Look not only at units sold but also at what you kept and how many came back.
+最初の1品と、利益の計算を一緒に決めます。動画、発送、返信の流れをつくり、社内の人が毎週まわせる形にして渡します。 FDMは、会社の中に入り、やり方を一緒につくって引き渡す仕事です。くわしくは|We decide the first item and calculate the profit together. We set up the flow of videos, shipping and replies, and hand it over in a form your staff can run every week. An FDM joins your company, builds the way of working with you and hands it over. For details, see_
+お金を払って動画を広げる方法は、|For how to pay to spread your videos, see_
+TikTok広告とは|What are TikTok ads?
+利益を計算しないで安く売る|Selling cheap without calculating profit
+手数料と報酬を引いて、残る金額を先に見る|First see what is left after the fee and reward
+商品を全部のせてから始める|Listing every product before you start
+動画で見せやすい1品にしぼる|Focus on one item that is easy to show on video
+注文が増えて、発送が遅れる|Orders grow and shipping falls behind
+1日に送れる数を決めて、在庫の数を合わせる|Decide how many you can ship a day, and match your stock number
+売りたい商品を1つ選び、手元に残る金額を計算する。|Choose one item you want to sell and calculate what you keep.
+商品ごとの利益の表と、反応のよかった動画の記録。|A profit table for each item, and a record of videos that got a good response.
+個人でも出店できますか？|Can an individual open a shop?
+18歳以上で、日本の国籍があるか、日本に住んでいて有効な身分証がある人は、個人で登録できます。店は、1人につき1つです。|Yes, if you are 18 or over and are a Japanese citizen, or live in Japan and have valid ID. One shop per person.
+フォロワーがいなくても売れますか？|Can we sell without followers?
+店を出すことと、フォロワーの数は別です。ほかの人に商品を紹介してもらう形もあります。ただし、紹介する人になるには、18歳以上で、フォロワーが1,000人以上必要です。|Opening a shop and having followers are separate things. You can also have other people promote your product. To become a promoter, though, a person must be 18 or over and have at least 1,000 followers.
+自社の通販サイトは、やめてもいいですか？|Can we close our own online shop?
+残します。手数料や決まりは変わることがあります。買ってくれた人がまた来られる場所を、自社でも持ちます。|Keep it. Fees and rules can change. Have a place of your own where buyers can come back.
+＞ TikTok Shopとは？手数料、出店の条件、始め方|> What is TikTok Shop in Japan? Fees, seller requirements and how to start
+インフルエンサーマーケティングとは、SNSで多くの人に読まれている人に、商品や店を紹介してもらう集客の方法です。大事なのはフォロワーの数より、見ている人が自社のお客さまに近いことです。お金を払って頼んだ投稿には、「PR」など広告だと分かる表示を入れてもらいます。|Influencer marketing means having people with many followers on social media introduce your product or shop. What matters is not the number of followers but whether the people watching are close to your customers. Have paid posts carry a label that shows they are ads, such as "PR".
+だれに頼めばよいか分からない|We do not know who to ask
+見ている人の地域と年代で選ぶ|Choose by the area and age of the people watching
+1人に小さく頼んで、数えてから広げる|Start small with one person, count, then expand
+広告っぽくなるのが心配|We worry it will look like an ad
+よくない点も書いてもらう|Let them write the weak points too
+インフルエンサーマーケティングのしくみ|How influencer marketing works
+4つの頼み方と、費用の考え方|4 ways to hire, and how to think about costs
+「PR」と書く決まり|Japan's rule on writing "PR"
+インフルエンサーで減らせる困りごと|Problems influencers can help reduce
+向いている人は、フォロワーの数では決まらない|Follower count does not decide who is right
+頼み方は4つある|There are 4 ways to hire
+「PR」と書くのは、会社の責任|Writing "PR" is the company's responsibility
+正直な投稿の方が、受け入れられやすい|Honest posts are accepted more easily
+進め方の6つの手順|6 steps
+良い商品なのに、知られていない|A good product that nobody knows
+自社の発信が、今のお客さまにしか届いていない|Your posts reach only current customers
+近い興味の人に、使った感想で届ける|Reach people with similar interests through real impressions
+使う場面が伝わらない|People cannot picture using it
+会社の目線の説明になっている|It is explained from the company's point of view
+お客さまと同じ目線で見せてもらう|Have it shown from the customer's point of view
+写真や動画が足りない|Not enough photos or video
+社内で撮る時間がない|No time to shoot in-house
+許可をもらい、サイトや広告でも使う|Get permission and use them on your site and in ads
+見る所|What to look at
+確かめ方|How to check
+見ている人の地域と年代|Area and age of the people watching
+来てほしいお客さまと近い|Close to the customers you want
+本人の画面を見せてもらう|Ask to see their own analytics screen
+ふだんの投稿|Everyday posts
+自社の商品が自然に入る|Your product fits in naturally
+最近の投稿を20本読む|Read 20 recent posts
+コメント|Comments
+質問や会話がある|There are questions and conversations
+同じ絵文字だけが並んでいないか|Check it is not just rows of the same emoji
+広告の投稿の多さ|Share of ad posts
+感想の投稿の方が多い|More personal posts than ads
+「PR」の投稿の数を数える|Count the posts marked "PR"
+20本は、すぐに見られる数として決めた、このメディアの目安です。|Twenty posts is this site's own guide, chosen because it is quick to check.
+頼み方|How to hire
+お金のかかり方|How you pay
+本人に直接頼む|Ask the person directly
+投稿ごとの謝礼と、交通費や商品代|A fee per post, plus travel and products
+近くの人に1人か2人だけ頼みたい|You want one or two people nearby
+間に入る会社に頼む|Go through an agency
+謝礼に、選ぶ費用と進める費用が足される|Fees for choosing people and managing are added
+何人もまとめて頼みたい|You want to hire many people at once
+商品や体験を渡す|Give a product or experience
+商品代と送料|Product and shipping
+使ってみると良さが分かる商品がある|Your product shows its value once used
+売れた分だけ払う|Pay only for what sells
+売上の何％か|A percentage of sales
+通販があり、利益に余裕がある|You sell online and have enough margin
+どの頼み方でも、撮影、交通費、写真をあとで使う費用が別にいるかを、先に聞きます。公開されている料金の例は、|Whichever you choose, first ask whether filming, travel and later use of the photos cost extra. For an example of published fees, see_
+頼む前に決める3つのこと|three things to decide before you hire
+お金を払って頼んだら、必ず「PR」を入れる|If you pay for a post, always include "PR"
+どんな頼み方をしましたか|How did you ask for it?
+お金を払って頼んだ|Paid for it
+「PR」がいる|"PR" needed
+商品を渡し、内容も決めた|Gave a product and set the content
+商品を渡し、内容は自由|Gave a product, content left free
+迷ったら「PR」を入れる|If unsure, add "PR"
+頼んでいない感想|A post you did not ask for
+表示はいらない|No label needed
+依頼文に、「PR」を書く場所まで入れておく|In your request, say exactly where "PR" goes
+広告なのに、広告だと分からない投稿は、2023年10月から法律で禁止されています。対象になるのは、投稿した人ではなく、頼んだ会社です。|Since October 2023, posts that are ads but do not look like ads have been banned by law in Japan. The rule applies to the company that asked for the post, not the person who posted it.
+よい例|Good
+足りない例|Not enough
+「PR」「広告」「〇〇社から商品の提供を受けて投稿しています」|"PR", "Ad", "This post was made with products provided by company X"
+「〇〇社の社員です」だけ|Only "I work for company X"
+投稿の本文の、すぐ見える所|In the post itself, where it is seen at once
+返信の中にだけ書く|Written only in a reply
+動画の間、ずっと見える所|Visible for the whole video
+最初に一瞬だけ出す|Shown only for a moment at the start
+お金を払って個別に頼んだ投稿は、内容を指定していなくても、会社の広告とみなされる可能性が高いとされています。商品を渡すだけのときも、内容を決めたり、今後の仕事につなげたりすると、広告になることがあります。迷ったら「PR」と書いてもらいます。|A post you paid an individual to make is very likely to be treated as your ad, even if you did not dictate the content. If you only give a product, it can still count as an ad when you decide the content or link it to future work. If unsure, have them write "PR".
+ステルスマーケティングに関するQ&amp;A（消費者庁）|Q&amp;A on stealth marketing (Consumer Affairs Agency, Japanese)
+個人に仕事を頼むときは、内容、金額、支払う日を文章で渡し、60日以内に払います。|When you hire an individual, give the work, the amount and the payment date in writing, and pay within 60 days.
+フリーランスとの取引の決まり（経済産業省）|Rules for working with freelancers (METI, Japanese)
+受け入れられるのは、よくない点も書いた投稿|Posts that also mention weak points are the ones people accept
+よくない点も書いてある|Mentions weak points too
+使った様子がくわしい|Describes real use in detail
+ふだんの投稿に合っている|Fits the person's usual posts
+PRの表示がはっきりしている|The PR label is clear
+感想は直さず、値段と期間の間違いだけを直す|Do not edit opinions; correct only wrong prices and dates
+20代から50代の女性500人への調査（2026年3月、システムリサーチ）から作成。いくつでも選べる質問です。|Based on a survey of 500 women in their 20s to 50s in Japan (System Research, March 2026). Multiple answers allowed.
+2026年3月に20代から50代の女性500人に聞いた調査では、広告の投稿を受け入れる条件の1位は「よくない点も書いてある」で、50.0％でした。いやだと感じる理由の1位は「宣伝の色が強すぎる」で、70.5％です。|In a March 2026 survey of 500 women in their 20s to 50s in Japan, the top condition for accepting ad posts was "mentions weak points too", at 50.0%. The top reason for disliking them was "too promotional", at 70.5%.
+PR投稿についての調査（ネットショップ担当者フォーラム）|Survey on PR posts (Netshop Tantosha Forum, Japanese)
+使ってほしい言葉を細かく決めず、「うそを書かない」「値段と期間はまちがえない」の2つを守ってもらいます。|Do not dictate wording in detail. Ask them to keep two rules: write nothing false, and get prices and dates right.
+写真や動画で、使う場面が見える|Photos or video can show it in use
+説明を長く読まないと分からない|You need to read a long explanation to understand it
+受け止める所|Where people land
+予約や購入まで、2回押せば進める|Booking or buying takes 2 taps
+電話でしか受けられず、出られない日が多い|Phone only, and often nobody answers
+考え方|Attitude
+よくない感想も受け止められる|You can accept negative comments
+ほめる言葉だけを書いてほしい|You want only praise
+だれに来てほしいか、どこへ進んでほしいか、何を数えるかを書きます。|Write down who you want, where they should go next, and what you will count.
+地名や商品の種類で検索し、10人を書き出します。|Search by place name and product type, and list 10 people.
+見ている人の地域と年代の画面を送ってもらい、3人にしぼります。|Ask for screens showing the area and age of their audience, and narrow to 3.
+内容、金額、支払う日、PRの表示を文章で渡します。|Give the work, the amount, the payment date and the PR label in writing.
+投稿の日までに、地図、予約、在庫を整えます。|Before the posting day, get your map listing, booking and stock ready.
+1件あたりの費用を出し、次も頼むかを決めます。|Work out the cost per booking and decide whether to hire again.
+数え方と表は、|For how to count, and the table, see_
+投稿が終わったら見る数字と残すもの|what to check and keep after the post
+人を選ぶ条件と、数え方を先に決めます。依頼文とふり返りの表を社内に残し、次からは担当の人だけで頼めるようにします。 FDMは、会社の中に入り、やり方を一緒につくって引き渡す仕事です。くわしくは|We first set the conditions for choosing people and how to count. The request letter and the review table stay in your company, so next time your own staff can hire on their own. An FDM joins your company, builds the way of working with you and hands it over. For details, see_
+フォロワーの多さだけで選ぶ|Choosing only by follower count
+見ている人の地域と年代を先に見る|Look at the area and age of the audience first
+ほめる言葉を指定する|Dictating words of praise
+守る事実だけを伝え、感想は任せる|Give only the facts to respect, and leave the opinion to them
+投稿の日に予約ができない|Bookings do not work on the day of the post
+地図、予約、在庫を前の日までに確かめる|Check map, booking and stock by the day before
+来てほしいお客さまを1文で書く。|Write in one sentence the customer you want to come.
+依頼文、選んだ理由、1件あたりの費用の表。|The request letter, why you chose them, and a table of cost per booking.
+広告と、どちらを先にしますか？|Which comes first, ads or influencers?
+今すぐ探している人に来てほしいなら検索広告、使った感想で知ってほしいならインフルエンサーです。迷ったら、自社の商品が「見て分かる」かで決めます。|If you want people who are searching right now, use search ads. If you want people to learn through real impressions, use influencers. If unsure, ask whether your product is understood on sight.
+会社どうしの商売でも使えますか？|Does it work for selling to companies?
+使えます。ただし、有名な人より、その業界の人が読んでいる専門家や会社の担当者を選びます。|Yes. Instead of a famous person, choose an expert or company specialist whom people in that industry read.
+PRと書くと、売れなくなりませんか？|Won't "PR" hurt sales?
+2026年3月の調査では、広告の投稿を受け入れる条件の1位は「よくない点も書いてある」でした。かくすより、正直に書いてもらう方が大事です。|In a March 2026 survey, the top condition for accepting ad posts was "mentions weak points too". Honest writing matters more than hiding the label.
+＞ インフルエンサーマーケティングとは？進め方、費用、PR表示の決まり|> What is influencer marketing? Steps, costs and Japan's rules on "PR" labels
+写真で知ってもらうならInstagram、地域や仕事の話題ならFacebook|Instagram to be known through photos, Facebook for local and business topics
+短い縦の動画|Short vertical videos
+使っている人の割合|Share of people using it
+会社向けの資料|Material for companies
+地域のお知らせ|Local news
+売りたい相手が、どちらを多く使っているかを見る|See which one your buyers use more
+割合は、総務省の令和7年度の調査から。|Shares are from a 2025 survey by Japan's Ministry of Internal Affairs and Communications.
+FacebookとInstagramのロゴは、Meta Platforms, Inc. の商標です。この記事は、Metaが作成したものでも、承認したものでもありません。|The Facebook and Instagram logos are trademarks of Meta Platforms, Inc. This article was not made or approved by Meta.

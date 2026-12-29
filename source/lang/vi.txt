@@ -3496,3 +3496,517 @@ Visa、Mastercard、American Expressなどのカードです。JCBは、円か�
 ふだんの投稿で反応がよかったものを選びます。リンク先と内容が合っているかも確かめます。|Chọn bài thường ngày có phản hồi tốt. Kiểm tra cả việc trang liên kết có khớp nội dung không.
 ＞ X広告の設定方法。公開するまでの6つの手順|> Cách thiết lập quảng cáo X: 6 bước đến khi chạy
 問い合わせの数|Số yêu cầu
+オンラインマーケティングとは？オフラインとのちがいと、つなげ方|Marketing trực tuyến là gì? Khác gì với ngoại tuyến và cách kết nối
+ひな形をすべて見る（32点）|Xem tất cả mẫu (32)
+〔オンラインマーケティング/どうつなげる？〕|〔Marketing trực tuyến/Kết nối thế nào?〕
+お客さまの5つの段階で方法を選ぶ表つき|Kèm bảng chọn cách làm theo 5 giai đoạn của khách
+〔AI検索対策とは？/GEOとLLMO〕|〔Tối ưu tìm kiếm AI là gì?/GEO và LLMO〕
+AI検索対策（GEO・LLMO）とは？検索対策とのちがいと、最初にすること|Tối ưu tìm kiếm AI (GEO, LLMO) là gì? Khác gì SEO và việc cần làm trước
+やることと、いらないことの表つき|Kèm bảng việc nên làm và việc không cần
+〔TikTok Shopとは？/手数料と始め方〕|〔TikTok Shop là gì?/Phí và cách bắt đầu〕
+TikTok Shopとは？手数料、出店の条件、始め方|TikTok Shop ở Nhật là gì? Phí, điều kiện mở shop và cách bắt đầu
+手元に残る金額の計算と、準備の表つき|Kèm cách tính số tiền còn lại và bảng chuẩn bị
+〔インフルエンサー/マーケティングとは？〕|〔Influencer marketing/là gì?〕
+インフルエンサーマーケティングとは？進め方、費用、PR表示の決まり|Influencer marketing là gì? Cách làm, chi phí và quy định ghi "PR" ở Nhật
+4つの頼み方の比べ方つき|Kèm so sánh 4 cách thuê
+お客さまの段階と、方法を書く1枚|Một trang ghi giai đoạn của khách và cách làm
+【お客さま】⏎・どんな人、どんな会社：⏎⏎【段階ごとの方法】⏎・知る：⏎・調べる：⏎・比べる：⏎・決める：⏎・また来る：⏎⏎【今、いちばん止まっている段階】⏎・段階：⏎・そう思う理由（数字か、お客さまの言葉）：⏎⏎【今月、直すこと（1つだけ）】⏎・すること：⏎・担当と、いつまでに：|[Khách hàng]⏎・Người hoặc công ty như thế nào:⏎⏎[Cách làm cho từng giai đoạn]⏎・Biết đến:⏎・Tìm hiểu:⏎・So sánh:⏎・Quyết định:⏎・Quay lại:⏎⏎[Giai đoạn khách dừng nhiều nhất hiện nay]⏎・Giai đoạn:⏎・Lý do nghĩ vậy (con số hoặc lời của khách):⏎⏎[Việc sửa trong tháng này (chỉ một việc)]⏎・Việc cần làm:⏎・Người phụ trách và hạn:
+TikTok Shop 準備の表|Bảng chuẩn bị TikTok Shop
+【商品】⏎・最初に売る1品：⏎・売値：　　　円⏎・仕入れと送料：　　　円⏎・販売手数料（売値の　　％）：　　　円⏎・紹介する人への報酬（売値の　　％）：　　　円⏎・手元に残る金額：　　　円⏎⏎【用意するもの】⏎・登記の書類か、印鑑証明書（会社の場合）：⏎・代表者の身分証：⏎・主な担当者の住所が分かる書類：⏎・店の名前と、問い合わせの電話番号：⏎⏎【決めること】⏎・動画を撮る人と、月の本数：⏎・注文を送る人と、送るまでの日数：⏎・返品と質問に答える人：⏎・続けるかを決める日：|[Sản phẩm]⏎・Món bán đầu tiên:⏎・Giá bán: ___ yên⏎・Giá nhập và phí gửi: ___ yên⏎・Phí bán hàng (___% giá bán): ___ yên⏎・Thù lao cho người giới thiệu (___% giá bán): ___ yên⏎・Số tiền còn lại: ___ yên⏎⏎[Cần chuẩn bị]⏎・Giấy đăng ký công ty hoặc giấy chứng nhận con dấu (với công ty):⏎・Giấy tờ tùy thân của người đại diện:⏎・Giấy chứng minh địa chỉ của người phụ trách chính:⏎・Tên shop và số điện thoại liên hệ:⏎⏎[Cần quyết định]⏎・Người quay video và số video mỗi tháng:⏎・Người gửi hàng và số ngày gửi:⏎・Người trả lời đổi trả và câu hỏi:⏎・Ngày quyết định có làm tiếp không:
+オンラインマーケティングとは、サイト、検索、SNS、メール、ネット広告など、インターネットの上で集客する仕事です。チラシや展示会などのオフラインと分けずに、お客さまが「知る」から「また来る」までの流れでつなげると、効果が出やすくなります。|Marketing trực tuyến là việc thu hút khách trên internet: trang web, tìm kiếm, mạng xã hội, email, quảng cáo mạng. Đừng tách rời khỏi cách ngoại tuyến như tờ rơi hay triển lãm; hãy nối cả hai theo hành trình của khách từ "biết đến" tới "quay lại" thì sẽ hiệu quả hơn.
+紹介とチラシだけで集客している|Chỉ có khách từ giới thiệu và tờ rơi
+チラシの行き先になるページをつくる|Làm một trang để tờ rơi dẫn tới
+SNSもサイトもあるが、問い合わせがない|Có mạng xã hội và web nhưng không ai liên hệ
+比べる段階の情報を足す|Thêm thông tin cho giai đoạn so sánh
+方法が多くて選べない|Quá nhiều cách, không biết chọn
+お客さまが止まる段階を1つ直す|Sửa một giai đoạn mà khách dừng lại
+オンラインとオフラインのちがい|Khác nhau giữa trực tuyến và ngoại tuyến
+お客さまの段階に合う方法の選び方|Cách chọn việc phù hợp giai đoạn của khách
+チラシや展示会とのつなげ方|Cách kết nối với tờ rơi và triển lãm
+オンラインマーケティングで減らせる困りごと|Những khó khăn marketing trực tuyến giúp giảm
+方法は、お客さまの段階で選ぶ|Chọn cách làm theo giai đoạn của khách
+SNSや動画は、買うきっかけになっている|Mạng xã hội và video khơi gợi việc mua
+オフラインとつなげる4つの方法|4 cách kết nối với ngoại tuyến
+合う会社と、先にほかを整える会社|Công ty phù hợp và công ty nên chuẩn bị trước
+費用は、つくるお金と続けるお金に分ける|Chia chi phí: tiền làm ra và tiền duy trì
+始め方は、いちばん止まっている段階を1つ直すこと|Bắt đầu bằng việc sửa giai đoạn khách dừng nhiều nhất
+FDMと進める場合|Nếu làm cùng FDM
+よくある原因|Nguyên nhân thường gặp
+オンラインでできること|Việc trực tuyến làm được
+新しいお客さまが増えない|Khách mới không tăng
+紹介だけに頼っている|Chỉ dựa vào giới thiệu
+検索とSNSで、はじめての人に見つけてもらう|Để người mới tìm thấy qua tìm kiếm và mạng xã hội
+サイトを見ても連絡が来ない|Khách xem web nhưng không liên hệ
+値段や事例がなく、比べられない|Không có giá hay ví dụ nên không so sánh được
+比べる材料をページに足す|Thêm thông tin để so sánh vào trang
+一度きりで終わる|Mua một lần rồi thôi
+買ったあとの連絡がない|Không liên lạc sau khi mua
+LINEやメールで、次のきっかけを送る|Gửi lời gợi ý tiếp theo qua LINE hoặc email
+オフライン|Ngoại tuyến
+サイト、検索、SNS、メール、ネット広告|Web, tìm kiếm, mạng xã hội, email, quảng cáo mạng
+チラシ、看板、展示会、店、電話|Tờ rơi, biển hiệu, triển lãm, cửa hàng, điện thoại
+遠くの人に届く。結果を数えやすい|Đến được người ở xa. Dễ đếm kết quả
+会って信用してもらう。近所の人に届く|Gặp mặt tạo lòng tin. Đến được người gần
+苦手なこと|Điểm yếu
+顔が見えず、信用されるまで時間がいる|Không thấy mặt nên cần thời gian để tin
+数えにくく、直すのに日数がかかる|Khó đếm và sửa mất nhiều ngày
+どちらがよいかではなく、得意なことがちがいます。言葉の広さのちがいは、|Không phải bên nào tốt hơn, mà mạnh ở việc khác nhau. Về phạm vi của từng từ, xem_
+デジタルマーケティングとは|Marketing số là gì
+で説明しています。|.
+方法は、お客さまが止まっている段階で選ぶ|Chọn cách làm theo giai đoạn khách dừng
+知る|Biết đến
+SNS、動画|Mạng xã hội, video
+検索、AI|Tìm kiếm, AI
+事例、料金|Ví dụ, giá
+相談、返信|Tư vấn, trả lời
+また来る|Quay lại
+LINE、メール|LINE, email
+5つのうち、いちばん止まっている段階を1つ直す|Trong 5 giai đoạn, sửa chỗ khách dừng nhiều nhất
+「流行っているから」で選ぶと、続きません。お客さまがどこで止まっているかを見て、その段階の方法を1つ選びます。|Chọn vì "đang thịnh hành" thì khó duy trì. Hãy xem khách dừng ở đâu rồi chọn một cách cho giai đoạn đó.
+段階|Giai đoạn
+お客さまの気持ち|Khách nghĩ gì
+合う方法|Cách phù hợp
+こんな商品があるんだ|Hóa ra có sản phẩm này
+SNSの投稿、動画、SNS広告、チラシ|Bài đăng, video, quảng cáo mạng xã hội, tờ rơi
+どう選べばいいのだろう|Nên chọn thế nào
+検索に出る記事、AI検索、検索広告|Bài viết hiện khi tìm kiếm, tìm kiếm AI, quảng cáo tìm kiếm
+ほかの会社と何がちがう？|Khác gì công ty khác?
+料金の目安、導入事例、口コミ|Giá tham khảo, ví dụ khách hàng, đánh giá
+頼んで失敗しないかな|Liệu có chọn sai không
+電話、相談の予約、返信の早さ|Điện thoại, đặt lịch tư vấn, trả lời nhanh
+次もここでいいかな|Lần sau có chọn nơi này nữa không
+LINE、メール、お礼の連絡|LINE, email, lời cảm ơn
+10代と20代では、半分以上がSNSをきっかけに買っている|Hơn nửa người tuổi teen và 20 đã mua nhờ mạng xã hội
+10代と20代|Tuổi teen và 20
+全体|Tất cả
+50代以上|Từ 50 tuổi
+売りたい相手の年代で、SNSを使うかを決める|Dựa vào tuổi khách để quyết định dùng mạng xã hội
+この1年に、SNSの投稿がきっかけで買った人の割合。シード「SNSと動画の利用実態調査2026」から作成。|Tỷ lệ người đã mua trong 1 năm qua nhờ bài đăng mạng xã hội. Theo khảo sát 2026 của công ty Seed (Nhật Bản).
+2026年10月から11月の調査では、この1年にSNSの投稿がきっかけで買いものをした人は44.4％でした。10代と20代では57.7％、50代以上でも31.6％です。|Trong khảo sát tại Nhật từ tháng 10 đến 11/2026, 44,4% người đã mua hàng trong 1 năm qua nhờ bài đăng mạng xã hội. Tuổi teen và 20 là 57,7%, từ 50 tuổi trở lên cũng có 31,6%.
+SNSと動画の利用実態調査2026（ECのミカタ）|Khảo sát sử dụng mạng xã hội và video 2026 (EC no Mikata, tiếng Nhật)
+ただし、きっかけになった場所と、買った場所は同じとは限りません。見たあとに検索されることも考えて、サイトと地図の情報を先に直します。|Tuy nhiên, nơi khơi gợi và nơi mua chưa chắc giống nhau. Khách có thể tìm kiếm sau khi xem, nên hãy sửa thông tin web và bản đồ trước.
+会って話したことを、オンラインで続ける|Tiếp nối cuộc gặp bằng kênh trực tuyến
+展示会で話す|Trò chuyện ở triển lãm
+困りごとを書く|Ghi lại khó khăn
+メールで送る|Gửi email
+話に合う資料|Tài liệu hợp nội dung
+サイトで比べる|So sánh trên web
+事例と料金|Ví dụ và giá
+会って決める|Gặp và quyết định
+電話か訪問|Gọi hoặc đến gặp
+展示会の前に、翌日に送るメールをつくっておく|Trước triển lãm, soạn sẵn email gửi ngày hôm sau
+つなげ方|Cách kết nối
+数えるもの|Đếm gì
+専用のページに進むQRコードを入れる|Thêm mã QR dẫn tới trang riêng
+そのページを見た人の数|Số người xem trang đó
+当日か翌日に、話した内容に合う資料をメールで送る|Trong ngày hoặc hôm sau, gửi email tài liệu hợp với nội dung đã nói
+返信と商談の数|Số trả lời và số buổi gặp
+店|Cửa hàng
+会計のときに、LINEの登録を案内する|Mời kết bạn LINE khi thanh toán
+登録した人と、また来た人の数|Số người kết bạn và số người quay lại
+電話|Điện thoại
+「何で知りましたか」と聞いて書く|Hỏi "Anh/chị biết chúng tôi qua đâu?" và ghi lại
+知った場所ごとの件数|Số lượng theo từng nguồn
+合う|Phù hợp
+お客さまの探し方|Khách tìm bằng cách nào
+スマホやパソコンで調べてから決める|Tra trên điện thoại hoặc máy tính rồi mới quyết định
+決まった数社とだけ取引している|Chỉ giao dịch với vài công ty cố định
+その日か翌日に返せる|Trả lời được trong ngày hoặc hôm sau
+返信に3日以上かかる|Trả lời mất hơn 3 ngày
+担当|Người phụ trách
+週に2時間を使える人がいる|Có người dành được 2 giờ mỗi tuần
+だれも決まっていない|Chưa ai được giao
+つくるお金：サイト、写真、動画。最初にまとめてかかる|Tiền làm ra: web, ảnh, video. Tốn nhiều lúc đầu
+届けるお金：広告費。1日の予算で止められる|Tiền quảng bá: phí quảng cáo. Dừng được theo ngân sách ngày
+続けるお金：更新と返信をする人の時間。いちばん忘れやすい|Tiền duy trì: thời gian của người cập nhật và trả lời. Dễ quên nhất
+広告費だけを決めると、更新と返信が止まります。人の時間も、時給で計算して入れます。|Nếu chỉ định phí quảng cáo thì việc cập nhật và trả lời sẽ dừng. Hãy tính cả thời gian của người làm theo giờ.
+流れを書く|Viết hành trình
+下の1枚に、5つの段階で今していることを書きます。|Trên trang dưới đây, ghi việc đang làm ở 5 giai đoạn.
+止まっている所を探す|Tìm chỗ khách dừng
+何もない段階か、数がいちばん減る段階に印をつけます。|Đánh dấu giai đoạn còn trống hoặc nơi số lượng giảm nhiều nhất.
+30日で終わる大きさにします。|Giữ ở mức làm xong trong 30 ngày.
+数えて、次を決める|Đếm rồi quyết định bước tiếp
+前の月と同じ数え方で比べます。|Đếm giống tháng trước rồi so sánh.
+5つの段階のどこで止まっているかを、社内の人と一緒に数えるところから始めます。広告、サイト、返信の担当がばらばらな会社では、つなぐ役を受け持ちます。 FDMは、会社の中に入り、やり方を一緒につくって引き渡す仕事です。くわしくは|Bắt đầu bằng việc cùng nhân viên đếm xem khách dừng ở đâu trong 5 giai đoạn. Ở công ty mà quảng cáo, web và trả lời do nhiều người khác nhau lo, FDM đảm nhận vai trò kết nối. FDM vào trong công ty, cùng xây cách làm rồi bàn giao. Chi tiết xem_
+にあります。作業だけを安く頼みたい会社には、合いません。|. Không hợp với công ty chỉ muốn thuê làm việc vặt giá rẻ.
+次は、お金をかけて試す方法として|Tiếp theo, về cách thử có trả phí, hãy đọc_
+Google広告とは|Quảng cáo Google là gì
+を読むと、比べやすくなります。|_để dễ so sánh hơn.
+はやっている方法から始める|Bắt đầu từ cách đang thịnh hành
+止まっている段階を先に見つける|Tìm giai đoạn khách dừng trước
+チラシにトップページのURLだけをのせる|Tờ rơi chỉ ghi URL trang chủ
+チラシの内容に合うページへ進める|Dẫn tới trang đúng với nội dung tờ rơi
+方法ごとに担当が別で、話さない|Mỗi cách một người lo và không trao đổi
+月に1回、1枚の表を一緒に見る|Mỗi tháng cùng xem một bảng
+問い合わせのお客さまに「何で知りましたか」と聞く。|Hỏi khách liên hệ "Anh/chị biết chúng tôi qua đâu?".
+お客さまの段階と、使う方法を書いた1枚。|Một trang ghi giai đoạn của khách và cách sẽ dùng.
+デジタルマーケティングとは、ちがうものですか？|Có khác marketing số không?
+重なる部分が多い言葉です。デジタルは、店のデータやアプリまで含む広い言葉として使われます。オンラインは、インターネットでつながっている場所での集客を指します。社内では、どちらかにそろえれば十分です。|Hai từ này trùng nhau nhiều. "Số" là từ rộng, gồm cả dữ liệu cửa hàng và ứng dụng. "Trực tuyến" chỉ việc thu hút khách ở nơi có kết nối internet. Trong công ty chỉ cần thống nhất một từ.
+オフラインはやめてもいいですか？|Có thể bỏ cách ngoại tuyến không?
+今のお客さまがチラシや紹介で来ているなら、続けます。やめる前に、何で知ったかを1か月聞いて、数えてから決めます。|Nếu khách hiện nay đến từ tờ rơi hay giới thiệu thì cứ tiếp tục. Trước khi bỏ, hãy hỏi khách biết qua đâu trong 1 tháng, đếm rồi mới quyết định.
+何人くらいの担当がいりますか？|Cần bao nhiêu người phụ trách?
+最初は1人で、週に2時間からでも始められます。その代わり、方法は1つにしぼります。|Ban đầu 1 người, 2 giờ mỗi tuần cũng bắt đầu được. Đổi lại, chỉ chọn một cách.
+＞ オンラインマーケティングとは？オフラインとのちがいと、つなげ方|> Marketing trực tuyến là gì? Khác gì với ngoại tuyến và cách kết nối
+AI検索対策とは、ChatGPTやGoogleのAIの答えに、自社の情報が正しく使われるようにする仕事です。GEOやLLMOとも呼ばれます。Googleは「AI検索のための対策も、検索対策（SEO）と同じ」と説明しています。特別なファイルより、検索に出る状態と、自社にしか書けない中身を先に整えます。|Tối ưu tìm kiếm AI là việc giúp thông tin công ty được dùng đúng trong câu trả lời của ChatGPT và AI của Google. Còn gọi là GEO hay LLMO. Google giải thích rằng tối ưu cho tìm kiếm AI vẫn là SEO. Trước các tệp đặc biệt, hãy lo để trang xuất hiện khi tìm kiếm và có nội dung chỉ công ty bạn viết được.
+AI検索対策の営業を受けた|Có người chào bán dịch vụ tối ưu AI
+「いらないこと」の表と見比べる|Đối chiếu với bảng "không cần"
+AIに自社が出てこない|AI không nhắc đến công ty
+まず、同じ質問で3回確かめる|Trước hết, hỏi cùng câu 3 lần
+検索対策もまだしていない|Chưa làm cả SEO
+普通の検索対策から始める|Bắt đầu từ SEO thông thường
+GEOとLLMOという言葉の意味|Ý nghĩa của GEO và LLMO
+GoogleとChatGPTに出るための条件|Điều kiện để xuất hiện trên Google và ChatGPT
+やらなくてよいことの見分け方|Cách nhận ra việc không cần làm
+AIで調べる人が、半分をこえた|Hơn nửa số người đã tìm bằng AI
+どんな困りごとに効くのか|Giúp được khó khăn nào
+GEO、LLMO、AEO、SEOのちがい|Khác nhau giữa GEO, LLMO, AEO, SEO
+AIの答えに使われるまでの流れ|Trang được dùng trong câu trả lời AI thế nào
+することと、いらないこと|Việc nên làm và việc không cần
+費用の考え方|Cách nghĩ về chi phí
+始め方は、4週間で1周|Bắt đầu với một vòng 4 tuần
+結果は、来た人の数で見る|Xem kết quả bằng số người đến
+検索に生成AIを使う人は、60代でも約4割|Ngay cả tuổi 60, khoảng 40% tìm kiếm bằng AI
+お客さまの年代に合わせて、AIでの見え方も確かめる|Theo độ tuổi khách, kiểm tra cả cách AI nói về bạn
+サイバーエージェント「生成AIのユーザー利用実態調査」（2026年8月）から作成。|Theo khảo sát người dùng AI tạo sinh của CyberAgent (8/2026, Nhật Bản).
+2026年8月の調査では、検索に生成AIを使う人は52.3％でした。10代は80.6％、60代でも39.6％です。検索エンジンを使う人は86.9％なので、検索がなくなったわけではありません。両方で見つけてもらう必要があります。|Trong khảo sát tháng 8/2026 tại Nhật, 52,3% dùng AI tạo sinh để tìm kiếm. Tuổi teen là 80,6%, tuổi 60 cũng 39,6%. Có 86,9% dùng công cụ tìm kiếm, nên tìm kiếm chưa hề mất đi. Bạn cần được tìm thấy ở cả hai.
+生成AIのユーザー利用実態調査（Web担当者Forum）|Khảo sát người dùng AI tạo sinh (Web Tantosha Forum, tiếng Nhật)
+AIに聞いても、自社が出ない|Hỏi AI nhưng không thấy công ty mình
+自社のことが書かれたページが少ない|Ít trang viết về công ty
+だれに何をする会社かを、文章で書く|Viết rõ bằng câu văn công ty làm gì cho ai
+AIの答えの中身が古い|Câu trả lời của AI đã cũ
+サイトの情報が古い|Thông tin trên web đã cũ
+料金、住所、サービスを直し、更新日を書く|Sửa giá, địa chỉ, dịch vụ và ghi ngày cập nhật
+検索から来る人が減った|Ít người đến từ tìm kiếm hơn
+答えを読んで、終わってしまう|Khách đọc câu trả lời rồi thôi
+事例や比べ方など、くわしく見たくなる中身を足す|Thêm nội dung đáng xem kỹ như ví dụ, cách so sánh
+検索の結果に出るようにする|Xuất hiện trong kết quả tìm kiếm
+役に立つページをつくり、検索に登録される状態にする|Làm trang hữu ích và để được lập chỉ mục
+生成AIの答えに使われるようにする|Được dùng trong câu trả lời của AI tạo sinh
+SEOに加え、事実や事例をはっきり書く|Ngoài SEO, viết rõ sự thật và ví dụ
+ChatGPTなどのAIに正しく伝わるようにする|Để AI như ChatGPT hiểu đúng
+GEOとほぼ同じ意味で使われる|Dùng gần như cùng nghĩa với GEO
+質問への答えとして選ばれるようにする|Được chọn làm câu trả lời
+質問の形の見出しに、最初の1文で答える|Đặt tiêu đề dạng câu hỏi, trả lời ngay câu đầu
+呼び名は会社によってちがい、決まった定義はありません。Googleは、AEOもGEOも検索対策の一部として扱うと説明しています。|Mỗi công ty gọi một kiểu, không có định nghĩa cố định. Google cho biết họ coi AEO và GEO là một phần của SEO.
+Google検索の生成AI機能のためのガイド（Google、英語）|Hướng dẫn về tính năng AI tạo sinh trong Google Tìm kiếm (Google, tiếng Anh)
+AIは、検索して読んだページから答えをつくる|AI tạo câu trả lời từ trang nó tìm và đọc
+質問される|Được hỏi
+お客さまの言葉|Lời của khách
+検索する|Tìm kiếm
+関係する言葉で何度も|Nhiều lần, bằng từ liên quan
+ページを読む|Đọc trang
+登録されたものだけ|Chỉ trang đã lập chỉ mục
+答える|Trả lời
+もとのページも出る|Hiện cả trang nguồn
+まず、自社のページが検索に登録されているかを見る|Trước hết, xem trang của bạn đã được lập chỉ mục chưa
+Google検索のAIのしくみを、簡単にした図です。|Hình đơn giản hóa cách AI trong Google Tìm kiếm hoạt động.
+GoogleのAIは、質問に関係する言葉でいくつも検索し、見つけたページを読んで答えをつくります。つまり、検索に登録されていないページは使われません。|AI của Google tìm nhiều lần bằng các từ liên quan đến câu hỏi, đọc trang tìm được rồi tạo câu trả lời. Nghĩa là trang chưa có trong chỉ mục tìm kiếm sẽ không được dùng.
+ChatGPTの検索では、OAI-SearchBotという名前のロボットがページを読みます。答えの中で要約や引用に使われるには、サイトの設定（robots.txt）でこのロボットを止めていないことが必要です。学習に使うGPTBotとは別なので、学習だけを断ることもできます。|Với tìm kiếm của ChatGPT, robot tên OAI-SearchBot đọc trang. Để được tóm tắt hay trích dẫn, cài đặt web (robots.txt) không được chặn robot này. Nó khác GPTBot dùng để huấn luyện, nên bạn có thể chỉ từ chối việc huấn luyện.
+サイト運営者向けのよくある質問（OpenAI）|Câu hỏi thường gặp cho chủ web (OpenAI)
+特別な設定より、自社にしか書けない中身|Nội dung chỉ bạn viết được quan trọng hơn cài đặt đặc biệt
+いらないこと|Không cần
+ほかの記事の言いかえ|Viết lại bài của người khác
+自社の事例と数字|Ví dụ và số liệu của mình
+書き方|Cách viết
+AI向けに細かく切る|Cắt nhỏ cho AI
+人が読みやすい段落|Đoạn văn dễ đọc với người
+設定|Cài đặt
+Googleのための llms.txt|llms.txt cho Google
+検索に登録される|Được lập chỉ mục
+今週、お客さまによく聞かれる質問を1つ書く|Tuần này, viết một câu khách hay hỏi
+自社の事例、数字、失敗など、自社にしか書けないこと|Điều chỉ bạn viết được: ví dụ, số liệu, thất bại của mình
+ほかのサイトにある説明を、言いかえただけの記事|Bài chỉ viết lại lời giải thích của web khác
+人が読みやすい見出しと段落|Tiêu đề và đoạn văn dễ đọc với người
+AI向けに、文を細かく切ること|Cắt nhỏ câu chữ cho AI
+検索に登録される状態、正しい会社情報|Được lập chỉ mục, thông tin công ty đúng
+Googleのための llms.txt や、AI専用の特別な印|llms.txt cho Google hay thẻ đặc biệt chỉ cho AI
+評判|Uy tín
+お客さまの本当の声|Lời thật của khách hàng
+お金で増やした、中身のない紹介|Lời nhắc rỗng mua bằng tiền
+「いらないこと」は、Googleの案内をもとにしています。ほかのAIのためにllms.txtを置くことは、止められていません。|Cột "không cần" dựa trên hướng dẫn của Google. Đặt llms.txt cho các AI khác thì không bị cấm.
+「おすすめの会社は？」と相談されやすい仕事|Nghề mà khách hay hỏi "nên chọn công ty nào?"
+近所の人が、地図だけを見て来る店|Cửa hàng mà người gần đó chỉ xem bản đồ rồi đến
+サービスごとのページがある|Có trang cho từng dịch vụ
+トップページしかない|Chỉ có trang chủ
+材料|Tư liệu
+事例や、よく聞かれる質問がたまっている|Đã có sẵn ví dụ và câu hỏi thường gặp
+聞かれた質問を記録していない|Không ghi lại câu khách hỏi
+近所のお客さまが中心の店は、Googleマップの営業時間と写真を先に直します。|Cửa hàng chủ yếu có khách gần thì sửa giờ mở cửa và ảnh trên Google Maps trước.
+質問をして記録し、会社情報を直すところまでは、社内の時間だけでできます。頼むときは、「何本のページを、どう直すか」と「何で成果を数えるか」を見積もりに書いてもらいます。順位や表示を約束する契約は、さけます。|Hỏi AI, ghi lại và sửa thông tin công ty thì chỉ tốn thời gian nội bộ. Khi thuê, yêu cầu báo giá ghi rõ "sửa bao nhiêu trang, sửa thế nào" và "đo kết quả bằng gì". Tránh hợp đồng hứa thứ hạng hay chắc chắn hiển thị.
+終わりの目安|Xong khi
+お客さまが聞きそうな質問を5つつくり、AIに聞く|Soạn 5 câu khách có thể hỏi rồi hỏi AI
+名前が出た回数の表がある|Có bảng số lần tên xuất hiện
+会社名、住所、サービス、料金の目安を直す|Sửa tên công ty, địa chỉ, dịch vụ, giá tham khảo
+サイトとGoogleマップが同じ|Web và Google Maps khớp nhau
+よく聞かれる質問に答えるページを1つつくる|Làm một trang trả lời câu hay được hỏi
+最初の1文で答えている|Câu đầu tiên đã trả lời
+ロボットを止めていないか確かめ、検索に登録する|Kiểm tra không chặn robot và đăng ký lập chỉ mục
+Search Consoleで登録を見た|Đã thấy được lập chỉ mục trong Search Console
+質問のつくり方と記録の表は、|Cách soạn câu hỏi và bảng ghi, xem_
+ChatGPTに自社が出てこないときの確かめ方|cách kiểm tra AI có nhắc đến công ty không
+ChatGPTから来た人のURLには、「utm_source=chatgpt.com」という印が自動でつきます。Googleアナリティクスで、この印から来た人と、問い合わせの数を月に1回見ます。名前が出た回数だけで判断しません。|Đường dẫn của người đến từ ChatGPT tự động có dấu "utm_source=chatgpt.com". Mỗi tháng một lần, xem trong Google Analytics số người đến có dấu này và số liên hệ. Đừng chỉ đánh giá bằng số lần tên xuất hiện.
+お客さまからの質問を営業の人から集め、自社にしか書けないページにする所を受け持ちます。最後は、社内の人だけで月に1回直せる形にします。 FDMは、会社の中に入り、やり方を一緒につくって引き渡す仕事です。くわしくは|FDM thu thập câu hỏi của khách từ nhân viên bán hàng và biến thành trang chỉ công ty bạn viết được. Cuối cùng, nhân viên tự cập nhật được mỗi tháng một lần. FDM vào trong công ty, cùng xây cách làm rồi bàn giao. Chi tiết xem_
+llms.txtを置いて終わりにする|Đặt llms.txt rồi dừng
+サービスと事例のページを先に直す|Sửa trang dịch vụ và ví dụ trước
+AIで記事をたくさんつくる|Dùng AI viết hàng loạt bài
+お客さまの質問に、自社の答えを1つずつ書く|Viết câu trả lời của mình cho từng câu khách hỏi
+1回聞いただけで判断する|Hỏi một lần rồi kết luận
+日を変えて3回聞き、表に残す|Hỏi 3 lần vào các ngày khác nhau, ghi vào bảng
+お客さまが聞きそうな質問を1つ、AIに聞いてみる。|Thử hỏi AI một câu mà khách có thể hỏi.
+質問と答えの記録、直したページの一覧。|Bản ghi câu hỏi và trả lời, danh sách trang đã sửa.
+検索対策（SEO）は、もういりませんか？|Có còn cần SEO không?
+いります。Googleは、AIの答えも検索のしくみの上で動いていると説明しています。検索に出る状態にすることが、AI検索対策の土台です。|Vẫn cần. Google giải thích câu trả lời AI cũng chạy trên hệ thống tìm kiếm. Xuất hiện được khi tìm kiếm là nền của tối ưu tìm kiếm AI.
+llms.txtは置いた方がいいですか？|Có nên đặt llms.txt không?
+Googleの検索では使われていないと案内されています。置いても悪くはなりませんが、先にページの中身を直します。|Google cho biết tìm kiếm của họ không dùng tệp này. Đặt cũng không hại, nhưng hãy sửa nội dung trang trước.
+頼んだら、必ずAIに出るようになりますか？|Nếu thuê, chắc chắn AI sẽ nhắc đến chúng tôi chứ?
+約束はできません。どの会社を答えに出すかは、AIの側が決めます。「必ず出ます」と言う会社には、根拠を聞いてください。|Không ai hứa được. AI tự quyết định nhắc công ty nào. Nếu có công ty nói "chắc chắn xuất hiện", hãy hỏi căn cứ.
+＞ AI検索対策（GEO・LLMO）とは？検索対策とのちがいと、最初にすること|> Tối ưu tìm kiếm AI (GEO, LLMO) là gì? Khác gì SEO và việc cần làm trước
+TikTok Shopとは、TikTokの動画やライブ配信を見ながら、アプリの中で商品を買えるしくみです。日本では2025年6月30日に始まりました。売れたときに、商品の種類によって7％から12％の販売手数料がかかります。見て良さが伝わる商品を持つ会社に向いています。|TikTok Shop cho phép mua hàng ngay trong ứng dụng khi xem video và livestream TikTok. Ở Nhật bắt đầu từ 30/6/2025. Khi bán được, phí bán hàng từ 7% đến 12% tùy loại sản phẩm. Hợp với công ty có sản phẩm nhìn là thấy hay.
+通販はあるが、知られていない|Có bán online nhưng ít người biết
+動画で見せやすい1品から試す|Thử một món dễ quay video
+手数料が心配|Lo về phí
+手元に残る金額を先に計算する|Tính trước số tiền còn lại
+紹介してくれる人に頼む形を考える|Cân nhắc nhờ người giới thiệu
+TikTok Shopで買われるしくみ|Khách mua trên TikTok Shop thế nào
+販売手数料と、手元に残る金額|Phí bán hàng và số tiền còn lại
+出店の条件と、始め方の5つの手順|Điều kiện mở shop và 5 bước bắt đầu
+買われるまでの流れが短い|Đường đến lúc mua rất ngắn
+TikTok Shopで減らせる困りごと|Những khó khăn TikTok Shop giúp giảm
+販売手数料は、商品の種類で変わる|Phí bán hàng tùy loại sản phẩm
+手元に残る金額を、先に計算する|Tính trước số tiền còn lại
+出店の条件と、いる書類|Điều kiện mở shop và giấy tờ cần có
+合う会社と、合わない会社|Công ty phù hợp và không phù hợp
+始め方の5つの手順|5 bước để bắt đầu
+店の名前を検索しなくても、動画から買える|Mua được từ video mà không cần tìm tên shop
+ふつうの通販|Bán online thông thường
+見る|Xem
+動画や投稿を見る|Xem video hoặc bài đăng
+動画や配信を見る|Xem video hoặc livestream
+店の名前を検索する|Tìm tên shop
+動画の商品を押す|Bấm vào món trong video
+買う|Mua
+サイトで買う|Mua trên web
+アプリの中で買う|Mua ngay trong ứng dụng
+今の通販で、どこでやめる人が多いかを見る|Xem khách bỏ giữa chừng nhiều nhất ở đâu trên shop hiện nay
+ふつうの通販では、動画を見た人が店の名前を検索し、サイトを開いて買います。TikTok Shopでは、動画についた商品をそのまま買えるので、途中でやめる人を減らせます。|Với shop online thông thường, người xem video phải tìm tên shop, mở web rồi mới mua. Trên TikTok Shop, họ mua ngay món gắn trong video, nên ít người bỏ giữa chừng.
+売り方|Cách bán
+ショッピング動画|Video mua sắm
+おすすめの動画に、商品がついて流れる|Sản phẩm gắn với video trong mục đề xuất
+はじめての人に知ってもらい、買ってもらう|Để người mới biết đến và mua
+LIVE配信|Livestream
+配信を見ながら買える|Vừa xem vừa mua
+質問に答えながら売る|Vừa trả lời câu hỏi vừa bán
+商品ショーケース|Gian trưng bày sản phẩm
+プロフィールに商品が並ぶ|Sản phẩm xếp trên hồ sơ
+気に入った人に、ほかの商品も見せる|Cho người thích shop xem thêm món khác
+紹介してもらう（アフィリエイト）|Nhờ người giới thiệu (tiếp thị liên kết)
+ほかの人の動画で紹介される|Được giới thiệu trong video của người khác
+自社で動画をたくさんつくれない|Khi không tự làm được nhiều video
+TikTok Shopを日本で提供開始（TikTok）|TikTok Shop ra mắt tại Nhật (TikTok, tiếng Nhật)
+TikTok Shopでできること|Việc TikTok Shop làm được
+通販サイトに人が来ない|Ít người vào shop online
+商品名で検索されない|Không ai tìm tên sản phẩm
+おすすめの動画で、まだ知らない人に見せる|Đưa tới người chưa biết qua video đề xuất
+動画は見られるが、売れない|Video có người xem nhưng không bán được
+買う場所まで遠い|Nơi mua quá xa
+動画の中に商品をつける|Gắn sản phẩm vào video
+使い方が伝わらない|Khách không hiểu cách dùng
+写真と文だけで説明している|Chỉ giải thích bằng ảnh và chữ
+使っている様子を15秒で見せる|Cho xem cách dùng trong 15 giây
+手数料|Phí
+おもな商品|Sản phẩm chính
+食品・飲料、家電、スマホ、パソコン用品、家具、車・バイク用品|Thực phẩm và đồ uống, đồ điện gia dụng, điện thoại, đồ máy tính, nội thất, đồ ô tô xe máy
+本、日用雑貨、キッチン用品、布製品、工具|Sách, đồ dùng hằng ngày, đồ bếp, đồ vải, dụng cụ
+美容、健康、ベビー用品、アクセサリー、靴、スポーツ、おもちゃ|Làm đẹp, sức khỏe, đồ em bé, phụ kiện, giày, thể thao, đồ chơi
+服、バッグ、ファッション小物、ペット用品|Quần áo, túi, phụ kiện thời trang, đồ thú cưng
+2026年12月7日に更新された公式の表をまとめました。洗剤、粉ミルク、美容家電、犬と猫のえさは7％、ビールやワインは10％など、細かい例外があります。手数料は、送料も入れた支払いの金額にかかります。|Tóm tắt từ bảng chính thức cập nhật ngày 7/12/2026. Có vài ngoại lệ nhỏ: chất giặt rửa, sữa bột, đồ điện làm đẹp, thức ăn chó mèo là 7%; bia và rượu vang là 10%. Phí tính trên số tiền thanh toán gồm cả phí gửi.
+TikTok Shopの販売手数料（TikTok Shop Academy）|Phí bán hàng TikTok Shop (TikTok Shop Academy, tiếng Nhật)
+売値の全部が、手元に残るわけではない|Không giữ được toàn bộ giá bán
+売値|Giá bán
+販売手数料|Phí bán
+紹介の報酬|Thù lao giới thiệu
+仕入れと送料|Giá nhập, phí gửi
+手元に残る|Còn lại
+3,000円|3.000 yên
+300円|300 yên
+1,500円|1.500 yên
+900円|900 yên
+最初の1品で、手元に残る金額を計算する|Tính số tiền còn lại với món đầu tiên
+売値から、販売手数料、紹介する人への報酬、仕入れと送料を引きます。報酬の割合は、店が決めます。手元に残る金額が少なすぎる商品は、売れるほど苦しくなります。|Lấy giá bán trừ phí bán hàng, thù lao cho người giới thiệu, giá nhập và phí gửi. Shop tự đặt tỷ lệ thù lao. Nếu còn lại quá ít thì càng bán càng khó.
+会社で登録|Đăng ký công ty
+個人で登録|Đăng ký cá nhân
+国税庁に登録されている会社|Công ty đã đăng ký với Cục Thuế Quốc gia Nhật
+18歳以上で、日本の国籍か、日本に住んでいて有効な身分証がある人|Từ 18 tuổi, có quốc tịch Nhật hoặc sống ở Nhật và có giấy tờ tùy thân còn hiệu lực
+店の数|Số shop
+5つまで|Tối đa 5
+書類|Giấy tờ
+登記の書類か印鑑証明書、代表者の身分証、主な担当者の住所が分かる書類|Giấy đăng ký công ty hoặc chứng nhận con dấu, giấy tờ tùy thân của người đại diện, giấy chứng minh địa chỉ của người phụ trách chính
+身分証、住所が分かる書類|Giấy tờ tùy thân, giấy chứng minh địa chỉ
+書類は、期限が切れていないものを、PDFか画像で出します。1つ5MBより小さくします。登録の名前と住所は、書類と同じにします。|Nộp giấy tờ còn hạn, dạng PDF hoặc ảnh, mỗi tệp dưới 5MB. Tên và địa chỉ đăng ký phải giống giấy tờ.
+セラーの登録方法（TikTok Shop Academy、英語）|Cách đăng ký người bán (TikTok Shop Academy, tiếng Anh)
+たばこ、医薬品、医療機器、やせるための商品、SIMカードなど、売れないものも決まっています。中古品は、招待された店だけと案内されています。商品を仕入れる前に、公式の一覧で確かめます。|Có những thứ không được bán như thuốc lá, dược phẩm, thiết bị y tế, sản phẩm giảm cân, thẻ SIM. Hàng cũ được ghi là chỉ dành cho shop được mời. Hãy xem danh sách chính thức trước khi nhập hàng.
+禁止商品と対象外商品（TikTok Shop Academy）|Sản phẩm cấm và không áp dụng (TikTok Shop Academy)
+使うと変化が見える。数千円で試しやすい|Dùng là thấy thay đổi. Giá vài nghìn yên, dễ thử
+大きさや条件の相談がいる|Phải trao đổi về kích thước, điều kiện
+利益|Lợi nhuận
+手数料を引いても残る|Trừ phí vẫn còn lãi
+今の通販でも、ほとんど残らない|Bán online hiện nay cũng gần như không lãi
+動画、発送、返信の担当がいる|Có người lo video, gửi hàng, trả lời
+注文が増えると、送れなくなる|Đơn tăng là không gửi kịp
+値段の目安は、このメディアの考えです。|Mức giá là ý kiến của trang này.
+1品を選び、計算する|Chọn một món và tính
+下の準備の表で、手元に残る金額を出します。|Dùng bảng chuẩn bị bên dưới để tính số tiền còn lại.
+店を登録する|Đăng ký shop
+セラーセンター（seller-jp.tiktok.com）で書類を出します。審査は、ふつう1日から5日です。|Nộp giấy tờ tại Seller Center (seller-jp.tiktok.com). Xét duyệt thường mất 1 đến 5 ngày.
+商品をのせる|Đăng sản phẩm
+写真、大きさ、送る日数、返品の決まりを書きます。|Ghi ảnh, kích thước, số ngày gửi, quy định đổi trả.
+動画を5本出す|Đăng 5 video
+使う場面、つくる様子、よくある質問など、見せ方を変えます。|Đổi cách thể hiện: lúc dùng, cách làm ra, câu hỏi thường gặp.
+30日で見直す|Xem lại sau 30 ngày
+売れた数だけでなく、手元に残った金額と返品の数を見ます。|Không chỉ xem số bán được mà cả số tiền còn lại và số hàng trả.
+最初の1品と、利益の計算を一緒に決めます。動画、発送、返信の流れをつくり、社内の人が毎週まわせる形にして渡します。 FDMは、会社の中に入り、やり方を一緒につくって引き渡す仕事です。くわしくは|Cùng quyết định món đầu tiên và tính lợi nhuận. Xây quy trình video, gửi hàng, trả lời rồi bàn giao để nhân viên tự vận hành mỗi tuần. FDM vào trong công ty, cùng xây cách làm rồi bàn giao. Chi tiết xem_
+お金を払って動画を広げる方法は、|Về cách trả tiền để đẩy video, xem_
+TikTok広告とは|Quảng cáo TikTok là gì
+利益を計算しないで安く売る|Bán rẻ mà không tính lợi nhuận
+手数料と報酬を引いて、残る金額を先に見る|Xem trước số tiền còn lại sau phí và thù lao
+商品を全部のせてから始める|Đăng hết sản phẩm rồi mới bắt đầu
+動画で見せやすい1品にしぼる|Tập trung vào một món dễ quay video
+注文が増えて、発送が遅れる|Đơn tăng, gửi hàng chậm
+1日に送れる数を決めて、在庫の数を合わせる|Định số đơn gửi được mỗi ngày và chỉnh số tồn kho theo đó
+売りたい商品を1つ選び、手元に残る金額を計算する。|Chọn một món muốn bán và tính số tiền còn lại.
+商品ごとの利益の表と、反応のよかった動画の記録。|Bảng lợi nhuận từng món và ghi chép video được phản hồi tốt.
+個人でも出店できますか？|Cá nhân có mở shop được không?
+18歳以上で、日本の国籍があるか、日本に住んでいて有効な身分証がある人は、個人で登録できます。店は、1人につき1つです。|Được, nếu từ 18 tuổi và có quốc tịch Nhật, hoặc sống ở Nhật và có giấy tờ tùy thân còn hiệu lực. Mỗi người một shop.
+フォロワーがいなくても売れますか？|Không có người theo dõi có bán được không?
+店を出すことと、フォロワーの数は別です。ほかの人に商品を紹介してもらう形もあります。ただし、紹介する人になるには、18歳以上で、フォロワーが1,000人以上必要です。|Mở shop và số người theo dõi là hai việc khác nhau. Cũng có thể nhờ người khác giới thiệu. Tuy nhiên, để làm người giới thiệu phải từ 18 tuổi và có ít nhất 1.000 người theo dõi.
+自社の通販サイトは、やめてもいいですか？|Có thể đóng shop online của mình không?
+残します。手数料や決まりは変わることがあります。買ってくれた人がまた来られる場所を、自社でも持ちます。|Hãy giữ lại. Phí và quy định có thể thay đổi. Cần có nơi của riêng mình để khách quay lại.
+＞ TikTok Shopとは？手数料、出店の条件、始め方|> TikTok Shop ở Nhật là gì? Phí, điều kiện mở shop và cách bắt đầu
+インフルエンサーマーケティングとは、SNSで多くの人に読まれている人に、商品や店を紹介してもらう集客の方法です。大事なのはフォロワーの数より、見ている人が自社のお客さまに近いことです。お金を払って頼んだ投稿には、「PR」など広告だと分かる表示を入れてもらいます。|Influencer marketing là cách thu hút khách bằng việc nhờ người có nhiều người xem trên mạng xã hội giới thiệu sản phẩm hay cửa hàng. Quan trọng không phải số người theo dõi mà là người xem có gần với khách của bạn không. Bài đăng trả tiền phải có dấu cho biết là quảng cáo, như "PR".
+だれに頼めばよいか分からない|Không biết nên nhờ ai
+見ている人の地域と年代で選ぶ|Chọn theo khu vực và độ tuổi người xem
+1人に小さく頼んで、数えてから広げる|Nhờ một người ở quy mô nhỏ, đếm rồi mới mở rộng
+広告っぽくなるのが心配|Lo trông giống quảng cáo
+よくない点も書いてもらう|Để họ viết cả điểm chưa tốt
+インフルエンサーマーケティングのしくみ|Influencer marketing hoạt động thế nào
+4つの頼み方と、費用の考え方|4 cách thuê và cách nghĩ về chi phí
+「PR」と書く決まり|Quy định ghi "PR"
+インフルエンサーで減らせる困りごと|Những khó khăn influencer giúp giảm
+向いている人は、フォロワーの数では決まらない|Số người theo dõi không quyết định ai phù hợp
+頼み方は4つある|Có 4 cách thuê
+「PR」と書くのは、会社の責任|Ghi "PR" là trách nhiệm của công ty
+正直な投稿の方が、受け入れられやすい|Bài đăng trung thực dễ được chấp nhận hơn
+進め方の6つの手順|6 bước thực hiện
+良い商品なのに、知られていない|Sản phẩm tốt nhưng ít người biết
+自社の発信が、今のお客さまにしか届いていない|Thông tin chỉ tới khách hiện tại
+近い興味の人に、使った感想で届ける|Đến với người cùng sở thích bằng cảm nhận sau khi dùng
+使う場面が伝わらない|Khách không hình dung lúc dùng
+会社の目線の説明になっている|Giải thích theo góc nhìn công ty
+お客さまと同じ目線で見せてもらう|Nhờ họ thể hiện theo góc nhìn của khách
+写真や動画が足りない|Thiếu ảnh và video
+社内で撮る時間がない|Không có thời gian tự quay chụp
+許可をもらい、サイトや広告でも使う|Xin phép rồi dùng cả trên web và quảng cáo
+見る所|Xem gì
+確かめ方|Cách kiểm tra
+見ている人の地域と年代|Khu vực và độ tuổi người xem
+来てほしいお客さまと近い|Gần với khách bạn muốn có
+本人の画面を見せてもらう|Nhờ họ cho xem màn hình số liệu
+ふだんの投稿|Bài đăng thường ngày
+自社の商品が自然に入る|Sản phẩm của bạn hợp một cách tự nhiên
+最近の投稿を20本読む|Đọc 20 bài gần đây
+コメント|Bình luận
+質問や会話がある|Có câu hỏi và trò chuyện
+同じ絵文字だけが並んでいないか|Xem có phải chỉ toàn emoji giống nhau
+広告の投稿の多さ|Tỷ lệ bài quảng cáo
+感想の投稿の方が多い|Bài cảm nhận nhiều hơn
+「PR」の投稿の数を数える|Đếm số bài ghi "PR"
+20本は、すぐに見られる数として決めた、このメディアの目安です。|20 bài là mức gợi ý của trang này vì xem nhanh được.
+頼み方|Cách thuê
+お金のかかり方|Trả tiền thế nào
+本人に直接頼む|Nhờ trực tiếp
+投稿ごとの謝礼と、交通費や商品代|Thù lao mỗi bài, cộng đi lại và sản phẩm
+近くの人に1人か2人だけ頼みたい|Chỉ muốn nhờ 1–2 người ở gần
+間に入る会社に頼む|Qua công ty trung gian
+謝礼に、選ぶ費用と進める費用が足される|Cộng thêm phí chọn người và phí quản lý
+何人もまとめて頼みたい|Muốn thuê nhiều người cùng lúc
+商品や体験を渡す|Tặng sản phẩm hoặc trải nghiệm
+商品代と送料|Tiền sản phẩm và phí gửi
+使ってみると良さが分かる商品がある|Có sản phẩm dùng là thấy hay
+売れた分だけ払う|Chỉ trả theo số bán được
+売上の何％か|Một phần trăm doanh số
+通販があり、利益に余裕がある|Có bán online và lãi đủ dư
+どの頼み方でも、撮影、交通費、写真をあとで使う費用が別にいるかを、先に聞きます。公開されている料金の例は、|Dù cách nào, hãy hỏi trước chi phí quay, đi lại và dùng lại ảnh có tính riêng không. Ví dụ về mức giá công khai, xem_
+頼む前に決める3つのこと|3 điều cần quyết định trước khi thuê
+お金を払って頼んだら、必ず「PR」を入れる|Đã trả tiền thì luôn phải ghi "PR"
+どんな頼み方をしましたか|Bạn đã nhờ như thế nào
+お金を払って頼んだ|Trả tiền thuê
+「PR」がいる|Cần ghi "PR"
+商品を渡し、内容も決めた|Tặng sản phẩm và định nội dung
+商品を渡し、内容は自由|Tặng sản phẩm, nội dung tự do
+迷ったら「PR」を入れる|Nếu phân vân, ghi "PR"
+頼んでいない感想|Cảm nhận không do nhờ
+表示はいらない|Không cần ghi
+依頼文に、「PR」を書く場所まで入れておく|Trong thư nhờ, ghi rõ vị trí đặt "PR"
+広告なのに、広告だと分からない投稿は、2023年10月から法律で禁止されています。対象になるのは、投稿した人ではなく、頼んだ会社です。|Từ tháng 10/2023, luật Nhật cấm bài đăng là quảng cáo mà không cho biết là quảng cáo. Đối tượng là công ty đã nhờ, không phải người đăng.
+よい例|Ví dụ tốt
+足りない例|Chưa đủ
+「PR」「広告」「〇〇社から商品の提供を受けて投稿しています」|"PR", "Quảng cáo", "Bài đăng này dùng sản phẩm do công ty X cung cấp"
+「〇〇社の社員です」だけ|Chỉ ghi "Tôi là nhân viên công ty X"
+投稿の本文の、すぐ見える所|Trong bài, chỗ nhìn thấy ngay
+返信の中にだけ書く|Chỉ ghi trong phần trả lời
+動画の間、ずっと見える所|Hiện suốt video
+最初に一瞬だけ出す|Chỉ hiện thoáng qua lúc đầu
+お金を払って個別に頼んだ投稿は、内容を指定していなくても、会社の広告とみなされる可能性が高いとされています。商品を渡すだけのときも、内容を決めたり、今後の仕事につなげたりすると、広告になることがあります。迷ったら「PR」と書いてもらいます。|Bài đăng trả tiền thuê riêng rất có thể bị coi là quảng cáo của công ty, dù không chỉ định nội dung. Nếu chỉ tặng sản phẩm mà quyết định nội dung hoặc gắn với công việc sau này thì cũng có thể là quảng cáo. Nếu phân vân, hãy nhờ họ ghi "PR".
+ステルスマーケティングに関するQ&amp;A（消費者庁）|Hỏi đáp về quảng cáo ngầm (Cơ quan Tiêu dùng Nhật, tiếng Nhật)
+個人に仕事を頼むときは、内容、金額、支払う日を文章で渡し、60日以内に払います。|Khi thuê cá nhân, ghi rõ bằng văn bản nội dung, số tiền, ngày trả và trả trong 60 ngày.
+フリーランスとの取引の決まり（経済産業省）|Quy định giao dịch với người làm tự do (METI, tiếng Nhật)
+受け入れられるのは、よくない点も書いた投稿|Bài được chấp nhận là bài viết cả điểm chưa tốt
+よくない点も書いてある|Có viết cả điểm chưa tốt
+使った様子がくわしい|Kể kỹ việc sử dụng
+ふだんの投稿に合っている|Hợp với bài thường ngày
+PRの表示がはっきりしている|Dấu PR rõ ràng
+感想は直さず、値段と期間の間違いだけを直す|Không sửa cảm nhận, chỉ sửa giá và thời gian sai
+20代から50代の女性500人への調査（2026年3月、システムリサーチ）から作成。いくつでも選べる質問です。|Theo khảo sát 500 phụ nữ Nhật từ 20 đến 50 tuổi (System Research, 3/2026). Được chọn nhiều đáp án.
+2026年3月に20代から50代の女性500人に聞いた調査では、広告の投稿を受け入れる条件の1位は「よくない点も書いてある」で、50.0％でした。いやだと感じる理由の1位は「宣伝の色が強すぎる」で、70.5％です。|Trong khảo sát tháng 3/2026 với 500 phụ nữ Nhật từ 20 đến 50 tuổi, điều kiện hàng đầu để chấp nhận bài quảng cáo là "có viết cả điểm chưa tốt", 50,0%. Lý do khó chịu hàng đầu là "quá đậm tính quảng cáo", 70,5%.
+PR投稿についての調査（ネットショップ担当者フォーラム）|Khảo sát về bài PR (Netshop Tantosha Forum, tiếng Nhật)
+使ってほしい言葉を細かく決めず、「うそを書かない」「値段と期間はまちがえない」の2つを守ってもらいます。|Đừng quy định từng câu chữ. Chỉ cần họ giữ hai điều: "không viết sai sự thật" và "không nhầm giá, thời gian".
+写真や動画で、使う場面が見える|Ảnh hay video cho thấy lúc dùng
+説明を長く読まないと分からない|Phải đọc giải thích dài mới hiểu
+受け止める所|Nơi tiếp nhận
+予約や購入まで、2回押せば進める|Bấm 2 lần là đặt chỗ hoặc mua được
+電話でしか受けられず、出られない日が多い|Chỉ nhận qua điện thoại và hay không nghe máy
+考え方|Cách nghĩ
+よくない感想も受け止められる|Chấp nhận được cả cảm nhận chưa tốt
+ほめる言葉だけを書いてほしい|Chỉ muốn được khen
+だれに来てほしいか、どこへ進んでほしいか、何を数えるかを書きます。|Ghi muốn ai đến, muốn họ đi tiếp tới đâu, sẽ đếm gì.
+地名や商品の種類で検索し、10人を書き出します。|Tìm theo địa danh và loại sản phẩm, liệt kê 10 người.
+見ている人の地域と年代の画面を送ってもらい、3人にしぼります。|Xin ảnh màn hình khu vực và độ tuổi người xem, chọn lại 3 người.
+内容、金額、支払う日、PRの表示を文章で渡します。|Ghi bằng văn bản nội dung, số tiền, ngày trả, cách ghi PR.
+投稿の日までに、地図、予約、在庫を整えます。|Trước ngày đăng, chuẩn bị bản đồ, đặt chỗ, tồn kho.
+1件あたりの費用を出し、次も頼むかを決めます。|Tính chi phí mỗi lượt và quyết định có thuê tiếp không.
+数え方と表は、|Cách đếm và bảng, xem_
+投稿が終わったら見る数字と残すもの|số liệu cần xem và thứ cần giữ sau khi đăng
+人を選ぶ条件と、数え方を先に決めます。依頼文とふり返りの表を社内に残し、次からは担当の人だけで頼めるようにします。 FDMは、会社の中に入り、やり方を一緒につくって引き渡す仕事です。くわしくは|Trước hết định điều kiện chọn người và cách đếm. Để lại thư nhờ và bảng nhìn lại trong công ty để lần sau nhân viên tự thuê được. FDM vào trong công ty, cùng xây cách làm rồi bàn giao. Chi tiết xem_
+フォロワーの多さだけで選ぶ|Chỉ chọn theo số người theo dõi
+見ている人の地域と年代を先に見る|Xem khu vực và độ tuổi người xem trước
+ほめる言葉を指定する|Chỉ định lời khen
+守る事実だけを伝え、感想は任せる|Chỉ đưa sự thật cần đúng, cảm nhận để họ tự viết
+投稿の日に予約ができない|Ngày đăng bài lại không đặt chỗ được
+地図、予約、在庫を前の日までに確かめる|Kiểm tra bản đồ, đặt chỗ, tồn kho trước một ngày
+来てほしいお客さまを1文で書く。|Viết một câu về khách bạn muốn đến.
+依頼文、選んだ理由、1件あたりの費用の表。|Thư nhờ, lý do chọn, bảng chi phí mỗi lượt.
+広告と、どちらを先にしますか？|Nên làm quảng cáo hay influencer trước?
+今すぐ探している人に来てほしいなら検索広告、使った感想で知ってほしいならインフルエンサーです。迷ったら、自社の商品が「見て分かる」かで決めます。|Muốn người đang tìm ngay lúc này thì dùng quảng cáo tìm kiếm; muốn được biết qua cảm nhận thật thì dùng influencer. Nếu phân vân, xét xem sản phẩm có "nhìn là hiểu" không.
+会社どうしの商売でも使えますか？|Có dùng được khi bán cho doanh nghiệp không?
+使えます。ただし、有名な人より、その業界の人が読んでいる専門家や会社の担当者を選びます。|Được. Nhưng thay vì người nổi tiếng, hãy chọn chuyên gia hoặc người trong ngành mà giới đó theo dõi.
+PRと書くと、売れなくなりませんか？|Ghi PR có làm khó bán không?
+2026年3月の調査では、広告の投稿を受け入れる条件の1位は「よくない点も書いてある」でした。かくすより、正直に書いてもらう方が大事です。|Trong khảo sát tháng 3/2026, điều kiện hàng đầu để chấp nhận bài quảng cáo là "có viết cả điểm chưa tốt". Viết trung thực quan trọng hơn là giấu đi.
+＞ インフルエンサーマーケティングとは？進め方、費用、PR表示の決まり|> Influencer marketing là gì? Cách làm, chi phí và quy định ghi "PR" ở Nhật
+写真で知ってもらうならInstagram、地域や仕事の話題ならFacebook|Muốn được biết qua ảnh thì Instagram, chuyện địa phương và công việc thì Facebook
+短い縦の動画|Video dọc ngắn
+使っている人の割合|Tỷ lệ người dùng
+会社向けの資料|Tài liệu cho doanh nghiệp
+地域のお知らせ|Tin địa phương
+売りたい相手が、どちらを多く使っているかを見る|Xem khách của bạn dùng bên nào nhiều hơn
+割合は、総務省の令和7年度の調査から。|Tỷ lệ theo khảo sát năm tài khóa 2025 của Bộ Nội vụ và Truyền thông Nhật.
+FacebookとInstagramのロゴは、Meta Platforms, Inc. の商標です。この記事は、Metaが作成したものでも、承認したものでもありません。|Logo Facebook và Instagram là nhãn hiệu của Meta Platforms, Inc. Bài này không do Meta làm ra hay phê duyệt.

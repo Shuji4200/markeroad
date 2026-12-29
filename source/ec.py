@@ -4,6 +4,10 @@ import re,html
 from cv import SC
 T={'marketing-toha':'マーケティングとは？/最初に知ること',
 'digital-marketing':'デジタルマーケティング/何から始める？',
+'online-marketing':'オンラインマーケティング/どうつなげる？',
+'geo-llmo':'AI検索対策とは？/GEOとLLMO',
+'tiktok-shop':'TikTok Shopとは？/手数料と始め方',
+'influencer-marketing':'インフルエンサー/マーケティングとは？',
 'google-ads':'Google広告とは？/しくみと費用',
 'meta-ads':'Meta広告とは？/しくみと6つの目的',
 'tiktok-ads':'TikTok広告とは？/しくみと費用',

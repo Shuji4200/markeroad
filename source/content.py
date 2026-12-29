@@ -162,3 +162,5 @@ X.update(Q_.X);NEWT.update(Q_.NEWT);NEWB.update(Q_.NEWB);NEWTT+=Q_.NEWTT;ORDER=Q
 for k in Q_.ORDER: X[k]['dt']=F.DT
 import content_start as B_
 X.update(B_.X);NEWT.update(B_.NEWT);NEWB.update(B_.NEWB);NEWTT=B_.NEWTT+NEWTT;ORDER=B_.ORDER+ORDER
+import content_more as M_
+X.update(M_.X);NEWT.update(M_.NEWT);NEWB.update(M_.NEWB);NEWTT=NEWTT+M_.NEWTT;ORDER=ORDER[:2]+M_.ORDER+ORDER[2:]
