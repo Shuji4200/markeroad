@@ -86,7 +86,7 @@ class Lang:
                 x=re.sub(r'(data-(?:k|v|g|n|p|w|t|f|l))="([^"]*)"',lambda m:f'{m[1]}="{(s.search if m[1]=="data-w" else s.words)(m[2])}"',x)
                 x=re.sub(r'\b(id|data-go|data-copy|data-tabs|aria-labelledby|aria-controls)="([^"]+)"',lambda m:f'{m[1]}="{m[2]}{s.x}"',x)
                 if 'data-go=' in x: x=re.sub(r'href="#([^"]+)"',lambda m:f'href="#{m[1]}{s.x}"',x)
-                x=re.sub(r'href="@([\w-]+)"',lambda m:f'href="@{s.id(m[1])}"',x)
+                x=re.sub(r'href="@([\w-]+)(#[\w-]+)?"',lambda m:f'href="@{s.id(m[1])}{m[2]+s.x if m[2] else ""}"',x)
                 x=x.replace('href="#articles"',f'href="#{s.id("articles")}"')
                 x=re.sub(r'href="articles\.html\?f=([^"]+)"',lambda m:f'href="{s.id("articles")}.html?f={quote(s.words(unquote(m[1])))}"',x)
                 out.append(x)

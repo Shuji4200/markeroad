@@ -1094,7 +1094,7 @@ SNS|social
 AI|AI
 費用|cost
 外部CMO|CMO
-採用|hiring
+採用|Hiring
 代理店|agency
 
 # 路面の文字（2026-12-27）
@@ -3928,3 +3928,160 @@ PRと書くと、売れなくなりませんか？|Won't "PR" hurt sales?
 売りたい相手が、どちらを多く使っているかを見る|See which one your buyers use more
 割合は、総務省の令和7年度の調査から。|Shares are from a 2025 survey by Japan's Ministry of Internal Affairs and Communications.
 FacebookとInstagramのロゴは、Meta Platforms, Inc. の商標です。この記事は、Metaが作成したものでも、承認したものでもありません。|The Facebook and Instagram logos are trademarks of Meta Platforms, Inc. This article was not made or approved by Meta.
+広告と解析|Ads and analytics
+困りごとから探す|Find by problem
+近いものを選ぶと、よくある原因と、直す手順が分かります。|Pick the closest one to see the common cause and the steps to fix it.
+海外から日本で売りたい|We want to sell in Japan from abroad
+日本市場参入の道順|The route into the Japanese market
+プレスリリース、SNS、オフライン|Press releases, social media, offline
+探しても出てこない|People search but we don't show up
+検索広告、AI検索対策、Googleマップ|Search ads, AI search, Google Maps
+見られても、問い合わせがない|People visit but don't enquire
+ホームページの直し、計測と解析|Fixing the website, tracking and analysis
+問い合わせが受注にならない|Enquiries don't turn into orders
+返信と、見積もりのあとの連絡|Replies, and contact after the quote
+LINE公式アカウント、メール|LINE Official Account, email
+ネットで売りたい|We want to sell online
+Shopify、TikTok Shop、Amazon、楽天市場|Shopify, TikTok Shop, Amazon, Rakuten Ichiba
+アプリが使われない|Nobody uses our app
+ストアの見直し、アプリ広告|Improving the store page, app ads
+人が採れない|We can't hire people
+求人媒体、採用ページ、SNS|Job sites, careers page, social media
+AIを使いこなせない|We can't make good use of AI
+生成AIの選び方、任せる仕事の決め方|Choosing a generative AI, deciding what to hand over
+7つの分野|Seven topics
+はじめに|Start here
+言葉の意味、頼み先、担当になった最初の30日。何から始めるかが分かります。|What the words mean, who to hire, and your first 30 days in charge. Find out where to begin.
+LINE・PR・オフライン|LINE, PR and offline
+売り方別|By sales type
+記事、コラム、資料を、種類、分野、目的、業種、言葉から探せます。|Find articles, columns and documents by type, topic, goal, industry or keyword.
+分野|Topic
+マーケティングの意味、頼み先の選び方、担当になった最初の30日を、はじめての人に向けて解説します。|For beginners: what marketing means, how to choose who to hire, and your first 30 days in charge.
+はじめに 何から始めるかを決める|Start here: decide what to do first
+＞ はじめに|> Start here
+はじめての人は、ここから|New to this? Begin here
+マーケティングを始めたことがない会社と、急に担当になった人のための記事です。言葉の意味から、頼み先の選び方まで分かります。|Articles for companies that have never done marketing, and for people who have just been put in charge. They cover everything from the meaning of the words to choosing who to hire.
+この順番で読む|Read in this order
+言葉の意味を知る|Learn what the words mean
+マーケティングとは|What is marketing?
+ネットでできることを知る|See what you can do online
+最初の30日を決める|Plan the first 30 days
+担当になったら、最初の30日|Your first 30 days in charge
+だれとするかを決める|Decide who to work with
+頼み先の比べ方|How to compare who to hire
+MICHINARIに相談できることを見る|See what MICHINARI can help with
+広告費の決め方、Google、Meta、TikTok、Xの広告の始め方と設定、数字の見方を、管理画面に入る前から分かるように解説します。|How to set an ad budget, how to start and set up ads on Google, Meta, TikTok and X, and how to read the numbers, explained so you understand before you open the ad manager.
+広告と解析 いくら使い、何を見るかを決める|Ads and analytics: decide how much to spend and what to watch
+＞ 広告と解析|> Ads and analytics
+AIに任せる仕事の選び方、返信の下書き、AIの答えに自社の名前を出す方法を、手順とひな形で解説します。|How to choose the work to give AI, draft replies, and get your company named in AI answers, with steps and templates.
+AI活用 任せる仕事を決めて、社内で使う|Using AI: choose the work and use it in-house
+AIに任せる仕事を、1つ決める|Choose one job to give AI
+AIは、任せる仕事と決まりを先に書くと使いやすくなります。社内で使う手順と、AIの答えに自社の名前を出す方法を伝えます。|AI is easier to use when you write down the job and the rules first. We cover the steps for using it in-house and how to get your company named in AI answers.
+AIを使い始める4つの順番|Four steps to start using AI
+毎週くり返している仕事から選ぶ|Choose from the work you repeat every week
+見本と決まりを渡す|Give it a sample and rules
+良い例を1つと、書いてはいけないことを伝える|Show one good example and say what must not be written
+数字、名前、約束は、送る前に人が見る|A person checks numbers, names and promises before sending
+手順書に残す|Keep it in a guide
+うまくいった頼み方を、だれでも使える形にする|Turn the prompts that worked into something anyone can use
+ChatGPT、Claude、Geminiなどの選び方の記事は、これから足していきます。|Articles on choosing between ChatGPT, Claude, Gemini and others are coming.
+LINE、プレスリリース、SNS、インフルエンサー、展示会を、別々にせず1つの流れにする方法を解説します。|How to join LINE, press releases, social media, influencers and trade shows into one flow instead of running them separately.
+LINE・PR・オフライン 会ったあとも、つながる|LINE, PR and offline: stay in touch after you meet
+＞ LINE・PR・オフライン|> LINE, PR and offline
+会った人と、つながり続ける|Stay in touch with the people you meet
+ニュースやSNSで知ってもらい、店や展示会で会い、LINEやメールで次につなげる。別々になりやすい方法を、1つの流れにします。|People hear about you in the news or on social media, meet you in a shop or at a trade show, and stay in touch by LINE or email. We join methods that often run separately into one flow.
+4つの方法を、1つの流れにする|Join four methods into one flow
+プレスリリース、SNS、インフルエンサーで、新しいことを伝える|Share something new through press releases, social media and influencers
+会う|Meet
+店、展示会、チラシで、直接話す|Talk in person at a shop, trade show or with a flyer
+登録してもらう|Ask them to sign up
+会計や名刺交換のときに、LINEやメールの登録をお願いする|Ask for LINE or email sign-up at the till or when swapping cards
+また声をかける|Get back in touch
+役に立つお知らせを、月に1回送る|Send useful news once a month
+LINE公式アカウント、プレスリリース、チラシの記事は、これから足していきます。|Articles on LINE Official Account, press releases and flyers are coming.
+会社に売る、個人に売る、ネットで売る、アプリを広める。売り方ごとに、先に決めることと手順を解説します。|Selling to companies, to people, online, or promoting an app. What to decide first and the steps for each.
+売り方別 売る相手と場所で、手順を選ぶ|By sales type: choose steps by who and where you sell
+＞ 売り方別|> By sales type
+売る相手と場所で、手順を選ぶ|Choose steps by who and where you sell
+会社に売るときと、個人に売るときでは、先にすることがちがいます。自社の売り方に近い所から読んでください。|What you do first differs between selling to companies and selling to people. Start with the one closest to how you sell.
+売り方ごとに、先に決めること|What to decide first for each sales type
+先に決めること|What to decide first
+はじめに読む記事|First article to read
+決める人が何人いるか|How many people make the decision
+どこで知り、どこで買うか|Where they find out and where they buy
+ネットで売る（EC）|Selling online (e-commerce)
+手数料を引いて、いくら残るか|How much is left after fees
+アプリを広める|Promoting an app
+最初の1回で何ができるか|What people can do the first time they open it
+ShopifyなどのEC、アプリマーケティングの記事は、これから足していきます。|Articles on Shopify and other e-commerce, and on app marketing, are coming.
+会社に売るときの5つの段階|Five stages of selling to companies
+求人の出し方、応募が来てからの連絡、採用と外注のどちらを選ぶかを、マーケティングの考え方で解説します。|How to post jobs, how to respond to applicants, and whether to hire or outsource, explained the marketing way.
+採用 合う人に見つけてもらい、応募に早く返す|Hiring: be found by the right people and reply fast
+合う人に見つけてもらう|Be found by the right people
+人を採る仕事は、お客さまを集める仕事と似ています。だれに来てほしいかを決め、仕事の中身を伝え、応募に早く返します。|Hiring is much like finding customers. Decide who you want, tell them what the job is, and reply to applicants fast.
+求人を出す前の4つの順番|Four steps before you post a job
+来てほしい人を決める|Decide who you want
+今活躍している人の、入る前の仕事と理由を書く|Write down what your best people did before, and why they joined
+仕事の中身を書く|Describe the job
+1日の流れ、給料、休みを具体的に書く|Be specific about a typical day, pay and days off
+出す場所を選ぶ|Choose where to post
+求人サイト、自社のページ、SNSを、相手に合わせて選ぶ|Pick job sites, your own page or social media to suit the person
+早く返す|Reply fast
+応募が来たら、24時間以内に連絡する|Contact applicants within 24 hours
+求人媒体の選び方と、採用ページの記事は、これから足していきます。|Articles on choosing job sites and building a careers page are coming.
+知られていない、問い合わせがない、人が採れない。集客と売上の10の困りごとから、よくある原因と直す手順、読む記事を探せます。|Unknown, no enquiries, can't hire. Start from ten common problems in marketing and sales to find the usual cause, the steps to fix it and what to read.
+困りごとから探す 原因と、直す3つの手順|Find by problem: the cause and three steps to fix it
+＞ 困りごとから探す|> Find by problem
+売れるかを確かめる前に、会社や在庫を用意している|Setting up a company or buying stock before checking that it sells
+だれに何を約束するかを決める|Decide who you serve and what you promise
+日本の現場に入り、テストから販売まで進めます。|Works on the ground in Japan, from the first test through to sales.
+読む記事|Articles to read
+だれに覚えてほしいかが、決まっていない|You haven't decided who should remember you
+届けたい相手を1つに決める|Choose one group to reach
+新しい事実を、ニュースとして出す|Put out something new as news
+SNSと展示会で、同じ話をくり返す|Repeat the same story on social media and at trade shows
+社内の話を聞き取り、発信の型をつくります。|Listens to people inside the company and builds a pattern for sharing the story.
+お客さまが使う言葉が、ページにない|The words customers use are not on your pages
+お客さまの言葉を10個集める|Collect ten phrases customers use
+Googleビジネスプロフィールを整える|Fill in your Google Business Profile
+答えのページをつくり、広告で補う|Build answer pages and support them with ads
+営業の会話から、探される言葉を集めます。|Finds the words people search for in sales conversations.
+頼むと何が起きるかが、分からない|People can't tell what happens after they ask
+料金の目安、流れ、事例をのせる|Show a price guide, the process and case studies
+問い合わせの入り口を1つにしぼる|Narrow the contact points down to one
+帰られているページを、数字で見る|Use numbers to find the pages people leave
+届いた質問を読み、ページを一緒に直します。|Reads the questions that arrive and fixes the pages with you.
+返信と、見積もりのあとの連絡が決まっていない|Nobody has decided how to reply or follow up after a quote
+最近の10件を、日付つきの表にする|Put the last ten enquiries in a table with dates
+返信のひな形を1つつくる|Write one reply template
+見積もりのあとに連絡する日と人を決める|Decide who follows up after a quote, and when
+現場で一緒に試し、手順書にして渡します。|Tries it with you on the job, then hands over a written guide.
+次に声をかける手段がない|There is no way to get back in touch
+会計や納品のときに、LINEに登録してもらう|Ask for a LINE sign-up at the till or on delivery
+お礼、使い方、次の案内を送る|Send thanks, how-to tips and what comes next
+役に立つお知らせを、月に1回だけ送る|Send useful news just once a month
+店や窓口での声のかけ方まで決めます。|Works out even what staff should say in the shop or at the counter.
+利益より先に、売る場所を決めている|Choosing where to sell before working out the profit
+手数料と送料を引いた利益を計算する|Work out the profit after fees and shipping
+人が集まる売り場で反応を見る|Test demand on a marketplace that already has shoppers
+自分の店を持ち、常連を育てる|Open your own store and build regulars
+注文から発送までの流れをつくります。|Sets up the flow from order to dispatch.
+入れた直後に、使う理由がない|There is no reason to use it right after installing
+最初の1回でできることを、1つにする|Pick one thing people can do the first time
+ストアの画像と説明を直す|Improve the images and text on the store page
+続けて使われてから、広告を出す|Advertise once people keep using it
+使わなくなった人に、理由を聞きます。|Asks people who stopped using it why.
+仕事の中身と、合う人が伝わっていない|People can't tell what the job is or who it suits
+今活躍している人の特徴を書き出す|List what your best people have in common
+1日の流れと給料を、原稿に書く|Put a typical day and the pay in the job ad
+応募から24時間以内に連絡する|Contact applicants within 24 hours of applying
+任せる仕事が決まっていない|Nobody has decided what work to give it
+見本と決まりを渡して、頼む|Give it a sample and rules, then ask
+人が確かめてから使う|A person checks it before use
+指示文と社内の決まりを、一緒につくります。|Writes the prompts and company rules with you.
+原因と手順は、一般的な進め方をもとにした目安です。会社によって合わないことがあります。FDMは、会社の現場に入るマーケターのことです。|The causes and steps are a guide based on common practice and may not suit every company. An FDM is a marketer who works inside your company._
+FDMとは|What is an FDM?
+はじめに、広告と解析、AI活用、LINE・PR・オフライン、売り方別、採用、FDMの7つと、日本市場参入|Seven topics (start here, ads and analytics, using AI, LINE, PR and offline, sales types, hiring, FDM), plus entering Japan
+Using AI|Using AI
+求人に書く仕事の中身を、現場の人から聞き取ります。|Talks with your team to find out what the job ad should say.
+8つの分野|Eight topics

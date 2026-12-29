@@ -1176,7 +1176,7 @@ SNS|mạng xã hội
 AI|AI
 費用|chi phí
 外部CMO|CMO
-採用|tuyển
+採用|Tuyển dụng
 代理店|công ty quảng cáo
 
 # 路面の文字（2026-12-27）
@@ -4010,3 +4010,161 @@ PRと書くと、売れなくなりませんか？|Ghi PR có làm khó bán kh�
 売りたい相手が、どちらを多く使っているかを見る|Xem khách của bạn dùng bên nào nhiều hơn
 割合は、総務省の令和7年度の調査から。|Tỷ lệ theo khảo sát năm tài khóa 2025 của Bộ Nội vụ và Truyền thông Nhật.
 FacebookとInstagramのロゴは、Meta Platforms, Inc. の商標です。この記事は、Metaが作成したものでも、承認したものでもありません。|Logo Facebook và Instagram là nhãn hiệu của Meta Platforms, Inc. Bài này không do Meta làm ra hay phê duyệt.
+広告と解析|Quảng cáo và phân tích
+困りごとから探す|Tìm theo vấn đề
+近いものを選ぶと、よくある原因と、直す手順が分かります。|Chọn mục gần với bạn nhất để xem nguyên nhân thường gặp và các bước khắc phục.
+海外から日本で売りたい|Muốn bán vào Nhật Bản từ nước ngoài
+日本市場参入の道順|Lộ trình vào thị trường Nhật Bản
+プレスリリース、SNS、オフライン|Thông cáo báo chí, mạng xã hội, offline
+探しても出てこない|Tìm kiếm mà không thấy
+検索広告、AI検索対策、Googleマップ|Quảng cáo tìm kiếm, tìm kiếm AI, Google Maps
+見られても、問い合わせがない|Có người xem nhưng không ai hỏi
+ホームページの直し、計測と解析|Sửa trang web, đo lường và phân tích
+問い合わせが受注にならない|Có người hỏi nhưng không thành đơn
+返信と、見積もりのあとの連絡|Trả lời, và liên hệ sau khi báo giá
+LINE公式アカウント、メール|LINE Official Account, email
+ネットで売りたい|Muốn bán hàng trên mạng
+Shopify、TikTok Shop、Amazon、楽天市場|Shopify, TikTok Shop, Amazon, Rakuten Ichiba
+アプリが使われない|Ứng dụng không được dùng
+ストアの見直し、アプリ広告|Sửa trang trên kho ứng dụng, quảng cáo ứng dụng
+人が採れない|Không tuyển được người
+求人媒体、採用ページ、SNS|Trang tuyển dụng, trang việc làm của công ty, mạng xã hội
+AIを使いこなせない|Chưa dùng tốt AI
+生成AIの選び方、任せる仕事の決め方|Cách chọn AI tạo sinh, quyết định việc giao cho AI
+7つの分野|7 lĩnh vực
+はじめに|Bắt đầu
+言葉の意味、頼み先、担当になった最初の30日。何から始めるかが分かります。|Ý nghĩa của các từ, nên nhờ ai, và 30 ngày đầu khi phụ trách. Bạn sẽ biết bắt đầu từ đâu.
+LINE・PR・オフライン|LINE, PR và offline
+売り方別|Theo cách bán
+記事、コラム、資料を、種類、分野、目的、業種、言葉から探せます。|Tìm bài viết, chuyên mục và tài liệu theo loại, lĩnh vực, mục đích, ngành hoặc từ khóa.
+分野|Lĩnh vực
+マーケティングの意味、頼み先の選び方、担当になった最初の30日を、はじめての人に向けて解説します。|Dành cho người mới: marketing là gì, cách chọn nơi để nhờ, và 30 ngày đầu khi phụ trách.
+はじめに 何から始めるかを決める|Bắt đầu: quyết định làm gì trước
+＞ はじめに|> Bắt đầu
+はじめての人は、ここから|Người mới, hãy bắt đầu từ đây
+マーケティングを始めたことがない会社と、急に担当になった人のための記事です。言葉の意味から、頼み先の選び方まで分かります。|Các bài viết dành cho công ty chưa từng làm marketing và người vừa được giao phụ trách. Từ ý nghĩa của từ ngữ đến cách chọn nơi để nhờ.
+この順番で読む|Đọc theo thứ tự này
+言葉の意味を知る|Hiểu ý nghĩa của từ
+マーケティングとは|Marketing là gì
+ネットでできることを知る|Biết những gì làm được trên mạng
+最初の30日を決める|Lên kế hoạch 30 ngày đầu
+担当になったら、最初の30日|30 ngày đầu khi phụ trách
+だれとするかを決める|Quyết định làm cùng ai
+頼み先の比べ方|Cách so sánh nơi để nhờ
+MICHINARIに相談できることを見る|Xem MICHINARI có thể giúp gì
+広告費の決め方、Google、Meta、TikTok、Xの広告の始め方と設定、数字の見方を、管理画面に入る前から分かるように解説します。|Cách quyết định chi phí quảng cáo, cách bắt đầu và cài đặt quảng cáo Google, Meta, TikTok và X, cách đọc con số, giải thích để bạn hiểu trước khi mở trang quản lý.
+広告と解析 いくら使い、何を見るかを決める|Quảng cáo và phân tích: quyết định chi bao nhiêu và xem gì
+＞ 広告と解析|> Quảng cáo và phân tích
+AIに任せる仕事の選び方、返信の下書き、AIの答えに自社の名前を出す方法を、手順とひな形で解説します。|Cách chọn việc giao cho AI, soạn nháp trả lời và để tên công ty xuất hiện trong câu trả lời của AI, kèm các bước và mẫu.
+AI活用 任せる仕事を決めて、社内で使う|Dùng AI: chọn việc để giao và dùng trong công ty
+AIに任せる仕事を、1つ決める|Chọn một việc để giao cho AI
+AIは、任せる仕事と決まりを先に書くと使いやすくなります。社内で使う手順と、AIの答えに自社の名前を出す方法を伝えます。|AI dễ dùng hơn khi bạn viết trước công việc và quy tắc. Chúng tôi trình bày các bước dùng trong công ty và cách để tên công ty xuất hiện trong câu trả lời của AI.
+AIを使い始める4つの順番|4 bước để bắt đầu dùng AI
+毎週くり返している仕事から選ぶ|Chọn từ những việc lặp lại hằng tuần
+見本と決まりを渡す|Đưa mẫu và quy tắc
+良い例を1つと、書いてはいけないことを伝える|Đưa một ví dụ tốt và nói rõ điều không được viết
+数字、名前、約束は、送る前に人が見る|Con người kiểm tra con số, tên và lời hứa trước khi gửi
+手順書に残す|Lưu lại thành hướng dẫn
+うまくいった頼み方を、だれでも使える形にする|Biến cách yêu cầu hiệu quả thành thứ ai cũng dùng được
+ChatGPT、Claude、Geminiなどの選び方の記事は、これから足していきます。|Các bài về cách chọn ChatGPT, Claude, Gemini... sẽ được bổ sung.
+LINE、プレスリリース、SNS、インフルエンサー、展示会を、別々にせず1つの流れにする方法を解説します。|Cách nối LINE, thông cáo báo chí, mạng xã hội, influencer và triển lãm thành một luồng thay vì làm riêng lẻ.
+LINE・PR・オフライン 会ったあとも、つながる|LINE, PR và offline: giữ liên lạc sau khi gặp
+＞ LINE・PR・オフライン|> LINE, PR và offline
+会った人と、つながり続ける|Giữ liên lạc với những người đã gặp
+ニュースやSNSで知ってもらい、店や展示会で会い、LINEやメールで次につなげる。別々になりやすい方法を、1つの流れにします。|Được biết đến qua tin tức hay mạng xã hội, gặp nhau ở cửa hàng hay triển lãm, rồi giữ liên lạc bằng LINE hoặc email. Chúng tôi nối các cách thường làm riêng lẻ thành một luồng.
+4つの方法を、1つの流れにする|Nối 4 cách thành một luồng
+プレスリリース、SNS、インフルエンサーで、新しいことを伝える|Đưa tin mới qua thông cáo báo chí, mạng xã hội và influencer
+会う|Gặp mặt
+店、展示会、チラシで、直接話す|Nói chuyện trực tiếp ở cửa hàng, triển lãm hoặc qua tờ rơi
+登録してもらう|Mời đăng ký
+会計や名刺交換のときに、LINEやメールの登録をお願いする|Khi thanh toán hoặc trao danh thiếp, mời đăng ký LINE hoặc email
+また声をかける|Liên hệ lại
+役に立つお知らせを、月に1回送る|Mỗi tháng gửi 1 lần tin hữu ích
+LINE公式アカウント、プレスリリース、チラシの記事は、これから足していきます。|Các bài về LINE Official Account, thông cáo báo chí và tờ rơi sẽ được bổ sung.
+会社に売る、個人に売る、ネットで売る、アプリを広める。売り方ごとに、先に決めることと手順を解説します。|Bán cho công ty, bán cho cá nhân, bán trên mạng, quảng bá ứng dụng. Điều cần quyết định trước và các bước cho từng cách bán.
+売り方別 売る相手と場所で、手順を選ぶ|Theo cách bán: chọn các bước theo người mua và nơi bán
+＞ 売り方別|> Theo cách bán
+売る相手と場所で、手順を選ぶ|Chọn các bước theo người mua và nơi bán
+会社に売るときと、個人に売るときでは、先にすることがちがいます。自社の売り方に近い所から読んでください。|Bán cho công ty và bán cho cá nhân có việc làm trước khác nhau. Hãy đọc từ phần gần với cách bán của bạn.
+売り方ごとに、先に決めること|Điều cần quyết định trước theo cách bán
+先に決めること|Quyết định trước
+はじめに読む記事|Bài nên đọc trước
+決める人が何人いるか|Có bao nhiêu người quyết định
+どこで知り、どこで買うか|Biết đến ở đâu và mua ở đâu
+ネットで売る（EC）|Bán trên mạng (thương mại điện tử)
+手数料を引いて、いくら残るか|Còn lại bao nhiêu sau khi trừ phí
+アプリを広める|Quảng bá ứng dụng
+最初の1回で何ができるか|Lần dùng đầu tiên làm được gì
+ShopifyなどのEC、アプリマーケティングの記事は、これから足していきます。|Các bài về thương mại điện tử như Shopify và marketing ứng dụng sẽ được bổ sung.
+会社に売るときの5つの段階|5 giai đoạn khi bán cho công ty
+求人の出し方、応募が来てからの連絡、採用と外注のどちらを選ぶかを、マーケティングの考え方で解説します。|Cách đăng tuyển, liên hệ sau khi có ứng viên, và nên tuyển hay thuê ngoài, giải thích theo cách nghĩ marketing.
+採用 合う人に見つけてもらい、応募に早く返す|Tuyển dụng: để đúng người tìm thấy và trả lời nhanh
+合う人に見つけてもらう|Để đúng người tìm thấy bạn
+人を採る仕事は、お客さまを集める仕事と似ています。だれに来てほしいかを決め、仕事の中身を伝え、応募に早く返します。|Tuyển người rất giống tìm khách hàng. Quyết định bạn muốn ai, nói rõ công việc và trả lời ứng viên nhanh.
+求人を出す前の4つの順番|4 bước trước khi đăng tuyển
+来てほしい人を決める|Quyết định muốn ai
+今活躍している人の、入る前の仕事と理由を書く|Ghi lại công việc trước đây và lý do vào công ty của người đang làm tốt
+仕事の中身を書く|Viết rõ công việc
+1日の流れ、給料、休みを具体的に書く|Viết cụ thể một ngày làm việc, lương và ngày nghỉ
+出す場所を選ぶ|Chọn nơi đăng
+求人サイト、自社のページ、SNSを、相手に合わせて選ぶ|Chọn trang tuyển dụng, trang của công ty hoặc mạng xã hội cho hợp với người đó
+早く返す|Trả lời nhanh
+応募が来たら、24時間以内に連絡する|Liên hệ trong 24 giờ khi có ứng viên
+求人媒体の選び方と、採用ページの記事は、これから足していきます。|Các bài về cách chọn trang tuyển dụng và trang việc làm của công ty sẽ được bổ sung.
+知られていない、問い合わせがない、人が採れない。集客と売上の10の困りごとから、よくある原因と直す手順、読む記事を探せます。|Chưa được biết đến, không có ai hỏi, không tuyển được người. Từ 10 vấn đề về thu hút khách và doanh số, tìm nguyên nhân thường gặp, các bước khắc phục và bài nên đọc.
+困りごとから探す 原因と、直す3つの手順|Tìm theo vấn đề: nguyên nhân và 3 bước khắc phục
+＞ 困りごとから探す|> Tìm theo vấn đề
+売れるかを確かめる前に、会社や在庫を用意している|Lập công ty hoặc chuẩn bị hàng tồn trước khi kiểm tra có bán được không
+だれに何を約束するかを決める|Quyết định hứa điều gì với ai
+日本の現場に入り、テストから販売まで進めます。|Làm việc tại Nhật Bản, từ thử nghiệm đến bán hàng.
+読む記事|Bài nên đọc
+だれに覚えてほしいかが、決まっていない|Chưa quyết định muốn ai nhớ đến mình
+届けたい相手を1つに決める|Chọn một nhóm muốn tiếp cận
+新しい事実を、ニュースとして出す|Đưa điều mới ra thành tin tức
+SNSと展示会で、同じ話をくり返す|Lặp lại cùng một câu chuyện trên mạng xã hội và ở triển lãm
+社内の話を聞き取り、発信の型をつくります。|Lắng nghe câu chuyện trong công ty và tạo khuôn mẫu để truyền thông.
+お客さまが使う言葉が、ページにない|Trang của bạn không có những từ khách hàng dùng
+お客さまの言葉を10個集める|Thu thập 10 cách nói của khách hàng
+Googleビジネスプロフィールを整える|Hoàn thiện Google Business Profile
+答えのページをつくり、広告で補う|Tạo trang trả lời và bổ sung bằng quảng cáo
+営業の会話から、探される言葉を集めます。|Tìm những từ được tìm kiếm từ các cuộc trò chuyện bán hàng.
+頼むと何が起きるかが、分からない|Người xem không biết điều gì xảy ra sau khi đặt
+料金の目安、流れ、事例をのせる|Đăng mức phí tham khảo, quy trình và ví dụ
+問い合わせの入り口を1つにしぼる|Gom lối liên hệ về một chỗ
+帰られているページを、数字で見る|Dùng con số để tìm trang người xem rời đi
+届いた質問を読み、ページを一緒に直します。|Đọc các câu hỏi gửi đến và cùng sửa trang.
+返信と、見積もりのあとの連絡が決まっていない|Chưa có quy định về trả lời và liên hệ sau báo giá
+最近の10件を、日付つきの表にする|Lập bảng 10 lượt hỏi gần nhất kèm ngày
+返信のひな形を1つつくる|Tạo một mẫu trả lời
+見積もりのあとに連絡する日と人を決める|Quyết định ngày và người liên hệ sau báo giá
+現場で一緒に試し、手順書にして渡します。|Cùng thử tại chỗ rồi bàn giao bằng bản hướng dẫn.
+次に声をかける手段がない|Không có cách để liên hệ lại
+会計や納品のときに、LINEに登録してもらう|Mời đăng ký LINE khi thanh toán hoặc giao hàng
+お礼、使い方、次の案内を送る|Gửi lời cảm ơn, cách dùng và gợi ý tiếp theo
+役に立つお知らせを、月に1回だけ送る|Chỉ gửi tin hữu ích mỗi tháng 1 lần
+店や窓口での声のかけ方まで決めます。|Cùng quyết định cả cách mời khách tại cửa hàng hoặc quầy.
+利益より先に、売る場所を決めている|Chọn nơi bán trước khi tính lợi nhuận
+手数料と送料を引いた利益を計算する|Tính lợi nhuận sau khi trừ phí và tiền vận chuyển
+人が集まる売り場で反応を見る|Xem phản ứng ở nơi bán đã có đông người
+自分の店を持ち、常連を育てる|Có cửa hàng riêng và xây dựng khách quen
+注文から発送までの流れをつくります。|Xây dựng quy trình từ đặt hàng đến giao hàng.
+入れた直後に、使う理由がない|Không có lý do để dùng ngay sau khi cài
+最初の1回でできることを、1つにする|Chọn một việc làm được ở lần dùng đầu tiên
+ストアの画像と説明を直す|Sửa hình ảnh và mô tả trên kho ứng dụng
+続けて使われてから、広告を出す|Chạy quảng cáo khi người dùng đã tiếp tục dùng
+使わなくなった人に、理由を聞きます。|Hỏi lý do những người đã ngừng dùng.
+仕事の中身と、合う人が伝わっていない|Chưa nói rõ công việc và người phù hợp
+今活躍している人の特徴を書き出す|Ghi ra đặc điểm của người đang làm tốt
+1日の流れと給料を、原稿に書く|Viết một ngày làm việc và mức lương vào tin tuyển dụng
+応募から24時間以内に連絡する|Liên hệ trong 24 giờ sau khi ứng tuyển
+任せる仕事が決まっていない|Chưa quyết định giao việc gì
+見本と決まりを渡して、頼む|Đưa mẫu và quy tắc rồi mới yêu cầu
+人が確かめてから使う|Con người kiểm tra rồi mới dùng
+指示文と社内の決まりを、一緒につくります。|Cùng viết câu lệnh và quy tắc trong công ty.
+原因と手順は、一般的な進め方をもとにした目安です。会社によって合わないことがあります。FDMは、会社の現場に入るマーケターのことです。|Nguyên nhân và các bước là gợi ý dựa trên cách làm thông thường, có thể không hợp với mọi công ty. FDM là người làm marketing ngay trong công ty bạn._
+FDMとは|FDM là gì
+はじめに、広告と解析、AI活用、LINE・PR・オフライン、売り方別、採用、FDMの7つと、日本市場参入|7 lĩnh vực: bắt đầu, quảng cáo và phân tích, dùng AI, LINE, PR và offline, cách bán, tuyển dụng, FDM, cùng với vào thị trường Nhật Bản
+Using AI|Dùng AI
+Start here|Bắt đầu
+求人に書く仕事の中身を、現場の人から聞き取ります。|Lắng nghe nhân viên tại chỗ để biết cần viết gì trong tin tuyển dụng.
+8つの分野|8 lĩnh vực
