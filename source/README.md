@@ -93,3 +93,5 @@
 - 頭の線画の街は `sky.py` → `img/sky.svg`。下の階層の大きな英語は build.py の `BIG`。
 - 画面に入ると下から少し動く（site.js）。文字は消さない。動かなくても読めるようにするため。
 - 記事の表紙のほかの絵も `pop.py` で描く。大きな絵（入口、事例、運営会社）は `PP_`、小さな絵（START、困りごと、診断、図解）は `IL`。事例の絵の名前は `build.py` の `CASE`。
+
+- 左上のロゴ「MARKETING ROAD」: word.py（文字は fonts/archivo.woff2）。MRの印の案は img/logo-mr.svg。共有の画像は og.py。
