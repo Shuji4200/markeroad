@@ -62,7 +62,8 @@ class Lang:
         o='○' if s.code=='ko' else '__'
         return '\n'.join(l if KANA.search(l) else re.sub('　{2,}',' ____ ',l.replace('・','- ')).replace('　','  ').replace('〇',o) for l in x.split('\n')).replace('____','____') 
     def links(s,h):
-        for a,b in (('contact/','en/contact/'),('service/shisaku/','en/services/'),('service/global/','japan/'),('service/fdm/','en/services/#fdm'),('"','en/"')):
+        ct={'ko':'ko/contact/','hk':'zh-hk/contact/','tw':'zh-hk/contact/','zh':'zh-hk/contact/'}.get(s.code,'en/contact/')  # 会社サイトにある、その言葉の相談ページ
+        for a,b in (('contact/',ct),('service/shisaku/','en/services/'),('service/global/','japan/'),('service/fdm/','en/services/#fdm'),('"','en/"')):
             h=h.replace(f'href="https://michinari-inc.jp/{a}',f'href="https://michinari-inc.jp/{b}')
         return h
     def page(s,h,TX,quote,strict=False):
