@@ -4,7 +4,7 @@ ICO=dict(marketing='sign',ads='chart',ai='ai',line='chat',btob='cards',saiyo='jo
 # 記事の分野（はじめに書いた分野から変えたもの）
 MOVE=dict(ai=['ai-shikumi','ai-search','ai-reply','geo-llmo'],marketing=['where-to-ask','handover'],btob=['estimate-followup','tiktok-shop'])
 # ほかの分野のページにも出す記事
-ALSO=dict(marketing=['company-setup','llc-kk','collaboration','alliance','business-ma'],line=['influencer-marketing','after-exhibition','influencer','after-influencer'],ads=[],saiyo=[])
+ALSO=dict(marketing=['company-setup','llc-kk','collaboration','alliance','business-ma'],line=['influencer-marketing','after-exhibition','influencer','after-influencer'],ads=[],saiyo=['hiring-japan'])
 # コラム（MICHINARIのサイト）の分野。業種別のコラムは入れない
 COL=dict(ai=['aio-aeo-llmo','ai-gyomu'],marketing=['first-3-months','hp-no-inquiry','external-cmo','cmo-vs-agency','inhouse-marketing','inquiry-response','new-service'],
  ads=['web-ad-types','agency-not-working'],line=['sns-marketing','car-inspection-repeat'],btob=['btob-strategy','factory-inquiry','abm-pmf'],
@@ -36,7 +36,7 @@ T=[
 ('一度きりで終わる','heart','LINE公式アカウント、メール','次に声をかける手段がない',('会計や納品のときに、LINEに登録してもらう','お礼、使い方、次の案内を送る','役に立つお知らせを、月に1回だけ送る'),'店や窓口での声のかけ方まで決めます。',['after-influencer'],['car-inspection-repeat']),
 ('ネットで売りたい','cards','Shopify、TikTok Shop、Amazon、楽天市場','利益より先に、売る場所を決めている',('手数料と送料を引いた利益を計算する','人が集まる売り場で反応を見る','自分の店を持ち、常連を育てる'),'注文から発送までの流れをつくります。',['tiktok-shop','meta-ads'],[]),
 ('アプリが使われない','video','ストアの見直し、アプリ広告','入れた直後に、使う理由がない',('最初の1回でできることを、1つにする','ストアの画像と説明を直す','続けて使われてから、広告を出す'),'使わなくなった人に、理由を聞きます。',['customer-interview','tiktok-ads'],[]),
-('人が採れない','job','求人媒体、採用ページ、SNS','仕事の中身と、合う人が伝わっていない',('今活躍している人の特徴を書き出す','1日の流れと給料を、原稿に書く','応募から24時間以内に連絡する'),'求人に書く仕事の中身を、現場の人から聞き取ります。',[],['staffing-application-response','before-hiring-marketer']),
+('人が採れない','job','求人媒体、採用ページ、SNS','仕事の中身と、合う人が伝わっていない',('今活躍している人の特徴を書き出す','1日の流れと給料を、原稿に書く','応募から24時間以内に連絡する'),'求人に書く仕事の中身を、現場の人から聞き取ります。',['hiring-japan'],['staffing-application-response','before-hiring-marketer']),
 ('AIを使いこなせない','ai','生成AIの選び方、任せる仕事の決め方','任せる仕事が決まっていない',('毎週くり返す仕事を1つ選ぶ','見本と決まりを渡して、頼む','人が確かめてから使う'),'指示文と社内の決まりを、一緒につくります。',['ai-shikumi','ai-reply'],['ai-gyomu']),
 ('海外から日本で売りたい','globe','日本市場参入の道順','売れるかを確かめる前に、会社や在庫を用意している',('だれに何を約束するかを決める','日本語のページを1枚つくる','少ない広告費で反応を見る'),'だれに、どこで売るかの計画を、一緒につくります。',['japan-test','distributor-questions'],[]),
 ]

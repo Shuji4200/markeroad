@@ -6181,3 +6181,146 @@ M&A支援機関登録制度の会社|Công ty trong danh sách hỗ trợ M&A đ
 公的な窓口の相談は無料|Tư vấn tại cơ quan công miễn phí
 公的な相談窓口、弁護士、税理士|Cơ quan tư vấn công, luật sư, kế toán thuế
 日本で人を採る|Tuyển người tại Nhật
+
+# 日本で人を採る記事と、英語の公式ページ（2026-12-30）
+日本で人を採る方法。求人を出す所、書くこと、雇ったあとの届け出|Cách tuyển người tại Nhật: đăng tin ở đâu, viết gì, khai báo gì sau khi tuyển
+〔日本で/人を採る方法〕|〔Cách tuyển người/tại Nhật〕
+求人に書く項目と、届け出の期限の表つき|Có bảng các mục phải viết trong tin tuyển dụng và hạn khai báo
+日本語で書いたコラムと資料は、運営会社MICHINARIのサイトにあります。|Các bài chuyên mục và tài liệu viết bằng tiếng Nhật có trên trang của công ty vận hành MICHINARI.
+求人を出す前に書く1枚|Một trang cần viết trước khi đăng tin tuyển dụng
+【1. 来てほしい人】⏎・まかせる仕事：⏎・入ってから3か月でできてほしいこと：⏎・なくてもよい経験：⏎⏎【2. 仕事の中身】⏎・仕事の内容（変わることがあれば、その範囲も）：⏎・働く場所（変わることがあれば、その範囲も）：⏎・時間、休憩、休み、残業：⏎・給料と、計算のしかた：⏎・契約の期間と、更新の決まり：⏎・試用期間：⏎・入る保険：⏎・たばこの煙を防ぐ方法：⏎⏎【3. 応募が来たあと】⏎・返事をする人：⏎・返事をするまでの時間：⏎・面接で聞くこと（仕事に関係することだけ）：|【1. Người muốn tuyển】⏎- Việc sẽ giao:⏎- Việc mong làm được sau 3 tháng:⏎- Kinh nghiệm không bắt buộc:⏎⏎【2. Công việc】⏎- Nội dung công việc (nếu có thể thay đổi, ghi cả phạm vi):⏎- Nơi làm việc (nếu có thể thay đổi, ghi cả phạm vi):⏎- Giờ làm, giờ nghỉ, ngày nghỉ, làm thêm:⏎- Lương và cách tính:⏎- Thời hạn hợp đồng và quy định gia hạn:⏎- Thời gian thử việc:⏎- Bảo hiểm sẽ tham gia:⏎- Cách phòng khói thuốc thụ động:⏎⏎【3. Khi có người ứng tuyển】⏎- Người trả lời:⏎- Trả lời trong bao lâu:⏎- Điều sẽ hỏi khi phỏng vấn (chỉ hỏi việc liên quan đến công việc):
+英語で読める公式ページ（2026年12月30日に確認）|Trang chính thức đọc được bằng tiếng Anh (kiểm tra ngày 30/12/2026)
+日本で人を採るときは、来てほしい人を決め、求人に条件を全部書き、応募に早く返します。国の窓口のハローワークなら、無料で求人を出せます。雇ったあとは、社会保険は5日以内、労働保険は10日以内に届け出ます。|Khi tuyển người tại Nhật, hãy quyết định người muốn tuyển, viết đủ điều kiện trong tin tuyển dụng và trả lời người ứng tuyển thật nhanh. Tại Hello Work, trung tâm việc làm của nhà nước, bạn đăng tin miễn phí. Sau khi tuyển, khai báo bảo hiểm xã hội trong 5 ngày và bảo hiểm lao động trong 10 ngày.
+2026.12.30 更新|Cập nhật 2026.12.30
+ハローワークは無料|Hello Work miễn phí
+最低賃金|Lương tối thiểu
+東京は1時間1,280円、全国の平均は1,177円|Tokyo 1.280 yên một giờ, trung bình cả nước 1.177 yên
+社会保険は5日以内、労働保険は10日以内|Bảo hiểm xã hội trong 5 ngày, bảo hiểm lao động trong 10 ngày
+ハローワーク、社会保険労務士|Hello Work, chuyên gia lao động và bảo hiểm xã hội (sharoshi)
+どこに求人を出せばよいか分からない|Không biết nên đăng tin tuyển dụng ở đâu
+まず、無料のハローワークと自社のページに出す|Trước hết đăng ở Hello Work (miễn phí) và trang của công ty
+何を書けばよいか分からない|Không biết nên viết gì
+下の表で、必ず書く項目を順番にうめる|Điền lần lượt các mục bắt buộc theo bảng bên dưới
+面接で、何を聞いてよいか不安|Không chắc được hỏi gì khi phỏng vấn
+仕事に関係することだけを聞く|Chỉ hỏi những điều liên quan đến công việc
+求人を出す場所の選び方|Cách chọn nơi đăng tin tuyển dụng
+求人に必ず書くこと|Những điều phải viết trong tin tuyển dụng
+雇ったあとの届け出と期限|Khai báo sau khi tuyển và thời hạn
+採るまでの5つの順番|5 bước để tuyển được người
+求人を出す場所を選ぶ|Chọn nơi đăng tin tuyển dụng
+給料は、最低賃金より高くする|Trả lương cao hơn lương tối thiểu
+面接で聞かないこと|Những điều không hỏi khi phỏng vấn
+外国籍の人を採るとき|Khi tuyển người có quốc tịch nước ngoài
+雇ったあとの届け出|Khai báo sau khi tuyển
+来てほしい人を決めてから、求人を出す|Quyết định người muốn tuyển rồi mới đăng tin
+来てほしい人|Người muốn tuyển
+書く|Viết
+仕事の中身と条件|Công việc và điều kiện
+出す|Đăng
+場所を1つ選ぶ|Chọn một nơi
+返す|Trả lời
+24時間以内|Trong 24 giờ
+条件を書いた書類|Giấy ghi rõ điều kiện
+応募が来る前に、返事をする人を決めておく|Trước khi có người ứng tuyển, chọn sẵn người trả lời
+今活躍している人の、入る前の仕事と、入った理由を書きます。|Viết ra công việc trước đây của người đang làm tốt và lý do họ vào công ty.
+下のひな形で、条件を先に全部決めます。|Dùng mẫu bên dưới để quyết định hết các điều kiện trước.
+求人を出す|Đăng tin tuyển dụng
+1か所に出し、2週間たったら応募の数を見ます。|Đăng ở một nơi, sau 2 tuần xem số người ứng tuyển.
+応募に返す|Trả lời người ứng tuyển
+24時間以内に、次にすることを伝えます。|Báo bước tiếp theo trong 24 giờ.
+条件を書いて渡す|Giao điều kiện bằng văn bản
+採ると決めたら、仕事の条件を書いた書類を渡します。|Khi đã quyết định tuyển, đưa giấy ghi rõ điều kiện làm việc.
+2週間と24時間は、このメディアの目安です。|2 tuần và 24 giờ là mức tham khảo của trang này.
+求人の前に書く1枚をコピー|Sao chép trang cần viết trước khi đăng tin
+ハローワーク|Hello Work
+近くに住む人に来てほしい。どの仕事でも出せる|Muốn tuyển người sống gần. Đăng được mọi loại công việc
+求人サイト|Trang web tuyển dụng
+サイトによってちがう|Tùy từng trang
+急いでいる、広い地域から探したい|Đang gấp, hoặc muốn tìm trong khu vực rộng
+人材紹介の会社|Công ty giới thiệu nhân sự
+採用が決まったときに払う形が多い|Phần lớn chỉ trả tiền khi đã tuyển được người
+経験や言葉の力がいる仕事|Công việc cần kinh nghiệm hoặc ngoại ngữ
+自社のページ、SNS|Trang của công ty, mạng xã hội
+自分でつくれば、出すお金はかからない|Tự làm thì không mất phí
+会社の仕事を、くわしく見てほしい|Muốn người xem hiểu kỹ công việc của công ty
+ハローワークの求人は、受けつけた月の、次の次の月の終わりまで出ます。応募がなければ、書き方を直してもう一度出します。|Tin trên Hello Work được đăng đến hết tháng thứ hai sau tháng tiếp nhận. Nếu không có ai ứng tuyển, sửa cách viết rồi đăng lại.
+募集と採用（ジェトロ）|Tuyển mộ và tuyển dụng (JETRO, tiếng Nhật)
+求人申込みの流れ（ハローワーク）|Quy trình đăng tin tuyển dụng (Hello Work, tiếng Nhật)
+分けかた|Nhóm
+書くこと|Nội dung cần viết
+仕事の内容、働く場所。あとで変わることがあれば、その範囲も書く|Nội dung công việc, nơi làm việc. Nếu sau này có thể thay đổi, viết cả phạm vi
+働く時間、休憩、休み、残業があるか|Giờ làm, giờ nghỉ, ngày nghỉ, có làm thêm hay không
+給料、入る保険|Lương, bảo hiểm sẽ tham gia
+契約|Hợp đồng
+契約の期間、試用期間。期間が決まっているときは、更新の決まりと上限|Thời hạn hợp đồng, thời gian thử việc. Nếu có thời hạn, ghi quy định gia hạn và giới hạn
+会社の名前、たばこの煙を防ぐ方法。派遣で働く場合は、そのこと|Tên công ty, cách phòng khói thuốc thụ động. Nếu là lao động phái cử thì ghi rõ
+「変わる範囲」と「更新の決まり」は、2024年4月から書くことになりました。広告に全部書けないときも、最初に会うときまでに伝えます。|“Phạm vi thay đổi” và “quy định gia hạn” phải viết từ tháng 4 năm 2024. Nếu quảng cáo không đủ chỗ, hãy cho biết chậm nhất vào lần gặp đầu tiên.
+募集のときに示す条件（厚生労働省）|Điều kiện phải nêu khi tuyển dụng (Bộ Y tế, Lao động và Phúc lợi, tiếng Nhật)
+1時間の最低賃金|Lương tối thiểu một giờ
+東京都|Tokyo
+1,280円|1.280 yên
+全国の平均|Trung bình cả nước
+1,177円|1.177 yên
+いちばん低い宮崎県|Thấp nhất: tỉnh Miyazaki
+1,085円|1.085 yên
+2026年度の金額です。都道府県ごとに決まり、毎年変わります。海外の会社がつくった日本の会社でも同じです。月給のときは、1時間あたりに直して比べます。|Đây là mức của năm tài chính 2026. Mỗi tỉnh thành có mức riêng và thay đổi hằng năm. Công ty tại Nhật do công ty nước ngoài lập cũng áp dụng như vậy. Nếu trả lương tháng, hãy đổi ra lương một giờ để so sánh.
+東京都の最低賃金（東京労働局）|Lương tối thiểu của Tokyo (Cục Lao động Tokyo, tiếng Nhật)
+2026年度の最低賃金（労働政策研究・研修機構）|Lương tối thiểu năm tài chính 2026 (Viện Nghiên cứu và Đào tạo Chính sách Lao động, tiếng Nhật)
+生まれた所、家族の仕事や収入|Nơi sinh, công việc và thu nhập của gia đình
+家が持ち家か、近所のようす|Nhà có phải của mình không, khu vực quanh nhà ra sao
+宗教、応援している政党、尊敬する人|Tôn giáo, đảng ủng hộ, người kính trọng
+結婚や出産の予定|Dự định kết hôn hoặc sinh con
+仕事に関係のない、病気の経験|Tiền sử bệnh không liên quan đến công việc
+仕事ができるかどうかと関係のないことは、聞きません。応募の用紙にも、書かせないようにします。|Không hỏi những điều không liên quan đến khả năng làm việc. Cũng không yêu cầu ghi trong đơn ứng tuyển.
+公正な採用選考の質問（厚生労働省）|Câu hỏi tuyển dụng công bằng (Bộ Y tế, Lao động và Phúc lợi, tiếng Nhật)
+不適切な質問の例（大阪労働局）|Ví dụ về câu hỏi không phù hợp (Cục Lao động Osaka, tiếng Nhật)
+求人を出すとき|Khi đăng tin tuyển dụng
+「外国人だけ」「外国人は応募できない」と書かない|Không viết “chỉ người nước ngoài” hay “người nước ngoài không được ứng tuyển”
+面接のとき|Khi phỏng vấn
+日本で働ける在留資格があるかを、言葉か書面で聞く|Hỏi bằng lời hoặc văn bản xem có tư cách lưu trú được làm việc tại Nhật không
+採ると決めたあと|Sau khi quyết định tuyển
+在留カードを見て、仕事の内容と期限が合うかを確かめる|Xem thẻ lưu trú để kiểm tra công việc và thời hạn có phù hợp không
+雇ったあと|Sau khi tuyển
+ハローワークに届け出る。雇用保険に入る人は次の月の10日まで、入らない人は次の月の終わりまで|Khai báo với Hello Work. Người tham gia bảo hiểm việc làm: trước ngày 10 tháng sau. Người không tham gia: trước cuối tháng sau
+在留資格でできる仕事の範囲がちがいます。迷うときは、行政書士や弁護士に相談します。会社をつくる人の在留資格は、|Mỗi tư cách lưu trú cho phép phạm vi công việc khác nhau. Khi không chắc, hãy hỏi chuyên viên thủ tục hành chính hoặc luật sư. Về tư cách lưu trú của người lập công ty, xem_
+日本で起業するときの在留資格|Tư cách lưu trú khi khởi nghiệp ở Nhật
+外国人を雇うときのルール（厚生労働省）|Quy định khi tuyển người nước ngoài (Bộ Y tế, Lao động và Phúc lợi, tiếng Nhật)
+雇ったら、5日以内の届け出から始める|Sau khi tuyển, bắt đầu từ khai báo trong 5 ngày
+健康保険、厚生年金|Bảo hiểm y tế, lương hưu
+5日以内|Trong 5 ngày
+労働保険|Bảo hiểm lao động
+労働基準監督署|Phòng Thanh tra Tiêu chuẩn Lao động
+10日以内|Trong 10 ngày
+雇用保険に入る人|Người tham gia bảo hiểm việc làm
+次の月の10日まで|Trước ngày 10 tháng sau
+働き始める前に、書類をそろえておく|Chuẩn bị đủ giấy tờ trước ngày bắt đầu làm việc
+いつまで|Thời hạn
+健康保険と厚生年金|Bảo hiểm y tế và bảo hiểm hưu trí của người lao động
+労働保険をはじめる届け出|Khai báo bắt đầu bảo hiểm lao động
+雇用保険の事業所の届け出|Khai báo nơi làm việc cho bảo hiểm việc làm
+雇用保険に入る人の届け出|Khai báo người tham gia bảo hiểm việc làm
+労働保険料の申告|Khai báo phí bảo hiểm lao động
+50日以内|Trong 50 ngày
+労働基準監督署など|Phòng Thanh tra Tiêu chuẩn Lao động và nơi khác
+会社は、社長1人だけでも、給料を払うなら、健康保険と厚生年金に入ります。いつも10人以上が働く職場では、仕事の決まりを書いた就業規則もつくり、労働基準監督署に出します。手続きは、社会保険労務士に頼めます。|Dù công ty chỉ có một mình giám đốc, nếu có trả lương thì vẫn tham gia bảo hiểm y tế và bảo hiểm hưu trí. Nơi thường xuyên có từ 10 người làm việc còn phải lập nội quy lao động và nộp cho Phòng Thanh tra Tiêu chuẩn Lao động. Bạn có thể nhờ chuyên gia lao động và bảo hiểm xã hội làm thủ tục.
+日本の社会保険（ジェトロ）|Bảo hiểm xã hội của Nhật (JETRO, tiếng Nhật)
+労働保険の手続き（兵庫労働局）|Thủ tục bảo hiểm lao động (Cục Lao động Hyogo, tiếng Nhật)
+人を雇うときのルール（厚生労働省）|Quy định khi tuyển người (Bộ Y tế, Lao động và Phúc lợi, tiếng Nhật)
+会社をまだつくっていない場合は、先に|Nếu chưa lập công ty, trước hết hãy đọc_
+「やる気のある人」とだけ書く|Chỉ viết “tuyển người nhiệt tình”
+1日の流れと、使う道具を書く|Viết công việc trong một ngày và dụng cụ sử dụng
+応募に、1週間返事をしない|Không trả lời người ứng tuyển suốt 1 tuần
+返事をする人と、代わりの人を決める|Chọn người trả lời và người thay thế
+採ってから、給料や時間を変える|Tuyển xong mới đổi lương hoặc giờ làm
+求人を出す前に、条件を決めて書く|Quyết định và viết điều kiện trước khi đăng tin
+上のひな形に、来てほしい人と、仕事の中身を書く。|Viết người muốn tuyển và nội dung công việc vào mẫu bên trên.
+求人の文、応募が来た日と返した日、断った理由の記録。|Nội dung tin tuyển dụng, ngày có người ứng tuyển và ngày trả lời, lý do bị từ chối.
+日本に会社がなくても、人を雇えますか？|Không có công ty ở Nhật thì có tuyển người được không?
+雇い方によって、税金や保険の手続きが変わります。求人を出す前に、社会保険労務士と税理士に相談します。|Thủ tục thuế và bảo hiểm khác nhau tùy cách tuyển. Trước khi đăng tin, hãy hỏi chuyên gia lao động và bảo hiểm xã hội và chuyên gia thuế.
+試用期間のあとに、断ることはできますか？|Sau thời gian thử việc có thể từ chối không?
+かんたんには断れません。試用期間のあとに採らないことは、解雇と同じように扱われます。だれが見ても納得できる理由がいります。|Không dễ. Không tuyển sau thử việc được coi như sa thải. Cần có lý do mà ai cũng thấy hợp lý.
+パートの人も、社会保険に入りますか？|Người làm bán thời gian có tham gia bảo hiểm xã hội không?
+働く時間と日数が、ふつうの社員の4分の3以上なら入ります。それより短い人も、会社の大きさなどで入ることがあります。年金事務所に確かめます。|Có, nếu số giờ và số ngày làm việc từ 3/4 nhân viên thường trở lên. Người làm ít hơn cũng có khi tham gia, tùy quy mô công ty và điều kiện khác. Hãy hỏi cơ quan lương hưu.
+出典（2026年12月30日に確認）|Nguồn (kiểm tra ngày 30/12/2026)
+＞ 日本で人を採る方法。求人を出す所、書くこと、雇ったあとの届け出|> Cách tuyển người tại Nhật: đăng tin ở đâu, viết gì, khai báo gì sau khi tuyển
+お金はかからない|Miễn phí

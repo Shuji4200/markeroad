@@ -169,3 +169,6 @@ X.update(N_.X);NEWT.update(N_.NEWT);NEWB.update(N_.NEWB);NEWTT=NEWTT+N_.NEWTT;OR
 import content_company as K_
 X.update(K_.X);NEWT.update(K_.NEWT);NEWB.update(K_.NEWB);NEWTT=NEWTT+K_.NEWTT;ORDER=ORDER+K_.ORDER
 for k in K_.ORDER: X[k]['dt']=K_.DT
+import content_hiring as H_
+X.update(H_.X);NEWT.update(H_.NEWT);NEWB.update(H_.NEWB);NEWTT=NEWTT+H_.NEWTT;ORDER=ORDER+H_.ORDER
+for k in H_.ORDER: X[k]['dt']=H_.DT

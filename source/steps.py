@@ -6,7 +6,7 @@ S={
 'go-partner':('相手探し','組む相手を探す','team','協業、アライアンス、M&A','日本の会社と組むと、早く始められることがあります。小さな仕事から試します。',['相手が得をすることを1文で書く','30日で終わる小さな仕事から始める','続けるときの形を、契約で決める'],['distributor-questions','collaboration','alliance','business-ma']),
 'go-setup':('会社設立','会社をつくる','house','形の選び方、順番、税金','日本で続けると決めたら、会社の形を選んで登記します。',['株式会社か、合同会社かを選ぶ','資本金、代表者、住所を決める','登記と、税金の届け出をする'],['company-setup','llc-kk']),
 'go-customers':('集客','お客さまを集める','mega','検索、SNS、LINE、ネットの店','買う人が今どこを見ているかで、使う媒体を選びます。',['媒体を1つか2つにしぼる','問い合わせや注文を数えられるようにする','1か月続けて、次にすることを決める'],['online-marketing','google-business','google-ads','meta-ads','tiktok-ads','x-ads','tiktok-shop','influencer-marketing','geo-llmo']),
-'go-hire':('人を採る','日本で人を採る','job','求人の書き方と、応募への返し方','来てほしい人を決め、仕事の中身を伝え、応募に早く返します。',['今活躍している人の、入る前の仕事と理由を書く','1日の流れ、給料、休みを具体的に書く','応募が来たら、24時間以内に連絡する'],[]),
+'go-hire':('人を採る','日本で人を採る','job','求人の書き方と、応募への返し方','来てほしい人を決め、仕事の中身を伝え、応募に早く返します。',['今活躍している人の、入る前の仕事と理由を書く','1日の流れ、給料、休みを具体的に書く','応募が来たら、24時間以内に連絡する'],['hiring-japan']),
 }
 K=list(S);OF={a:k for k in reversed(K) for a in S[k][6]}
 # 日本語版のトップの6つの入口: 行き先, 名前, 絵, ひとこと
@@ -22,8 +22,19 @@ JETRO=('https://www.jetro.go.jp/invest/setting_up/','https://www.jetro.go.jp/en/
 JVISA=('https://www.jetro.go.jp/invest/setting_up/','https://www.jetro.go.jp/en/invest/setting_up/section2.html')
 JHR=('https://www.jetro.go.jp/invest/setting_up/','https://www.jetro.go.jp/en/invest/setting_up/section4.html')
 R3=('見直す日','7日後、14日後、30日後');BUD=('費用','1日の予算を自分で決める');FREE=('費用','無料で使える')
+# 外国語版の出典の頭に出す、英語の公式ページ。2026年12月30日に中身を確かめた
+JE='https://www.jetro.go.jp/en/invest/setting_up/'
+E11,E12,E13=('Types of operation in Japan (JETRO)',JE+'section1/page1.html'),('Comparison of types of business operation (JETRO)',JE+'section1/page2.html'),('Registering a business in Japan (JETRO)',JE+'section1/page3.html')
+MJK=('Procedures for establishing a stock company (Ministry of Justice)','https://www.moj.go.jp/EN/MINJI/m_minji06_00001.html')
+FEF=('Overview of the amended FEFTA (Ministry of Finance)','https://www.mof.go.jp/policy/international_policy/gaitame_kawase/fdi/260916_koukaiyou_gaiyou_eigo.pdf')
+JFT=('Guidelines on distribution systems and business practices (JFTC)','https://www.jftc.go.jp/en/legislation_gls/210122.pdf')
+EN={'company-setup':[E11,E12,E13,MJK],'llc-kk':[E12,E13,MJK],'startup-visa':[('Promoting acceptance of foreign entrepreneurs (JETRO)',JE+'section2/page12.html')],
+'japan-rules':[FEF,('Imported food safety (Ministry of Health, Labour and Welfare)','https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/yunyu_kanshi/index_00017.html'),('Product safety rules for overseas sellers (METI)','https://www.meti.go.jp/policy/consumer/seian/shouan/contents/tokuteiyunyu_kaisei_English.pdf')],
+'collaboration':[JFT],'alliance':[JFT,FEF],'business-ma':[FEF],
+'hiring-japan':[('Recruitment (JETRO)',JE+'section4/page2.html'),('Labor contracts (JETRO)',JE+'section4/page3.html'),('Japan’s social security system (JETRO)',JE+'section4/page9.html')]}
 # 記事の頭の早見表。数字は、その記事の本文にあるものだけを使う
 Q={
+'hiring-japan':[('費用','ハローワークは無料'),('最低賃金','東京は1時間1,280円、全国の平均は1,177円'),('届け出','社会保険は5日以内、労働保険は10日以内'),('聞く先','ハローワーク、社会保険労務士'),JHR],
 'japan-test':[('期間','約6週間が目安'),('用意するもの','日本語のページ1枚と、少ない広告費')],
 'distributor-questions':[('使うとき','仕入れや契約の前'),('先に決めること','どちらの会社が手続きをするか')],
 'customer-interview':[('人数','まず3人'),('時間','1人30分')],

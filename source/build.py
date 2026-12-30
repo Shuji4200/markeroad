@@ -77,7 +77,7 @@ P={}  # id: (title, desc, html, nav, lang)
 def slots(): return f'<div class="g4">'+J(f'<section class="sl">{th("s-"+s[3])}<span class="k">{s[0]}・{s[1]}</span><h3>{s[2]}</h3><a class="btn" href="@contact">取材を受ける</a></section>' for s in D['SL'])+'</div><p class="nt" style="margin-top:16px">どれも募集中の枠です。写真はイメージで、取材先の会社ではありません。</p>'
 START=['first-30-days','five-questions','first-month','estimate-followup','ai-reply','handover']
 # ---- トップ
-NEW=['company-setup','collaboration','business-ma','llc-kk','alliance','startup-visa','japan-rules','sme-digital','google-business','ga4','geo-llmo','tiktok-shop','influencer-marketing','online-marketing','marketing-toha','google-ads-setup','meta-ads-setup','ads-numbers','ai-shikumi','lead-leak','ads-2026','fdm-jobs','customer-interview','target-cpa','genba-cases','case-study-making','pmax-start'];NEWX=['company-setup','japan-rules','startup-visa','business-ma','collaboration','japan-test','google-business','ga4','ads-numbers','ai-shikumi','lead-leak','ads-2026','fdm-jobs','customer-interview','target-cpa','genba-cases','distributor-questions']
+NEW=['hiring-japan','company-setup','collaboration','business-ma','llc-kk','alliance','startup-visa','japan-rules','sme-digital','google-business','ga4','geo-llmo','tiktok-shop','influencer-marketing','online-marketing','marketing-toha','google-ads-setup','meta-ads-setup','ads-numbers','ai-shikumi','lead-leak','ads-2026','fdm-jobs','customer-interview','target-cpa','genba-cases','case-study-making','pmax-start'];NEWX=['hiring-japan','company-setup','japan-rules','startup-visa','business-ma','collaboration','japan-test','google-business','ga4','ads-numbers','ai-shikumi','lead-leak','ads-2026','fdm-jobs','customer-interview','target-cpa','genba-cases','distributor-questions']
 COL=['ryokan-direct-booking','factory-inquiry','car-inspection-repeat','construction-direct-orders','vacant-house-consultation']
 ENT={e['id']:e for e in EN}
 HE={'新着記事':'New','まずはこの6本から。':'Start here','5つの入り口':'Fields','学びたいことから探す':'Search','そのまま使えるひな形':'Templates','業種別のコラム':'Column','無料の資料':'Document'}
@@ -109,10 +109,11 @@ def nxt(i):  # 順番の中で、次に読む記事
 def fill(h,ja):  # 記事の中の印を、順番の帯、早見表、次に読む記事に変える
     def f(m):
         k,i=m[1],m[2]
+        if k=='es': return '' if ja or i not in ST.EN else '<b>英語で読める公式ページ（2026年12月30日に確認）</b><ul class="es">'+J(f'<li><a href="{u}">{t}</a></li>' for t,u in ST.EN[i])+'</ul>'
         if k=='qf': return qf(i,ja) if i in ST.Q else ''
         if i not in ST.OF or ja and AI[i]['p']!='japan': return ''
         return sbar(i) if k=='sb' else nxt(i)
-    return re.sub(r'<!--(sb|qf|nx):([\w-]+)-->',f,h)
+    return re.sub(r'<!--(sb|qf|nx|es):([\w-]+)-->',f,h)
 def cat():  # 記事を言葉から探す。4列の一覧
     l=[f'<a href="@{i}">{n}</a>' for i,n in c.P.items()]+[filt('g:'+g,g) for g in c.G]+[filt('k:'+k,k) for k in ('コラム','資料')]+[filt('n:'+n,n) for n in sorted(IN,key=lambda n:-IN[n])]+[filt('q:'+t,t) for t in dict.fromkeys(QT+sum(TAGS,[]))]
     return f'<section class="cat"><div class="in"><h2>学びたいことから探す</h2><ul>{J(f"<li>{x}</li>" for x in l)}</ul></div></section>'
@@ -125,7 +126,7 @@ al=lambda i,t:f'<a class="al" href="@{i}">{t}</a>'
 hx=lambda t,l='',cl='':f'<div class="hx{cl}"><h2>{t}</h2>{l}</div>'
 def sh(e,t,p=''): return f'<div class="sh"><p class="eh" aria-hidden="true">{e}</p><h2>{t}</h2>'+(f'<p class="lead">{p}</p>' if p else '')+'</div>'
 mr=lambda x:f'<p class="mr">{x}</p>'
-CO_={'company-setup':'会社の設立','llc-kk':'合同会社','startup-visa':'日本での起業','japan-rules':'日本の規制','collaboration':'協業','alliance':'アライアンス','business-ma':'事業のM&A'}  # 会社づくりの7本は、相談の案内を変える（手続きは専門家が行う）
+CO_={'hiring-japan':'日本での採用','company-setup':'会社の設立','llc-kk':'合同会社','startup-visa':'日本での起業','japan-rules':'日本の規制','collaboration':'協業','alliance':'アライアンス','business-ma':'事業のM&A'}  # 会社づくりと採用の8本は、相談の案内を変える（手続きは専門家が行う）
 def coask(): return f'<section class="ask co7"><div><h3>MICHINARIでは、こちらに関するお問い合わせもお待ちしております</h3><p>会社の設立、合同会社、協業、アライアンス、M&Aの進め方を、一緒に整理します。登記、許可、在留資格、税、契約の手続きは、司法書士、行政書士、税理士、弁護士などの専門家が行います。</p></div><a class="btn go" href="@contact">MICHINARIに問い合わせる</a></section>'
 def fart(i): return newest(i)+[AI[k] for k in FD.ALSO.get(i,[]) if AI[k]['p']!=i]
 def trs(abroad): return sorted(enumerate(FD.T),key=lambda x:x[0]!=9) if abroad else list(enumerate(FD.T))
@@ -167,8 +168,11 @@ def side(k,t,vs): return f'<div><h2>{t}</h2><div id="f-{k}">'+J(f'<button type="
 kinds=list(dict.fromkeys(r[1] for r in ALL))
 HIT=lambda x:' '.join(dict.fromkeys(t for t in sum(TAGS,[])+QT if t in x['h']+x.get('d','')+x.get('p','')+('Google広告' if re.search('P-MAX|2026年の広告|Web広告',x['h']) else '')))  # 訳しても、言葉のボタンで見つかるようにする
 def arts(abroad=False):
-    L=sorted(ALL,key=lambda r:(r[5] is not card,ORD.get(r[0].get("id"),99))) if abroad else ALL  # 外国語では、日本で始める順に並べる
-    return f'''<div class="ph"><div class="in">{crumb('記事を探す')}<h1>記事を探す</h1><p class="lead">マーケティングを学びたい人のための、手順・比較・ひな形のメディア。</p><div class="sb">{ic("s")}<input type="search" id="q" aria-label="言葉で探す" placeholder="例：見積もり、AI、代理店"></div></div></div><div class="band"><div class="in"><div class="fg"><details class="fl" id="fl" open><summary>しぼり込む</summary>{side('k','種類',kinds)}{side('p','分野',c.P.values())}{side('g','目的',c.G)}{side('n','業種',sorted(IN,key=lambda n:-IN[n]))}<div><h2>よく探す言葉</h2><div class="tg">{tags(sum(TAGS[:3],[])+TAGS[4])}</div></div></details><div><div class="lh"><p id="hit" role="status" style="font-weight:900"></p><button type="button" id="clr" hidden>条件を消す</button></div><div class="g3" id="arts">{J(r[5](r[0],f' data-k="{r[1]}" data-g="{','.join(c.G[i] for i in r[2])}" data-n="{r[3]}" data-p="{c.P.get(r[4],"")}" data-w="{ST.S[ST.OF[r[0]["id"]]][0]+" " if r[0].get("id") in ST.OF else ""}{c.G[r[2][0]]} {c.P.get(r[4],"")} {r[3]} {HIT(r[0])} {r[0].get("p","") if r[5] is not card else ""}"') for r in L)}</div><div class="more"><button type="button" id="mr" hidden>もっと見る</button></div><p class="nt" style="margin-top:28px">「コラム」と「資料」は、運営会社MICHINARIのサイトで開きます。</p></div></div></div></div>'''
+    L=sorted([r for r in ALL if r[5] is card],key=lambda r:ORD.get(r[0].get("id"),99)) if abroad else ALL  # 外国語では、日本語だけのコラムと資料を外し、日本で始める順に並べる
+    kn=list(dict.fromkeys(r[1] for r in L));pn=[v for k,v in c.P.items() if any(r[4]==k for r in L)];gn=[g for n,g in enumerate(c.G) if any(n in r[2] for r in L)];nn=[n for n in sorted(IN,key=lambda n:-IN[n]) if any(n in r[3].split(",") for r in L)]
+    hit=lambda t:any(t in HIT(r[0]).split() or t in r[0]["h"] for r in L);tg=[t for t in sum(TAGS[:3],[])+TAGS[4] if hit(t) or not abroad]
+    note='日本語で書いたコラムと資料は、運営会社MICHINARIのサイトにあります。' if abroad else '「コラム」と「資料」は、運営会社MICHINARIのサイトで開きます。'
+    return f'''<div class="ph"><div class="in">{crumb('記事を探す')}<h1>記事を探す</h1><p class="lead">マーケティングを学びたい人のための、手順・比較・ひな形のメディア。</p><div class="sb">{ic("s")}<input type="search" id="q" aria-label="言葉で探す" placeholder="例：見積もり、AI、代理店"></div></div></div><div class="band"><div class="in"><div class="fg"><details class="fl" id="fl" open><summary>しぼり込む</summary>{side('k','種類',kn)}{side('p','分野',pn)}{side('g','目的',gn)}{side('n','業種',nn) if nn else '<div hidden id="f-n"></div>'}<div><h2>よく探す言葉</h2><div class="tg">{tags(tg)}</div></div></details><div><div class="lh"><p id="hit" role="status" style="font-weight:900"></p><button type="button" id="clr" hidden>条件を消す</button></div><div class="g3" id="arts">{J(r[5](r[0],f' data-k="{r[1]}" data-g="{','.join(c.G[i] for i in r[2])}" data-n="{r[3]}" data-p="{c.P.get(r[4],"")}" data-w="{ST.S[ST.OF[r[0]["id"]]][0]+" " if r[0].get("id") in ST.OF else ""}{c.G[r[2][0]]} {c.P.get(r[4],"")} {r[3]} {HIT(r[0])} {r[0].get("p","") if r[5] is not card else ""}"') for r in L)}</div><div class="more"><button type="button" id="mr" hidden>もっと見る</button></div><p class="nt" style="margin-top:28px">{note}</p></div></div></div></div>'''
 ORD={a:n for n,a in enumerate(dict.fromkeys(a for k in ST.K for a in ST.S[k][6]))}
 P['articles']=('記事を探す','記事、コラム、資料を、種類、分野、目的、業種、言葉から探せます。',arts(),'articles','ja')
 # ---- ひな形
@@ -259,7 +263,7 @@ def art(i,h,desc,body,a=None):
     ext={}
     for m in re.finditer(r'<a href="(https?://(?!michinari|lin\.ee)[^"]+)">(.*?)</a>',rest): ext.setdefault(m[1],re.sub('<.*?>','',m[2]))
     src=''
-    if ext: src=f'<div class="src"><b>{"Sources, checked on 27 December 2026" if en else f"出典（2026年12月{a.get('dt',DATE)[-2:]}日に確認）"}</b><ul>{J(f"""<li><a href="{u}">{t}</a>（{U.urlparse(u).netloc}）</li>""" for u,t in ext.items())}</ul></div>'
+    if ext: src=f'<div class="src"><!--es:{i[3:] if en else i}--><b>{"Sources, checked on 27 December 2026" if en else f"出典（2026年12月{a.get('dt',DATE)[-2:]}日に確認）"}</b><ul>{J(f"""<li><a href="{u}">{t}</a>（{U.urlparse(u).netloc}）</li>""" for u,t in ext.items())}</ul></div>'
     if en:
         rel=[e for e in EN if e['id']!=i];pl=AI[i[3:]]['p']
         return f'''<div class="ar"><div class="ahw"><div class="in">{ahead(i,1,en_.T.get(c.P[AI[i[3:]]['p']],''),h,desc,'Updated 27 December 2026')}</div></div><div class="in artg"><article class="body">{ans}{toc(hs,1)}{rest}{src}<!--nx:{i[3:]}--><div class="fb">{ex(DOC['japan-entry-guide'],'Guide')}<div><h3>Where should you start in Japan?</h3><p>Tell us what you sell and who you want to reach.</p><a class="btn go" href="{OPU}en/contact/">Talk to MICHINARI</a></div></div><h2 id="{i}-next">Read next</h2><div class="g2 rel">{J(f"""{bx('@'+e['id'],EC_.ec(e['id'][3:]),'Guide',e['h'])}""" for e in rel)}</div><p class="crumb cb"><a href="@en">{NAME_EN}</a> &gt; <a href="@en-{pl}">{en_.T.get(c.P[pl],'')}</a> &gt; {h}</p></article></div></div>'''
@@ -288,7 +292,7 @@ for l in L_.ALL[1:]:
         if 'en-'+i in AB:
             t,d,h=AB['en-'+i];ecs=[];h=tr(l,re.sub(r'<span class="ec .*?</span></span><img[^>]*></span>|<figure class="fig.*?</figure>',lambda m:ecs.append(tr(l,m[0])) or '<!--ec-->',h,flags=re.S),True);h=re.sub('<!--ec-->',lambda m:ecs.pop(0),h)
             if l.code!='en': t,d=l.text(t,True),l.text(d,True)
-            P[j]=(t,d,re.sub('<!--(?:sb|qf|nx):.*?-->',lambda m:tr(l,fill(m[0],False)),h),n,l.code);continue
+            P[j]=(t,d,re.sub('<!--(?:sb|qf|nx|es):.*?-->',lambda m:tr(l,fill(m[0],False)),h),n,l.code);continue
         dot='。' if l.width=='full' else '. '
         if i in c.X: d=l.text(AI[i]['d'])+dot+l.text(re.sub('<.*?>','',re.search(r'</b>(.*?)</div>',AI[i]['b'])[1]))
         else: d=l.text(d)

@@ -1251,7 +1251,7 @@ FDMとFDEのちがい|How FDM and FDE differ
 迷ったら、小さい方から|If you are unsure, start small
 FDEはForward Deployed Engineerの略で、米国のソフトウェア会社パランティアが2010年代の初めにつくった職種です。技術者がお客さまの会社に入り、その場で使える形まで開発します。2025年にはOpenAIもFDEのチームをつくりました。|FDE is short for Forward Deployed Engineer, a role the US software company Palantir created in the early 2010s. An engineer goes into the customer's company and builds until the product is usable there. OpenAI also set up an FDE team in 2025.
 FDMは、この働き方をマーケティングに広げた呼び名です。まだ新しく、決まった定義はありません。|FDM takes this way of working into marketing. The name is still new and has no fixed definition.
-もとの情報：|Based on:
+もとの情報：|Based on:_
 FDEの成り立ちの解説（The Pragmatic Engineer）|Background on the FDE role (The Pragmatic Engineer)
 比べること|Point
 受け持つ数字|Numbers they own
@@ -6098,3 +6098,146 @@ M&A支援機関登録制度の会社|Firms in the M&A support registry
 公的な窓口の相談は無料|Public advice desks are free
 公的な相談窓口、弁護士、税理士|Public advice desk, lawyer, tax accountant
 日本で人を採る|Hire people
+
+# 日本で人を採る記事と、英語の公式ページ（2026-12-30）
+日本で人を採る方法。求人を出す所、書くこと、雇ったあとの届け出|How to hire in Japan: where to post jobs, what to write and what to file
+〔日本で/人を採る方法〕|〔How to hire/in Japan〕
+求人に書く項目と、届け出の期限の表つき|With tables of what a job ad must say and filing deadlines
+日本語で書いたコラムと資料は、運営会社MICHINARIのサイトにあります。|Our columns and guides written in Japanese are on the website of our publisher, MICHINARI.
+求人を出す前に書く1枚|One page to write before you post a job
+【1. 来てほしい人】⏎・まかせる仕事：⏎・入ってから3か月でできてほしいこと：⏎・なくてもよい経験：⏎⏎【2. 仕事の中身】⏎・仕事の内容（変わることがあれば、その範囲も）：⏎・働く場所（変わることがあれば、その範囲も）：⏎・時間、休憩、休み、残業：⏎・給料と、計算のしかた：⏎・契約の期間と、更新の決まり：⏎・試用期間：⏎・入る保険：⏎・たばこの煙を防ぐ方法：⏎⏎【3. 応募が来たあと】⏎・返事をする人：⏎・返事をするまでの時間：⏎・面接で聞くこと（仕事に関係することだけ）：|【1. Who you want】⏎- Work they will do:⏎- What they should be able to do after 3 months:⏎- Experience they do not need:⏎⏎【2. The job】⏎- Duties (and how far they may change):⏎- Place of work (and how far it may change):⏎- Hours, breaks, days off, overtime:⏎- Pay and how it is worked out:⏎- Contract length and renewal rules:⏎- Probation period:⏎- Insurance they will join:⏎- How you prevent second-hand smoke:⏎⏎【3. When someone applies】⏎- Who replies:⏎- How soon you reply:⏎- What you will ask in the interview (only about the job):
+英語で読める公式ページ（2026年12月30日に確認）|Official pages in English (checked 30 December 2026)
+日本で人を採るときは、来てほしい人を決め、求人に条件を全部書き、応募に早く返します。国の窓口のハローワークなら、無料で求人を出せます。雇ったあとは、社会保険は5日以内、労働保険は10日以内に届け出ます。|To hire in Japan, decide who you want, write every condition in the job ad, and reply to applicants fast. You can post jobs free of charge at Hello Work, the government job centre. After hiring, file for social insurance within 5 days and labour insurance within 10 days.
+2026.12.30 更新|Updated 30 December 2026
+ハローワークは無料|Hello Work is free
+最低賃金|Minimum wage
+東京は1時間1,280円、全国の平均は1,177円|¥1,280 an hour in Tokyo, ¥1,177 on average nationwide
+社会保険は5日以内、労働保険は10日以内|Social insurance within 5 days, labour insurance within 10 days
+ハローワーク、社会保険労務士|Hello Work, a labour and social security attorney (sharoshi)
+どこに求人を出せばよいか分からない|You do not know where to post the job
+まず、無料のハローワークと自社のページに出す|Start with Hello Work, which is free, and your own website
+何を書けばよいか分からない|You do not know what to write
+下の表で、必ず書く項目を順番にうめる|Fill in the required items in order, using the table below
+面接で、何を聞いてよいか不安|You are not sure what you may ask in an interview
+仕事に関係することだけを聞く|Ask only about things related to the job
+求人を出す場所の選び方|How to choose where to post a job
+求人に必ず書くこと|What a job ad must say
+雇ったあとの届け出と期限|Filings after hiring, and their deadlines
+採るまでの5つの順番|Five steps to hiring
+求人を出す場所を選ぶ|Choose where to post the job
+給料は、最低賃金より高くする|Pay more than the minimum wage
+面接で聞かないこと|What not to ask in an interview
+外国籍の人を採るとき|Hiring people who are not Japanese nationals
+雇ったあとの届け出|Filings after you hire
+来てほしい人を決めてから、求人を出す|Decide who you want before you post the job
+来てほしい人|Who you want
+書く|Write
+仕事の中身と条件|The job and its conditions
+出す|Post
+場所を1つ選ぶ|Pick one place
+返す|Reply
+24時間以内|Within 24 hours
+条件を書いた書類|A document with the conditions
+応募が来る前に、返事をする人を決めておく|Before anyone applies, decide who will reply
+今活躍している人の、入る前の仕事と、入った理由を書きます。|Write down what your best people did before they joined, and why they joined.
+下のひな形で、条件を先に全部決めます。|Use the template below to settle every condition first.
+求人を出す|Post the job
+1か所に出し、2週間たったら応募の数を見ます。|Post in one place, then check the number of applicants after two weeks.
+応募に返す|Reply to applicants
+24時間以内に、次にすることを伝えます。|Tell them the next step within 24 hours.
+条件を書いて渡す|Hand over the conditions in writing
+採ると決めたら、仕事の条件を書いた書類を渡します。|Once you decide to hire, give the person a document with the working conditions.
+2週間と24時間は、このメディアの目安です。|The two weeks and 24 hours are this site’s own guide.
+求人の前に書く1枚をコピー|Copy the page to fill in before posting
+ハローワーク|Hello Work
+近くに住む人に来てほしい。どの仕事でも出せる|You want people who live nearby. Any type of job can be posted
+求人サイト|Job sites
+サイトによってちがう|Depends on the site
+急いでいる、広い地域から探したい|You are in a hurry or want to search a wide area
+人材紹介の会社|Recruitment agencies
+採用が決まったときに払う形が多い|Most charge only when someone is hired
+経験や言葉の力がいる仕事|Jobs that need experience or language skills
+自社のページ、SNS|Your own website and social media
+自分でつくれば、出すお金はかからない|No fee if you make it yourself
+会社の仕事を、くわしく見てほしい|You want people to learn about your company in detail
+ハローワークの求人は、受けつけた月の、次の次の月の終わりまで出ます。応募がなければ、書き方を直してもう一度出します。|A Hello Work posting stays up until the end of the second month after the month it was accepted. If nobody applies, rewrite it and post again.
+募集と採用（ジェトロ）|Recruitment and hiring (JETRO, Japanese)
+求人申込みの流れ（ハローワーク）|How to post a job (Hello Work, Japanese)
+分けかた|Group
+書くこと|What to write
+仕事の内容、働く場所。あとで変わることがあれば、その範囲も書く|Duties and place of work. If they may change later, say how far
+働く時間、休憩、休み、残業があるか|Working hours, breaks, days off, and whether there is overtime
+給料、入る保険|Pay and the insurance the person will join
+契約|Contract
+契約の期間、試用期間。期間が決まっているときは、更新の決まりと上限|Contract length and probation period. For a fixed term, the renewal rules and any limit
+会社の名前、たばこの煙を防ぐ方法。派遣で働く場合は、そのこと|Company name and how you prevent second-hand smoke. If the job is agency (dispatch) work, say so
+「変わる範囲」と「更新の決まり」は、2024年4月から書くことになりました。広告に全部書けないときも、最初に会うときまでに伝えます。|How far the job may change and the renewal rules have been required since April 2024. If the ad has no room for everything, tell applicants the rest by the time you first meet.
+募集のときに示す条件（厚生労働省）|Conditions to show when recruiting (Ministry of Health, Labour and Welfare, Japanese)
+1時間の最低賃金|Minimum wage per hour
+東京都|Tokyo
+1,280円|¥1,280
+全国の平均|National average
+1,177円|¥1,177
+いちばん低い宮崎県|Miyazaki, the lowest
+1,085円|¥1,085
+2026年度の金額です。都道府県ごとに決まり、毎年変わります。海外の会社がつくった日本の会社でも同じです。月給のときは、1時間あたりに直して比べます。|These are the figures for fiscal 2026. Each prefecture sets its own, and they change every year. They also apply to a Japanese company set up by an overseas company. For monthly pay, convert it to an hourly amount and compare.
+東京都の最低賃金（東京労働局）|Tokyo minimum wage (Tokyo Labour Bureau, Japanese)
+2026年度の最低賃金（労働政策研究・研修機構）|Minimum wages for fiscal 2026 (Japan Institute for Labour Policy and Training, Japanese)
+生まれた所、家族の仕事や収入|Place of birth, or the family’s jobs and income
+家が持ち家か、近所のようす|Whether they own their home, or what the neighbourhood is like
+宗教、応援している政党、尊敬する人|Religion, the party they support, or people they admire
+結婚や出産の予定|Plans to marry or have children
+仕事に関係のない、病気の経験|Past illnesses that have nothing to do with the job
+仕事ができるかどうかと関係のないことは、聞きません。応募の用紙にも、書かせないようにします。|Do not ask about anything that has no bearing on whether the person can do the job. Do not ask for it on the application form either.
+公正な採用選考の質問（厚生労働省）|Fair questions when hiring (Ministry of Health, Labour and Welfare, Japanese)
+不適切な質問の例（大阪労働局）|Examples of improper questions (Osaka Labour Bureau, Japanese)
+求人を出すとき|When you post the job
+「外国人だけ」「外国人は応募できない」と書かない|Do not write “foreigners only” or “foreigners cannot apply”
+面接のとき|At the interview
+日本で働ける在留資格があるかを、言葉か書面で聞く|Ask, in person or in writing, whether they have a status of residence that lets them work in Japan
+採ると決めたあと|After you decide to hire
+在留カードを見て、仕事の内容と期限が合うかを確かめる|Check the residence card to see that the job and the expiry date fit
+雇ったあと|After hiring
+ハローワークに届け出る。雇用保険に入る人は次の月の10日まで、入らない人は次の月の終わりまで|Notify Hello Work: by the 10th of the next month for people who join employment insurance, or by the end of the next month for those who do not
+在留資格でできる仕事の範囲がちがいます。迷うときは、行政書士や弁護士に相談します。会社をつくる人の在留資格は、|Each status of residence allows different work. If you are unsure, ask an administrative scrivener or a lawyer. For the status of residence of the person setting up the company, see_
+日本で起業するときの在留資格|Visas for starting a business in Japan
+外国人を雇うときのルール（厚生労働省）|Rules for hiring foreign nationals (Ministry of Health, Labour and Welfare, Japanese)
+雇ったら、5日以内の届け出から始める|After hiring, start with the filing due in 5 days
+健康保険、厚生年金|Health insurance and pension
+5日以内|Within 5 days
+労働保険|Labour insurance
+労働基準監督署|Labour Standards Inspection Office
+10日以内|Within 10 days
+雇用保険に入る人|People joining employment insurance
+次の月の10日まで|By the 10th of the next month
+働き始める前に、書類をそろえておく|Get the documents ready before the first day of work
+いつまで|Deadline
+健康保険と厚生年金|Health insurance and employees’ pension
+労働保険をはじめる届け出|Start of labour insurance
+雇用保険の事業所の届け出|Registration of the workplace for employment insurance
+雇用保険に入る人の届け出|Registration of each person joining employment insurance
+労働保険料の申告|Labour insurance premium report
+50日以内|Within 50 days
+労働基準監督署など|Labour Standards Inspection Office and others
+会社は、社長1人だけでも、給料を払うなら、健康保険と厚生年金に入ります。いつも10人以上が働く職場では、仕事の決まりを書いた就業規則もつくり、労働基準監督署に出します。手続きは、社会保険労務士に頼めます。|A company joins health insurance and the employees’ pension even if the president is its only member, as long as it pays them a salary. A workplace that regularly has 10 or more workers must also write work rules and file them with the Labour Standards Inspection Office. You can ask a labour and social security attorney to handle the filings.
+日本の社会保険（ジェトロ）|Social insurance in Japan (JETRO, Japanese)
+労働保険の手続き（兵庫労働局）|Labour insurance procedures (Hyogo Labour Bureau, Japanese)
+人を雇うときのルール（厚生労働省）|Rules for hiring people (Ministry of Health, Labour and Welfare, Japanese)
+会社をまだつくっていない場合は、先に|If you have not set up a company yet, first read_
+「やる気のある人」とだけ書く|Writing only “motivated people wanted”
+1日の流れと、使う道具を書く|Describe a typical day and the tools used
+応募に、1週間返事をしない|Leaving an applicant without a reply for a week
+返事をする人と、代わりの人を決める|Name the person who replies, and a backup
+採ってから、給料や時間を変える|Changing pay or hours after hiring
+求人を出す前に、条件を決めて書く|Settle the conditions and write them down before posting
+上のひな形に、来てほしい人と、仕事の中身を書く。|Write who you want and what the job is in the template above.
+求人の文、応募が来た日と返した日、断った理由の記録。|The job ad, the dates applications came in and were answered, and the reasons people turned you down.
+日本に会社がなくても、人を雇えますか？|Can I hire people without a company in Japan?
+雇い方によって、税金や保険の手続きが変わります。求人を出す前に、社会保険労務士と税理士に相談します。|Tax and insurance procedures depend on how you hire. Speak to a labour and social security attorney and a tax accountant before you post a job.
+試用期間のあとに、断ることはできますか？|Can I turn someone down after the probation period?
+かんたんには断れません。試用期間のあとに採らないことは、解雇と同じように扱われます。だれが見ても納得できる理由がいります。|Not easily. Refusing to keep someone after probation is treated in the same way as a dismissal. You need reasons that anyone would accept.
+パートの人も、社会保険に入りますか？|Do part-time workers join social insurance?
+働く時間と日数が、ふつうの社員の4分の3以上なら入ります。それより短い人も、会社の大きさなどで入ることがあります。年金事務所に確かめます。|They do if their hours and days are at least three quarters of a regular employee’s. People who work less may also join, depending on things such as company size. Check with the pension office.
+出典（2026年12月30日に確認）|Sources (checked 30 December 2026)
+＞ 日本で人を採る方法。求人を出す所、書くこと、雇ったあとの届け出|> How to hire in Japan: where to post jobs, what to write and what to file
+お金はかからない|Free of charge
