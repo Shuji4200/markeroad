@@ -5129,7 +5129,7 @@ ROASとROI|ROAS và ROI
 日本で売れるか、どの媒体を使うかを知りたい|Muốn biết có bán được ở Nhật không và nên dùng kênh nào
 経営者の方|Chủ doanh nghiệp
 いくら使い、だれに任せるかを決めたい|Muốn quyết định chi bao nhiêu và giao cho ai
-担当者の方|Người phụ trách marketing
+マーケティング担当者の方|Người phụ trách marketing
 何から始めて、どう報告するかを知りたい|Muốn biết bắt đầu từ đâu và báo cáo thế nào
 日本で、どの媒体を使うか|Dùng kênh nào tại Nhật
 したいことから選びます。全部を同時に始める必要はありません。|Chọn theo điều bạn muốn làm. Không cần bắt đầu tất cả cùng lúc.
@@ -5192,8 +5192,8 @@ WEBマーケティングの戦略づくりだけをお手伝いします。|Chú
 頼むことが決まっていなくても大丈夫です。相談は無料です。|Chưa quyết định cần nhờ gì cũng không sao. Tư vấn miễn phí.
 ほかの入口|Lối vào khác
 急にマーケティングの担当になった人へ。最初の30日にすること、画面の設定、上司に見せる数字を、順番に案内します。|Dành cho người đột nhiên phụ trách marketing. Việc cần làm trong 30 ngày đầu, cách cài đặt và số liệu cho cấp trên, theo thứ tự.
-担当者の方へ 最初の30日にすることを決める|Dành cho người phụ trách marketing: lên kế hoạch 30 ngày đầu
-＞ 担当者の方へ|> Dành cho người phụ trách marketing
+マーケティング担当者の方へ 最初の30日にすることを決める|Dành cho người phụ trách marketing: lên kế hoạch 30 ngày đầu
+＞ マーケティング担当者の方へ|> Dành cho người phụ trách marketing
 最初の30日で、することを決める|Lên kế hoạch cho 30 ngày đầu
 急に担当になった人も、順番に読めば進められます。記事のページは、そのまま上司やお客さまに送れます。|Dù mới nhận việc, bạn chỉ cần đọc theo thứ tự là làm được. Có thể gửi thẳng bài viết cho cấp trên hoặc khách hàng.
 何から手をつければいいか分からない|Không biết bắt đầu từ đâu
@@ -5231,7 +5231,7 @@ WEBマーケティングの戦略づくりだけをお手伝いします。決�
 海外の会社には、戦略づくりだけをお手伝いしています。|Với công ty nước ngoài, chúng tôi chỉ hỗ trợ xây dựng chiến lược.
 運営：株式会社MICHINARI|Vận hành: MICHINARI Inc.
 経営者の方へ|Dành cho chủ doanh nghiệp
-担当者の方へ|Dành cho người phụ trách marketing
+マーケティング担当者の方へ|Dành cho người phụ trách marketing
 〔日本での/会社設立の方法〕|〔Cách thành lập/công ty tại Nhật〕
 日本での会社設立の方法。形の選び方、順番、かかるお金|Cách thành lập công ty tại Nhật: chọn hình thức, các bước và chi phí
 海外の会社がつくるときの書類と、決めることの表つき|Kèm giấy tờ công ty nước ngoài cần có và bảng những điều phải quyết định

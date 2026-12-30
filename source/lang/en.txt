@@ -5046,7 +5046,7 @@ ROASとROI|ROAS and ROI
 日本で売れるか、どの媒体を使うかを知りたい|Will it sell in Japan, and which channels should we use?
 経営者の方|Business owners
 いくら使い、だれに任せるかを決めたい|How much should we spend, and who should do the work?
-担当者の方|Marketing staff
+マーケティング担当者の方|Marketing staff
 何から始めて、どう報告するかを知りたい|Where do I start, and what do I report?
 日本で、どの媒体を使うか|Which channels to use in Japan
 したいことから選びます。全部を同時に始める必要はありません。|Choose by what you want to do. You don’t need to start them all at once.
@@ -5109,8 +5109,8 @@ WEBマーケティングの戦略づくりだけをお手伝いします。|We h
 頼むことが決まっていなくても大丈夫です。相談は無料です。|It’s fine if you haven’t decided what to ask for. Talking to us is free.
 ほかの入口|Other starting points
 急にマーケティングの担当になった人へ。最初の30日にすること、画面の設定、上司に見せる数字を、順番に案内します。|For people suddenly put in charge of marketing. What to do in the first 30 days, how to set up the tools, and which numbers to show your manager.
-担当者の方へ 最初の30日にすることを決める|For marketing staff: plan your first 30 days
-＞ 担当者の方へ|> For marketing staff
+マーケティング担当者の方へ 最初の30日にすることを決める|For marketing staff: plan your first 30 days
+＞ マーケティング担当者の方へ|> For marketing staff
 最初の30日で、することを決める|Plan your first 30 days
 急に担当になった人も、順番に読めば進められます。記事のページは、そのまま上司やお客さまに送れます。|Even if the job is new to you, read in order and you can move forward. You can send any article to your manager or client as it is.
 何から手をつければいいか分からない|I don’t know where to start
@@ -5148,7 +5148,7 @@ WEBマーケティングの戦略づくりだけをお手伝いします。決�
 海外の会社には、戦略づくりだけをお手伝いしています。|For companies outside Japan, we help with strategy only.
 運営：株式会社MICHINARI|Run by MICHINARI Inc.
 経営者の方へ|For business owners
-担当者の方へ|For marketing staff
+マーケティング担当者の方へ|For marketing staff
 〔日本での/会社設立の方法〕|〔How to set up/a company in Japan〕
 日本での会社設立の方法。形の選び方、順番、かかるお金|How to set up a company in Japan: choosing a form, the steps and the costs
 海外の会社がつくるときの書類と、決めることの表つき|With the documents overseas companies need, and a sheet of things to decide
