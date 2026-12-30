@@ -69,11 +69,11 @@ ALL=[(a,a['k'],[a['g']]+a.get('g2',[]),a['n'],a['p'],card) for a in A]+[(x,'コ�
 ALL.sort(key=lambda r:r[0].get('dt',DATE) if r[5] is card else '',reverse=True)  # 新しい記事から並べる
 cntg=lambda i,f=lambda r:1:sum(1 for r in ALL if i in r[2] and f(r))
 LINE='https://lin.ee/5DKzvf8P'
-def boxes(): return f'<div class="bx2"><section>{rank}</section><section class="bc"><h2>どこから直すかを、60秒で決める</h2><p>8つの質問に答えると、最初に直す所と読む記事が出ます。</p>{im("img/hd-fdm.svg",390,340)}<a class="btn ol" href="@check">診断を始める</a></section></div>'
+def boxes(): return f'<div class="bx2"><section>{rank}</section><section class="bc"><h2>どこから直すかを、60秒で決める</h2><p>8つの質問に答えると、最初に直す所と読む記事が出ます。</p>{im("img/il-timer.svg",224,182)}<a class="btn ol" href="@check">診断を始める</a></section></div>'
 cta=''
 def ends():
     dk=(PU.H,PU.PJ if CUR[0] else PU.PF,PU.B)
-    return f'<div class="ends"><div class="in"><section>{im("img/hd-fdm.svg",390,340)}<div><h2>どこから直すかを、60秒で決める</h2><p>8つの質問に答えると、最初に直す所と読む記事が出ます。</p></div><a class="btn" href="@check">診断を始める</a></section></div></div><section class="ctab"><div class="in"><p class="ce" aria-hidden="true">CONTACT</p><h2>{dk[0]}</h2><p>{dk[1]}</p><p class="cbs"><a class="btn" href="@contact">{dk[2]}</a><a class="btn" href="{LINE}">LINEで聞く</a></p>{PU.TIC}</div></section>'
+    return f'<div class="ends"><div class="in"><section>{im("img/il-timer.svg",224,182)}<div><h2>どこから直すかを、60秒で決める</h2><p>8つの質問に答えると、最初に直す所と読む記事が出ます。</p></div><a class="btn" href="@check">診断を始める</a></section></div></div><section class="ctab"><div class="in"><p class="ce" aria-hidden="true">CONTACT</p><h2>{dk[0]}</h2><p>{dk[1]}</p><p class="cbs"><a class="btn" href="@contact">{dk[2]}</a><a class="btn" href="{LINE}">LINEで聞く</a></p>{PU.TIC}</div></section>'
 TAGS=[['AI検索','SNS','インフルエンサー','Web広告','Google広告','Meta広告','TikTok広告','X広告','TikTok Shop'],['ホームページ','顧客インタビュー'],['返信','見積もり','導入事例','展示会'],['引き継ぎ','AI'],['費用','外部CMO','採用','求人','代理店'],[]]
 CUR=[True]
 GP=['検索、AI、SNS、広告','ホームページ、フォーム、応募','返信、見積もり、そのあとの連絡','引き継ぎ、AIのルール、育て方','費用、会社の選び方、始める順番','海外の商品と、日本の協力先']
@@ -141,7 +141,7 @@ def fart(i): return newest(i)+[AI[k] for k in FD.ALSO.get(i,[]) if AI[k]['p']!=i
 def trs(abroad): return sorted(enumerate(FD.T),key=lambda x:x[0]!=9) if abroad else list(enumerate(FD.T))
 def tiles(abroad): return '<div class="trs">'+J(f'<a href="@trouble#tr-{n+1}">{im(f"img/il-{t[1]}.svg",224,182)}<span><b>{t[0]}</b><i>{t[2]}</i></span></a>' for n,t in trs(abroad))+'</div>'
 def whos(abroad): return sorted(AU.W,key=lambda k:k!='overseas') if abroad else list(AU.W)
-def who(abroad): return f'<div class="who{" ab" if abroad else ""}">'+J(f'<a href="@{k}">{im(f"img/il-{AU.W[k][1]}.svg",224,182,0)}<span><b>{AU.W[k][0]}</b><i>{AU.W[k][2]}</i></span></a>' for k in whos(abroad))+'</div>'
+def who(abroad): return f'<div class="who{" ab" if abroad else ""}">'+J(f'<a href="@{k}">{im(f"img/pp-{k}.svg",800,500,0)}<span><b>{AU.W[k][0]}</b><i>{AU.W[k][2]}</i></span></a>' for k in whos(abroad))+'</div>'
 def media(): return stack('<table class="stack"><thead><tr><th>したいこと</th><th>日本で使うおもな場所</th><th>始める前に確かめること</th></tr></thead><tbody>'+J(f'<tr><td><b>{a}</b></td><td>{b}</td><td>{x}{f"<span class=nx><a href=@Q{i}Q>{t}</a></span>".replace("@Q",chr(34)+"@").replace("Q>",chr(34)+">") if i else ""}</td></tr>' for a,b,x,i,t in AU.MEDIA)+'</tbody></table>')
 def plan(): return f'<div class="dn"><div><h3>一緒に決めること</h3><ul>{J(f"<li>{x}</li>" for x in AU.DO)}</ul></div><div class="no"><h3>お受けしていないこと</h3><ul>{J(f"<li>{x}</li>" for x in AU.NOT)}</ul></div></div>'
 def top(ids,abroad=False):
@@ -161,14 +161,14 @@ def top(ids,abroad=False):
      f'<section class="sec"><div class="in">{sh("CASE STUDIES","現場を直して、数字が変わった会社","中小企業白書などの公開情報から、課題と解決をまとめました。MICHINARIの支援先ではありません。")}{cases}{mr(al("genba-cases","4社の事例を読む"))}</div></section>',
      f'<section class="sec gr"><div class="in">{sh("TEMPLATES","そのまま使えるひな形","会員登録も入力もいりません。コピーして、自社の言葉に直して使えます。")}<div class="g3 sw">{J(tcard(t,"tt-") for t in TT if t["a"] in ("lead-leak","ads-numbers","ai-shikumi"))}</div>{mr(al("templates",f"ひな形をすべて見る（{len(TT)}点）"))}</div></section>',
      f'<section class="sec"><div class="in">{sh("DOCUMENTS","無料の資料")}<div class="g3 sw">{J(dcard(DOC[k]) for k in ("growth-checklist","hp-checklist","marketing-3months"))}</div>{mr(al("docs","資料をすべて見る"))}</div></section>',
-     f'<section class="sec"><div class="in co">{im("img/ba.svg",594,196)}<div>{sh("COMPANY","運営会社")}<p>株式会社MICHINARIの道筋事業部が運営しています。会社の現場に入り、集客と営業の仕組みを一緒につくる会社です。</p>{mr(al("about","運営と記事の約束"))}</div></div></section>',
+     f'<section class="sec"><div class="in co">{im("img/pp-company.svg",800,500)}<div>{sh("COMPANY","運営会社")}<p>株式会社MICHINARIの道筋事業部が運営しています。会社の現場に入り、集客と営業の仕組みを一緒につくる会社です。</p>{mr(al("about","運営と記事の約束"))}</div></div></section>',
      f'<section class="sec" style="padding-top:0"><div class="in">{PU.ask("海外で学ぶ人のための、マンツーマンレッスン","海外にいる日本人に向けて、WEBマーケティングを1対1で学ぶレッスンを準備しています。","準備中のレッスンを見る","lesson")}</div></section>',
      f'<section class="sec nws"><div class="in">{sh("COLUMN","業種別のコラム")}<div>{news}{mr(filt("k:コラム",f"コラムをすべて見る（{len(D[chr(67)])}本）",AL))}</div></div></section>'])
 def abroad_top(ids,seq,box):  # 外国語版のトップ。日本で商売を始める人に、順番で見せる
     return J([intro(ids,True),f'<section class="sec" style="padding-top:0"><div class="in">{PU.asko()}</div></section>',
      f'<section class="sec gr"><div class="in">{sh("MEDIA IN JAPAN","日本で、どの媒体を使うか","したいことから選びます。全部を同時に始める必要はありません。")}{media()}</div></section>',
      f'<section class="sec fjp"><div class="in">{sh("ARTICLES","日本の会社向けの記事","日本にある会社の担当者に向けて書いた記事です。日本で事業を始めたあとに役立ちます。")}<div class="tg">{J(f'<a href="@{i}">{t}</a>' for i,t in c.P.items() if i!="japan")}<a href="@trouble">困りごとから探す</a></div></div></section>',
-     f'<section class="sec gr"><div class="in co">{im("img/ba.svg",594,196)}<div>{sh("COMPANY","運営会社")}<p>株式会社MICHINARIの道筋事業部が運営しています。手を動かしてお手伝いするのは、WEBマーケティングの戦略づくりです。会社の設立、協業、M&Aに関するお問い合わせもお待ちしております。</p>{mr(al("overseas","海外の会社の方へ")+al("about","運営と記事の約束"))}</div></div></section>'])
+     f'<section class="sec gr"><div class="in co">{im("img/pp-company.svg",800,500)}<div>{sh("COMPANY","運営会社")}<p>株式会社MICHINARIの道筋事業部が運営しています。手を動かしてお手伝いするのは、WEBマーケティングの戦略づくりです。会社の設立、協業、M&Aに関するお問い合わせもお待ちしております。</p>{mr(al("overseas","海外の会社の方へ")+al("about","運営と記事の約束"))}</div></div></section>'])
 CASE=[('ありの子（大分、菓子店、7名）','飲食店','来店客に聞いて、売れ残りを減らした','ケーキが売れ残る','来店客に聞き、発信と仕込みの量を変えた','house',4),
 ('お掃除でつくるやさしい未来（福岡、清掃、71名）','清掃','スマホの報告を、お客さまの安心に変えた','遠くの現場の質が心配','スマホの完了報告を、写真つきでお客さまにも届けた','team',2),
 ('電算システム（IT、717名）','IT','任せきりの広告を、自社で動かせるようにした','広告を任せきりで、良し悪しが分からない','外のマーケターと数字を見える形にし、自社の運用に変えた','board',5)]

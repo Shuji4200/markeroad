@@ -97,7 +97,7 @@ PL=lambda c='',st='':f'<svg class="pl{c}" viewBox="0 0 100 100" aria-hidden="tru
 LAB={}  # 表紙の札。build.py が分野と種類を入れる
 def ec(i,v=None):
     return f'<span class="ec" aria-hidden="true"><img src="img/cv-{i}.svg" alt="" width="800" height="500" loading=lazy></span>'
-def pc(p,v): return f'<span class="ec v{v} pc" aria-hidden="true"><img src="img/il-{p}.svg" alt="" width="224" height="182" loading=lazy></span>'  # 言葉のない絵だけの枠
+def pc(p,v): return f'<span class="ec" aria-hidden="true"><img src="img/pp-{p}.svg" alt="" width="800" height="500" loading=lazy></span>'  # 事例の絵（pop.py の PP_）
 wid=lambda s:sum(1.04 if ord(c)>0x2e80 else .34 if c in " Iil1'.-" else .76 if c.isupper() else .66 for c in s)
 # 下の階層の頭に出す英語（見出しは、そのすぐ下に各言語で出る）
 EN={'記事を探す':'Articles','ひな形':'Templates','60秒診断':'Check','社長の話':'Interview','できること':'Service','資料':'Document','勉強会':'Events','運営と記事の約束':'About','相談と問い合わせ':'Contact','FDM':'FDM','広告運用':'Ads','BtoBマーケ':'BtoB','マーケティング':'Marketing','日本市場参入':'Japan'}

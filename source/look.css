@@ -107,3 +107,8 @@ footer{background:var(--cr2);color:var(--ink);padding-top:80px}footer .in{max-wi
 @media(max-width:760px){.upd li{grid-template-columns:104px auto minmax(0,1fr);gap:2px 12px}.upd .ec{width:104px}.pk4+.sx{padding-top:40px}}
 @media(max-width:480px){.upd li{grid-template-columns:96px minmax(0,1fr)}.upd .ec{width:96px;grid-row:1/4;align-self:start;margin-top:4px}.upd a{grid-column:2}.upd i{overflow-wrap:anywhere}}
 .nu>.in{align-items:start}
+
+/* 入口、事例、運営会社の大きな絵と、小さな絵（pop.py の PP_ と IL） */
+.who a>img,.who.ab a:first-child>img,.who.ab a:not(:first-child)>img,.who:not(.ab) a>img{padding:0!important;object-fit:cover;background:none!important}.who:not(.ab) a>img{height:auto;aspect-ratio:16/10}.who.ab a:first-child>img{height:300px}.cs .ec{background:none}.co>img{border-radius:var(--r);aspect-ratio:16/10;object-fit:cover;height:auto;padding:0!important;background:none!important}.ends section>img{background:none!important;border-radius:0!important;padding:0!important}
+@media(max-width:760px){.who a>img,.who:not(.ab) a>img,.who.ab a:not(:first-child)>img{height:100%;aspect-ratio:auto;min-height:96px}.who.ab a:first-child>img{height:190px}.who:not(.ab) a,.who.ab a:not(:first-child){grid-template:auto/124px minmax(0,1fr)!important}}
+figure .top{transform:none!important;height:auto;top:auto;left:auto;right:auto;z-index:auto;transition:none;position:static}.who i,.sh p,.sh+p,.upd a,.card h3,.trs i,.six small,.cs p{text-wrap:pretty;word-break:auto-phrase}.who img[src*="pp-staff"]{object-position:8% 50%}

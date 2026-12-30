@@ -1,5 +1,5 @@
 """記事の表紙に使う絵と、トップの絵。すべてこのファイルで描く（よそのサイトの絵は使わない）。
-python3 il.py で img/il-*.svg と img/road.svg をつくり直す。"""
+今の小さな絵 img/il-*.svg は pop.py の IL で描く（2026-12-30から）。ここの IL は前の絵で、使っていない。"""
 import math,random
 RED,RD2,COR,PINK,NAVY,INK,CRM,W,SKIN,GRY='#dc3f32','#a9271e','#f08a7c','#f9d5cf','#0b1423','#1d2430','#eff0e8','#ffffff','#fbdcc8','#c9cdd3'
 def R(x,y,w,h,f=W,r=5,s=4): return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{r}" fill="{f}"'+(f' stroke="{INK}" stroke-width="{s}"' if s else '')+'/>'
@@ -187,7 +187,7 @@ TOWN=dict(
  ba=(bld(6,26,46)+bld(44,34,32,'win')+bld(92,54,34,'dot',W,10)+bld(158,30,60,'line')+bld(188,18,40,'dot',LG)+bld(222,46,28,'line',LG)+bld(284,26,64)+tree(322,.8)+bld(336,60,70,'win',W,14)+steel(410)+bld(476,30,96)+bld(518,40,182,'dot',W,12)+cloud(60,-92,.8)+cloud(236,-116,.95)+cloud(376,-150,.7)+cloud(572,-150,.5),'0 -190 594 196'),
  bb=(tower(4)+bld(74,44,30,'win')+bld(118,22,50)+bld(154,52,52,'win',LG)+tree(218,.8)+bld(232,36,128,'dot',LG,10)+gable(286,50,34)+gable(336,56,48)+gable(392,50,34)+bld(458,40,60,'line')+bld(510,34,40,'dot')+tree(560)+cloud(96,-150,1.1)+cloud(186,-92,.7)+cloud(336,-120,.75)+cloud(424,-140,1.3)+cloud(540,-100,.9),'0 -190 594 196'))
 if __name__=='__main__':
-    for k,v in IL.items(): open(f'img/il-{k}.svg','w').write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="8 0 224 182">{v}</svg>')
+    for k,v in ():  open(f'img/il-{k}.svg','w').write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="8 0 224 182">{v}</svg>')
     for k,(v,vb) in FIELD.items(): open(f'img/hd-{k}.svg','w').write(hand(v,vb,4,5 if k=='fdm' else 4))
     for n,(k,(v,vb)) in enumerate(TOWN.items()): open(f'img/{k}.svg','w').write(hand(v+base(594),vb,n+2,3.4))
     for k,c in (('p1',RED),('p2',COR)): open(f'img/{k}.svg','w').write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="-40 -40 84 76">{WOB.format(5,3)}<g filter="url(#w)">{plane(0,0,1,c)}</g></svg>')
