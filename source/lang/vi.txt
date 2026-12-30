@@ -6388,3 +6388,31 @@ LINEか相談ページで「レッスンの案内希望」と、次の3つを送
 相談には株式会社MICHINARIがお答えします。ご提案とお見積もりまでは無料です。|Công ty MICHINARI sẽ trả lời. Miễn phí đến hết bước đề xuất và báo giá.
 マンツーマンレッスン|Lớp học một kèm một
 国と、売りたい商品を教えてください。相談は無料で、株式会社MICHINARIがお答えします。|Hãy cho biết quốc gia và sản phẩm muốn bán. Trao đổi miễn phí, công ty MICHINARI sẽ trả lời.
+
+# オンラインの無料相談の案内（2026-12-30）
+オンラインで、無料で相談できます|Tư vấn trực tuyến miễn phí với chúng tôi
+株式会社MICHINARIが、オンラインでお話を聞きます。海外からでも相談できます。|Công ty MICHINARI sẽ trao đổi với bạn qua mạng. Bạn ở nước ngoài cũng liên hệ được.
+オンラインで無料相談する|Đăng ký tư vấn trực tuyến miễn phí
+結果を持って、そのままオンラインで相談できます。|Mang kết quả này đến và trao đổi trực tuyến với chúng tôi.
+株式会社MICHINARIが、オンラインでお話を聞きます。頼むことが決まっていなくても大丈夫です。|Công ty MICHINARI sẽ trao đổi với bạn qua mạng. Chưa biết cần nhờ gì cũng không sao.
+株式会社MICHINARIが、オンラインで無料の相談を受けています。取材、協賛、記事のまちがいの連絡も受けつけています。|Công ty MICHINARI nhận tư vấn trực tuyến miễn phí. Phỏng vấn, tài trợ và báo sai sót cũng được tiếp nhận.
+オンラインの無料相談|Tư vấn trực tuyến miễn phí
+まず、フォームから送ってください|Trước hết, hãy gửi biểu mẫu
+会社の名前、お名前、メール、サイトの住所、気になるサービスを書くだけです。|Chỉ cần điền tên công ty, tên bạn, email, địa chỉ trang web và dịch vụ quan tâm.
+相談は無料|Tư vấn miễn phí
+見積もりまで無料|Miễn phí đến bước báo giá
+無料相談を申し込む|Đăng ký tư vấn miễn phí
+相談の流れ|Các bước tư vấn
+フォームで送る|Gửi biểu mẫu
+くわしい内容は、空いたままでも大丈夫です。|Phần nội dung chi tiết có thể để trống.
+日時を決める|Chọn ngày giờ
+MICHINARIから返事をして、話す日時を決めます。|MICHINARI trả lời và hai bên thống nhất ngày giờ trao đổi.
+オンラインで話す|Trao đổi trực tuyến
+今の状況を聞き、最初にすることを一緒に決めます。|Chúng tôi nghe tình hình hiện tại và cùng quyết định việc cần làm đầu tiên.
+なくても申し込めます。フォームの「相談の内容」に書いてください。|Không có cũng đăng ký được. Hãy viết vào ô nội dung trong biểu mẫu.
+取材、協賛、記事のまちがいの連絡も、同じフォームで受けます。|Phỏng vấn, tài trợ và báo sai sót cũng gửi qua cùng biểu mẫu.
+記事の内容を自社に当てはめて、最初の1つを一緒に決めます。|Chúng tôi áp dụng nội dung bài viết vào công ty bạn và cùng chọn việc đầu tiên.
+Free online consultation|Tư vấn trực tuyến miễn phí
+Tell us what you sell and who you want to reach. MICHINARI Inc. will talk with you online.|Hãy cho biết bạn bán gì và muốn bán cho ai. Công ty MICHINARI sẽ trao đổi với bạn qua mạng.
+Get a free online consultation|Đăng ký tư vấn trực tuyến miễn phí
+無料相談|Tư vấn miễn phí

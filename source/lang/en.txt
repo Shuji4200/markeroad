@@ -6305,3 +6305,28 @@ LINEか相談ページで「レッスンの案内希望」と、次の3つを送
 相談には株式会社MICHINARIがお答えします。ご提案とお見積もりまでは無料です。|MICHINARI Inc. will answer you. Everything up to a proposal and quote is free.
 マンツーマンレッスン|One-on-one lessons
 国と、売りたい商品を教えてください。相談は無料で、株式会社MICHINARIがお答えします。|Tell us your country and what you want to sell. A first talk is free, and MICHINARI Inc. will answer you.
+
+# オンラインの無料相談の案内（2026-12-30）
+オンラインで、無料で相談できます|Talk to us online, free of charge
+株式会社MICHINARIが、オンラインでお話を聞きます。海外からでも相談できます。|MICHINARI Inc. will talk with you online. You can reach us from any country.
+オンラインで無料相談する|Get a free online consultation
+結果を持って、そのままオンラインで相談できます。|Bring your result and talk to us online.
+株式会社MICHINARIが、オンラインでお話を聞きます。頼むことが決まっていなくても大丈夫です。|MICHINARI Inc. will talk with you online. You don’t need to know what to ask for.
+株式会社MICHINARIが、オンラインで無料の相談を受けています。取材、協賛、記事のまちがいの連絡も受けつけています。|MICHINARI Inc. offers free online consultations. Interviews, sponsorship and corrections are welcome too.
+オンラインの無料相談|Free online consultation
+まず、フォームから送ってください|Start by sending the form
+会社の名前、お名前、メール、サイトの住所、気になるサービスを書くだけです。|Just enter your company, your name, email, website and the services you are interested in.
+相談は無料|Free consultation
+見積もりまで無料|Free up to the quote
+無料相談を申し込む|Request a free consultation
+相談の流れ|How it works
+フォームで送る|Send the form
+くわしい内容は、空いたままでも大丈夫です。|You can leave the details blank.
+日時を決める|Set a time
+MICHINARIから返事をして、話す日時を決めます。|MICHINARI replies and we agree on a time to talk.
+オンラインで話す|Talk online
+今の状況を聞き、最初にすることを一緒に決めます。|We listen to where you are now and decide the first step together.
+なくても申し込めます。フォームの「相談の内容」に書いてください。|This is optional. Put it in “Details” on the form.
+取材、協賛、記事のまちがいの連絡も、同じフォームで受けます。|Interviews, sponsorship and corrections also go through the same form.
+記事の内容を自社に当てはめて、最初の1つを一緒に決めます。|We’ll apply the article to your company and choose the first step with you.
+無料相談|Free consultation

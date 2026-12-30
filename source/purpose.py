@@ -30,10 +30,20 @@ ENQ='''【はじめに】
 ・いちばん知りたいこと（1つ）：'''
 LS=[('マーケティングの全体を知る','集客と販売が、どうつながるかを読みます。','marketing-toha'),('デジタルの方法を比べる','7つの方法から、最初の1つを選びます。','digital-marketing'),('お客さまの話を聞く','買った理由を、本人の言葉で集めます。','customer-interview'),('数字の見方を覚える','1件いくらかかったかを計算します。','ads-numbers')]
 def hero(cr,h,l,chip=''): return f'<div class="band" style="padding-top:0"><div class="in">{cr}<h1>{h}</h1><p class="lead" style="font-size:19px">{l}</p>{chip}</div></div>'
+# 相談の案内。言葉はここだけで直す。時間、返事までの日数、話せる言葉は、修司さんに確かめるまで書かない
+H='オンラインで、無料で相談できます'
+PJ='株式会社MICHINARIが、オンラインでお話を聞きます。頼むことが決まっていなくても大丈夫です。'
+PF='株式会社MICHINARIが、オンラインでお話を聞きます。海外からでも相談できます。'
+B='オンラインで無料相談する'
+TIC='<ul class="tic"><li>相談は無料</li><li>オンライン</li><li>見積もりまで無料</li></ul>'
 def ask(h,p,b,i='contact'): return f'<section class="ask"><div><h2>{h}</h2><p>{p}</p></div><a class="btn go" href="@{i}">{b}</a></section>'
-def asko(): return ask('日本で売りたい商品について、話を聞かせてください','だれに、何を売りたいかが分かれば、相談を始められます。','日本での売り方を相談する')
+def asko(): return ask(H,PF,B)
 def updates(cr,new,stack):
     t=lambda k:stack('<table class="stack chg"><thead><tr><th>いつ</th><th>変わること</th><th>すること</th></tr></thead><tbody>'+J(f'<tr><td><b>{d}</b></td><td>{a}</td><td>{b}<span class=nx><a href="@{i}">くわしく読む</a></span></td></tr>' for d,a,b,i in CHG[k])+'</tbody></table>')
     return hero(cr,'更新情報','日本の決まりと広告の変更のうち、公式のページで確かめたものを、することと一緒にのせています。')+f'<div class="band"><div class="in"><h2>日本の決まり</h2>{t("日本の決まり")}</div></div><div class="band"><div class="in"><h2>広告と媒体</h2>{t("広告と媒体")}<p class="nt" style="margin-top:14px"><span>確かめた日</span> <span>{SEEN}</span><br><span>出典は、それぞれの記事にあります。</span></p></div></div><div class="band soft"><div class="in"><h2>新しい記事と、直した記事</h2><div style="margin-top:18px">{new}</div></div></div>'
 def lesson(cr,line,cont): return hero(cr,'海外で学ぶ人のための、マンツーマンレッスン','海外にいる日本人に向けて、WEBマーケティングを1対1で学ぶレッスンを準備しています。始まる日と料金は、決まりしだいのせます。','<p style="margin:10px 0 0"><span class="ch">準備中</span></p>')+f'''<div class="band"><div class="in"><h2>待つ間に、自分で学べる順番</h2><p class="lead">このメディアの記事は、会員登録なしで読めます。</p><ol class="st">{J(f'<li><b>{a}</b>{b}<span class="rl"><a href="@{i}">記事を読む</a></span></li>' for a,b,i in LS)}</ol></div></div><div class="band soft"><div class="in"><h2>レッスンの案内がほしい方へ</h2><p class="lead">LINEか相談ページで「レッスンの案内希望」と、次の3つを送ってください。</p><ul style="padding-left:1.4em;margin:14px 0 20px"><li>今住んでいる国</li><li>学びたいこと</li><li>今の仕事と、マーケティングの経験</li></ul><p class="row"><a class="btn go" href="{line}">LINEで送る</a><a class="btn" href="{cont}">相談ページから送る</a></p></div></div>'''
-def contact(cr,line,cont,op): return hero(cr,'日本で売りたい商品について、話を聞かせてください','だれに、何を売りたいかが分かれば、相談を始められます。')+f'''<div class="band"><div class="in"><div class="g2 enq"><section><h2>1. 書いておくこと</h2><p>コピーして、分かる所だけ書いてください。空いたままでも大丈夫です。</p><pre id="t-enquiry">%%enquiry%%</pre><button type="button" class="btn" data-copy="t-enquiry">相談の文をコピー</button></section><section><h2>2. 送る</h2><p>フォームの「相談の内容」にはり付けます。会社の名前、名前、メール、サイトの住所もいります。</p><p><a class="btn go" href="{cont}">相談フォームを開く</a></p><p>短い質問だけなら、LINEでも送れます。</p><p><a class="btn" href="{line}">LINEを開く</a></p><p class="nt">相談には{op}がお答えします。ご提案とお見積もりまでは無料です。</p></section></div></div></div>'''
+def contact(cr,line,op,ja=False):
+    more='<ul style="padding-left:1.4em;margin:14px 0 0"><li>今、いちばん困っていること（<a href="@check">60秒診断</a>の結果でも大丈夫です）</li><li>問い合わせや注文が、月に何件くらいか</li><li>集客をしている人と、使える時間</li></ul>' if ja else '<pre id="t-enquiry">%%enquiry%%</pre><button type="button" class="btn" data-copy="t-enquiry">相談の文をコピー</button>'
+    note='<p class="nt" style="margin-top:20px">取材、協賛、記事のまちがいの連絡も、同じフォームで受けます。</p>'
+    en=f'<section class="tp" lang="en" style="margin-top:28px"><h3 style="font-size:21px">Talk to us in English</h3><p>For companies planning to sell in Japan.</p><p><a class="btn" href="@en-contact">Free online consultation</a></p></section>' if ja else ''
+    return hero(cr,'オンラインの無料相談',PJ if ja else PF)+f'''<div class="band cpg"><div class="in"><section class="ask big"><div><h2>まず、フォームから送ってください</h2><p>会社の名前、お名前、メール、サイトの住所、気になるサービスを書くだけです。</p>{TIC}</div><p class="bs"><a class="btn go" href="{op}contact/">無料相談を申し込む</a><a class="btn ol" href="{line}">LINEで聞く</a></p></section></div></div><div class="band"><div class="in"><h2>相談の流れ</h2><ol class="st"><li><b>フォームで送る</b>くわしい内容は、空いたままでも大丈夫です。</li><li><b>日時を決める</b>MICHINARIから返事をして、話す日時を決めます。</li><li><b>オンラインで話す</b>今の状況を聞き、最初にすることを一緒に決めます。</li></ol></div></div><div class="band soft"><div class="in enq"><h2>先に書いておくと早いこと</h2><p class="lead">なくても申し込めます。フォームの「相談の内容」に書いてください。</p>{more}{note}{en}</div></div>'''
