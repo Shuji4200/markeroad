@@ -1,14 +1,12 @@
-"""線で描いた街。トップと下の階層の頭の背景に使う。毎回同じ形になる。"""
-import random,urllib.parse as U
-SAFE=" =:/()'"
-def svg(c,w=1400,h=360,seed=7):
-    r=random.Random(seed);p=[];x=0
-    while x<w-20:
-        b=min(r.choice([44,56,70,86,104]),w-x);t=r.choice([.28,.36,.44,.55,.7,.86] if b<90 else [.24,.32,.42])*h;y=h-t
-        p.append(f'M{x} {h}V{y:.0f}H{x+b}V{h}');k=r.choice([12,15,19])
-        p+= [f'M{x+7} {v}H{x+b-7}' for v in range(int(y)+12,h-6,k)] if r.random()<.62 else [f'M{v} {y+9:.0f}V{h}' for v in range(x+9,x+b-4,k)]
-        x+=b+r.choice([0,6,14,24])
-    # 奥へのびる道の線
-    p+=[f'M0 {h-1}H{w}',f'M0 {h-26}Q{w//2} {h-54} {w} {h-20}']
-    return f"<svg xmlns='http://www.w3.org/2000/svg' width='{w}' height='{h}' viewBox='0 0 {w} {h}'><path d='{''.join(p)}' fill='none' stroke='{c}' stroke-width='1' opacity='.62'/></svg>"
-css=lambda:'\n:root{'+''.join(f'--{n}:url("data:image/svg+xml,{U.quote(svg(c),safe=SAFE)}");' for n,c in(('sky','#dc3f32'),('skw','#ffffff')))+'}\n'
+"""背景の線画の街（img/sky.svg）。赤い細い線のビル。python3 sky.py でつくり直す"""
+import random
+R=random.Random(7);x=0;o=[]
+while x<1600:
+    w=R.choice([38,46,54,62,74]);h=R.choice([90,120,150,170,200,240,290]);y=320-h
+    o.append(f'M{x} 320V{y}H{x+w}V320')
+    k=R.choice([0,1,1,2])
+    if k==1: o+=[f'M{x+7} {yy}H{x+w-7}' for yy in range(y+14,312,13)]
+    if k==2: o+=[f'M{x+w*j/4:g} {y+10}V314' for j in (1,2,3)]
+    if R.random()<.2: o.append(f'M{x+w/2:g} {y}V{y-26}')
+    x+=w+R.choice([4,8,8,14])
+open('img/sky.svg','w').write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 320" width="1600" height="320"><path d="{"".join(o)}M0 300Q400 262 800 288T1600 270" fill="none" stroke="#dc3f32" stroke-width="1"/></svg>')

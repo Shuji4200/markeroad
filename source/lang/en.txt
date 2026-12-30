@@ -6330,3 +6330,4 @@ MICHINARIから返事をして、話す日時を決めます。|MICHINARI replie
 取材、協賛、記事のまちがいの連絡も、同じフォームで受けます。|Interviews, sponsorship and corrections also go through the same form.
 記事の内容を自社に当てはめて、最初の1つを一緒に決めます。|We’ll apply the article to your company and choose the first step with you.
 無料相談|Free consultation
+目次 2|Contents 2

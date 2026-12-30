@@ -2,7 +2,7 @@
 python3 cv.py で img/cv-*.svg をつくり直す。どの記事にどの場面と色を使うかは SC。絵の大きさは 640×230。"""
 import math,re
 K,W,SK,GR,LG,NV,HR='#2d3138','#ffffff','#fde3d2','#a9aeb6','#e9ebee','#4a5876','#33373f'
-AC=dict(r=('#dc3f32','#fbe1dd','#f3a79f'),b=('#3f66b5','#e0e8f7','#a5bce6'),g=('#3c8f80','#d9eee9','#9accc2'),y=('#efb02e','#fdf0cc','#f8d887'))
+AC=dict(r=('#dc3f32','#fbe1dd','#f3a79f'),b=('#26334f','#e3e6ec','#a9b3c6'),g=('#a8271e','#f6ddd8','#dd9a90'),y=('#ee8273','#fdebe6','#f6bcb2'))
 J=''.join
 p=lambda d,f='none',s=3.2,c=K,x='':f'<path d="{d}" fill="{f}"'+(f' stroke="{c}" stroke-width="{s}" stroke-linecap="round" stroke-linejoin="round"' if s else '')+x+'/>'
 c=lambda x,y,r,f=W,s=3.2,k=K:f'<circle cx="{x}" cy="{y}" r="{r}" fill="{f}"'+(f' stroke="{k}" stroke-width="{s}"' if s else '')+'/>'
@@ -94,7 +94,7 @@ lap=lambda x,y,a,s=1:g(x,y,s,p('M-46-58H46L52 0H-52Z',LG),p('M-66 0H66L60 10H-60
 PP=[dict(h='s'),dict(h='bob'),dict(h='p',x_='g'),dict(h='c'),dict(h='bun',hc='#5b4238'),dict(h='b',x_='m'),dict(h='long',hc='#5b4238')]
 q=lambda v,i=0:PP[(v+i*2)%len(PP)]
 def S(k,a,v=0):
-    A,B,C=AC[a];M=dict(a=A if a!='y' else '#d99a14')
+    A,B,C=AC[a];M=dict(a=A if a!='y' else '#ee8273')
     P1=lambda x,y,m,i=0,o='suit',**z:person(x,y,m,o=o,**{**M,**q(v,i),**z})
     return {
     'ai':lambda:blob(320,120,2.1,B)+cal(420,44,130,104,A,((0,0),(1,1),(2,1),(3,2)))+robot(230,108,A,L=(-74,56,-92,4),Rr=(72,66,92,30),t=-6)+P1(360,116,'happy',Rr=(74,66,82,16,'t',0))+hill(A,26)+spark(140,66,A),

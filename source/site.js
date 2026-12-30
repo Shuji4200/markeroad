@@ -43,6 +43,10 @@ const r=a.getBoundingClientRect();bar.style.width=Math.min(100,Math.max(0,(inner
 let c='';a.querySelectorAll('h2[id]').forEach(h=>{if(h.getBoundingClientRect().top<160)c=h.id});all('.side .toc a',x=>x.classList.toggle('on',x.dataset.go===c))};
 const q=()=>t||(t=requestAnimationFrame(f));addEventListener('scroll',q,{passive:true});addEventListener('resize',q);addEventListener('hashchange',()=>setTimeout(q,50));q()}
 all('[data-up]',a=>a.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();scrollTo({top:0})}));
+// 上のメニュー：下へ読み進めるとかくれ、上へ戻すと出る
+{let y=scrollY;addEventListener('scroll',()=>{const n=scrollY;if(Math.abs(n-y)<6)return;all('.top',t=>t.classList.toggle('hide',n>y&&n>240&&!t.contains(document.activeElement)&&!t.querySelector('details[open]')));y=n},{passive:true});all('.top',t=>t.addEventListener('focusin',()=>t.classList.remove('hide')))}
+// 画面に入った部分を、下からそっと出す
+if('IntersectionObserver'in window&&!SINGLE&&!matchMedia('(prefers-reduced-motion:reduce)').matches){const o=new IntersectionObserver(l=>l.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');o.unobserve(e.target)}}),{rootMargin:'0px 0px -6% 0px'});all('.sec>.in>*,.ends section,.ctab .in',e=>{if(e.getBoundingClientRect().top>innerHeight){e.classList.add('rv');o.observe(e)}})}
 // スマホでは、しぼり込みを閉じておく
 if(innerWidth<761)document.querySelectorAll('.fl').forEach(d=>d.open=false);
 // 言語のメニュー（外を押すか Esc で閉じる）

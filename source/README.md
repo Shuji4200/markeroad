@@ -86,3 +86,9 @@
 
 ## MAP TOKYOへのリンク（2026-12-30）
 - 「Googleビジネスプロフィールとは」の日本語版にだけ、同じ会社のメディア MAP TOKYO への案内を1つ入れている。文は `build.py` の `MT`、入れる場所は `content_second.py` の `<!--mt:google-business-->`。全ページのフッターなどには広げない。
+
+## 見た目（2026-12-30）
+会社サイトの資料ページ（michinari-inc.jp/document/media-guide/）に合わせた形。直すのは `look.css`（`style.css` のあとに読み込まれ、こちらが優先）。
+- 頭の線画の街は `sky.py` → `img/sky.svg`。下の階層の大きな英語は build.py の `BIG`。
+- 表紙の色は cv.py の `AC`（赤、紺、濃い赤、サーモン）と look.css の `.ec.cb` など。両方をそろえる。
+- 画面に入ると下から少し動く（site.js）。文字は消さない。動かなくても読めるようにするため。
