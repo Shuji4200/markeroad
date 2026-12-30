@@ -1,7 +1,7 @@
-"""記事の表紙（アイキャッチ）と、下の階層の頭。表紙は「分野の札＋大きな題名＋線画の人物と道具」。絵は cv.py にある。
+"""記事の表紙（アイキャッチ）と、下の階層の頭。表紙は pop.py のアメリカンポップの絵だけ（題名と分野は、すぐ下にそれぞれの言葉で出る）。
 表紙の題名は T に「行/行」で書く（2行。1行は11文字までがきれい）。訳は lang/*.txt の 〔 〕 の行。"""
 import re,html
-from cv import SC
+from pop import SC
 T={'hiring-japan':'日本で/人を採る方法',
 'company-setup':'日本での/会社設立の方法',
 'llc-kk':'合同会社とは？/株式会社とのちがい',
@@ -96,8 +96,7 @@ T={'hiring-japan':'日本で/人を採る方法',
 PL=lambda c='',st='':f'<svg class="pl{c}" viewBox="0 0 100 100" aria-hidden="true"{st}><path d="M22 12 88 50 22 88Z"/></svg>'
 LAB={}  # 表紙の札。build.py が分野と種類を入れる
 def ec(i,v=None):
-    p,k,*s=LAB.get(i,('','資料'));n=list(SC).index(i)%3
-    return f'<span class="ec c{SC[i][1]} m{n}" aria-hidden="true"><span class="ew"><span class="el">{f"<b>{p}</b>" if p else ""}<i>{k}</i></span><span class="et">〔{T[i]}〕</span></span><img src="img/cv-{i}.svg" alt="" width="640" height="230" loading=lazy></span>'
+    return f'<span class="ec" aria-hidden="true"><img src="img/cv-{i}.svg" alt="" width="800" height="500" loading=lazy></span>'
 def pc(p,v): return f'<span class="ec v{v} pc" aria-hidden="true"><img src="img/il-{p}.svg" alt="" width="224" height="182" loading=lazy></span>'  # 言葉のない絵だけの枠
 wid=lambda s:sum(1.04 if ord(c)>0x2e80 else .34 if c in " Iil1'.-" else .76 if c.isupper() else .66 for c in s)
 # 下の階層の頭に出す英語（見出しは、そのすぐ下に各言語で出る）

@@ -100,3 +100,10 @@ footer{background:var(--cr2);color:var(--ink);padding-top:80px}footer .in{max-wi
 .op label span{border-radius:99px!important}
 @media(max-width:760px){.sc.sc{gap:0}.ends section>img{grid-column:1!important;grid-row:1!important;align-self:start}.ends section>div{grid-column:2;grid-row:1}.cv thead th b{display:block!important;font-size:11px!important;line-height:1.35!important;padding:7px 9px 7px 11px!important;min-height:0!important;word-break:break-all!important;height:100%}}
 @media(max-width:760px){.fig.cv thead th b.b,figure.fig.cv table thead th>b,.cv thead th b{white-space:normal!important;text-wrap:wrap!important}}@media(max-width:1520px){html:lang(vi) .mn{gap:13px!important}html:lang(vi) .mn a,html:lang(vi) .mn .mo summary{font-size:13.500px!important}}
+
+/* 記事の表紙：アメリカンポップの絵（pop.py）を枠いっぱいに */
+.ec:not(.pc),.pop .ec:not(.pc){aspect-ratio:16/10;background:#fff0cf}.ec:not(.pc)>img{height:100%!important;bottom:0!important;object-fit:cover;transform-origin:50% 50%}.card .ec:not(.pc),.wide .ec:not(.pc){box-shadow:none}
+.upd li{grid-template-columns:124px auto minmax(0,1fr);gap:2px 14px;align-content:center;padding:13px 4px}.upd .ec{grid-row:1/3;border-radius:10px;align-self:center;width:124px}.upd a{grid-column:2/-1}.pk4{padding-bottom:24px!important}.pk4+.sx{padding-top:64px}
+@media(max-width:760px){.upd li{grid-template-columns:104px auto minmax(0,1fr);gap:2px 12px}.upd .ec{width:104px}.pk4+.sx{padding-top:40px}}
+@media(max-width:480px){.upd li{grid-template-columns:96px minmax(0,1fr)}.upd .ec{width:96px;grid-row:1/4;align-self:start;margin-top:4px}.upd a{grid-column:2}.upd i{overflow-wrap:anywhere}}
+.nu>.in{align-items:start}

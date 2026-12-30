@@ -98,8 +98,9 @@ def hero(abroad=False,ids=()):  # 検索を中心に置き、下に手描きの�
 def six(l,cls=''): return f'<div class="six{cls}">'+J(f'<a href="@{i}">{im(f"img/il-{g}.svg",224,182,0)}<span><b><i>{n+1}</i>{t}</b><small>{x}</small></span></a>' for n,(i,t,g,x) in enumerate(l))+'</div>'
 SIX=[(k,v[1],v[2],v[3]) for k,v in ST.S.items()]
 def nums(l,d): return '<ul class="num">'+J(f'<li><a href="@{i}"><span>{a}</span><b>{b}</b></a></li>' for a,b,i in l)+f'</ul><p class="nt"><span>確かめた日</span> <span>{d}</span><br><span>出典は、それぞれの記事にあります。</span></p>'
-def upd(ids,abroad): return '<ul class="upd">'+J(f'<li><span>{UP.get(i,AI[i].get("dt",DATE))}</span><i>{ST.S[ST.OF[i]][0] if abroad and i in ST.OF else c.P[AI[i]["p"]]}</i><a href="@{i}">{AI[i]["h"]}</a></li>' for i in ids)+'</ul>'
-def intro(ids,abroad): return f'<section class="sec sx"><div class="in">{sh("START","何をしたいですか")}{six(SIX if abroad else ST.JA)}</div></section><section class="sec nu"><div class="in"><div>{sh("NUMBERS","大切な数字")}{nums(ST.NUM if abroad else ST.NUMJ,ST.NUMD)}</div><div>{sh("NEWS","新しい記事と更新")}{upd(ids[:5],abroad)}{mr(al("updates","決まりと広告の変更を見る")+al("articles","記事をすべて見る"))}</div></div></section>'
+def upd(ids,abroad): return '<ul class="upd">'+J(f'<li>{ea(AI[i])}<span>{UP.get(i,AI[i].get("dt",DATE))}</span><i>{ST.S[ST.OF[i]][0] if abroad and i in ST.OF else c.P[AI[i]["p"]]}</i><a href="@{i}">{AI[i]["h"]}</a></li>' for i in ids)+'</ul>'
+PICK=(['marketing-toha','digital-marketing','tiktok-shop','geo-llmo'],['japan-test','company-setup','startup-visa','alliance'])  # トップの上に絵つきで出す記事（日本語版、外国語版）
+def intro(ids,abroad): return f'<section class="sec pk4"><div class="in">{sh("ARTICLES","記事を探す")}<div class="g4 sw g4x">{J(card(AI[i]) for i in PICK[abroad])}</div>{mr(al("articles","記事をすべて見る"))}</div></section><section class="sec sx"><div class="in">{sh("START","何をしたいですか")}{six(SIX if abroad else ST.JA)}</div></section><section class="sec nu"><div class="in"><div>{sh("NUMBERS","大切な数字")}{nums(ST.NUM if abroad else ST.NUMJ,ST.NUMD)}</div><div>{sh("NEWS","新しい記事と更新")}{upd(ids[:5],abroad)}{mr(al("updates","決まりと広告の変更を見る")+al("articles","記事をすべて見る"))}</div></div></section>'
 def sbar(i):
     k=ST.OF[i];n=ST.K.index(k)+1;on='<i class="o"></i>'
     return f'<div class="stp"><p>日本で始める順番 <b>{n}/6</b> <a href="@{k}">{ST.S[k][1]}</a></p><div aria-hidden="true">{on*n}{"<i></i>"*(6-n)}</div></div>'
