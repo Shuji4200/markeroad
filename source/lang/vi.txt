@@ -6053,3 +6053,131 @@ M&A支援機関登録制度の会社|Công ty trong danh sách hỗ trợ M&A đ
 提携の形|Hình thức liên minh
 何をするか|Làm gì
 窓口に相談する|Hỏi ý kiến cơ quan tư vấn
+まず試す|Thử trước
+日本の決まり|Quy định
+無料で使える|Dùng miễn phí
+会社設立|Lập công ty
+相手探し|Đối tác
+集客|Khách hàng
+人を採る|Tuyển người
+日本で売れるかの確かめ方、規制、会社の設立、集客、採用を、海外の人に向けて順番に伝える無料の案内です。|Hướng dẫn miễn phí theo từng bước cho người ở nước ngoài: cách kiểm tra nhu cầu tại Nhật, quy định, lập công ty, tìm khách hàng và tuyển người.
+{name}｜日本で事業を始めるための案内|{name} | Hướng dẫn bắt đầu kinh doanh tại Nhật Bản
+日本での事業を、順番に調べる|Kinh doanh tại Nhật Bản, từng bước một
+7つの言語で読める、無料の案内です。制度や数字には、出典と確かめた日をのせています。|Hướng dẫn miễn phí bằng 7 ngôn ngữ. Với quy định và con số, chúng tôi ghi nguồn và ngày kiểm tra.
+例：会社設立|Ví dụ: công ty
+よく見るページ|Trang hữu ích
+合同会社と株式会社|LLC hay KK
+在留資格|Tư cách lưu trú
+輸入の決まり|Quy định nhập khẩu
+何をしたいですか|Bạn muốn làm gì?
+売れるか試す|Thử nhu cầu
+小さく試して、反応を見る|Thử quy mô nhỏ và xem phản ứng
+決まりを確かめる|Nắm quy định
+許可、輸入、表示、在留資格|Giấy phép, nhập khẩu, nhãn, tư cách lưu trú
+組む相手を探す|Tìm đối tác
+協業、アライアンス、M&A|Hợp tác, liên minh, M&A
+形の選び方、順番、税金|Loại hình, các bước, thuế
+お客さまを集める|Tìm khách hàng
+検索、SNS、LINE、ネットの店|Tìm kiếm, mạng xã hội, LINE, cửa hàng online
+求人の書き方と、応募への返し方|Viết tin tuyển dụng và trả lời ứng viên
+大切な数字|Con số quan trọng
+株式会社の登記の税金|Thuế đăng ký công ty cổ phần (KK)
+合同会社の登記の税金|Thuế đăng ký LLC (godo kaisha)
+子会社をつくる期間|Thời gian lập công ty con
+約2〜3か月|Khoảng 2–3 tháng
+経営・管理の在留資格の資本金|Vốn cho tư cách Kinh doanh – Quản lý
+確かめた日|Ngày kiểm tra
+出典は、それぞれの記事にあります。|Nguồn được ghi trong từng bài.
+新しい記事と更新|Bài mới và cập nhật
+日本の会社向けの記事|Bài cho công ty tại Nhật
+日本にある会社の担当者に向けて書いた記事です。日本で事業を始めたあとに役立ちます。|Những bài này viết cho người làm việc tại công ty ở Nhật, hữu ích sau khi bạn đã bắt đầu kinh doanh.
+株式会社MICHINARIの道筋事業部が運営しています。手を動かしてお手伝いするのは、WEBマーケティングの戦略づくりです。会社の設立、協業、M&Aに関するお問い合わせもお待ちしております。|Do bộ phận Michisuji của MICHINARI Inc. vận hành. Việc chúng tôi trực tiếp làm là chiến lược marketing trên web. Chúng tôi cũng sẵn sàng nhận câu hỏi về lập công ty, hợp tác và M&A.
+日本で始める6つの順番|6 bước bắt đầu tại Nhật Bản
+日本で始める順番|Các bước bắt đầu tại Nhật
+会社をつくる前に、買う人がいるかを小さく確かめます。|Trước khi lập công ty, hãy kiểm tra ở quy mô nhỏ xem có người mua không.
+この段階ですること|Việc cần làm ở bước này
+だれの、どんな困りごとを助けるかを1文にする|Viết một câu: bạn giúp ai giải quyết vấn đề gì
+日本語のページを1枚つくり、反応を見る|Làm một trang tiếng Nhật và xem phản ứng
+進む、直す、やめるを、先に決めた件数で決める|Đi tiếp, sửa hay dừng theo con số đã định trước
+読む順番|Đọc theo thứ tự này
+次の順番|Bước tiếp theo
+商品と売り方で、いる許可や表示が変わります。在庫を用意する前に確かめます。|Giấy phép và nhãn cần có tùy vào sản phẩm và cách bán. Hãy kiểm tra trước khi chuẩn bị hàng.
+商品に許可がいるかを、窓口に聞く|Hỏi cơ quan phụ trách xem sản phẩm có cần giấy phép không
+日本語の表示と、通販の表示を確かめる|Kiểm tra nhãn tiếng Nhật và thông tin bắt buộc khi bán online
+日本で働く人の在留資格を確かめる|Kiểm tra tư cách lưu trú của người sẽ làm việc tại Nhật
+日本の会社と組むと、早く始められることがあります。小さな仕事から試します。|Hợp tác với công ty Nhật có thể giúp bạn bắt đầu sớm hơn. Hãy thử một việc nhỏ trước.
+相手が得をすることを1文で書く|Viết một câu về lợi ích của đối tác
+30日で終わる小さな仕事から始める|Bắt đầu bằng việc nhỏ xong trong 30 ngày
+続けるときの形を、契約で決める|Nếu tiếp tục, quy định hình thức trong hợp đồng
+日本で続けると決めたら、会社の形を選んで登記します。|Khi đã quyết định gắn bó với Nhật, hãy chọn loại hình công ty và đăng ký.
+株式会社か、合同会社かを選ぶ|Chọn công ty cổ phần (KK) hay LLC
+資本金、代表者、住所を決める|Quyết định vốn, người đại diện và địa chỉ
+登記と、税金の届け出をする|Đăng ký công ty và nộp thông báo thuế
+買う人が今どこを見ているかで、使う媒体を選びます。|Chọn kênh theo nơi người mua đang xem.
+媒体を1つか2つにしぼる|Thu hẹp còn một hoặc hai kênh
+問い合わせや注文を数えられるようにする|Đảm bảo đếm được số câu hỏi và đơn hàng
+1か月続けて、次にすることを決める|Duy trì một tháng rồi quyết định bước tiếp
+来てほしい人を決め、仕事の中身を伝え、応募に早く返します。|Xác định người bạn cần, giải thích công việc và trả lời ứng viên nhanh.
+この段階の記事は準備中です。公式の案内は、|Bài viết cho bước này đang được chuẩn bị. Hướng dẫn chính thức có tại_
+ジェトロの「人事と労務」|Human Resource Management của JETRO (tiếng Anh)
+早見表|Tóm tắt nhanh
+まず1人|Trước hết 1 người
+週に2時間から|Từ 2 giờ mỗi tuần
+4週間で1周|Một vòng trong 4 tuần
+商品の種類により7〜12％|7–12% tùy loại sản phẩm
+審査|Xét duyệt
+ふつう1〜5日|Thường 1–5 ngày
+守ること|Phải làm
+広告だと分かる表示を入れる|Ghi rõ đó là quảng cáo
+個人への支払い|Trả tiền cho cá nhân
+受け取りから60日以内|Trong 60 ngày kể từ khi nhận
+入れる日|Khi nào cài đặt
+広告を出す1か月前まで|Trước khi quảng cáo 1 tháng
+見る回数|Số lần xem
+月に1回|Mỗi tháng 1 lần
+本人の確認|Xác minh
+はがきは、ふつう14日以内に届く|Bưu thiếp thường đến trong 14 ngày
+1日の予算を自分で決める|Bạn tự đặt ngân sách ngày
+1日の予算の約30.4倍|Khoảng 30,4 lần ngân sách ngày
+最初の7日は変えずに見る|7 ngày đầu chỉ xem, không thay đổi
+キャンペーンは50米ドル以上、広告セットは20米ドル以上|Chiến dịch từ 50 USD, nhóm quảng cáo từ 20 USD
+広告費と、認証の料金|Chi phí quảng cáo và phí xác minh
+始める条件|Điều kiện bắt đầu
+アカウントの認証|Tài khoản đã xác minh
+見直す日|Ngày xem lại
+7日後、14日後、30日後|Sau 7, 14 và 30 ngày
+ふつう24時間以内|Thường trong 24 giờ
+約6週間が目安|Khoảng 6 tuần
+日本語のページ1枚と、少ない広告費|Một trang tiếng Nhật và ít chi phí quảng cáo
+使うとき|Khi nào dùng
+仕入れや契約の前|Trước khi nhập hàng hoặc ký hợp đồng
+どちらの会社が手続きをするか|Công ty nào lo thủ tục
+人数|Số người
+まず3人|Trước hết 3 người
+1人30分|30 phút mỗi người
+連絡する日|Khi nào liên lạc
+当日、3日後、2週間後|Trong ngày, sau 3 ngày, sau 2 tuần
+数える日|Khi nào đếm kết quả
+3か月後|Sau 3 tháng
+株式会社は15万円から、合同会社は6万円から|KK từ 150.000 yên, LLC từ 60.000 yên
+費用の目安|Chi phí ước tính
+専門家に払うお金も入れて約100万円（海外の会社の子会社）|Khoảng 1 triệu yên gồm phí chuyên gia (công ty con của công ty nước ngoài)
+聞く先|Hỏi ai
+司法書士、税理士|Chuyên viên đăng ký pháp lý, kế toán thuế
+公式ページ|Trang chính thức
+ジェトロ（英語）|JETRO (tiếng Anh)
+公証人|Công chứng viên
+株式会社だけ|Chỉ công ty cổ phần (KK)
+司法書士|Chuyên viên đăng ký pháp lý
+準備の期間|Thời gian chuẩn bị
+スタートアップビザで最長2年|Tối đa 2 năm với visa khởi nghiệp
+行政書士、自治体の窓口|Chuyên viên thủ tục hành chính, chính quyền địa phương
+先の届け出がいるときは、原則30日は始められない|Nếu cần khai báo trước, thường phải chờ 30 ngày
+商品ごとの役所の窓口、行政書士、弁護士|Cơ quan phụ trách sản phẩm, chuyên viên thủ tục hành chính, luật sư
+30日の小さな仕事から|Bắt đầu bằng việc nhỏ 30 ngày
+お金、担当、やめ方など7つ|7 điều, gồm tiền, vai trò và cách kết thúc
+弁護士（契約）|Luật sư (hợp đồng)
+半年から1年の契約が目安|Hợp đồng khoảng 6–12 tháng
+公的な窓口の相談は無料|Tư vấn tại cơ quan công miễn phí
+公的な相談窓口、弁護士、税理士|Cơ quan tư vấn công, luật sư, kế toán thuế
+日本で人を採る|Tuyển người tại Nhật

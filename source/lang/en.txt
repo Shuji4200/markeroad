@@ -5970,3 +5970,131 @@ M&A支援機関登録制度の会社|Firms in the M&A support registry
 提携の形|Type of alliance
 何をするか|What you do
 窓口に相談する|Ask an advisory service
+まず試す|Test
+日本の決まり|Rules
+無料で使える|Free to use
+会社設立|Set up
+相手探し|Partners
+集客|Customers
+人を採る|Hire
+日本で売れるかの確かめ方、規制、会社の設立、集客、採用を、海外の人に向けて順番に伝える無料の案内です。|A free, step-by-step guide to doing business in Japan for people overseas: testing demand, rules, company setup, finding customers and hiring.
+{name}｜日本で事業を始めるための案内|{name} | A guide to starting a business in Japan
+日本での事業を、順番に調べる|Doing business in Japan, step by step
+7つの言語で読める、無料の案内です。制度や数字には、出典と確かめた日をのせています。|Free guides in 7 languages. For rules and figures, we show the source and the date we checked it.
+例：会社設立|e.g. company
+よく見るページ|Useful pages
+合同会社と株式会社|LLC or KK
+在留資格|Visas
+輸入の決まり|Import rules
+何をしたいですか|What do you want to do?
+売れるか試す|Test demand
+小さく試して、反応を見る|Will it sell? Try it small first
+決まりを確かめる|Know the rules
+許可、輸入、表示、在留資格|Permits, imports, labels, visas
+組む相手を探す|Find a partner
+協業、アライアンス、M&A|Collaboration, alliances, M&A
+形の選び方、順番、税金|Company forms, steps and tax
+お客さまを集める|Find customers
+検索、SNS、LINE、ネットの店|Search, social, LINE, online shops
+求人の書き方と、応募への返し方|Job ads and replying to applicants
+大切な数字|Key figures
+株式会社の登記の税金|Registration tax, stock company (KK)
+合同会社の登記の税金|Registration tax, LLC (godo kaisha)
+子会社をつくる期間|Time to set up a subsidiary
+約2〜3か月|About 2 to 3 months
+経営・管理の在留資格の資本金|Capital for Business Manager status
+確かめた日|Checked
+出典は、それぞれの記事にあります。|Sources are listed in each article.
+新しい記事と更新|New and updated
+日本の会社向けの記事|For companies in Japan
+日本にある会社の担当者に向けて書いた記事です。日本で事業を始めたあとに役立ちます。|These articles were written for people working at companies in Japan. They help once you are up and running.
+株式会社MICHINARIの道筋事業部が運営しています。手を動かしてお手伝いするのは、WEBマーケティングの戦略づくりです。会社の設立、協業、M&Aに関するお問い合わせもお待ちしております。|Run by the Michisuji division of MICHINARI Inc. Our hands-on work is web marketing strategy. We also welcome enquiries about company setup, collaboration and M&A.
+日本で始める6つの順番|Six steps to start in Japan
+日本で始める順番|Steps to start in Japan
+会社をつくる前に、買う人がいるかを小さく確かめます。|Before you set up a company, check on a small scale whether people will buy.
+この段階ですること|What to do at this step
+だれの、どんな困りごとを助けるかを1文にする|Write one sentence: whose problem you solve, and what it is
+日本語のページを1枚つくり、反応を見る|Make one page in Japanese and watch the response
+進む、直す、やめるを、先に決めた件数で決める|Go on, fix or stop, using a number you set in advance
+読む順番|Read in this order
+次の順番|Next step
+商品と売り方で、いる許可や表示が変わります。在庫を用意する前に確かめます。|The permits and labels you need depend on the product and how you sell it. Check before you prepare stock.
+商品に許可がいるかを、窓口に聞く|Ask the authority whether your product needs a permit
+日本語の表示と、通販の表示を確かめる|Check the Japanese labels and online shop notices
+日本で働く人の在留資格を確かめる|Check the visa status of the people who will work in Japan
+日本の会社と組むと、早く始められることがあります。小さな仕事から試します。|Working with a Japanese company can get you started sooner. Try a small job first.
+相手が得をすることを1文で書く|Write one sentence on what your partner gains
+30日で終わる小さな仕事から始める|Start with a small job that ends in 30 days
+続けるときの形を、契約で決める|If you continue, set the form in a contract
+日本で続けると決めたら、会社の形を選んで登記します。|Once you decide to stay in Japan, choose a company form and register it.
+株式会社か、合同会社かを選ぶ|Choose a stock company (KK) or an LLC
+資本金、代表者、住所を決める|Decide the capital, representative and address
+登記と、税金の届け出をする|Register the company and file the tax notices
+買う人が今どこを見ているかで、使う媒体を選びます。|Choose channels by where your buyers are looking now.
+媒体を1つか2つにしぼる|Narrow it down to one or two channels
+問い合わせや注文を数えられるようにする|Make sure you can count enquiries and orders
+1か月続けて、次にすることを決める|Keep going for a month, then decide what to do next
+来てほしい人を決め、仕事の中身を伝え、応募に早く返します。|Decide who you want, explain the job, and reply to applicants quickly.
+この段階の記事は準備中です。公式の案内は、|Articles for this step are on the way. For official guidance, read_
+ジェトロの「人事と労務」|JETRO’s Human Resource Management (English)
+早見表|At a glance
+まず1人|One person to start
+週に2時間から|From 2 hours a week
+4週間で1周|One round in 4 weeks
+商品の種類により7〜12％|7% to 12%, by product type
+審査|Review
+ふつう1〜5日|Usually 1 to 5 days
+守ること|Must do
+広告だと分かる表示を入れる|Label it clearly as advertising
+個人への支払い|Paying individuals
+受け取りから60日以内|Within 60 days of delivery
+入れる日|When to install
+広告を出す1か月前まで|A month before you advertise
+見る回数|How often to check
+月に1回|Once a month
+本人の確認|Verification
+はがきは、ふつう14日以内に届く|The postcard usually arrives within 14 days
+1日の予算を自分で決める|You set the daily budget
+1日の予算の約30.4倍|About 30.4 times the daily budget
+最初の7日は変えずに見る|Watch for the first 7 days without changes
+キャンペーンは50米ドル以上、広告セットは20米ドル以上|US$50 or more per campaign, US$20 or more per ad group
+広告費と、認証の料金|Ad spend plus the verification fee
+始める条件|What you need to start
+アカウントの認証|A verified account
+見直す日|Review on
+7日後、14日後、30日後|Days 7, 14 and 30
+ふつう24時間以内|Usually within 24 hours
+約6週間が目安|About 6 weeks
+日本語のページ1枚と、少ない広告費|One page in Japanese and a small ad budget
+使うとき|When to use
+仕入れや契約の前|Before you buy stock or sign
+どちらの会社が手続きをするか|Which company handles the procedures
+人数|How many
+まず3人|Three people to start
+1人30分|30 minutes each
+連絡する日|When to follow up
+当日、3日後、2週間後|Same day, 3 days, 2 weeks
+数える日|When to count results
+3か月後|After 3 months
+株式会社は15万円から、合同会社は6万円から|From ¥150,000 (KK), from ¥60,000 (LLC)
+費用の目安|Rough cost
+専門家に払うお金も入れて約100万円（海外の会社の子会社）|About ¥1 million with professional fees (subsidiary of an overseas company)
+聞く先|Who to ask
+司法書士、税理士|Judicial scrivener, tax accountant
+公式ページ|Official page
+ジェトロ（英語）|JETRO (English)
+公証人|Notary
+株式会社だけ|Stock company (KK) only
+司法書士|Judicial scrivener
+準備の期間|Time to prepare
+スタートアップビザで最長2年|Up to 2 years on the startup visa
+行政書士、自治体の窓口|Administrative scrivener, city office
+先の届け出がいるときは、原則30日は始められない|If a prior filing is needed, you normally wait 30 days
+商品ごとの役所の窓口、行政書士、弁護士|The authority for your product, administrative scrivener, lawyer
+30日の小さな仕事から|Start with a small 30-day job
+お金、担当、やめ方など7つ|Seven things, including money, roles and how to end it
+弁護士（契約）|Lawyer (contracts)
+半年から1年の契約が目安|A contract of 6 to 12 months
+公的な窓口の相談は無料|Public advice desks are free
+公的な相談窓口、弁護士、税理士|Public advice desk, lawyer, tax accountant
+日本で人を採る|Hire people
