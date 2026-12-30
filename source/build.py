@@ -111,14 +111,17 @@ def nxt(i):  # 順番の中で、次に読む記事
     k=ST.OF[i];l=ST.S[k][6];n=l.index(i);z=ST.K.index(k)
     if n+1<len(l): return f'<a class="nxt" href="@{l[n+1]}"><span>次に読む</span><b>{AI[l[n+1]]["h"]}</b></a>'
     return f'<a class="nxt" href="@{ST.K[z+1]}"><span>次の順番</span><b>{ST.S[ST.K[z+1]][1]}</b></a>' if z<5 else ''
+# 同じ会社のメディア MAP TOKYO への案内（日本語版だけ。修司さんの了承 2026-12-30）
+MT='<p>東京のお店で、海外から来るお客さまにも知ってほしいときは、<a href="https://maptokyo.com/ja/pr/">外国人のお客さまに5言語でお店を紹介する</a>方法もあります。同じ会社が運営する東京の案内サイト「MAP TOKYO」の、有料の掲載の案内です。</p>'
 def fill(h,ja):  # 記事の中の印を、順番の帯、早見表、次に読む記事に変える
     def f(m):
         k,i=m[1],m[2]
         if k=='es': return '' if ja or i not in ST.EN else '<b>英語で読める公式ページ（2026年12月30日に確認）</b><ul class="es">'+J(f'<li><a href="{u}">{t}</a></li>' for t,u in ST.EN[i])+'</ul>'
         if k=='qf': return qf(i,ja) if i in ST.Q else ''
+        if k=='mt': return MT if ja else ''
         if i not in ST.OF or ja and AI[i]['p']!='japan': return ''
         return sbar(i) if k=='sb' else nxt(i)
-    return re.sub(r'<!--(sb|qf|nx|es):([\w-]+)-->',f,h)
+    return re.sub(r'<!--(sb|qf|nx|es|mt):([\w-]+)-->',f,h)
 def cat():  # 記事を言葉から探す。4列の一覧
     l=[f'<a href="@{i}">{n}</a>' for i,n in c.P.items()]+[filt('g:'+g,g) for g in c.G]+[filt('k:'+k,k) for k in ('コラム','資料')]+[filt('n:'+n,n) for n in sorted(IN,key=lambda n:-IN[n])]+[filt('q:'+t,t) for t in dict.fromkeys(QT+sum(TAGS,[]))]
     return f'<section class="cat"><div class="in"><h2>学びたいことから探す</h2><ul>{J(f"<li>{x}</li>" for x in l)}</ul></div></section>'
