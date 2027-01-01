@@ -14,7 +14,7 @@ if($('arts')){const F={k:'',g:'',n:'',p:''},NM={k:'種類',p:'柱',g:'目的',n:
 const has=(c,k,v)=>!v||c.dataset[k]===v||c.dataset[k].split(',').includes(v),hit=(c,skip)=>Object.keys(F).every(k=>k===skip||has(c,k,F[k]))&&$('q').value.trim().toLowerCase().split(/\s+/).every(w=>!w||c.textContent.toLowerCase().includes(w)||c.dataset.w.toLowerCase().includes(w));
 const draw=()=>{let n=0;cs.forEach(c=>{const ok=hit(c);if(ok)n++;c.hidden=!ok||n>max;c.classList.toggle('lg',ok&&n===1&&!$('q').value&&!Object.values(F).some(Boolean))});$('hit').textContent=n?W(n===1?3:2,n):W(4);$('mr').hidden=n<=max;$('clr').hidden=!$('q').value&&!Object.values(F).some(Boolean);
 for(const k in NM){const box=$('f-'+k);box.querySelectorAll('button').forEach(b=>{b.setAttribute('aria-pressed',F[k]===b.dataset.v);b.lastChild.textContent=cs.filter(c=>hit(c,k)&&has(c,k,b.dataset.v)).length})}};
-$('fl').addEventListener('click',e=>{const b=e.target.closest('button');if(b){const{k,v}=b.dataset;F[k]=F[k]===v?'':v;max=12;draw()}});
+for(const w of [$('fl'),$('f-k')])w.addEventListener('click',e=>{const b=e.target.closest('button');if(b){const{k,v}=b.dataset;F[k]=F[k]===v?'':v;max=12;draw()}});
 const reset=()=>{for(const k in F)F[k]='';$('q').value='';max=12};
 $('q').addEventListener('input',()=>{max=12;draw()});$('mr').addEventListener('click',()=>{max+=12;draw()});$('clr').addEventListener('click',()=>{reset();draw();$('q').focus()});
 setF=f=>{reset();const i=f.indexOf(':'),k=f.slice(0,i),v=f.slice(i+1);if(k==='q')$('q').value=v;else if(k in F)F[k]=v;draw()};
@@ -50,7 +50,7 @@ if('IntersectionObserver'in window&&!SINGLE&&!matchMedia('(prefers-reduced-motio
 // スマホでは、しぼり込みを閉じておく
 if(innerWidth<761)document.querySelectorAll('.fl').forEach(d=>d.open=false);
 // 言語のメニュー（外を押すか Esc で閉じる）
-const shut=t=>all('details.lg[open]',d=>{if(!t||!d.contains(t)||t.closest('a'))d.open=false});document.addEventListener('click',e=>shut(e.target));document.addEventListener('keydown',e=>{if(e.key==='Escape')all('details.lg[open]',d=>{d.open=false;d.firstElementChild.focus()})});
+const shut=t=>all(':is(.lg,.gd)[open]',d=>{if(!t||!d.contains(t)||t.closest('a'))d.open=false});document.addEventListener('click',e=>shut(e.target));document.addEventListener('keydown',e=>{if(e.key==='Escape')all(':is(.lg,.gd)[open]',d=>{d.open=false;d.firstElementChild.focus()})});
 // 1ファイル版だけの画面の切りかえ
 if(SINGLE){document.addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;const f=SET[a.getAttribute('href').slice(1)];if(f)f(a.dataset.f||'q:')});
 const go=first=>{let v=location.hash.slice(1)||'top';if(!G('p-'+v))v='top';const s=G('p-'+v),c=s.dataset.c,b=c==='ja'?v:v.slice(3)||'top';all('main>section',x=>x.hidden=x!==s);all('.mn a,.bar a',a=>a.dataset.f?0:a.getAttribute('href')==='#'+(s.dataset.nav||v)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));document.documentElement.lang=s.lang;all('.L',x=>x.hidden=x.dataset.c!==c);all('a[data-l]',a=>{const k=a.dataset.l;a.setAttribute('href','#'+(k==='ja'?b:b==='top'?k:k+'-'+b))});if(first!==true)scrollTo({top:0,behavior:'instant'})};addEventListener('hashchange',go);go(true)}}

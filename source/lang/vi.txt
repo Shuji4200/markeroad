@@ -6872,3 +6872,34 @@ KOCとも呼ばれる。自分で買って、感想を書く人|Còn gọi là K
 赤い枠のものは、総務省の調査で利用率が高かった上から5つです。数字は、13歳から79歳の利用率です。|Khung đỏ là 5 mạng có tỷ lệ dùng cao nhất trong khảo sát của Bộ. Con số là tỷ lệ ở người từ 13 đến 79 tuổi.
 ロゴは、形と色を変えずにのせています。使う前に許可がいると案内している会社のものは、名前だけを書いています|Logo được giữ nguyên hình dạng và màu sắc. Với công ty yêu cầu xin phép trước, chúng tôi chỉ ghi tên
 ロゴは、どのサービスか分かるように、形と色を変えずにのせています|Logo được đặt để dễ nhận ra từng dịch vụ, giữ nguyên hình dạng và màu sắc
+集客する|Thu hút khách hàng
+売る・人を採る|Bán hàng và tuyển dụng
+仕組みをつくる|Xây dựng hệ thống
+日本で始める|Bắt đầu tại Nhật Bản
+海外の会社と、日本で起業する人|Doanh nghiệp nước ngoài và nhà sáng lập
+のためのメディア|Cẩm nang dành cho bạn
+日本での事業を、<br>順番に調べる|Kinh doanh tại Nhật,<br>từng bước một
+種類ごとの最新記事|Mới nhất theo loại
+すべて見る|Xem tất cả
+1から6まで、順番に読むと、日本で始める準備ができます。|Đọc lần lượt từ bước 1 đến 6 để chuẩn bị bắt đầu tại Nhật Bản.
+新着|Mới
+会社の現場に入り、集客と営業の仕組みを一緒につくる会社です。|Chúng tôi làm việc ngay tại công ty bạn và cùng xây dựng hệ thống thu hút khách hàng và bán hàng.
+数字には、出典と確かめた日を書きます。|Mỗi con số đều ghi nguồn và ngày kiểm tra.
+目的から探す|Tìm theo mục tiêu
+したいことを選ぶと、読む順番と記事が出ます。数字は記事の数です。|Chọn việc bạn muốn làm để xem bài viết và thứ tự đọc. Con số là số bài viết.
+海外から日本に来る会社と、日本で会社をつくる人のための方法です。|Dành cho doanh nghiệp đến Nhật Bản và người thành lập công ty tại đây.
+知ってもらい、問い合わせをもらうための方法です。|Cách để được biết đến và nhận được yêu cầu tư vấn.
+問い合わせを受注や採用につなげるための方法です。|Cách biến yêu cầu tư vấn thành đơn hàng và tuyển dụng.
+はじめ方を決めて、社内で続けるための方法です。|Cách quyết định bắt đầu từ đâu và duy trì trong công ty.
+立場から探す|Tìm theo vai trò
+最初に読む10本|10 bài nên đọc trước
+読まれた数の順位ではありません。編集部が、はじめての人が読む順番に並べました。|Đây không phải bảng xếp hạng lượt xem. Ban biên tập sắp xếp theo thứ tự người mới nên đọc.
+ほかの新しい記事|Thêm bài viết mới
+記事の一覧を見る|Xem danh sách bài viết
+この記事とあわせて|Đọc cùng bài này
+分野から探す|Theo chủ đề
+その他|Khác
+案内|Hướng dẫn
+どこから見ますか|Bạn muốn bắt đầu từ đâu?
+扱う分野|Lĩnh vực
+対応言語|Ngôn ngữ

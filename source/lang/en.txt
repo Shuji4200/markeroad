@@ -6786,3 +6786,34 @@ KOCとも呼ばれる。自分で買って、感想を書く人|Also called KOC.
 赤い枠のものは、総務省の調査で利用率が高かった上から5つです。数字は、13歳から79歳の利用率です。|The red boxes are the top 5 by usage rate in the government survey. The numbers are rates among people aged 13 to 79.
 ロゴは、形と色を変えずにのせています。使う前に許可がいると案内している会社のものは、名前だけを書いています|Logos are shown with their shape and color unchanged. Where a company says permission is needed first, we show the name only
 ロゴは、どのサービスか分かるように、形と色を変えずにのせています|Logos are shown, with shape and color unchanged, so you can tell each service apart
+集客する|Attract customers
+売る・人を採る|Sell and hire
+仕組みをつくる|Build a system
+日本で始める|Start in Japan
+海外の会社と、日本で起業する人|Overseas companies and founders
+のためのメディア|A guide for you
+日本での事業を、<br>順番に調べる|Business in Japan,<br>step by step
+種類ごとの最新記事|Latest by type
+すべて見る|See all
+1から6まで、順番に読むと、日本で始める準備ができます。|Read steps 1 to 6 in order and you will be ready to start in Japan.
+新着|New
+会社の現場に入り、集客と営業の仕組みを一緒につくる会社です。|We work inside your company and build your customer acquisition and sales system with you.
+数字には、出典と確かめた日を書きます。|We show the source and the date we checked each figure.
+目的から探す|Find by goal
+したいことを選ぶと、読む順番と記事が出ます。数字は記事の数です。|Choose what you want to do to see the articles and the order to read them. The numbers show how many articles there are.
+海外から日本に来る会社と、日本で会社をつくる人のための方法です。|For companies coming to Japan and people setting up a company here.
+知ってもらい、問い合わせをもらうための方法です。|How to get known and receive enquiries.
+問い合わせを受注や採用につなげるための方法です。|How to turn enquiries into orders and hires.
+はじめ方を決めて、社内で続けるための方法です。|How to decide where to start and keep it going in-house.
+立場から探す|Find by role
+最初に読む10本|10 articles to read first
+読まれた数の順位ではありません。編集部が、はじめての人が読む順番に並べました。|This is not a ranking by views. Our editors put the articles in the order a beginner should read them.
+ほかの新しい記事|More new articles
+記事の一覧を見る|See all articles
+この記事とあわせて|Read with this
+分野から探す|Find by topic
+その他|More
+案内|Guide
+どこから見ますか|Where would you like to start?
+扱う分野|Topics
+対応言語|Languages
