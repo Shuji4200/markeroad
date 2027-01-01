@@ -81,8 +81,8 @@ def tiers(t,so,mk,*l,note=''): # 人数の線の図（けたごとに同じ幅�
 # カオスマップのロゴ（App Storeの各社の公式アイコン、2027-01-01に取得。形と色は変えない。LINE、Instagram、Facebookは公式の素材）
 SL={n:f'img/sl-{f}' for n,f in {'LINE':'line.png','Messenger':'messenger.png','WhatsApp':'whatsapp.png','Discord':'discord.png','X':'x.png','Threads':'threads.png','Bluesky':'bluesky.png','mixi2':'mixi2.png','Pinterest':'pinterest.png','BeReal':'bereal.png','Snapchat':'snapchat.svg','YouTube':'youtube.png','TikTok':'tiktok.png','ニコニコ動画':'niconico.svg','SHOWROOM':'showroom.png','LinkedIn':'linkedin.png','Eight':'eight.png','Wantedly':'wantedly.svg','note':'note.png','Ameba':'ameba.png','はてなブログ':'hatenablog.png','Voicy':'voicy.png','Googleマップ':'googlemaps.png','食べログ':'tabelog.png','@cosme':'cosme.png','LIPS':'lips.png','小紅書（RED）':'rednote.png','WeChat':'wechat.png','KakaoTalk':'kakaotalk.png','Zalo':'zalo.png'}.items()}
 SL.update({k:'img/'+v for k,v in LOGO.items()})
-# 使う前に許可がいると案内している会社。許可が出たら、または修司さんが決めたら、ここから消すとロゴが出る
-ASK={'YouTube','Googleマップ','TikTok','LinkedIn','WhatsApp','Messenger','Threads','X'}
+# 名前だけにするサービス。会社から直すように言われたら、ここに名前を足すとロゴが消える（2027-01-01、修司さんが32個すべてのせると決めた）
+ASK=set()
 def kmap(t,so,mid,*l,note=''): # カオスマップ。l: (グループ, 絵, 色, [(名前, 数)…])
     return fig('kmap',t,f'<p class="ttl"><b>{mid}</b></p><div class="gs">'+J(f'<section class="k{c}"><h4>{pic(p)}<b>{g}</b></h4><ul>'+J(f'<li{" class=on" if n else ""}>'+(f'<img class="mlg" src="{SL[a]}" width="30" height="30" alt="">' if a not in ASK else '<i class="mlg"></i>')+f'<span><b>{a}</b>{f"<small>{n}</small>" if n else ""}</span></li>' for a,n in v)+'</ul></section>' for g,p,c,v in l)+'</div>',so,note)
 FIG={
