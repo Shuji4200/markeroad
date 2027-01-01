@@ -6782,3 +6782,7 @@ KOCとも呼ばれる。自分で買って、感想を書く人|Also called KOC.
 フォロワーを買っている人は、見分けられますか？|Can we tell if someone has bought followers?
 完全には見分けられません。フォロワーの数に比べて反応がとても少ない人、コメントが絵文字だけの人は、本人の画面で、見ている人の地域と年代を見せてもらいます。|Not completely. If reactions are very few for the number of followers, or comments are only emojis, ask them to show the areas and ages of their audience on their own screen.
 ＞ インフルエンサーの定義。ナノ、マイクロ、ミドル、マクロ、メガのちがい|> Influencer tiers explained: nano, micro, mid, macro and mega
+2027年1月1日に作成。赤い枠の数字は、総務省の令和7年度の調査の利用率。名前とロゴは、それぞれの会社の商標です。この地図は、各社がつくったものでも、承認したものでもありません。|Made on 1 January 2027. The rates in the red boxes are from the Japanese government's FY2025 survey. Names and logos are trademarks of their owners. None of these companies made or approved this map.
+赤い枠のものは、総務省の調査で利用率が高かった上から5つです。数字は、13歳から79歳の利用率です。|The red boxes are the top 5 by usage rate in the government survey. The numbers are rates among people aged 13 to 79.
+ロゴは、形と色を変えずにのせています。使う前に許可がいると案内している会社のものは、名前だけを書いています|Logos are shown with their shape and color unchanged. Where a company says permission is needed first, we show the name only
+ロゴは、どのサービスか分かるように、形と色を変えずにのせています|Logos are shown, with shape and color unchanged, so you can tell each service apart

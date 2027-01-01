@@ -78,8 +78,13 @@ def posi(t,so,ax,*l,note=''): # 位置の図。ax: 左、右、上、下の言�
 def tiers(t,so,mk,*l,note=''): # 人数の線の図（けたごとに同じ幅）。l: (名前, [(呼び名, 始まり, 終わり, 色の番号)…])
     X=lambda v:(math.log10(max(v,1e3))-3)/(math.log10(2e6)-3)*100
     return fig('tier',t,'<div class="r h"><b></b><p>'+J(f'<span style="left:{X(v):.1f}%">{n}</span>' for v,n in mk)+'</p></div>'+J(f'<div class="r"><b>{n}</b><p>'+J(f'<i class="t{c}" style="left:{X(a):.2f}%;width:{X(b)-X(a):.2f}%"><em>{x}</em></i>' for x,a,b,c in v)+'</p></div>' for n,v in l),so,note)
+# カオスマップのロゴ（App Storeの各社の公式アイコン、2027-01-01に取得。形と色は変えない。LINE、Instagram、Facebookは公式の素材）
+SL={n:f'img/sl-{f}' for n,f in {'LINE':'line.png','Messenger':'messenger.png','WhatsApp':'whatsapp.png','Discord':'discord.png','X':'x.png','Threads':'threads.png','Bluesky':'bluesky.png','mixi2':'mixi2.png','Pinterest':'pinterest.png','BeReal':'bereal.png','Snapchat':'snapchat.svg','YouTube':'youtube.png','TikTok':'tiktok.png','ニコニコ動画':'niconico.svg','SHOWROOM':'showroom.png','LinkedIn':'linkedin.png','Eight':'eight.png','Wantedly':'wantedly.svg','note':'note.png','Ameba':'ameba.png','はてなブログ':'hatenablog.png','Voicy':'voicy.png','Googleマップ':'googlemaps.png','食べログ':'tabelog.png','@cosme':'cosme.png','LIPS':'lips.png','小紅書（RED）':'rednote.png','WeChat':'wechat.png','KakaoTalk':'kakaotalk.png','Zalo':'zalo.png'}.items()}
+SL.update({k:'img/'+v for k,v in LOGO.items()})
+# 使う前に許可がいると案内している会社。許可が出たら、または修司さんが決めたら、ここから消すとロゴが出る
+ASK={'YouTube','Googleマップ','TikTok','LinkedIn','WhatsApp','Messenger','Threads','X'}
 def kmap(t,so,mid,*l,note=''): # カオスマップ。l: (グループ, 絵, 色, [(名前, 数)…])
-    return fig('kmap',t,f'<p class="ttl"><b>{mid}</b></p><div class="gs">'+J(f'<section class="k{c}"><h4>{pic(p)}<b>{g}</b></h4><ul>'+J(f'<li{" class=on" if n else ""}><b>{a}</b>{f"<small>{n}</small>" if n else ""}</li>' for a,n in v)+'</ul></section>' for g,p,c,v in l)+'</div>',so,note)
+    return fig('kmap',t,f'<p class="ttl"><b>{mid}</b></p><div class="gs">'+J(f'<section class="k{c}"><h4>{pic(p)}<b>{g}</b></h4><ul>'+J(f'<li{" class=on" if n else ""}>'+(f'<img class="mlg" src="{SL[a]}" width="30" height="30" alt="">' if a not in ASK else '<i class="mlg"></i>')+f'<span><b>{a}</b>{f"<small>{n}</small>" if n else ""}</span></li>' for a,n in v)+'</ul></section>' for g,p,c,v in l)+'</div>',so,note)
 FIG={
 'sns-users':[
  (1,heat('年代で、よく使うSNSの順番が変わる','売りたい相手の年代の列を、上から下に見る',AG,100,*((k,v[1]) for k,v in SD.U.items()),note='使っている人の割合（％）。小数は四捨五入。総務省の令和7年度の調査から作成。')),
@@ -97,7 +102,7 @@ FIG={
   ('読む、聞く','doc','g',[('note',''),('Ameba',''),('はてなブログ',''),('Voicy','')]),
   ('口コミを見る','inn','o',[('Googleマップ',''),('食べログ',''),('@cosme',''),('LIPS','')]),
   ('海外の人と話す','globe','s',[('小紅書（RED）',''),('WeChat',''),('KakaoTalk',''),('Zalo','')]),
-  note='2027年1月1日に作成。赤い名前の数字は、総務省の令和7年度の調査の利用率。各社の名前は、それぞれの会社の商標です。')),
+  note='2027年1月1日に作成。赤い枠の数字は、総務省の令和7年度の調査の利用率。名前とロゴは、それぞれの会社の商標です。この地図は、各社がつくったものでも、承認したものでもありません。')),
  (3,roof('3つの役割から、足りないものを足す','今あるSNSが、どの役割かを書き出す','お客さまが増える流れ',('知ってもらう','動画、写真、文章のSNS','mega'),('調べてもらう','口コミ、YouTube、記事','search'),('つながる','LINE、メール','chat')))],
 'influencer-tiers':[
  (1,stair('けたが1つ上がるごとに、役割が変わる','頼みたい人のフォロワーの数を、先に書く',('ナノ','1,000人から','近所の人に来てもらう','house'),('マイクロ','1万人から','趣味の仲間に広める','heart'),('ミドル','10万人から','分野の中で広める','team'),('マクロ','50万人から','短い間に広める','mega'),('メガ','100万人から','全国に知ってもらう','video'))),

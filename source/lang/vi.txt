@@ -6868,3 +6868,7 @@ KOCとも呼ばれる。自分で買って、感想を書く人|Còn gọi là K
 フォロワーを買っている人は、見分けられますか？|Có nhận ra người mua người theo dõi không?
 完全には見分けられません。フォロワーの数に比べて反応がとても少ない人、コメントが絵文字だけの人は、本人の画面で、見ている人の地域と年代を見せてもらいます。|Không thể nhận ra hoàn toàn. Nếu tương tác quá ít so với số người theo dõi, hoặc bình luận chỉ có biểu tượng cảm xúc, hãy nhờ họ cho xem khu vực và độ tuổi người xem trên màn hình của họ.
 ＞ インフルエンサーの定義。ナノ、マイクロ、ミドル、マクロ、メガのちがい|> Định nghĩa influencer: nano, micro, mid, macro, mega khác nhau thế nào
+2027年1月1日に作成。赤い枠の数字は、総務省の令和7年度の調査の利用率。名前とロゴは、それぞれの会社の商標です。この地図は、各社がつくったものでも、承認したものでもありません。|Lập ngày 1/1/2027. Số trong khung đỏ là tỷ lệ dùng theo khảo sát năm tài chính 2025 của Bộ Nội vụ và Truyền thông Nhật. Tên và logo là nhãn hiệu của từng công ty. Bản đồ này không do các công ty đó làm ra hay phê duyệt.
+赤い枠のものは、総務省の調査で利用率が高かった上から5つです。数字は、13歳から79歳の利用率です。|Khung đỏ là 5 mạng có tỷ lệ dùng cao nhất trong khảo sát của Bộ. Con số là tỷ lệ ở người từ 13 đến 79 tuổi.
+ロゴは、形と色を変えずにのせています。使う前に許可がいると案内している会社のものは、名前だけを書いています|Logo được giữ nguyên hình dạng và màu sắc. Với công ty yêu cầu xin phép trước, chúng tôi chỉ ghi tên
+ロゴは、どのサービスか分かるように、形と色を変えずにのせています|Logo được đặt để dễ nhận ra từng dịch vụ, giữ nguyên hình dạng và màu sắc
