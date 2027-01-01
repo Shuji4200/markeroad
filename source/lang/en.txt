@@ -6331,3 +6331,454 @@ MICHINARIから返事をして、話す日時を決めます。|MICHINARI replie
 記事の内容を自社に当てはめて、最初の1つを一緒に決めます。|We’ll apply the article to your company and choose the first step with you.
 無料相談|Free consultation
 目次 2|Contents 2
+調査|Survey
+一覧|List
+SNSの媒体別ユーザー2027。年代、男女、使う時間で比べる|Who uses which social media in Japan (2027): by age, gender and time spent
+6つのSNSの利用率と、売りたい相手から選ぶ表つき|Usage rates for 6 services, with a table to choose by customer
+SNSカオスマップ2027。32のサービスを8つに分ける|Japan social media map 2027: 32 services in 8 groups
+役割の選び方と、国ごとの表つき|How to choose by role, with a table by country
+インフルエンサーの定義。ナノ、マイクロ、ミドル、マクロ、メガのちがい|Influencer tiers explained: nano, micro, mid, macro and mega
+6社の分け方の比べ方と、費用の目安つき|How 6 companies draw the lines, with typical costs in Japan
+使うSNSを決める1枚|One sheet to choose your social media
+【売りたい相手】⏎・年代：⏎・男女のどちらが多いか：⏎・どんなときに、その商品を探すか：⏎⏎【候補のSNS（3つまで）】⏎・1つ目：　　　　その年代の利用率：　　％⏎・2つ目：　　　　その年代の利用率：　　％⏎・3つ目：　　　　その年代の利用率：　　％⏎⏎【決めたこと】⏎・使うSNS（1つ）：⏎・選んだ理由：⏎・1週間に出す数：⏎・30日後に見る数字：⏎・続ける、やめるの決め方：|[Who you want to sell to]⏎- Age group:⏎- More men or more women:⏎- When they look for this product:⏎⏎[Candidates (up to 3)]⏎- 1st:          Usage rate in that age group:    %⏎- 2nd:          Usage rate in that age group:    %⏎- 3rd:          Usage rate in that age group:    %⏎⏎[Decision]⏎- The one we will use:⏎- Why we chose it:⏎- Posts per week:⏎- Number to check after 30 days:⏎- How we decide to continue or stop:
+使うSNSと、使わないSNSの表|Table: what we use and what we do not
+【知ってもらう】⏎・使うSNS：⏎・出す人と、1週間の数：⏎⏎【調べてもらう】⏎・使うSNS：⏎・直す人と、直す日：⏎⏎【つながる】⏎・使うSNS：⏎・返事をする人と、返すまでの時間：⏎⏎【今は使わない】⏎・名前と、その理由：⏎・もう一度考える日：|[Get known]⏎- Service:⏎- Who posts, and how many per week:⏎⏎[Be looked up]⏎- Service:⏎- Who updates it, and when:⏎⏎[Stay in touch]⏎- Service:⏎- Who replies, and how fast:⏎⏎[Not using for now]⏎- Name and reason:⏎- Date to think again:
+頼む人を比べる表|Table to compare influencers
+【候補の人】⏎・名前とSNS：⏎・フォロワーの数：　　　人⏎・最近の10本の反応の平均：　　　件⏎・反応の割合（反応の平均 ÷ フォロワーの数 × 100）：　　　％⏎⏎【見ている人】⏎・いちばん多い年代：⏎・いちばん多い地域：⏎⏎【費用】⏎・投稿1本の費用：　　　円⏎・反応1件あたりの費用（費用 ÷ 反応の平均）：　　　円⏎⏎【決めたこと】⏎・頼む、頼まない：⏎・PRの表示を入れる場所：|[Candidate]⏎- Name and service:⏎- Followers:⏎- Average reactions, last 10 posts:⏎- Engagement rate (average reactions ÷ followers × 100):    %⏎⏎[Audience]⏎- Largest age group:⏎- Largest area:⏎⏎[Cost]⏎- Cost per post:    yen⏎- Cost per reaction (cost ÷ average reactions):    yen⏎⏎[Decision]⏎- Ask or not:⏎- Where the PR label goes:
+13歳から79歳の1,800人に聞いた総務省の調査では、使う人の割合はLINE 92.9％、YouTube 81.5％、Instagram 54.8％、X 44.7％、TikTok 36.7％、Facebook 27.0％でした。ただし、順番は年代で変わります。売りたい相手の年代と、使う目的で選びます。|In a government survey of 1,800 people aged 13 to 79, usage rates were LINE 92.9%, YouTube 81.5%, Instagram 54.8%, X 44.7%, TikTok 36.7% and Facebook 27.0%. The order changes with age, so choose by the age of the people you want to reach and by your purpose.
+2027.01.01 更新|Updated 2027.01.01
+調べた人|People surveyed
+13歳から79歳の1,800人|1,800 people aged 13 to 79
+調べた時期|Survey period
+2025年12月1日から7日|1 to 7 December 2025
+公表|Published
+2026年6月26日、総務省|26 June 2026, Ministry of Internal Affairs and Communications
+どのSNSを使うか決められない|You cannot decide which one to use
+売りたい相手の年代を1つ決めて、表の列を見る|Pick one age group to sell to and read its column
+TikTokは若い人だけだと思っている|You think TikTok is only for the young
+使う人の3割が50歳以上という数字を見る|See the figure: 3 in 10 users are 50 or older
+会社に売る商品を扱っている|You sell to other companies
+仕事の相手がいるSNSと、検索を先に見る|Look first at search and at the places your contacts use
+6つのSNSの、年代と男女のちがい|How age and gender differ across 6 services
+利用率と、発表されている人数のちがい|How usage rates differ from published user numbers
+売りたい相手から媒体を選ぶ方法|How to choose a service from the customer you want
+年代別に見ると、順番が入れかわる|The order changes by age group
+TikTokを使う人の3割は、50歳以上|3 in 10 TikTok users are 50 or older
+男女の差が大きいのは、InstagramとTikTok|Instagram and TikTok have the widest gender gap
+5年でいちばん伸びたのは、TikTok|TikTok grew the most in 5 years
+どの年代も、SNSより動画を見る時間が長い|Every age group spends more time on video than on social media
+発表されている人数は、そのままでは比べられない|Published user numbers cannot be compared as they are
+売りたい相手から、最初の1つを選ぶ|Choose your first service from the customer
+この数字を読むときの、4つの注意|4 cautions when reading these numbers
+始め方は、1つを30日試すこと|Start by testing one for 30 days
+年代で、よく使うSNSの順番が変わる|The most-used services change with age
+70代|70s
+売りたい相手の年代の列を、上から下に見る|Read down the column for the age you sell to
+使っている人の割合（％）。小数は四捨五入。総務省の令和7年度の調査から作成。|Share of people who use each service (%), rounded. Made from the Japanese government's FY2025 survey.
+10代では、TikTokがXより多く使われています。20代から60代ではXがTikTokより多く、70代ではほとんど同じです。Instagramは20代がいちばん高く、50代でも半分をこえています。|Among teens, TikTok is used more than X. From the 20s to the 60s, X is used more than TikTok, and in the 70s they are almost equal. Instagram peaks in the 20s and is still above half in the 50s.
+令和7年度 情報通信メディアの利用時間と情報行動に関する調査（総務省）|FY2025 Survey on Usage Time of Information and Communications Media and Information Behavior (Ministry of Internal Affairs and Communications, in Japanese)
+TikTokもXも、使う人の約半分は40歳以上|About half of TikTok and X users are 40 or older
+10〜20代|10s–20s
+50代から|50+
+「若い人だけ」と決めずに、内訳を見る|Check the age mix before you say "only the young"
+使っている人の年代の内訳（％）。調査に答えた人の数と利用率から、このメディアが計算。|Age mix of users (%). Calculated by this site from the number of respondents and the usage rates.
+利用率は若い人ほど高くても、人数で見ると景色が変わります。日本は40代と50代の人数が多いからです。調査の人数と利用率から、使っている人の年代の内訳を計算しました。|Even when the rate is higher among the young, the picture changes when you count people, because Japan has many people in their 40s and 50s. We calculated the age mix of users from the number of respondents and the usage rates.
+40歳以上の割合は、TikTokで49％、Xで51％、Instagramで54％です。「若い人のSNS」と決めつけると、半分のお客さまを見落とします。|People aged 40 or older make up 49% of TikTok users, 51% of X users and 54% of Instagram users. If you label these "for the young", you miss half of your customers.
+Instagramは女性に、TikTokは若い人にかたよる|Instagram leans female, TikTok leans young
+女性が多い|More women
+1.0倍|1.0x
+1.2倍|1.2x
+1.7倍|1.7x
+2.0倍|2.0x
+2.3倍|2.3x
+0.7倍|0.7x
+男性が多い|More men
+50代、60代も使う|Used in the 50s–60s too
+10代、20代にかたよる|Mostly 10s–20s
+売りたい相手に近い場所のSNSを、2つ選ぶ|Pick the 2 services closest to your customer
+横は、10代と20代の利用率が、50代と60代の何倍か。縦は、女性と男性の利用率の差。総務省の調査から計算。|Across: usage among ages 13–29 divided by usage among ages 50–69. Up: usage among women minus men. Calculated from the government survey.
+Instagramは女性が63.4％、男性が46.2％で、17.2ポイントの差があります。TikTokは女性が9.9ポイント高く、YouTubeは男性が5.8ポイント高い結果でした。Xは、男女とも44.7％です。|Instagram is used by 63.4% of women and 46.2% of men, a gap of 17.2 points. TikTok is 9.9 points higher among women, and YouTube is 5.8 points higher among men. X is 44.7% for both.
+TikTokは、5年で21.8ポイント増えた|TikTok is up 21.8 points in 5 years
+伸びているSNSを、次の候補として1つ試す|Test one growing service as your next candidate
+2020年度から2025年度までの、利用率の変化（ポイント）。総務省の調査から作成。|Change in usage rate from FY2020 to FY2025 (points). Made from the government survey.
+2020年度と2025年度を比べると、TikTokは14.9％から36.7％になりました。Instagramも36.1％から54.8％に伸びています。Facebookは、28.0％から27.0％で、ほとんど変わっていません。|From FY2020 to FY2025, TikTok rose from 14.9% to 36.7%. Instagram also grew from 36.1% to 54.8%. Facebook went from 28.0% to 27.0%, almost no change.
+10代は、1日に2時間以上も動画を見ている|Teens watch more than 2 hours of video a day
+今ある写真や記事から、短い動画を1本つくる|Make one short video from photos or articles you already have
+平日1日の平均の時間（分）。使わない人も入れた平均。総務省の令和7年度の調査から作成。|Average minutes per weekday, including people who do not use them. Made from the government's FY2025 survey.
+平日の1日に、SNSを見たり書いたりする時間は平均36.2分、動画サービスを見る時間は54.5分でした。10代の動画は127.2分で、2時間をこえています。文章と写真だけでなく、短い動画を1本つくっておくと、使える場所が増えます。|On a weekday, people spend an average of 36.2 minutes reading and writing on social media and 54.5 minutes on video services. For teens, video is 127.2 minutes, over 2 hours. If you make one short video as well as text and photos, you have more places to use it.
+発表された人数|Published number
+いつ、どう数えたか|When, and how it was counted
+約1億人|About 100 million
+2026年6月。1か月に1回以上開いたアカウント|June 2026. Accounts opened at least once a month
+8,000万人をこえる|Over 80 million
+2026年10月の発表。数え方は確認できず|Announced October 2026. Counting method not confirmed
+約6,800万人|About 68 million
+2025年、日本法人の代表の講演|2025, talk by the head of its Japan office
+約4,950万人|About 49.5 million
+2026年5月末。TikTok Liteを含み、重なりを除いた自社の集計|End of May 2026. Its own count, including TikTok Lite, duplicates removed
+3,300万をこえる|Over 33 million
+2019年3月のアカウント数。そのあとの公式の数字は確認できず|Accounts as of March 2019. No later official number found
+2,600万人|26 million
+2019年。そのあとの発表は見つからず|2019. No later announcement found
+約1,280万人|About 12.8 million
+2025年3月。調査会社の推計|March 2025. Estimate by a research firm
+約650万人|About 6.5 million
+2026年6月。13歳から27歳が92％|June 2026. 92% are aged 13 to 27
+500万人をこえる|Over 5 million
+2025年12月。登録した人の数で、毎月使う人ではない|December 2025. Registered users, not monthly users
+人数だけを見ると、XはInstagramより多く見えます。ところが、同じ人たちに聞いた総務省の調査では、InstagramがXを上回ります。1人がいくつもアカウントを持つことや、発表した年のちがいがあるためです。媒体を比べるときは、同じ方法で調べた利用率を使います。|By these numbers alone, X looks bigger than Instagram. Yet in the government survey, which asked the same people about both, Instagram is ahead of X. One person may hold several accounts, and the announcements are from different years. To compare services, use rates measured in the same way.
+売りたい相手|Who you sell to
+最初に見るSNS|Look here first
+そう考える数字|The numbers behind it
+向いている見せ方|What works
+15秒で分かる動画|Videos understood in 15 seconds
+20代、30代の女性|Women in their 20s and 30s
+20代 82.6％、30代 76.6％。女性の方が多い|20s 82.6%, 30s 76.6%. More women than men
+使う場面の写真、保存したくなるまとめ|Photos of the product in use, tips worth saving
+20代、30代の、趣味がある人|People in their 20s and 30s with a hobby
+20代 73.4％、30代 67.7％|20s 73.4%, 30s 67.7%
+新しい情報、質問への返事|News, and answers to questions
+40代、50代|40s and 50s
+YouTube 91.6％と84.9％、Instagram 67.1％と54.4％|YouTube 91.6% and 84.9%, Instagram 67.1% and 54.4%
+使い方や選び方の動画|Videos on how to use and how to choose
+60代、70代|60s and 70s
+LINE 92.0％と77.8％、YouTube 72.6％と48.5％|LINE 92.0% and 77.8%, YouTube 72.6% and 48.5%
+大きな文字、電話番号、チラシとの組み合わせ|Large text, a phone number, use with flyers
+会社の担当者|People at companies
+検索、YouTube、LinkedIn|Search, YouTube, LinkedIn
+この調査では、仕事での利用は分からない|This survey does not show use at work
+導入事例、比べ方の資料|Case studies and comparison guides
+数字は総務省の調査、見せ方はこのメディアの考えです。YouTubeとLINEはどの年代でも高いので、「使っている人が多い」だけを理由に選ばず、自社が続けられる形かも見ます。|The numbers are from the government survey; what works is our own view. YouTube and LINE are high in every age group, so do not choose them only because many people use them. Check that your company can keep it up.
+利用率は「使っている」と答えた人の割合です。毎日見ている割合ではありません|The usage rate is the share of people who said they use it, not the share who look at it every day
+10代は140人、20代は218人に聞いた結果です。数ポイントの差は、ないものとして読みます|Only 140 teens and 218 people in their 20s were asked. Treat a gap of a few points as no gap
+年代の内訳は、調査の数字からこのメディアが計算しました。各社の発表ではありません|The age mix was calculated by this site from the survey. It is not published by the companies
+広告が届く人数は、各社の広告の管理画面で、地域と年代を入れて確かめます|To see how many people your ads can reach, enter the area and age in each company's ad manager
+相手を1つ決める|Choose one customer
+年代と、どんなときに探すかを書きます。|Write the age group and when they look for your product.
+候補を3つ書く|Write 3 candidates
+上の表で、その年代の利用率が高い順に選びます。|Use the table above and take the highest rates for that age.
+1つにしぼる|Narrow down to 1
+写真、動画、文章のうち、社内で続けられるものに合わせます。|Photos, videos or text: match what your team can keep making.
+30日で決める|Decide after 30 days
+見られた数ではなく、サイトに来た人と問い合わせの数で、続けるかを決めます。|Decide by visits to your site and inquiries, not by views.
+お客さまに「何で知りましたか」と聞くところから始めます。調査の数字と、自社のお客さまの答えを並べて、使う媒体を1つに決めます。 FDMは、会社の中に入り、やり方を一緒につくって引き渡す仕事です。くわしくは|We start by asking your customers, "How did you find us?" We put their answers next to the survey and choose one service. An FDM joins your company, builds the way of working with you and hands it over. For details, see_
+ほかのSNSも含めた全体は、|For the whole picture, including other services, see the_
+SNSカオスマップ|Japan social media map
+で見られます。|.
+「若い人のSNS」と決めて、調べない|Deciding "it is for the young" without checking
+年代の内訳を見て、40代以上の数も確かめる|Look at the age mix and check the numbers for 40 and over
+発表された人数の順に選ぶ|Choosing by published user numbers
+同じ方法で調べた利用率で比べる|Compare usage rates measured the same way
+5つのSNSを同時に始める|Starting 5 services at once
+1つを30日試し、数えてから足す|Test one for 30 days, count, then add
+売りたい相手の年代を1つ決め、表の列で高い順に3つ書き出す。|Choose one age group to sell to and list the top 3 services from its column.
+選んだ理由と数字、30日後に続けるかを決めた記録。|A record of why you chose it, the numbers, and the decision after 30 days.
+利用率がいちばん高いLINEから始めるべきですか？|Should we start with LINE because its rate is the highest?
+今のお客さまとつながるならLINEです。はじめての人に見つけてもらうには、Instagram、YouTube、TikTok、Xの方が向いています。役割がちがうので、利用率の高さだけでは決めません。|LINE is right for staying in touch with current customers. To be found by new people, Instagram, YouTube, TikTok and X work better. The roles differ, so do not decide by the rate alone.
+Threadsの数字がないのはなぜですか？|Why is there no figure for Threads?
+2025年12月の総務省の調査の、公表された表に入っていないためです。日本の利用者の数も、公式の発表を見つけられませんでした。分かりしだい足します。|It is not in the published tables of the December 2025 government survey, and we could not find an official number of users in Japan. We will add it when we can.
+毎年、数字は変わりますか？|Do these numbers change every year?
+変わります。この調査は毎年行われ、6月ごろに公表されます。新しい結果が出たら、このページも直します。|Yes. The survey is done every year and published around June. We will update this page when new results come out.
+出典（2027年1月1日に確認）|Sources (checked on 1 January 2027)
+＞ SNSの媒体別ユーザー2027。年代、男女、使う時間で比べる|> Who uses which social media in Japan (2027): by age, gender and time spent
+日本の会社が集客で出会うSNSと、そのまわりのサービスを32個選び、目的で8つに分けました。全部を使う必要はありません。「知ってもらう」「調べてもらう」「つながる」の3つの役割から、足りないものを1つか2つ選びます。|We chose 32 services that companies in Japan meet when they look for customers, and sorted them into 8 groups by purpose. You do not need them all. Think of 3 roles: get known, be looked up, stay in touch. Then add 1 or 2 that you lack.
+のせた数|What is on the map
+32のサービス、8つのグループ|32 services, 8 groups
+選んだ基準|How we chose
+日本の会社が集客や採用で使うもの|Used in Japan to win customers or hire
+種類が多くて、全体が分からない|There are too many to see the whole picture
+8つの分け方だけを先に見る|Look only at the 8 groups first
+役割のちがう2つにしぼる|Narrow down to 2 with different roles
+海外の人に来てほしい|You want customers from overseas
+国ごとの表から1つ選ぶ|Choose one from the table by country
+32のサービスの分け方|How the 32 services are grouped
+会社で使うときの役割|What role each plays for a company
+海外のお客さまに届けるときの選び方|How to choose when you want overseas customers
+目的で分けた、8つのグループ|8 groups by purpose
+8つのグループの、使い道と注意|What each group is for, and what to watch
+選ぶときは、役割のちがう2つにする|Choose 2 with different roles
+海外のお客さまは、国で使うものがちがう|Overseas customers use different services in each country
+やめる基準を、始める前に決める|Decide when to stop before you start
+この地図の決まり|Rules of this map
+名前が多くても、役割は8つに分けられる|Many names, but only 8 roles
+SNSカオスマップ 2027|JAPAN SOCIAL MEDIA MAP 2027
+連絡する|Message
+文章で話す|Talk in text
+写真で見せる|Show photos
+動画を見る|Watch video
+ニコニコ動画|Niconico
+仕事でつながる|Work network
+読む、聞く|Read, listen
+はてなブログ|Hatena Blog
+口コミを見る|Check reviews
+Googleマップ|Google Maps
+食べログ|Tabelog
+海外の人と話す|Reach overseas
+小紅書（RED）|RED (Xiaohongshu)
+自社にいらないグループを、先に4つ消す|First cross out the 4 groups you do not need
+2027年1月1日に作成。赤い名前の数字は、総務省の令和7年度の調査の利用率。各社の名前は、それぞれの会社の商標です。|Made on 1 January 2027. The rates on the red names are from the Japanese government's FY2025 survey. All names are trademarks of their owners.
+名前が赤いものは、総務省の調査で利用率が高かった上から5つです。数字は、13歳から79歳の利用率です。|The red names are the top 5 by usage rate in the government survey. The numbers are rates among people aged 13 to 79.
+グループ|Group
+見る人の目的|Why people use it
+会社での使い道|What a company can do
+家族や友だちと話す|Talk with family and friends
+予約、お知らせ、また来てもらう|Bookings, news, repeat visits
+送りすぎると、止められる|Too many messages and people block you
+今のできごとを知る|Know what is happening now
+流れるのが早い。言葉のまちがいが広がりやすい|Moves fast. A wrong word spreads easily
+まねしたいものを探す|Find something to copy
+商品、店、使う場面|Products, shops, moments of use
+写真をそろえる時間がいる|Takes time to prepare photos
+楽しむ、使い方を知る|Enjoy, learn how to use things
+使い方、つくる様子、人がら|How to use, how it is made, your people
+最初の数秒で、見るかが決まる|The first few seconds decide if people watch
+仕事の情報、人との縁|Work news and contacts
+会社の考え、採用、会社への提案|Company views, hiring, proposals to companies
+会社の名前より、人の名前で読まれる|People read a person's name more than a company's
+くわしく知る|Learn in detail
+開発の話、社長の考え|Stories of development, the president's views
+すぐに人は増えない。長く残る|Readers do not come at once. It lasts a long time
+失敗しない店や商品を選ぶ|Choose a shop or product without regret
+正しい情報、写真、口コミへの返事|Correct details, photos, replies to reviews
+悪い口コミを消してもらうことはできない場合が多い|Bad reviews usually cannot be removed
+自分の国の言葉で調べる|Search in their own language
+日本に来る前の人への案内|Guide people before they come to Japan
+その国の言葉で返事をする人がいる|You need someone to reply in that language
+使い道と注意は、このメディアの考えです。|The uses and cautions are our own view.
+3つの役割から、足りないものを足す|Add what is missing from 3 roles
+お客さまが増える流れ|How customers grow
+動画、写真、文章のSNS|Video, photo and text services
+口コミ、YouTube、記事|Reviews, YouTube, articles
+つながる|Stay in touch
+今あるSNSが、どの役割かを書き出す|Write down which role each service plays now
+似た役割のSNSを2つ増やすと、手間だけが2倍になります。たとえば、Instagramで知ってもらい、Googleマップで調べてもらう。この組み合わせなら、1つの写真を両方で使えます。|Adding 2 services with the same role only doubles the work. For example, get known on Instagram and be looked up on Google Maps. With this pair, one photo works in both places.
+国と地域|Country or region
+よく使われているもの|Widely used
+最初に考えること|What to think about first
+中国|Mainland China
+WeChat、Douyin、小紅書（RED）|WeChat, Douyin, RED (Xiaohongshu)
+日本のSNSとは別に、中国向けのアカウントがいる|You need accounts for China, separate from your Japanese ones
+台湾|Taiwan
+日本で使っているSNSに、繁体字の案内を足せる|You can add Traditional Chinese to the services you use in Japan
+香港|Hong Kong
+WhatsAppで質問を受けられるようにする|Be ready to take questions on WhatsApp
+韓国|South Korea
+Instagramの投稿に、韓国語を足すところから|Start by adding Korean to your Instagram posts
+ベトナム|Vietnam
+採用の連絡にも、FacebookとZaloを使えるか考える|Consider using Facebook and Zalo for hiring contacts too
+よく使われているものは、2025年から2026年の調査のまとめです。最初に考えることは、このメディアの考えです。|The widely used services come from summaries of 2025 and 2026 surveys. What to think about first is our own view.
+ベトナム（英語）|Vietnam (English)
+3か月続けて、サイトに来た人が1人も増えない|After 3 months, not one more person has come to your site
+返事が3日以上おくれることが、月に2回をこえる|More than twice a month, replies take over 3 days
+担当の人が変わり、次の人が決まっていない|The person in charge left and no one has taken over
+やめるときは、アカウントを消さずに、最後の投稿で「今はこちらで案内しています」と伝えます。この3つは、このメディアの目安です。|When you stop, do not delete the account. In the last post, say "You can now find us here". These 3 lines are our own guide.
+日本の会社が、集客や採用で使うことがあるサービスを選びました。全部をのせた一覧ではありません|We chose services that companies in Japan may use to win customers or hire. It is not a complete list
+2つ以上のグループに入るものは、いちばん多い使われ方で、1か所だけに入れました|A service that fits 2 or more groups is placed once, by its most common use
+お金をもらって、のせたり、大きくしたりしていません|No one paid to be included or to look bigger
+ロゴは、各社の決まりがあるため使わず、名前だけを書いています|Each company has rules for its logo, so we use names only
+表をコピー|Copy the table
+今あるアカウントを全部書き出し、役割が重なるものを止めるところから始めます。残した2つを、社内の人が週に1時間で回せる形にします。 FDMは、会社の中に入り、やり方を一緒につくって引き渡す仕事です。くわしくは|We start by listing every account you have and stopping those with the same role. We then shape the remaining 2 so your own staff can run them in one hour a week. An FDM joins your company, builds the way of working with you and hands it over. For details, see_
+年代や男女のちがいは、|For differences by age and gender, see_
+SNSの媒体別ユーザー|Who uses which social media
+で、くわしく比べています。|.
+似た役割のSNSを2つ増やす|Adding 2 services with the same role
+知ってもらう所と、調べてもらう所を1つずつ選ぶ|Choose one to get known and one to be looked up
+流行っているから始める|Starting because it is popular
+自社のお客さまが使っているかを、先に聞く|First ask if your customers use it
+返事をしないまま置いておく|Leaving messages unanswered
+返事ができないSNSは、ほかへの案内を書いて止める|If you cannot reply there, post where to contact you, then stop
+8つの分け方のうち、自社にいらないものを4つ消す。|Of the 8 groups, cross out 4 you do not need.
+使うSNSと、使わないSNSと、その理由を書いた表。|A table of what you use, what you do not, and why.
+新しいSNSは、早く始めた方がいいですか？|Should we start early on a new service?
+会社の名前だけ先に登録しておき、投稿は、お客さまが使い始めてからでも間に合います。今のSNSが週に1回も更新できていないなら、増やしません。|Register your company name first. You can start posting after your customers begin to use it. If you cannot update your current one even once a week, do not add more.
+この地図に、自社のサービスをのせられますか？|Can our service be added to this map?
+のせる、のせないは、編集の判断で決めています。お金をもらってのせることはしていません。まちがいや、終わったサービスがあれば、問い合わせのページから教えてください。|What goes on the map is an editorial decision. We do not take money for it. If you find a mistake or a service that has closed, please tell us through the contact page.
+全部のSNSに、同じ内容を出してもいいですか？|Can we post the same thing everywhere?
+最初はそれでかまいません。ただし、見られ方がちがうので、反応のよかった1つに合わせて、少しずつ変えます。|At first, yes. But people view each one differently, so adjust little by little, starting from the one with the best response.
+＞ SNSカオスマップ2027。32のサービスを8つに分ける|> Japan social media map 2027: 32 services in 8 groups
+インフルエンサーは、フォロワーの数で、ナノ（1,000人から）、マイクロ（1万人から）、ミドル（10万人から）、マクロ（50万人から）、メガ（100万人から）の5つに分けるのが分かりやすい形です。ただし、決まった定義はなく、会社によって線がちがいます。頼むときは、呼び名ではなく人数で話します。|A clear way to sort influencers is by followers, in 5 tiers: nano (from 1,000), micro (from 10,000), mid (from 100,000), macro (from 500,000) and mega (from 1 million). But there is no fixed definition, and each company draws the lines differently. When you hire, talk in numbers, not tier names.
+比べた会社|Companies compared
+日本語の記事5社、英語の記事1社|5 articles in Japanese, 1 in English
+フォロワーの数で5つ|5 tiers by followers
+見積もりの「マイクロ」が、何人か分からない|A quote says "micro", and you do not know how many followers that is
+呼び名ではなく、フォロワーの数で聞き直す|Ask again in follower numbers, not tier names
+有名な人に頼めば売れると思っている|You think a famous person will make it sell
+反応の割合と、1人あたりの費用を比べる|Compare the engagement rate and the cost per person
+小さい店で、予算が少ない|You run a small shop with a small budget
+近くに住む、1,000人から1万人の人を探す|Look for people nearby with 1,000 to 10,000 followers
+5つの呼び名と、フォロワーの数|The 5 tiers and their follower numbers
+会社によって線がちがう理由|Why companies draw the lines differently
+目的に合う大きさの選び方|How to choose the size that fits your goal
+フォロワーの数で分ける、5つの呼び名|5 tiers by number of followers
+同じ「マイクロ」でも、会社で人数がちがう|The same word "micro" means different numbers
+小さい人ほど、反応の割合は高い|The smaller the account, the higher the engagement rate
+合計10万人でも、反応の数は2倍以上ちがう|With the same 100,000 followers, reactions differ more than 2x
+費用の目安は、人数で大きく変わる|Costs change a lot with follower numbers
+人数のほかに、立場でも分ける|Sort by position as well as by size
+目的から、大きさを選ぶ|Choose the size from your goal
+人数が少なくても、PRの表示はいる|Even small accounts need the PR label
+頼む前に、4つの数字を比べる|Compare 4 numbers before you hire
+けたが1つ上がるごとに、役割が変わる|Each step up in size changes the role
+1,000人から|From 1,000
+近所の人に来てもらう|Bring in people nearby
+ナノ|Nano
+1万人から|From 10,000
+趣味の仲間に広める|Spread among hobby fans
+マイクロ|Micro
+10万人から|From 100,000
+分野の中で広める|Spread within a field
+ミドル|Mid
+50万人から|From 500,000
+短い間に広める|Spread in a short time
+マクロ|Macro
+100万人から|From 1 million
+全国に知ってもらう|Be known across Japan
+メガ|Mega
+頼みたい人のフォロワーの数を、先に書く|First write the follower number you want
+フォロワーの数|Followers
+見ている人との関係|Tie with the audience
+合う目的|Good for
+1,000人から1万人|1,000 to 10,000
+友だちや近所の人に近い|Close, like a friend or neighbor
+店の近くの人に、来てもらう|Bringing in people near your shop
+1万人から10万人|10,000 to 100,000
+同じ趣味の仲間|Shares the same hobby
+決まった趣味や悩みの人に、試してもらう|Getting people with a certain hobby or problem to try it
+10万人から50万人|100,000 to 500,000
+その分野でよく知られた人|Well known in that field
+商品の名前を、分野の中で広める|Spreading a product name within a field
+50万人から100万人|500,000 to 1 million
+分野の外の人も知っている|Known outside the field too
+新しい商品を、短い間に広める|Spreading a new product quickly
+芸能人や、とても有名な人|Celebrities and very famous people
+全国に名前を知ってもらう|Making your name known across Japan
+この分け方は、国内外の6社の分け方を比べて、このメディアで使うと決めたものです。「ミクロ」と書かれることもありますが、マイクロと同じ意味です。|We compared how 6 companies in and outside Japan sort them, and chose these lines for use on this site. In Japanese, "micro" is sometimes written "mikuro" instead of "maikuro". The meaning is the same.
+「5万人の人」の呼び名は、会社で変わる|What 50,000 followers is called depends on the company
+1万人|10K
+10万人|100K
+100万人|1M
+このメディア|This site
+<em>ナノ</em>|<em>Nano</em>
+<em>マイクロ</em>|<em>Micro</em>
+<em>ミドル</em>|<em>Mid</em>
+<em>マクロ</em>|<em>Macro</em>
+<em>メガ</em>|<em>Mega</em>
+メディアレーダー|Media Radar
+<em>ミドル・マクロ</em>|<em>Mid / Macro</em>
+<em>メガ・トップ</em>|<em>Mega / Top</em>
+モカ|Moka
+<em>トップ</em>|<em>Top</em>
+インフルエンサーマーケティングカンパニー|Influencer Marketing Company
+見積もりは、呼び名ではなく人数で頼む|Ask for quotes by follower number, not tier name
+横の幅は、人数が10倍になるごとに同じ長さ。MarkeZineのナノは「数千人から」なので、3,000人から描いた。Shopifyのナノは500人から。2027年1月1日に各社の記事で確認。|Each 10x in followers has the same width. MarkeZine says nano starts at "several thousand", drawn here from 3,000. Shopify's nano starts at 500. Checked in each company's article on 1 January 2027.
+6社のうち4社は、マイクロを1万人から10万人としています。一方で、3,000人から3万人とする会社もあります。フォロワーが5万人の人は、ある会社ではマイクロ、別の会社ではミドルです。|4 of the 6 companies set micro at 10,000 to 100,000. Another sets it at 3,000 to 30,000. So a person with 50,000 followers is micro at one company and mid at another.
+10万人をこえた人の呼び名は、もっと分かれます。ミドル、マクロ、トップの3つがありました。見積もりを比べるときは、「マイクロを5人」ではなく、「3万人から5万人の人を5人」と書いてもらいます。|Above 100,000, the names split even more: mid, macro and top were all used. When you compare quotes, ask for "5 people with 30,000 to 50,000 followers", not "5 micro-influencers".
+インフルエンサーの種類（MarkeZine）|Types of influencers (MarkeZine, in Japanese)
+マイクロインフルエンサーとは（メディアレーダー）|What is a micro-influencer? (Media Radar, in Japanese)
+インフルエンサーマーケティングの統計（Shopify）|Influencer marketing statistics (Shopify, in Japanese)
+フォロワー別の費用相場（モカ）|Typical costs by follower number (Moka, in Japanese)
+マイクロインフルエンサーの定義（インフルエンサーマーケティングカンパニー）|Definition of micro-influencer (Influencer Marketing Company, in Japanese)
+Mega Influencers Explained（Influencer Marketing Hub、英語）|Mega Influencers Explained (Influencer Marketing Hub)
+反応の割合は、ナノがメガの約3倍|Nano engagement is about 3 times mega
+人数と一緒に、反応の割合も聞く|Ask for the engagement rate, not only followers
+Instagramの平均。Influencer Marketing Hubの記事から作成。ミドルの分け方はない。|Averages on Instagram. Made from an article by Influencer Marketing Hub, which has no mid tier.
+Instagramの平均では、ナノの反応の割合は5.60％、メガは1.97％でした。反応の割合とは、いいねやコメントの数を、フォロワーの数で割ったものです。|On Instagram, the average engagement rate was 5.60% for nano and 1.97% for mega. The engagement rate is the number of likes and comments divided by the number of followers.
+別の会社の2023年の調査でも、5,000人より少ない人は2.53％、メガは0.92％でした。数字の大きさは、調べ方でちがいます。小さい人ほど高い、という向きは同じです。|In another company's 2023 study, accounts under 5,000 followers had 2.53% and mega had 0.92%. The figures vary with the method, but the direction is the same: smaller accounts have higher rates.
+同じ10万人なら、小さい人に分けた方が反応は多い|For the same 100,000 followers, splitting among small accounts gets more reactions
+ナノに頼む|Hire nano
+5,000人の人|5,000 followers each
+マクロに頼む|Hire macro
+10万人の人|100,000 followers
+頼む人数|People hired
+20人|20
+1人|1
+反応の割合|Engagement rate
+反応の合計|Total reactions
+約5,600件|About 5,600
+約2,050件|About 2,050
+連絡と確かめ|Messages and checks
+20回|20 times
+1回|Once
+社内で連絡できる人数を、先に決める|First decide how many people your team can handle
+反応の割合は上の図と同じ。呼び名は、もとの会社の分け方（マクロは10万人から）。計算の例で、結果を約束するものではない。|Rates are the same as in the chart above. Names follow the source, where macro starts at 100,000. This is an example, not a promise of results.
+フォロワーの合計を10万人にそろえて計算しました。5,000人の人に20人頼むと、反応は約5,600件です。10万人の人に1人だけ頼むと、約2,050件です。|We set the total at 100,000 followers. With 20 people of 5,000 each, you get about 5,600 reactions. With 1 person of 100,000, about 2,050.
+その代わり、20人に頼むと、連絡、商品の発送、投稿の確かめも20人分になります。社内の時間も、費用として数えます。|In return, 20 people means 20 times the messages, product shipping and post checks. Count your own staff time as a cost too.
+Instagramの投稿1本|One Instagram post
+TikTokの動画1本|One TikTok video
+1,000人から5,000人|1,000 to 5,000
+5,000円から1万5,000円|5,000 to 15,000 yen
+5,000円から2万円|5,000 to 20,000 yen
+5,000人から1万人|5,000 to 10,000
+1万5,000円から3万円|15,000 to 30,000 yen
+2万円から5万円|20,000 to 50,000 yen
+1万人から5万人|10,000 to 50,000
+3万円から10万円|30,000 to 100,000 yen
+5万円から15万円|50,000 to 150,000 yen
+5万人から10万人|50,000 to 100,000
+10万円から30万円|100,000 to 300,000 yen
+15万円から40万円|150,000 to 400,000 yen
+30万円から80万円|300,000 to 800,000 yen
+40万円から120万円|400,000 to 1.2 million yen
+80万円から200万円|800,000 to 2 million yen
+120万円から300万円|1.2 to 3 million yen
+200万円から|From 2 million yen
+300万円から|From 3 million yen
+PRの仕事をする会社1社が、2026年11月に更新した目安です。内容、写真をあとで使う権利、間に入る会社の費用で変わります。頼む前に、2社以上で見積もりを取ります。|These are guide prices from one Japanese PR company, updated in November 2026. They change with the content, the right to reuse photos and agency fees. Get quotes from at least 2 companies before you hire.
+立場|Position
+どんな人か|Who they are
+頼むと伝わること|What they get across
+有名人|Celebrity
+テレビや音楽で知られた人|Known from TV or music
+名前と、明るい印象|Your name and a bright image
+医師、料理人、先生など|Doctors, chefs, teachers and so on
+選び方と、理由|How to choose, and why
+クリエイター|Creator
+動画や写真をつくるのがうまい人|Good at making videos or photos
+使う場面と、楽しさ|How it is used, and the fun of it
+社員、店員|Employees, shop staff
+自社で働く人|People who work for you
+商品のくわしい話と、人がら|Product details and personality
+ふつうのお客さま|Ordinary customers
+KOCとも呼ばれる。自分で買って、感想を書く人|Also called KOC. They buy it themselves and write what they think
+買う人と同じ目線の感想|An opinion from the buyer's side
+アンバサダー|Ambassador
+長く続けて紹介してくれる人|Introduces you over a long time
+好きで使い続けている様子|That they use it because they like it
+専門家に、薬、化粧品、健康食品の効き目を話してもらうときは、広告の法律で言えないことがあります。投稿の前に、専門の人に確かめます。|If you ask an expert to talk about the effects of medicine, cosmetics or health food, Japan's advertising laws limit what can be said. Check with a specialist before posting.
+目的が決まると、頼む大きさも決まる|Once the goal is set, the size is set
+いちばんしてほしいことは、どれですか|What do you want most?
+店に来てほしい|Visit our shop
+ナノを、近い地域で5人から|Nano, 5 or more in your area
+商品を試してほしい|Try our product
+マイクロを、同じ趣味で3人から|Micro, 3 or more with the same hobby
+名前を知ってほしい|Know our name
+ミドルより大きい人を1人|1 person, mid or larger
+依頼文のいちばん上に、目的を1つ書く|Write one goal at the top of your request
+「たくさんの人に見てもらう」と「来てもらう」は、別の目的です。先に目的を1つ決めると、頼む人の大きさが決まります。|"Seen by many" and "come to the shop" are different goals. Choose one first, and the size of influencer follows.
+広告だと分かる表示がいるかは、フォロワーの数では決まりません。会社が投稿の内容に関わったかどうかで決まります。1,000人の人でも、お金を払って頼んだら、「PR」や「広告」と書いてもらいます。|Whether an ad label is needed does not depend on follower numbers. It depends on whether the company had a say in the post. Even with 1,000 followers, if you paid, ask them to write "PR" or "広告" (ad).
+書く場所のくわしい例は、|For examples of where to put it, see_
+反応の平均を出す|Find the average reactions
+最近の10本の、いいねとコメントを足して、10で割ります。|Add the likes and comments on the last 10 posts and divide by 10.
+反応の割合を出す|Find the engagement rate
+反応の平均を、フォロワーの数で割ります。|Divide the average by the number of followers.
+見ている人を確かめる|Check who is watching
+本人の画面で、地域と年代を見せてもらいます。|Ask them to show the areas and ages on their own screen.
+反応1件の費用を出す|Find the cost per reaction
+投稿の費用を、反応の平均で割ります。3人を並べると、高い安いが分かります。|Divide the cost by the average reactions. Put 3 people side by side and you can see who is expensive.
+比べる表をコピー|Copy the comparison table
+候補を10人書き出し、4つの数字を一緒に計算します。選ぶ条件を表に残し、次からは社内の人だけで選べるようにします。 FDMは、会社の中に入り、やり方を一緒につくって引き渡す仕事です。くわしくは|We list 10 candidates and work out the 4 numbers together. We keep your criteria in a table so that next time your own staff can choose. An FDM joins your company, builds the way of working with you and hands it over. For details, see_
+「マイクロを5人」と頼む|Asking for "5 micro-influencers"
+「3万人から5万人の人を5人」と書く|Write "5 people with 30,000 to 50,000 followers"
+フォロワーの多い順に頼む|Hiring from the most followers down
+反応1件あたりの費用で並べる|Rank them by cost per reaction
+少ない人だから、PRと書かない|Leaving out the PR label because the account is small
+人数に関係なく、頼んだら必ず書いてもらう|If you hired them, always have them write it, whatever the size
+頼みたい人を3人選び、フォロワーの数と、最近の10本の反応の数を書く。|Pick 3 people you want to hire and write their followers and the reactions on their last 10 posts.
+呼び名ではなく、人数と反応の割合で書いた、候補の表。|A candidate table written in follower numbers and engagement rates, not tier names.
+マイクロとミクロは、ちがうものですか？|In Japanese, are "maikuro" and "mikuro" different things?
+同じものです。英語の micro を、マイクロと読むか、ミクロと読むかのちがいです。日本の広告の仕事では、マイクロと書くのがふつうです。|They are the same. Both are ways to read the English word "micro". In the Japanese ad business, "maikuro" (マイクロ) is the usual form.
+ナノの人にも、お金を払いますか？|Do we pay nano-influencers too?
+払う場合と、商品や食事を渡す場合があります。どちらでも、内容を決めて頼んだときは、広告だと分かる表示を入れてもらいます。|Sometimes you pay, and sometimes you give a product or a meal. In both cases, if you set the content and asked them to post, have them add a label that shows it is an ad.
+フォロワーを買っている人は、見分けられますか？|Can we tell if someone has bought followers?
+完全には見分けられません。フォロワーの数に比べて反応がとても少ない人、コメントが絵文字だけの人は、本人の画面で、見ている人の地域と年代を見せてもらいます。|Not completely. If reactions are very few for the number of followers, or comments are only emojis, ask them to show the areas and ages of their audience on their own screen.
+＞ インフルエンサーの定義。ナノ、マイクロ、ミドル、マクロ、メガのちがい|> Influencer tiers explained: nano, micro, mid, macro and mega

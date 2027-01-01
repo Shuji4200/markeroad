@@ -6417,3 +6417,454 @@ Tell us what you sell and who you want to reach. MICHINARI Inc. will talk with y
 Get a free online consultation|Đăng ký tư vấn trực tuyến miễn phí
 無料相談|Tư vấn miễn phí
 目次 2|Mục lục 2
+調査|Khảo sát
+一覧|Danh sách
+SNSの媒体別ユーザー2027。年代、男女、使う時間で比べる|Người dùng từng mạng xã hội ở Nhật 2027: theo tuổi, giới tính, thời gian dùng
+6つのSNSの利用率と、売りたい相手から選ぶ表つき|Kèm tỷ lệ dùng của 6 mạng và bảng chọn theo khách hàng
+SNSカオスマップ2027。32のサービスを8つに分ける|Bản đồ mạng xã hội Nhật 2027: 32 dịch vụ, 8 nhóm
+役割の選び方と、国ごとの表つき|Cách chọn theo vai trò, kèm bảng theo từng nước
+インフルエンサーの定義。ナノ、マイクロ、ミドル、マクロ、メガのちがい|Định nghĩa influencer: nano, micro, mid, macro, mega khác nhau thế nào
+6社の分け方の比べ方と、費用の目安つき|So sánh cách chia của 6 công ty, kèm chi phí tham khảo
+使うSNSを決める1枚|Một trang để chọn mạng xã hội
+【売りたい相手】⏎・年代：⏎・男女のどちらが多いか：⏎・どんなときに、その商品を探すか：⏎⏎【候補のSNS（3つまで）】⏎・1つ目：　　　　その年代の利用率：　　％⏎・2つ目：　　　　その年代の利用率：　　％⏎・3つ目：　　　　その年代の利用率：　　％⏎⏎【決めたこと】⏎・使うSNS（1つ）：⏎・選んだ理由：⏎・1週間に出す数：⏎・30日後に見る数字：⏎・続ける、やめるの決め方：|[Khách muốn bán]⏎- Độ tuổi:⏎- Nam hay nữ nhiều hơn:⏎- Họ tìm sản phẩm này khi nào:⏎⏎[Mạng ứng viên (tối đa 3)]⏎- Thứ 1:          Tỷ lệ dùng ở độ tuổi đó:    %⏎- Thứ 2:          Tỷ lệ dùng ở độ tuổi đó:    %⏎- Thứ 3:          Tỷ lệ dùng ở độ tuổi đó:    %⏎⏎[Quyết định]⏎- Mạng sẽ dùng (1):⏎- Lý do chọn:⏎- Số bài mỗi tuần:⏎- Con số sẽ xem sau 30 ngày:⏎- Cách quyết định tiếp tục hay dừng:
+使うSNSと、使わないSNSの表|Bảng mạng dùng và mạng không dùng
+【知ってもらう】⏎・使うSNS：⏎・出す人と、1週間の数：⏎⏎【調べてもらう】⏎・使うSNS：⏎・直す人と、直す日：⏎⏎【つながる】⏎・使うSNS：⏎・返事をする人と、返すまでの時間：⏎⏎【今は使わない】⏎・名前と、その理由：⏎・もう一度考える日：|[Được biết đến]⏎- Mạng dùng:⏎- Ai đăng, mấy bài mỗi tuần:⏎⏎[Được tìm kiếm]⏎- Mạng dùng:⏎- Ai cập nhật, ngày nào:⏎⏎[Giữ liên lạc]⏎- Mạng dùng:⏎- Ai trả lời, trong bao lâu:⏎⏎[Hiện chưa dùng]⏎- Tên và lý do:⏎- Ngày xem lại:
+頼む人を比べる表|Bảng so sánh influencer
+【候補の人】⏎・名前とSNS：⏎・フォロワーの数：　　　人⏎・最近の10本の反応の平均：　　　件⏎・反応の割合（反応の平均 ÷ フォロワーの数 × 100）：　　　％⏎⏎【見ている人】⏎・いちばん多い年代：⏎・いちばん多い地域：⏎⏎【費用】⏎・投稿1本の費用：　　　円⏎・反応1件あたりの費用（費用 ÷ 反応の平均）：　　　円⏎⏎【決めたこと】⏎・頼む、頼まない：⏎・PRの表示を入れる場所：|[Ứng viên]⏎- Tên và mạng:⏎- Số người theo dõi:⏎- Tương tác trung bình 10 bài gần nhất:⏎- Tỷ lệ tương tác (tương tác trung bình ÷ người theo dõi × 100):    %⏎⏎[Người xem]⏎- Độ tuổi nhiều nhất:⏎- Khu vực nhiều nhất:⏎⏎[Chi phí]⏎- Chi phí mỗi bài:    yên⏎- Chi phí mỗi tương tác (chi phí ÷ tương tác trung bình):    yên⏎⏎[Quyết định]⏎- Mời hay không:⏎- Vị trí đặt nhãn PR:
+13歳から79歳の1,800人に聞いた総務省の調査では、使う人の割合はLINE 92.9％、YouTube 81.5％、Instagram 54.8％、X 44.7％、TikTok 36.7％、Facebook 27.0％でした。ただし、順番は年代で変わります。売りたい相手の年代と、使う目的で選びます。|Trong khảo sát của Bộ Nội vụ và Truyền thông Nhật với 1.800 người từ 13 đến 79 tuổi, tỷ lệ dùng là LINE 92,9%, YouTube 81,5%, Instagram 54,8%, X 44,7%, TikTok 36,7%, Facebook 27,0%. Thứ tự thay đổi theo độ tuổi, nên hãy chọn theo tuổi của khách và mục đích dùng.
+2027.01.01 更新|Cập nhật 2027.01.01
+調べた人|Người được hỏi
+13歳から79歳の1,800人|1.800 người từ 13 đến 79 tuổi
+調べた時期|Thời gian khảo sát
+2025年12月1日から7日|1 đến 7/12/2025
+公表|Công bố
+2026年6月26日、総務省|26/6/2026, Bộ Nội vụ và Truyền thông Nhật
+どのSNSを使うか決められない|Chưa biết nên dùng mạng nào
+売りたい相手の年代を1つ決めて、表の列を見る|Chọn một độ tuổi muốn bán rồi xem cột đó trong bảng
+TikTokは若い人だけだと思っている|Bạn nghĩ TikTok chỉ dành cho người trẻ
+使う人の3割が50歳以上という数字を見る|Xem con số: 3 trên 10 người dùng từ 50 tuổi trở lên
+会社に売る商品を扱っている|Bạn bán hàng cho doanh nghiệp
+仕事の相手がいるSNSと、検索を先に見る|Xem trước công cụ tìm kiếm và mạng mà đối tác đang dùng
+6つのSNSの、年代と男女のちがい|Khác biệt về tuổi và giới tính của 6 mạng
+利用率と、発表されている人数のちがい|Tỷ lệ dùng khác gì với số người dùng được công bố
+売りたい相手から媒体を選ぶ方法|Cách chọn mạng từ khách hàng mình muốn bán
+年代別に見ると、順番が入れかわる|Xem theo độ tuổi, thứ tự sẽ thay đổi
+TikTokを使う人の3割は、50歳以上|3 trên 10 người dùng TikTok từ 50 tuổi trở lên
+男女の差が大きいのは、InstagramとTikTok|Instagram và TikTok chênh lệch nam nữ nhiều nhất
+5年でいちばん伸びたのは、TikTok|TikTok tăng nhiều nhất trong 5 năm
+どの年代も、SNSより動画を見る時間が長い|Mọi độ tuổi đều xem video lâu hơn dùng mạng xã hội
+発表されている人数は、そのままでは比べられない|Không thể so sánh trực tiếp số người dùng được công bố
+売りたい相手から、最初の1つを選ぶ|Chọn mạng đầu tiên từ khách hàng
+この数字を読むときの、4つの注意|4 lưu ý khi đọc các con số này
+始め方は、1つを30日試すこと|Bắt đầu: thử một mạng trong 30 ngày
+年代で、よく使うSNSの順番が変わる|Mỗi độ tuổi dùng nhiều một mạng khác nhau
+70代|Tuổi 70
+売りたい相手の年代の列を、上から下に見る|Đọc từ trên xuống cột độ tuổi bạn muốn bán
+使っている人の割合（％）。小数は四捨五入。総務省の令和7年度の調査から作成。|Tỷ lệ người dùng (%), đã làm tròn. Lập từ khảo sát năm tài chính 2025 của Bộ Nội vụ và Truyền thông Nhật.
+10代では、TikTokがXより多く使われています。20代から60代ではXがTikTokより多く、70代ではほとんど同じです。Instagramは20代がいちばん高く、50代でも半分をこえています。|Ở tuổi 10–19, TikTok được dùng nhiều hơn X. Từ 20 đến 69 tuổi, X nhiều hơn TikTok, còn nhóm 70–79 tuổi gần như bằng nhau. Instagram cao nhất ở tuổi 20–29 và vẫn trên một nửa ở tuổi 50–59.
+令和7年度 情報通信メディアの利用時間と情報行動に関する調査（総務省）|Khảo sát năm tài chính 2025 về thời gian dùng phương tiện thông tin và hành vi thông tin (Bộ Nội vụ và Truyền thông Nhật, tiếng Nhật)
+TikTokもXも、使う人の約半分は40歳以上|Khoảng một nửa người dùng TikTok và X từ 40 tuổi trở lên
+10〜20代|10–29 tuổi
+50代から|Từ 50 tuổi
+「若い人だけ」と決めずに、内訳を見る|Đừng vội nghĩ "chỉ có người trẻ", hãy xem cơ cấu
+使っている人の年代の内訳（％）。調査に答えた人の数と利用率から、このメディアが計算。|Cơ cấu tuổi người dùng (%). Trang này tính từ số người trả lời và tỷ lệ dùng.
+利用率は若い人ほど高くても、人数で見ると景色が変わります。日本は40代と50代の人数が多いからです。調査の人数と利用率から、使っている人の年代の内訳を計算しました。|Dù tỷ lệ dùng cao hơn ở người trẻ, bức tranh sẽ khác khi đếm theo số người, vì Nhật có nhiều người ở độ tuổi 40–59. Chúng tôi tính cơ cấu tuổi từ số người trả lời và tỷ lệ dùng.
+40歳以上の割合は、TikTokで49％、Xで51％、Instagramで54％です。「若い人のSNS」と決めつけると、半分のお客さまを見落とします。|Người từ 40 tuổi trở lên chiếm 49% ở TikTok, 51% ở X và 54% ở Instagram. Nếu cho rằng đây là "mạng của người trẻ", bạn sẽ bỏ lỡ một nửa khách hàng.
+Instagramは女性に、TikTokは若い人にかたよる|Instagram nghiêng về nữ, TikTok nghiêng về người trẻ
+女性が多い|Nhiều nữ hơn
+1.0倍|1,0 lần
+1.2倍|1,2 lần
+1.7倍|1,7 lần
+2.0倍|2,0 lần
+2.3倍|2,3 lần
+0.7倍|0,7 lần
+男性が多い|Nhiều nam hơn
+50代、60代も使う|Cả 50–69 tuổi cũng dùng
+10代、20代にかたよる|Tập trung ở 10–29 tuổi
+売りたい相手に近い場所のSNSを、2つ選ぶ|Chọn 2 mạng gần khách hàng của bạn nhất
+横は、10代と20代の利用率が、50代と60代の何倍か。縦は、女性と男性の利用率の差。総務省の調査から計算。|Trục ngang: tỷ lệ dùng ở tuổi 10–29 gấp mấy lần tuổi 50–69. Trục dọc: chênh lệch tỷ lệ dùng giữa nữ và nam. Tính từ khảo sát của Bộ.
+Instagramは女性が63.4％、男性が46.2％で、17.2ポイントの差があります。TikTokは女性が9.9ポイント高く、YouTubeは男性が5.8ポイント高い結果でした。Xは、男女とも44.7％です。|Instagram có 63,4% nữ và 46,2% nam dùng, chênh 17,2 điểm. TikTok cao hơn 9,9 điểm ở nữ, YouTube cao hơn 5,8 điểm ở nam. X đều là 44,7% ở cả hai giới.
+TikTokは、5年で21.8ポイント増えた|TikTok tăng 21,8 điểm trong 5 năm
+伸びているSNSを、次の候補として1つ試す|Thử một mạng đang tăng làm ứng viên tiếp theo
+2020年度から2025年度までの、利用率の変化（ポイント）。総務省の調査から作成。|Thay đổi tỷ lệ dùng từ năm tài chính 2020 đến 2025 (điểm). Lập từ khảo sát của Bộ.
+2020年度と2025年度を比べると、TikTokは14.9％から36.7％になりました。Instagramも36.1％から54.8％に伸びています。Facebookは、28.0％から27.0％で、ほとんど変わっていません。|Từ năm tài chính 2020 đến 2025, TikTok tăng từ 14,9% lên 36,7%. Instagram cũng tăng từ 36,1% lên 54,8%. Facebook từ 28,0% xuống 27,0%, gần như không đổi.
+10代は、1日に2時間以上も動画を見ている|Tuổi 10–19 xem video hơn 2 giờ mỗi ngày
+今ある写真や記事から、短い動画を1本つくる|Làm 1 video ngắn từ ảnh hoặc bài viết sẵn có
+平日1日の平均の時間（分）。使わない人も入れた平均。総務省の令和7年度の調査から作成。|Số phút trung bình mỗi ngày thường, tính cả người không dùng. Lập từ khảo sát năm tài chính 2025 của Bộ.
+平日の1日に、SNSを見たり書いたりする時間は平均36.2分、動画サービスを見る時間は54.5分でした。10代の動画は127.2分で、2時間をこえています。文章と写真だけでなく、短い動画を1本つくっておくと、使える場所が増えます。|Mỗi ngày thường, người Nhật dùng trung bình 36,2 phút cho mạng xã hội và 54,5 phút cho dịch vụ video. Tuổi 10–19 xem video 127,2 phút, hơn 2 giờ. Ngoài chữ và ảnh, làm thêm một video ngắn thì bạn có nhiều nơi để dùng hơn.
+発表された人数|Số được công bố
+いつ、どう数えたか|Khi nào, đếm thế nào
+約1億人|Khoảng 100 triệu
+2026年6月。1か月に1回以上開いたアカウント|Tháng 6/2026. Tài khoản mở ít nhất 1 lần mỗi tháng
+8,000万人をこえる|Trên 80 triệu
+2026年10月の発表。数え方は確認できず|Công bố tháng 10/2026. Chưa xác nhận được cách đếm
+約6,800万人|Khoảng 68 triệu
+2025年、日本法人の代表の講演|2025, phát biểu của người đứng đầu tại Nhật
+約4,950万人|Khoảng 49,5 triệu
+2026年5月末。TikTok Liteを含み、重なりを除いた自社の集計|Cuối tháng 5/2026. Công ty tự đếm, gồm TikTok Lite, đã bỏ trùng
+3,300万をこえる|Trên 33 triệu
+2019年3月のアカウント数。そのあとの公式の数字は確認できず|Số tài khoản tháng 3/2019. Chưa thấy số chính thức sau đó
+2,600万人|26 triệu
+2019年。そのあとの発表は見つからず|2019. Chưa thấy công bố sau đó
+約1,280万人|Khoảng 12,8 triệu
+2025年3月。調査会社の推計|Tháng 3/2025. Ước tính của công ty nghiên cứu
+約650万人|Khoảng 6,5 triệu
+2026年6月。13歳から27歳が92％|Tháng 6/2026. 92% từ 13 đến 27 tuổi
+500万人をこえる|Trên 5 triệu
+2025年12月。登録した人の数で、毎月使う人ではない|Tháng 12/2025. Số người đăng ký, không phải người dùng hằng tháng
+人数だけを見ると、XはInstagramより多く見えます。ところが、同じ人たちに聞いた総務省の調査では、InstagramがXを上回ります。1人がいくつもアカウントを持つことや、発表した年のちがいがあるためです。媒体を比べるときは、同じ方法で調べた利用率を使います。|Chỉ nhìn số người, X có vẻ nhiều hơn Instagram. Nhưng trong khảo sát của Bộ, hỏi cùng một nhóm người, Instagram lại cao hơn X. Lý do là một người có thể có nhiều tài khoản và năm công bố khác nhau. Khi so sánh các mạng, hãy dùng tỷ lệ được khảo sát cùng một cách.
+売りたい相手|Khách muốn bán
+最初に見るSNS|Mạng nên xem trước
+そう考える数字|Con số làm căn cứ
+向いている見せ方|Cách thể hiện phù hợp
+15秒で分かる動画|Video hiểu được trong 15 giây
+20代、30代の女性|Nữ 20–39 tuổi
+20代 82.6％、30代 76.6％。女性の方が多い|20–29: 82,6%, 30–39: 76,6%. Nữ nhiều hơn
+使う場面の写真、保存したくなるまとめ|Ảnh lúc sử dụng, bài tổng hợp đáng lưu
+20代、30代の、趣味がある人|Người 20–39 tuổi có sở thích riêng
+20代 73.4％、30代 67.7％|20–29: 73,4%, 30–39: 67,7%
+新しい情報、質問への返事|Tin mới, trả lời câu hỏi
+40代、50代|40–59 tuổi
+YouTube 91.6％と84.9％、Instagram 67.1％と54.4％|YouTube 91,6% và 84,9%, Instagram 67,1% và 54,4%
+使い方や選び方の動画|Video cách dùng, cách chọn
+60代、70代|60–79 tuổi
+LINE 92.0％と77.8％、YouTube 72.6％と48.5％|LINE 92,0% và 77,8%, YouTube 72,6% và 48,5%
+大きな文字、電話番号、チラシとの組み合わせ|Chữ to, số điện thoại, kết hợp tờ rơi
+会社の担当者|Người phụ trách ở công ty
+検索、YouTube、LinkedIn|Tìm kiếm, YouTube, LinkedIn
+この調査では、仕事での利用は分からない|Khảo sát này không cho biết việc dùng trong công việc
+導入事例、比べ方の資料|Case study, tài liệu so sánh
+数字は総務省の調査、見せ方はこのメディアの考えです。YouTubeとLINEはどの年代でも高いので、「使っている人が多い」だけを理由に選ばず、自社が続けられる形かも見ます。|Con số lấy từ khảo sát của Bộ, cách thể hiện là ý kiến của trang này. YouTube và LINE cao ở mọi độ tuổi, nên đừng chọn chỉ vì "nhiều người dùng". Hãy xem công ty mình có duy trì được không.
+利用率は「使っている」と答えた人の割合です。毎日見ている割合ではありません|Tỷ lệ dùng là tỷ lệ người trả lời "có dùng", không phải tỷ lệ xem hằng ngày
+10代は140人、20代は218人に聞いた結果です。数ポイントの差は、ないものとして読みます|Chỉ hỏi 140 người tuổi 10–19 và 218 người tuổi 20–29. Chênh vài điểm thì xem như không chênh
+年代の内訳は、調査の数字からこのメディアが計算しました。各社の発表ではありません|Cơ cấu tuổi do trang này tính từ khảo sát, không phải do các công ty công bố
+広告が届く人数は、各社の広告の管理画面で、地域と年代を入れて確かめます|Muốn biết quảng cáo tới được bao nhiêu người, hãy nhập khu vực và độ tuổi trong trang quản lý quảng cáo của từng công ty
+相手を1つ決める|Chọn một nhóm khách
+年代と、どんなときに探すかを書きます。|Ghi độ tuổi và lúc nào họ tìm sản phẩm.
+候補を3つ書く|Ghi 3 ứng viên
+上の表で、その年代の利用率が高い順に選びます。|Dựa vào bảng trên, chọn theo tỷ lệ dùng cao nhất ở độ tuổi đó.
+1つにしぼる|Chọn còn 1
+写真、動画、文章のうち、社内で続けられるものに合わせます。|Ảnh, video hay chữ: chọn thứ nội bộ làm đều được.
+30日で決める|Quyết định sau 30 ngày
+見られた数ではなく、サイトに来た人と問い合わせの数で、続けるかを決めます。|Dựa vào số người vào web và số lượt hỏi, không phải lượt xem.
+お客さまに「何で知りましたか」と聞くところから始めます。調査の数字と、自社のお客さまの答えを並べて、使う媒体を1つに決めます。 FDMは、会社の中に入り、やり方を一緒につくって引き渡す仕事です。くわしくは|Bắt đầu bằng việc hỏi khách "Anh chị biết đến chúng tôi qua đâu?". Đặt số liệu khảo sát cạnh câu trả lời của khách rồi chọn một mạng. FDM vào trong công ty, cùng xây cách làm rồi bàn giao. Chi tiết xem_
+ほかのSNSも含めた全体は、|Để xem toàn cảnh gồm cả các mạng khác, mời xem_
+SNSカオスマップ|Bản đồ mạng xã hội Nhật
+で見られます。|.
+「若い人のSNS」と決めて、調べない|Cho là "mạng của người trẻ" mà không kiểm tra
+年代の内訳を見て、40代以上の数も確かめる|Xem cơ cấu tuổi và kiểm tra cả nhóm từ 40 tuổi
+発表された人数の順に選ぶ|Chọn theo số người dùng được công bố
+同じ方法で調べた利用率で比べる|So sánh bằng tỷ lệ được khảo sát cùng cách
+5つのSNSを同時に始める|Bắt đầu 5 mạng cùng lúc
+1つを30日試し、数えてから足す|Thử 1 mạng trong 30 ngày, đếm kết quả rồi mới thêm
+売りたい相手の年代を1つ決め、表の列で高い順に3つ書き出す。|Chọn một độ tuổi muốn bán, ghi ra 3 mạng cao nhất trong cột đó.
+選んだ理由と数字、30日後に続けるかを決めた記録。|Ghi chép lý do chọn, con số và quyết định sau 30 ngày.
+利用率がいちばん高いLINEから始めるべきですか？|Có nên bắt đầu từ LINE vì tỷ lệ dùng cao nhất?
+今のお客さまとつながるならLINEです。はじめての人に見つけてもらうには、Instagram、YouTube、TikTok、Xの方が向いています。役割がちがうので、利用率の高さだけでは決めません。|Để giữ liên lạc với khách hiện có thì chọn LINE. Để người mới tìm thấy bạn, Instagram, YouTube, TikTok và X hợp hơn. Vai trò khác nhau nên đừng chỉ nhìn tỷ lệ dùng.
+Threadsの数字がないのはなぜですか？|Vì sao không có số liệu của Threads?
+2025年12月の総務省の調査の、公表された表に入っていないためです。日本の利用者の数も、公式の発表を見つけられませんでした。分かりしだい足します。|Vì bảng công bố của khảo sát tháng 12/2025 không có Threads, và chúng tôi chưa tìm thấy số người dùng chính thức tại Nhật. Khi có, chúng tôi sẽ bổ sung.
+毎年、数字は変わりますか？|Các con số này có thay đổi hằng năm không?
+変わります。この調査は毎年行われ、6月ごろに公表されます。新しい結果が出たら、このページも直します。|Có. Khảo sát này làm hằng năm và công bố khoảng tháng 6. Khi có kết quả mới, chúng tôi sẽ cập nhật trang này.
+出典（2027年1月1日に確認）|Nguồn (kiểm tra ngày 1 tháng 1 năm 2027)
+＞ SNSの媒体別ユーザー2027。年代、男女、使う時間で比べる|> Người dùng từng mạng xã hội ở Nhật 2027: theo tuổi, giới tính, thời gian dùng
+日本の会社が集客で出会うSNSと、そのまわりのサービスを32個選び、目的で8つに分けました。全部を使う必要はありません。「知ってもらう」「調べてもらう」「つながる」の3つの役割から、足りないものを1つか2つ選びます。|Chúng tôi chọn 32 mạng xã hội và dịch vụ liên quan mà công ty ở Nhật gặp khi tìm khách, chia thành 8 nhóm theo mục đích. Không cần dùng hết. Từ 3 vai trò "được biết đến", "được tìm kiếm", "giữ liên lạc", hãy chọn thêm 1–2 thứ còn thiếu.
+のせた数|Số dịch vụ
+32のサービス、8つのグループ|32 dịch vụ, 8 nhóm
+選んだ基準|Tiêu chí chọn
+日本の会社が集客や採用で使うもの|Được công ty ở Nhật dùng để tìm khách hoặc tuyển dụng
+種類が多くて、全体が分からない|Quá nhiều loại, không thấy được toàn cảnh
+8つの分け方だけを先に見る|Trước tiên chỉ xem 8 nhóm
+役割のちがう2つにしぼる|Thu hẹp còn 2 mạng có vai trò khác nhau
+海外の人に来てほしい|Muốn có khách nước ngoài
+国ごとの表から1つ選ぶ|Chọn 1 mạng từ bảng theo nước
+32のサービスの分け方|Cách chia nhóm 32 dịch vụ
+会社で使うときの役割|Vai trò khi công ty sử dụng
+海外のお客さまに届けるときの選び方|Cách chọn khi muốn tiếp cận khách nước ngoài
+目的で分けた、8つのグループ|8 nhóm theo mục đích
+8つのグループの、使い道と注意|Công dụng và lưu ý của 8 nhóm
+選ぶときは、役割のちがう2つにする|Khi chọn, lấy 2 mạng có vai trò khác nhau
+海外のお客さまは、国で使うものがちがう|Khách nước ngoài dùng mạng khác nhau tùy nước
+やめる基準を、始める前に決める|Định trước khi nào dừng rồi mới bắt đầu
+この地図の決まり|Quy tắc của bản đồ này
+名前が多くても、役割は8つに分けられる|Nhiều tên nhưng chỉ có 8 vai trò
+SNSカオスマップ 2027|BẢN ĐỒ MẠNG XÃ HỘI NHẬT 2027
+連絡する|Nhắn tin
+文章で話す|Viết chữ
+写真で見せる|Khoe ảnh
+動画を見る|Xem video
+ニコニコ動画|Niconico
+仕事でつながる|Công việc
+読む、聞く|Đọc, nghe
+はてなブログ|Hatena Blog
+口コミを見る|Xem đánh giá
+Googleマップ|Google Maps
+食べログ|Tabelog
+海外の人と話す|Khách quốc tế
+小紅書（RED）|Xiaohongshu (RED)
+自社にいらないグループを、先に4つ消す|Gạch bỏ trước 4 nhóm công ty không cần
+2027年1月1日に作成。赤い名前の数字は、総務省の令和7年度の調査の利用率。各社の名前は、それぞれの会社の商標です。|Lập ngày 1/1/2027. Số trên các tên màu đỏ là tỷ lệ dùng theo khảo sát năm tài chính 2025 của Bộ Nội vụ và Truyền thông Nhật. Các tên là nhãn hiệu của từng công ty.
+名前が赤いものは、総務省の調査で利用率が高かった上から5つです。数字は、13歳から79歳の利用率です。|Các tên màu đỏ là 5 mạng có tỷ lệ dùng cao nhất trong khảo sát của Bộ. Con số là tỷ lệ ở người từ 13 đến 79 tuổi.
+グループ|Nhóm
+見る人の目的|Mục đích của người xem
+会社での使い道|Công ty dùng để
+家族や友だちと話す|Nói chuyện với gia đình, bạn bè
+予約、お知らせ、また来てもらう|Đặt lịch, thông báo, mời khách quay lại
+送りすぎると、止められる|Gửi quá nhiều sẽ bị chặn
+今のできごとを知る|Biết chuyện đang xảy ra
+流れるのが早い。言葉のまちがいが広がりやすい|Trôi nhanh. Lỡ lời rất dễ lan rộng
+まねしたいものを探す|Tìm thứ muốn làm theo
+商品、店、使う場面|Sản phẩm, cửa hàng, lúc sử dụng
+写真をそろえる時間がいる|Cần thời gian chuẩn bị ảnh
+楽しむ、使い方を知る|Giải trí, học cách dùng
+使い方、つくる様子、人がら|Cách dùng, cách làm ra, con người
+最初の数秒で、見るかが決まる|Vài giây đầu quyết định người ta có xem
+仕事の情報、人との縁|Thông tin công việc, quan hệ
+会社の考え、採用、会社への提案|Quan điểm công ty, tuyển dụng, đề xuất cho doanh nghiệp
+会社の名前より、人の名前で読まれる|Người ta đọc bài của cá nhân hơn là của công ty
+くわしく知る|Tìm hiểu kỹ
+開発の話、社長の考え|Chuyện phát triển sản phẩm, suy nghĩ của giám đốc
+すぐに人は増えない。長く残る|Người đọc không tăng ngay, nhưng tồn tại lâu
+失敗しない店や商品を選ぶ|Chọn cửa hàng, sản phẩm không hối tiếc
+正しい情報、写真、口コミへの返事|Thông tin đúng, ảnh, trả lời đánh giá
+悪い口コミを消してもらうことはできない場合が多い|Đánh giá xấu thường không xóa được
+自分の国の言葉で調べる|Tra cứu bằng tiếng nước mình
+日本に来る前の人への案内|Hướng dẫn người sắp đến Nhật
+その国の言葉で返事をする人がいる|Cần người trả lời bằng ngôn ngữ đó
+使い道と注意は、このメディアの考えです。|Công dụng và lưu ý là ý kiến của trang này.
+3つの役割から、足りないものを足す|Bổ sung phần còn thiếu trong 3 vai trò
+お客さまが増える流れ|Dòng tăng khách hàng
+動画、写真、文章のSNS|Mạng video, ảnh, chữ
+口コミ、YouTube、記事|Đánh giá, YouTube, bài viết
+つながる|Giữ liên lạc
+今あるSNSが、どの役割かを書き出す|Ghi ra mỗi mạng hiện có đang giữ vai trò nào
+似た役割のSNSを2つ増やすと、手間だけが2倍になります。たとえば、Instagramで知ってもらい、Googleマップで調べてもらう。この組み合わせなら、1つの写真を両方で使えます。|Thêm 2 mạng cùng vai trò chỉ làm công việc gấp đôi. Ví dụ, được biết đến qua Instagram và được tìm kiếm trên Google Maps. Với cặp này, một tấm ảnh dùng được cho cả hai nơi.
+国と地域|Nước và vùng
+よく使われているもの|Được dùng nhiều
+最初に考えること|Điều cần nghĩ trước
+中国|Trung Quốc
+WeChat、Douyin、小紅書（RED）|WeChat, Douyin, Xiaohongshu (RED)
+日本のSNSとは別に、中国向けのアカウントがいる|Cần tài khoản riêng cho Trung Quốc, tách khỏi mạng dùng ở Nhật
+台湾|Đài Loan
+日本で使っているSNSに、繁体字の案内を足せる|Có thể thêm hướng dẫn chữ phồn thể vào mạng đang dùng ở Nhật
+香港|Hồng Kông
+WhatsAppで質問を受けられるようにする|Chuẩn bị nhận câu hỏi qua WhatsApp
+韓国|Hàn Quốc
+Instagramの投稿に、韓国語を足すところから|Bắt đầu bằng việc thêm tiếng Hàn vào bài Instagram
+ベトナム|Việt Nam
+採用の連絡にも、FacebookとZaloを使えるか考える|Cân nhắc dùng Facebook và Zalo cho cả liên lạc tuyển dụng
+よく使われているものは、2025年から2026年の調査のまとめです。最初に考えることは、このメディアの考えです。|Mạng được dùng nhiều lấy từ bản tổng hợp các khảo sát 2025–2026. Điều cần nghĩ trước là ý kiến của trang này.
+ベトナム（英語）|Việt Nam (tiếng Anh)
+3か月続けて、サイトに来た人が1人も増えない|Sau 3 tháng, không có thêm một người nào vào web
+返事が3日以上おくれることが、月に2回をこえる|Hơn 2 lần mỗi tháng, trả lời chậm quá 3 ngày
+担当の人が変わり、次の人が決まっていない|Người phụ trách thay đổi mà chưa có người tiếp nhận
+やめるときは、アカウントを消さずに、最後の投稿で「今はこちらで案内しています」と伝えます。この3つは、このメディアの目安です。|Khi dừng, đừng xóa tài khoản. Ở bài cuối, hãy ghi "Hiện chúng tôi cập nhật tại đây". 3 tiêu chí này là gợi ý của trang này.
+日本の会社が、集客や採用で使うことがあるサービスを選びました。全部をのせた一覧ではありません|Chúng tôi chọn dịch vụ mà công ty ở Nhật có thể dùng để tìm khách hoặc tuyển dụng. Đây không phải danh sách đầy đủ
+2つ以上のグループに入るものは、いちばん多い使われ方で、1か所だけに入れました|Dịch vụ thuộc 2 nhóm trở lên chỉ đặt ở một nơi, theo cách dùng phổ biến nhất
+お金をもらって、のせたり、大きくしたりしていません|Không nhận tiền để đưa vào hay làm nổi bật
+ロゴは、各社の決まりがあるため使わず、名前だけを書いています|Mỗi công ty có quy định về logo nên chúng tôi chỉ ghi tên
+表をコピー|Sao chép bảng
+今あるアカウントを全部書き出し、役割が重なるものを止めるところから始めます。残した2つを、社内の人が週に1時間で回せる形にします。 FDMは、会社の中に入り、やり方を一緒につくって引き渡す仕事です。くわしくは|Bắt đầu bằng việc liệt kê mọi tài khoản đang có và dừng những cái trùng vai trò. 2 cái còn lại được sắp xếp để nhân viên vận hành trong 1 giờ mỗi tuần. FDM vào trong công ty, cùng xây cách làm rồi bàn giao. Chi tiết xem_
+年代や男女のちがいは、|Khác biệt theo tuổi và giới tính, xem_
+SNSの媒体別ユーザー|Người dùng từng mạng xã hội
+で、くわしく比べています。|.
+似た役割のSNSを2つ増やす|Thêm 2 mạng cùng vai trò
+知ってもらう所と、調べてもらう所を1つずつ選ぶ|Chọn 1 nơi để được biết đến và 1 nơi để được tìm kiếm
+流行っているから始める|Bắt đầu vì đang thịnh hành
+自社のお客さまが使っているかを、先に聞く|Hỏi trước xem khách của mình có dùng không
+返事をしないまま置いておく|Để tin nhắn không trả lời
+返事ができないSNSは、ほかへの案内を書いて止める|Mạng không trả lời được thì ghi nơi liên hệ khác rồi dừng
+8つの分け方のうち、自社にいらないものを4つ消す。|Trong 8 nhóm, gạch bỏ 4 nhóm công ty không cần.
+使うSNSと、使わないSNSと、その理由を書いた表。|Bảng ghi mạng dùng, mạng không dùng và lý do.
+新しいSNSは、早く始めた方がいいですか？|Có nên bắt đầu sớm trên mạng mới không?
+会社の名前だけ先に登録しておき、投稿は、お客さまが使い始めてからでも間に合います。今のSNSが週に1回も更新できていないなら、増やしません。|Hãy đăng ký tên công ty trước, còn đăng bài thì đợi khách bắt đầu dùng vẫn kịp. Nếu mạng hiện có chưa cập nhật nổi 1 lần mỗi tuần thì đừng thêm.
+この地図に、自社のサービスをのせられますか？|Có thể đưa dịch vụ của chúng tôi vào bản đồ này không?
+のせる、のせないは、編集の判断で決めています。お金をもらってのせることはしていません。まちがいや、終わったサービスがあれば、問い合わせのページから教えてください。|Việc đưa vào hay không do ban biên tập quyết định, không nhận tiền. Nếu thấy sai sót hoặc dịch vụ đã ngừng, hãy báo cho chúng tôi qua trang liên hệ.
+全部のSNSに、同じ内容を出してもいいですか？|Đăng cùng nội dung lên mọi mạng có được không?
+最初はそれでかまいません。ただし、見られ方がちがうので、反応のよかった1つに合わせて、少しずつ変えます。|Lúc đầu thì được. Nhưng mỗi mạng được xem theo cách khác nhau, nên hãy dựa vào mạng có phản hồi tốt nhất mà chỉnh dần.
+＞ SNSカオスマップ2027。32のサービスを8つに分ける|> Bản đồ mạng xã hội Nhật 2027: 32 dịch vụ, 8 nhóm
+インフルエンサーは、フォロワーの数で、ナノ（1,000人から）、マイクロ（1万人から）、ミドル（10万人から）、マクロ（50万人から）、メガ（100万人から）の5つに分けるのが分かりやすい形です。ただし、決まった定義はなく、会社によって線がちがいます。頼むときは、呼び名ではなく人数で話します。|Cách dễ hiểu là chia influencer theo số người theo dõi thành 5 nhóm: nano (từ 1.000), micro (từ 10.000), mid (từ 100.000), macro (từ 500.000) và mega (từ 1 triệu). Nhưng không có định nghĩa cố định, mỗi công ty chia một kiểu. Khi thuê, hãy nói bằng con số chứ không bằng tên gọi.
+比べた会社|Công ty đã so sánh
+日本語の記事5社、英語の記事1社|5 bài tiếng Nhật, 1 bài tiếng Anh
+フォロワーの数で5つ|5 nhóm theo người theo dõi
+見積もりの「マイクロ」が、何人か分からない|Báo giá ghi "micro" mà không biết là bao nhiêu người
+呼び名ではなく、フォロワーの数で聞き直す|Hỏi lại bằng số người theo dõi, không bằng tên gọi
+有名な人に頼めば売れると思っている|Bạn nghĩ cứ thuê người nổi tiếng là bán được
+反応の割合と、1人あたりの費用を比べる|So sánh tỷ lệ tương tác và chi phí mỗi người
+小さい店で、予算が少ない|Cửa hàng nhỏ, ngân sách ít
+近くに住む、1,000人から1万人の人を探す|Tìm người ở gần có 1.000 đến 10.000 người theo dõi
+5つの呼び名と、フォロワーの数|5 tên gọi và số người theo dõi
+会社によって線がちがう理由|Vì sao mỗi công ty chia khác nhau
+目的に合う大きさの選び方|Cách chọn quy mô hợp mục đích
+フォロワーの数で分ける、5つの呼び名|5 tên gọi theo số người theo dõi
+同じ「マイクロ」でも、会社で人数がちがう|Cùng là "micro" nhưng mỗi công ty một con số
+小さい人ほど、反応の割合は高い|Càng nhỏ, tỷ lệ tương tác càng cao
+合計10万人でも、反応の数は2倍以上ちがう|Cùng tổng 100.000 người theo dõi, số tương tác chênh hơn 2 lần
+費用の目安は、人数で大きく変わる|Chi phí thay đổi nhiều theo số người theo dõi
+人数のほかに、立場でも分ける|Ngoài số người, chia cả theo vị trí
+目的から、大きさを選ぶ|Chọn quy mô từ mục đích
+人数が少なくても、PRの表示はいる|Ít người theo dõi vẫn phải ghi nhãn PR
+頼む前に、4つの数字を比べる|So sánh 4 con số trước khi thuê
+けたが1つ上がるごとに、役割が変わる|Mỗi bậc lớn hơn là một vai trò khác
+1,000人から|Từ 1.000
+近所の人に来てもらう|Kéo người gần đó đến
+ナノ|Nano
+1万人から|Từ 10.000
+趣味の仲間に広める|Lan trong nhóm cùng sở thích
+マイクロ|Micro
+10万人から|Từ 100.000
+分野の中で広める|Lan trong một lĩnh vực
+ミドル|Mid
+50万人から|Từ 500.000
+短い間に広める|Lan rộng trong thời gian ngắn
+マクロ|Macro
+100万人から|Từ 1 triệu
+全国に知ってもらう|Cả nước biết đến
+メガ|Mega
+頼みたい人のフォロワーの数を、先に書く|Ghi trước số người theo dõi bạn muốn
+フォロワーの数|Số người theo dõi
+見ている人との関係|Quan hệ với người xem
+合う目的|Hợp với mục đích
+1,000人から1万人|1.000 đến 10.000
+友だちや近所の人に近い|Gần như bạn bè, hàng xóm
+店の近くの人に、来てもらう|Kéo người gần cửa hàng đến
+1万人から10万人|10.000 đến 100.000
+同じ趣味の仲間|Cùng sở thích
+決まった趣味や悩みの人に、試してもらう|Để người có sở thích hoặc vấn đề nhất định dùng thử
+10万人から50万人|100.000 đến 500.000
+その分野でよく知られた人|Nổi tiếng trong lĩnh vực đó
+商品の名前を、分野の中で広める|Lan tên sản phẩm trong lĩnh vực
+50万人から100万人|500.000 đến 1 triệu
+分野の外の人も知っている|Người ngoài lĩnh vực cũng biết
+新しい商品を、短い間に広める|Lan sản phẩm mới trong thời gian ngắn
+芸能人や、とても有名な人|Nghệ sĩ hoặc người rất nổi tiếng
+全国に名前を知ってもらう|Cả nước biết tên
+この分け方は、国内外の6社の分け方を比べて、このメディアで使うと決めたものです。「ミクロ」と書かれることもありますが、マイクロと同じ意味です。|Chúng tôi so sánh cách chia của 6 công ty trong và ngoài Nhật rồi chọn cách này cho trang. Trong tiếng Nhật, "micro" có khi viết là "mikuro" thay vì "maikuro", nghĩa như nhau.
+「5万人の人」の呼び名は、会社で変わる|Người có 50.000 người theo dõi: mỗi công ty gọi một kiểu
+1万人|10.000
+10万人|100.000
+100万人|1 triệu
+このメディア|Trang này
+<em>ナノ</em>|<em>Nano</em>
+<em>マイクロ</em>|<em>Micro</em>
+<em>ミドル</em>|<em>Mid</em>
+<em>マクロ</em>|<em>Macro</em>
+<em>メガ</em>|<em>Mega</em>
+メディアレーダー|Media Radar
+<em>ミドル・マクロ</em>|<em>Mid / Macro</em>
+<em>メガ・トップ</em>|<em>Mega / Top</em>
+モカ|Moka
+<em>トップ</em>|<em>Top</em>
+インフルエンサーマーケティングカンパニー|Influencer Marketing Company
+見積もりは、呼び名ではなく人数で頼む|Xin báo giá theo số người, không theo tên gọi
+横の幅は、人数が10倍になるごとに同じ長さ。MarkeZineのナノは「数千人から」なので、3,000人から描いた。Shopifyのナノは500人から。2027年1月1日に各社の記事で確認。|Mỗi lần gấp 10 có chiều rộng bằng nhau. MarkeZine ghi nano "từ vài nghìn" nên vẽ từ 3.000. Nano của Shopify từ 500. Kiểm tra trên bài của từng công ty ngày 1/1/2027.
+6社のうち4社は、マイクロを1万人から10万人としています。一方で、3,000人から3万人とする会社もあります。フォロワーが5万人の人は、ある会社ではマイクロ、別の会社ではミドルです。|4 trên 6 công ty đặt micro từ 10.000 đến 100.000. Có công ty lại đặt từ 3.000 đến 30.000. Người có 50.000 người theo dõi là micro ở công ty này nhưng là mid ở công ty khác.
+10万人をこえた人の呼び名は、もっと分かれます。ミドル、マクロ、トップの3つがありました。見積もりを比べるときは、「マイクロを5人」ではなく、「3万人から5万人の人を5人」と書いてもらいます。|Trên 100.000, tên gọi còn khác nhau hơn: có mid, macro và top. Khi so sánh báo giá, hãy yêu cầu ghi "5 người có 30.000 đến 50.000 người theo dõi", không ghi "5 micro".
+インフルエンサーの種類（MarkeZine）|Các loại influencer (MarkeZine, tiếng Nhật)
+マイクロインフルエンサーとは（メディアレーダー）|Micro-influencer là gì (Media Radar, tiếng Nhật)
+インフルエンサーマーケティングの統計（Shopify）|Thống kê influencer marketing (Shopify, tiếng Nhật)
+フォロワー別の費用相場（モカ）|Chi phí theo số người theo dõi (Moka, tiếng Nhật)
+マイクロインフルエンサーの定義（インフルエンサーマーケティングカンパニー）|Định nghĩa micro-influencer (Influencer Marketing Company, tiếng Nhật)
+Mega Influencers Explained（Influencer Marketing Hub、英語）|Mega Influencers Explained (Influencer Marketing Hub, tiếng Anh)
+反応の割合は、ナノがメガの約3倍|Tỷ lệ tương tác của nano gấp khoảng 3 lần mega
+人数と一緒に、反応の割合も聞く|Hỏi cả tỷ lệ tương tác, không chỉ số người theo dõi
+Instagramの平均。Influencer Marketing Hubの記事から作成。ミドルの分け方はない。|Trung bình trên Instagram. Lập từ bài của Influencer Marketing Hub, không có nhóm mid.
+Instagramの平均では、ナノの反応の割合は5.60％、メガは1.97％でした。反応の割合とは、いいねやコメントの数を、フォロワーの数で割ったものです。|Trung bình trên Instagram, tỷ lệ tương tác của nano là 5,60%, mega là 1,97%. Tỷ lệ tương tác là số lượt thích và bình luận chia cho số người theo dõi.
+別の会社の2023年の調査でも、5,000人より少ない人は2.53％、メガは0.92％でした。数字の大きさは、調べ方でちがいます。小さい人ほど高い、という向きは同じです。|Trong khảo sát 2023 của một công ty khác, nhóm dưới 5.000 là 2,53%, mega là 0,92%. Con số khác nhau tùy cách khảo sát, nhưng xu hướng giống nhau: càng nhỏ càng cao.
+同じ10万人なら、小さい人に分けた方が反応は多い|Cùng 100.000 người theo dõi, chia cho người nhỏ được nhiều tương tác hơn
+ナノに頼む|Thuê nano
+5,000人の人|Mỗi người 5.000
+マクロに頼む|Thuê macro
+10万人の人|Người có 100.000
+頼む人数|Số người thuê
+20人|20 người
+1人|1 người
+反応の割合|Tỷ lệ tương tác
+反応の合計|Tổng tương tác
+約5,600件|Khoảng 5.600
+約2,050件|Khoảng 2.050
+連絡と確かめ|Liên lạc, kiểm tra
+20回|20 lần
+1回|1 lần
+社内で連絡できる人数を、先に決める|Định trước nội bộ liên lạc được bao nhiêu người
+反応の割合は上の図と同じ。呼び名は、もとの会社の分け方（マクロは10万人から）。計算の例で、結果を約束するものではない。|Tỷ lệ như biểu đồ trên. Tên gọi theo nguồn gốc (macro từ 100.000). Đây là ví dụ tính, không hứa hẹn kết quả.
+フォロワーの合計を10万人にそろえて計算しました。5,000人の人に20人頼むと、反応は約5,600件です。10万人の人に1人だけ頼むと、約2,050件です。|Chúng tôi tính với tổng 100.000 người theo dõi. Thuê 20 người có 5.000 thì được khoảng 5.600 tương tác. Chỉ thuê 1 người có 100.000 thì khoảng 2.050.
+その代わり、20人に頼むと、連絡、商品の発送、投稿の確かめも20人分になります。社内の時間も、費用として数えます。|Đổi lại, thuê 20 người thì liên lạc, gửi sản phẩm, kiểm tra bài cũng gấp 20. Hãy tính cả thời gian nội bộ vào chi phí.
+Instagramの投稿1本|1 bài Instagram
+TikTokの動画1本|1 video TikTok
+1,000人から5,000人|1.000 đến 5.000
+5,000円から1万5,000円|5.000 đến 15.000 yên
+5,000円から2万円|5.000 đến 20.000 yên
+5,000人から1万人|5.000 đến 10.000
+1万5,000円から3万円|15.000 đến 30.000 yên
+2万円から5万円|20.000 đến 50.000 yên
+1万人から5万人|10.000 đến 50.000
+3万円から10万円|30.000 đến 100.000 yên
+5万円から15万円|50.000 đến 150.000 yên
+5万人から10万人|50.000 đến 100.000
+10万円から30万円|100.000 đến 300.000 yên
+15万円から40万円|150.000 đến 400.000 yên
+30万円から80万円|300.000 đến 800.000 yên
+40万円から120万円|400.000 đến 1,2 triệu yên
+80万円から200万円|800.000 đến 2 triệu yên
+120万円から300万円|1,2 đến 3 triệu yên
+200万円から|Từ 2 triệu yên
+300万円から|Từ 3 triệu yên
+PRの仕事をする会社1社が、2026年11月に更新した目安です。内容、写真をあとで使う権利、間に入る会社の費用で変わります。頼む前に、2社以上で見積もりを取ります。|Đây là mức tham khảo của một công ty PR Nhật, cập nhật tháng 11/2026. Giá thay đổi theo nội dung, quyền dùng lại ảnh và phí công ty trung gian. Hãy xin báo giá từ ít nhất 2 công ty trước khi thuê.
+立場|Vị trí
+どんな人か|Là ai
+頼むと伝わること|Truyền tải được gì
+有名人|Người nổi tiếng
+テレビや音楽で知られた人|Được biết qua TV, âm nhạc
+名前と、明るい印象|Tên tuổi và ấn tượng tươi sáng
+医師、料理人、先生など|Bác sĩ, đầu bếp, giáo viên...
+選び方と、理由|Cách chọn và lý do
+クリエイター|Creator
+動画や写真をつくるのがうまい人|Giỏi làm video, ảnh
+使う場面と、楽しさ|Lúc sử dụng và sự thú vị
+社員、店員|Nhân viên, người bán hàng
+自社で働く人|Người làm ở công ty bạn
+商品のくわしい話と、人がら|Chi tiết sản phẩm và con người
+ふつうのお客さま|Khách hàng bình thường
+KOCとも呼ばれる。自分で買って、感想を書く人|Còn gọi là KOC. Tự mua rồi viết cảm nhận
+買う人と同じ目線の感想|Cảm nhận cùng góc nhìn người mua
+アンバサダー|Đại sứ thương hiệu
+長く続けて紹介してくれる人|Giới thiệu lâu dài
+好きで使い続けている様子|Dùng lâu vì thật sự thích
+専門家に、薬、化粧品、健康食品の効き目を話してもらうときは、広告の法律で言えないことがあります。投稿の前に、専門の人に確かめます。|Khi nhờ chuyên gia nói về công dụng của thuốc, mỹ phẩm, thực phẩm chức năng, luật quảng cáo Nhật có những điều không được nói. Hãy hỏi người có chuyên môn trước khi đăng.
+目的が決まると、頼む大きさも決まる|Định được mục đích là định được quy mô
+いちばんしてほしいことは、どれですか|Bạn muốn điều gì nhất?
+店に来てほしい|Đến cửa hàng
+ナノを、近い地域で5人から|Nano, từ 5 người ở gần
+商品を試してほしい|Dùng thử sản phẩm
+マイクロを、同じ趣味で3人から|Micro, từ 3 người cùng sở thích
+名前を知ってほしい|Biết tên chúng tôi
+ミドルより大きい人を1人|1 người từ mid trở lên
+依頼文のいちばん上に、目的を1つ書く|Ghi 1 mục đích ở đầu bản yêu cầu
+「たくさんの人に見てもらう」と「来てもらう」は、別の目的です。先に目的を1つ決めると、頼む人の大きさが決まります。|"Nhiều người xem" và "có người đến" là hai mục đích khác nhau. Chọn một mục đích trước thì sẽ biết cần người cỡ nào.
+広告だと分かる表示がいるかは、フォロワーの数では決まりません。会社が投稿の内容に関わったかどうかで決まります。1,000人の人でも、お金を払って頼んだら、「PR」や「広告」と書いてもらいます。|Có cần ghi là quảng cáo hay không không phụ thuộc số người theo dõi, mà phụ thuộc công ty có tham gia vào nội dung hay không. Dù chỉ 1.000 người theo dõi, nếu đã trả tiền thì hãy nhờ họ ghi "PR" hoặc "広告" (quảng cáo).
+書く場所のくわしい例は、|Ví dụ về vị trí ghi, xem_
+反応の平均を出す|Tính tương tác trung bình
+最近の10本の、いいねとコメントを足して、10で割ります。|Cộng lượt thích và bình luận của 10 bài gần nhất rồi chia cho 10.
+反応の割合を出す|Tính tỷ lệ tương tác
+反応の平均を、フォロワーの数で割ります。|Lấy tương tác trung bình chia cho số người theo dõi.
+見ている人を確かめる|Kiểm tra người xem
+本人の画面で、地域と年代を見せてもらいます。|Nhờ họ cho xem khu vực và độ tuổi trên màn hình của họ.
+反応1件の費用を出す|Tính chi phí mỗi tương tác
+投稿の費用を、反応の平均で割ります。3人を並べると、高い安いが分かります。|Lấy chi phí chia cho tương tác trung bình. Đặt 3 người cạnh nhau là thấy đắt hay rẻ.
+比べる表をコピー|Sao chép bảng so sánh
+候補を10人書き出し、4つの数字を一緒に計算します。選ぶ条件を表に残し、次からは社内の人だけで選べるようにします。 FDMは、会社の中に入り、やり方を一緒につくって引き渡す仕事です。くわしくは|Ghi ra 10 ứng viên và cùng tính 4 con số. Lưu tiêu chí chọn vào bảng để lần sau nhân viên tự chọn được. FDM vào trong công ty, cùng xây cách làm rồi bàn giao. Chi tiết xem_
+「マイクロを5人」と頼む|Yêu cầu "5 micro"
+「3万人から5万人の人を5人」と書く|Ghi "5 người có 30.000 đến 50.000 người theo dõi"
+フォロワーの多い順に頼む|Thuê theo thứ tự nhiều người theo dõi
+反応1件あたりの費用で並べる|Xếp theo chi phí mỗi tương tác
+少ない人だから、PRと書かない|Không ghi PR vì người đó ít người theo dõi
+人数に関係なく、頼んだら必ず書いてもらう|Đã thuê thì luôn nhờ họ ghi, dù lớn hay nhỏ
+頼みたい人を3人選び、フォロワーの数と、最近の10本の反応の数を書く。|Chọn 3 người muốn thuê, ghi số người theo dõi và tương tác của 10 bài gần nhất.
+呼び名ではなく、人数と反応の割合で書いた、候補の表。|Bảng ứng viên ghi bằng số người theo dõi và tỷ lệ tương tác, không bằng tên gọi.
+マイクロとミクロは、ちがうものですか？|Trong tiếng Nhật, "maikuro" và "mikuro" có khác nhau không?
+同じものです。英語の micro を、マイクロと読むか、ミクロと読むかのちがいです。日本の広告の仕事では、マイクロと書くのがふつうです。|Giống nhau. Đó là hai cách đọc từ "micro" trong tiếng Anh. Trong ngành quảng cáo Nhật, người ta thường viết "maikuro" (マイクロ).
+ナノの人にも、お金を払いますか？|Có trả tiền cho nano không?
+払う場合と、商品や食事を渡す場合があります。どちらでも、内容を決めて頼んだときは、広告だと分かる表示を入れてもらいます。|Có khi trả tiền, có khi tặng sản phẩm hoặc bữa ăn. Dù cách nào, nếu đã định nội dung và nhờ đăng thì hãy nhờ họ ghi rõ đó là quảng cáo.
+フォロワーを買っている人は、見分けられますか？|Có nhận ra người mua người theo dõi không?
+完全には見分けられません。フォロワーの数に比べて反応がとても少ない人、コメントが絵文字だけの人は、本人の画面で、見ている人の地域と年代を見せてもらいます。|Không thể nhận ra hoàn toàn. Nếu tương tác quá ít so với số người theo dõi, hoặc bình luận chỉ có biểu tượng cảm xúc, hãy nhờ họ cho xem khu vực và độ tuổi người xem trên màn hình của họ.
+＞ インフルエンサーの定義。ナノ、マイクロ、ミドル、マクロ、メガのちがい|> Định nghĩa influencer: nano, micro, mid, macro, mega khác nhau thế nào

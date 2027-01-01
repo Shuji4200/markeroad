@@ -306,6 +306,9 @@ Z={k[2:]:v for k,v in list(globals().items()) if k.startswith('s_')}
 # 記事: 場面 | 言葉 | 背景(形 色 色) | P主色 S画面や副色 D机 L袖 M | 肌 | 絵 | そのほか
 SC={}
 D_='''
+sns-users|dash|WHO IS WHERE?|dots s y|r b o n r|2||
+sns-map|panels|SNS MAP||b r o n r|0|chat heart play|q=ysp
+influencer-tiers|phone|NANO TO MEGA|dots p c|r y o b r|3|star heart mega|u=feed
 marketing-toha|note|MARKETING||r b o n r|2|find bulb bar mega|x=RESEARCH,IDEA,NUMBERS,PR
 digital-marketing|laptop|DIGITAL|rays s y|r b o n r|0|find mail heart bar play cart|
 online-marketing|card|ONLINE||r b o n r|0|globe mail heart|q=brgy

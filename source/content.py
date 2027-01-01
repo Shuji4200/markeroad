@@ -172,3 +172,5 @@ for k in K_.ORDER: X[k]['dt']=K_.DT
 import content_hiring as H_
 X.update(H_.X);NEWT.update(H_.NEWT);NEWB.update(H_.NEWB);NEWTT=NEWTT+H_.NEWTT;ORDER=ORDER+H_.ORDER
 for k in H_.ORDER: X[k]['dt']=H_.DT
+import content_data as DA_
+X.update(DA_.X);NEWT.update(DA_.NEWT);NEWB.update(DA_.NEWB);NEWTT=NEWTT+DA_.NEWTT;ORDER=ORDER[:2]+DA_.ORDER+ORDER[2:]
