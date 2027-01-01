@@ -6903,3 +6903,9 @@ KOCとも呼ばれる。自分で買って、感想を書く人|Còn gọi là K
 どこから見ますか|Bạn muốn bắt đầu từ đâu?
 扱う分野|Lĩnh vực
 対応言語|Ngôn ngữ
+FDMの求人|Việc làm FDM
+用語集|Thuật ngữ
+AIのルール|Quy tắc dùng AI
+成功事例|Câu chuyện thành công
+株式会社MICHINARIの道筋事業部が運営しています。|Trang này do bộ phận Michisuji của MICHINARI Inc. vận hành.
+AI検索対策|Tối ưu tìm kiếm AI

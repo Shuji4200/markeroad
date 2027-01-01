@@ -6817,3 +6817,9 @@ KOCとも呼ばれる。自分で買って、感想を書く人|Also called KOC.
 どこから見ますか|Where would you like to start?
 扱う分野|Topics
 対応言語|Languages
+FDMの求人|FDM jobs
+用語集|Glossary
+AIのルール|AI rules
+成功事例|Case studies
+株式会社MICHINARIの道筋事業部が運営しています。|This site is run by the Michisuji division of MICHINARI Inc.
+AI検索対策|AI search optimization
