@@ -6823,3 +6823,580 @@ AIのルール|AI rules
 成功事例|Case studies
 株式会社MICHINARIの道筋事業部が運営しています。|This site is run by the Michisuji division of MICHINARI Inc.
 AI検索対策|AI search optimization
+日本の展示会2027。業種別の会期と、出展の費用|Japan trade shows 2027: dates by industry and what a booth costs
+海外の会社の準備と、当日の動き方つき|With a preparation plan for overseas companies and what to do on the day
+日本のBtoB営業の進め方。最初の連絡から契約までの6つの段|B2B sales in Japan: six stages from first contact to contract
+稟議で見られることと、渡す資料の一覧つき|With what "ringi" approvers look at and the documents to hand over
+日本のデジタルマーケティング。よく使われる媒体と、最初の90日|Digital marketing in Japan: the channels people use and your first 90 days
+検索、SNS、広告の数字と、海外の会社が直す所の表つき|With figures on search, social and ads, and a table of what overseas companies should fix
+日本のネット通販の比較2027。Amazon、楽天、Yahoo!、Shopifyの費用と条件|Selling online in Japan 2027: Amazon, Rakuten, Yahoo! and Shopify costs and terms compared
+海外の会社が出せるかの条件と、ECの地図つき|With entry terms for overseas companies and an e-commerce map
+日本で始める90日の計画|A 90-day plan for starting in Japan
+【売りたい相手】⏎・業種、年代、地域：⏎・困っていること：⏎・日本語で検索しそうな言葉（3つ）：⏎⏎【使う場所】⏎・検索（1つ）：⏎・SNS（1つ）：⏎・行き先のページ：⏎⏎【1日目から30日目】⏎・日本語のページを直す人：⏎・読んでもらう日本の人：⏎⏎【31日目から60日目】⏎・1日の広告の予算：　　　円⏎・見る数字（問い合わせの数など）：⏎⏎【61日目から90日目】⏎・続ける、直す、やめるを決める日：⏎・決める基準：|[Who you want to sell to]⏎- Industry, age group, region:⏎- What troubles them:⏎- Words they would search in Japanese (3):⏎⏎[Where you will be]⏎- Search (1):⏎- Social media (1):⏎- The page they land on:⏎⏎[Day 1 to 30]⏎- Who fixes the Japanese page:⏎- Who in Japan will read it for you:⏎⏎[Day 31 to 60]⏎- Ad budget per day: ¥⏎- Number to watch (enquiries, etc.):⏎⏎[Day 61 to 90]⏎- The day you decide to continue, fix or stop:⏎- What you will decide by:
+社内の承認で使ってもらう1枚|The one-page sheet for internal approval
+件名：〇〇の導入について⏎⏎【1. 困っていること】⏎・⏎⏎【2. 入れるもの】⏎・商品の名前：⏎・できること（3つまで）：⏎⏎【3. お金】⏎・最初の費用：　　　円（税別）⏎・毎月の費用：　　　円（税別）⏎・契約の期間と、やめるときの条件：⏎⏎【4. ほかと比べた結果】⏎・比べた商品：⏎・選んだ理由：⏎⏎【5. 心配なことと、答え】⏎・会社の信用（設立の年、社員の数、取引先）：⏎・日本語での連絡の方法と、返事までの時間：⏎・情報の守り方：⏎⏎【6. 始める日と、担当】⏎・始める日：⏎・売る側の担当：|Subject: Proposal to introduce [product]⏎⏎[1. The problem]⏎-⏎⏎[2. What we would introduce]⏎- Product name:⏎- What it does (up to 3):⏎⏎[3. Money]⏎- Initial cost: ¥          (excl. tax)⏎- Monthly cost: ¥          (excl. tax)⏎- Contract period and terms for leaving:⏎⏎[4. Compared with others]⏎- Products compared:⏎- Why this one:⏎⏎[5. Worries and answers]⏎- Can we trust the company (year founded, staff, clients):⏎- How to reach them in Japanese, and how fast they reply:⏎- How data is protected:⏎⏎[6. Start date and contacts]⏎- Start date:⏎- Contact on the seller's side:
+4つの場所を比べる計算の表|A worksheet to compare the four places
+【商品】⏎・名前：⏎・売る値段（税別）：　　　円⏎・仕入れと輸入の費用：　　　円⏎・日本の中の送料：　　　円⏎⏎【1か月に売る数】　　　個⏎⏎【場所ごとの費用】⏎・毎月の固定の費用：　　　円⏎・売れた分の手数料：　　　％⏎・決済の手数料：　　　％⏎・広告の費用：　　　円⏎⏎【残るお金】⏎・（売る値段 − 仕入れ − 送料 − 手数料）× 売る数 − 固定の費用 − 広告：　　　円⏎⏎【決めたこと】⏎・最初に出す場所：⏎・理由：⏎・次を考える条件：|[Product]⏎- Name:⏎- Selling price (excl. tax): ¥⏎- Purchase and import cost: ¥⏎- Shipping within Japan: ¥⏎⏎[Units sold per month]⏎⏎[Cost of each place]⏎- Fixed cost per month: ¥⏎- Fee on sales:          %⏎- Payment fee:          %⏎- Ad cost: ¥⏎⏎[Money left]⏎- (Price − purchase − shipping − fees) × units − fixed cost − ads: ¥⏎⏎[Decision]⏎- Where to sell first:⏎- Why:⏎- When to think about the next place:
+展示会の準備と、会った会社の表|Trade show preparation and a table of the companies you met
+【展示会】⏎・名前と会期：⏎・目標（次に会う約束の数）：　　　社⏎⏎【持っていくもの】⏎・日本語の1枚の資料：⏎・日本語の名刺：⏎・値段の表（日本円）：⏎・見本：⏎⏎【会った会社】⏎・会社の名前と担当：⏎・困っていること：⏎・次にすること：⏎・連絡する日：⏎・A（すぐ会う）、B（資料を送る）、C（お礼だけ）：|[Trade show]⏎- Name and dates:⏎- Goal (companies with a next meeting booked):⏎⏎[What to bring]⏎- One-page document in Japanese:⏎- Business cards in Japanese:⏎- Price list (in yen):⏎- Samples:⏎⏎[Company you met]⏎- Company and contact:⏎- Their problem:⏎- Next step:⏎- Date to contact them:⏎- A (meet soon), B (send documents), C (thanks only):
+Amazonの販売手数料と、倉庫の料金が一部変わる|Amazon changes some selling fees and warehouse charges
+売っている商品の、新しい料率を管理画面で見る|Check the new rates for your products in Seller Central
+楽天市場の毎月の出店料が上がる|Rakuten Ichiba raises its monthly shop fee
+月の売上から、続けるプランを計算し直す|Recalculate which plan to keep, based on monthly sales
+デジタルマーケティング|Digital marketing
+BtoB営業|B2B sales
+ネット通販|Selling online
+日本で最初に使うのは、検索1つとSNS1つで十分です。検索はGoogleが約67％ですが、Bingも約25％あります。SNSではLINEが92.9％、YouTubeが81.5％の人に使われています。大切なのは媒体の数より、会社の信用と値段が分かる日本語のページです。|To begin in Japan, one search engine and one social network are enough. Google has about 67% of search, but Bing has about 25% too. On social media, 92.9% of people use LINE and 81.5% use YouTube. What matters more than the number of channels is a Japanese page that shows who you are and what you charge.
+＞ 日本のデジタルマーケティング。よく使われる媒体と、最初の90日|> Digital marketing in Japan: the channels people use and your first 90 days
+2027.01.02 更新|Updated 2027.01.02
+検索の割合|Search share
+Google 67.05％、Bing 24.98％（2026年12月）|Google 67.05%, Bing 24.98% (December 2026)
+最初に使う数|How many to start with
+検索1つ、SNS1つ|One search engine, one social network
+試す期間|Trial period
+90日|90 days
+英語のサイトしかない|We only have a site in English
+日本語のページを1枚だけつくる|Make just one page in Japanese
+どの媒体に出すか迷っている|We can't decide which channel to use
+検索を1つ、SNSを1つにしぼる|Narrow it to one search engine and one social network
+広告は出したが、問い合わせがない|We ran ads but got no enquiries
+会社の説明と、値段の書き方を直す|Fix how you describe the company and show prices
+日本で人が見ている媒体と、その割合|The channels people in Japan see, and their share
+自分の国のやり方を、変える所と変えない所|What to change from your home approach, and what to keep
+最初の90日の進め方|How to run the first 90 days
+日本の広告は、半分以上がインターネット|More than half of Japan's ad spend is on the internet
+検索は、GoogleだけでなくBingも見る|For search, look at Bing as well as Google
+SNSは、役割で選ぶ|Choose social networks by role
+自分の国のページを訳しただけでは、足りない所|Where a translated page from home falls short
+90日で、続けるかを決める|Decide whether to continue after 90 days
+広告の前に、日本の決まりを1つずつ見る|Before running ads, check Japan's rules one by one
+2025年、日本の広告費のうち50.2％がインターネットでした。このうち、媒体に払われた広告費は3兆3,093億円です。検索に出る広告が38.7％、動画の広告が1兆275億円、SNSなどの広告が1兆3,067億円でした。SNSと動画は重なる部分があります。|In 2025, 50.2% of ad spend in Japan went to the internet. Of this, ¥3.3093 trillion was paid to media. Search ads made up 38.7%, video ads were worth ¥1.0275 trillion and social ads ¥1.3067 trillion. Social and video partly overlap.
+2025年のインターネット広告媒体費（Web担当者Forum）|Japan internet ad media spend 2025 (Web担当者Forum, in Japanese)
+Bingが、4回に1回使われている|One search in four is on Bing
+自社の名前を、GoogleとBingの両方で検索する|Search your own company name on both Google and Bing
+日本の検索エンジンの割合。2026年12月、StatCounterの数字から作成。|Search engine share in Japan, December 2026. Made from StatCounter figures.
+2026年12月の割合は、Googleが67.05％、Bingが24.98％、Yahoo!が6.33％でした。会社のパソコンで調べる人に売るなら、Bingでも自社が出るかを確かめます。|In December 2026 Google had 67.05%, Bing 24.98% and Yahoo! 6.33%. If you sell to people who search on a work computer, check that you also appear on Bing.
+この数字は、StatCounterが見ているサイトへの訪問から計算したものです。調べ方がちがうと、割合も変わります。|These figures are calculated from visits to sites that StatCounter tracks. A different method gives a different share.
+日本の検索エンジンの割合（StatCounter、英語）|Search engine market share in Japan (StatCounter)
+検索、SNS、連絡の3つで1本の道になる|Search, social and contact make one road
+日本のお客さま|Customers in Japan
+探してもらう|Get found
+今ある媒体を、3つの役割に分ける|Sort the channels you have into three roles
+使う人の割合|Share of people who use it
+日本での使われ方|How it is used in Japan
+海外の会社の始め方|How overseas companies can start
+家族、友だち、店との連絡|Talking with family, friends and shops
+はじめての人には届きにくい。買った人とつながるときに使う|Hard to reach new people with. Use it to keep in touch with buyers
+使い方や比べ方を見る|Watching how to use and compare things
+今ある動画に、日本語の字幕と題名を付ける|Add Japanese subtitles and titles to the videos you have
+商品や店を探す|Looking for products and shops
+日本で使う場面の写真を足す|Add photos of the product being used in Japan
+今の話題を知る、感想を書く|Following what is being talked about, writing opinions
+自社の名前を検索して、何を言われているかを読む|Search your own name and read what people say
+短い動画を楽しむ|Enjoying short videos
+日本語の文字を入れた短い動画を、5本試す|Try five short videos with Japanese text on screen
+仕事の知り合いとつながる|Connecting with business contacts
+会社向けの案内や、セミナーの告知に使う|Use it to reach companies and announce seminars
+割合は総務省の調査、始め方はこのメディアの考えです。年代ごとの割合は|Shares are from a survey by the Ministry of Internal Affairs and Communications; how to start is our own view. For shares by age, see 
+訳す前に、信用と値段の書き方を変える|Before translating, change how you show trust and price
+訳しただけ|Only translated
+日本の人に合わせる|Made for people in Japan
+歴史と考え方|History and vision
+住所、代表、取引先の表|A table: address, head, clients
+値段|Price
+問い合わせてください|Please contact us
+日本円の幅を書く|A range in yen
+連絡|Contact
+英語のフォーム|A form in English
+日本語と、返事の時間|Japanese, with reply time
+自社のページで、左の形になっている所を数える|Count how many parts of your page look like the left side
+日本で見られる所|What people in Japan look at
+よくある形|Common form
+直し方|How to fix it
+会社の説明|About the company
+会社の歴史だけが書いてある|Only the company's history
+代表の名前、住所、設立の年、取引先を表にする|Put the head's name, address, year founded and clients in a table
+「お問い合わせください」だけ|Only "Please contact us"
+日本円で、税込みか税別かを書く。幅でもよい|Show yen, and say if tax is included. A range is fine
+連絡の方法|Ways to get in touch
+英語のフォームだけ|Only a form in English
+日本語のフォームと、返事をする時間を書く|A Japanese form, and when you reply
+実績|Track record
+有名な会社のロゴが並ぶ|Logos of famous companies in a row
+似た大きさの会社が、何を直したかを書く|Say what a company of similar size improved
+写真|Photos
+自分の国の人と部屋だけ|Only people and rooms from your own country
+日本の家、店、道具に合う写真を足す|Add photos that fit homes, shops and tools in Japan
+BtoBのサービスに問い合わせた221人への調査では、サイトで確かめた情報の1位は値段で、54.4％でした。|In a survey of 221 people who had contacted a B2B service, price was the top thing they checked on the site, at 54.4%.
+BtoBサイトで見られた情報の調査（Web担当者Forum）|Survey on what people look at on B2B sites (Web担当者Forum, in Japanese)
+日本語のページ|Japanese page
+1枚だけ|Just one page
+1日目から|From day 1
+検索の広告|Search ads
+少ない予算|A small budget
+31日目から|From day 31
+SNSか記事を足す|Add social media or articles
+1つだけ|Just one
+61日目から|From day 61
+90日目|Day 90
+決める日を、先にカレンダーに入れる|Put the decision day in your calendar first
+1日目から30日目|Day 1 to day 30
+日本語のページを1枚つくり、日本の人に読んでもらいます。問い合わせを数えられるようにします。|Make one page in Japanese and have someone in Japan read it. Set things up so you can count enquiries.
+31日目から60日目|Day 31 to day 60
+検索の広告を1つ、少ない予算で出します。来た人が、どの言葉で探したかを見ます。|Run one search ad on a small budget. See which words brought people.
+61日目から90日目|Day 61 to day 90
+反応があった言葉で、SNSか記事を1つ足します。最後に、続ける、直す、やめるを決めます。|Add one social post series or article on the words that worked. At the end, decide to continue, fix or stop.
+計画をコピー|Copy the plan
+お金や商品を渡して紹介してもらうときは、広告だと分かる表示を入れる|If you pay or give products to be featured, show clearly that it is an ad
+「日本一」「必ず」は、根拠を示せないなら書かない|Don't write "No. 1 in Japan" or "guaranteed" unless you can prove it
+ネットで個人に売るなら、会社の名前、住所、返品の条件を書く|If you sell online to consumers, show company name, address and return terms
+化粧品、健康食品、医療の商品は、言える効き目が決まっている|For cosmetics, health foods and medical products, the effects you may claim are set by law
+くわしい窓口は、|For where to ask, see 
+会社に売る方は|If you sell to companies, see 
+日本のBtoB営業の進め方|how B2B sales work in Japan
+、個人に売る方は|; if you sell to consumers, see 
+日本のネット通販の比較|the comparison of online selling in Japan
+サイトを全部訳してから、広告を考える|Translating the whole site before thinking about ads
+商品、値段、会社の3ページだけを先に直す|Fix just three pages first: product, price, company
+SNSを5つ同時に始める|Starting five social networks at once
+検索1つと、SNS1つで90日試す|Test one search engine and one social network for 90 days
+自分の国の目標の数字を、そのまま使う|Using your home targets as they are
+日本の最初の30日の数字を、もとの数字にする|Use your first 30 days in Japan as the baseline
+自社の商品を、日本語で検索して、上に出る3社のページを見る。|Search for your product in Japanese and look at the top three companies' pages.
+日本語のページに入れる言葉と、使う媒体2つの表。|A table of words for your Japanese page and the two channels to use.
+日本に会社がなくても、広告を出せますか？|Can we run ads without a company in Japan?
+Google、Meta、TikTokの広告は、国ごとに使えるアカウントの条件がちがいます。自分の国のアカウントで、配信先を日本にできるかを、各社の管理画面で先に確かめます。|For Google, Meta and TikTok ads, account terms differ by country. First check in each dashboard whether your home account can target Japan.
+英語のままで、問い合わせは来ますか？|Will we get enquiries if we stay in English?
+英語で仕事をする会社からは来ることがあります。ただし、比べる段階で外されやすくなります。全部を訳す前に、商品、値段、会社の説明の3つを日本語にします。|Companies that work in English may contact you. But you are more likely to be dropped at the comparison stage. Before translating everything, put three things in Japanese: product, price and company.
+自動の翻訳で足りますか？|Is machine translation enough?
+下書きには使えます。見出し、値段、約束の文は、日本で仕事をしたことがある人に読んでもらいます。言葉が不自然だと、会社そのものを疑われることがあるためです。|It works for a draft. Have someone who has worked in Japan read the headings, prices and promises. Odd wording can make people doubt the company itself.
+出典（2027年1月2日に確認）|Sources (checked 2 January 2027)
+日本の会社への営業は、担当の人に好かれるだけでは終わりません。担当の人が、社内で承認をもらえる材料を渡す仕事です。最初の連絡から契約まで6つの段に分け、段ごとに日本語の資料を1つ渡します。|Selling to a Japanese company does not end with being liked by your contact. Your job is to give that person what they need to win approval inside. We split the road from first contact to contract into six stages, and hand over one Japanese document at each.
+＞ 日本のBtoB営業の進め方。最初の連絡から契約までの6つの段|> B2B sales in Japan: six stages from first contact to contract
+3か月から5か月がいちばん多い（300万円以上）|Most often 3 to 5 months (¥3 million or more)
+買う側が見る情報|What buyers look at
+値段、困りごとの答え、事例|Price, answers to their problem, case studies
+渡すもの|What to hand over
+社内の承認で使える1枚|One page they can use for internal approval
+「検討します」のあと、返事がない|After "we will consider it", no reply
+社内で回せる1枚の資料を渡す|Hand over one page they can pass around inside
+担当の人は前向きなのに、決まらない|Our contact is keen, but nothing is decided
+だれが承認するかを聞き、その人の質問に答える|Ask who approves, and answer that person's questions
+日本での実績がない|We have no track record in Japan
+自分の国の、似た大きさの会社の事例を日本語にする|Put a case from a similar-sized company at home into Japanese
+日本の会社が買うまでの流れ|How Japanese companies come to buy
+社内の承認「稟議」で見られること|What is looked at in "ringi", the internal approval
+最初の連絡から契約までの、渡すもの|What to hand over from first contact to contract
+契約までは、6つの段がある|There are six stages before a contract
+会う前に、比べる作業は進んでいる|The comparison is under way before you meet
+あとから選ばれた理由の1位は、似た大きさの会社の事例|The top reason for making the shortlist: a case from a similar-sized company
+「稟議」は、書類で承認をもらう仕組み|"Ringi" is approval by a document that is passed around
+値段と契約の条件を、先に見せる|Show price and contract terms first
+「検討します」と言われたら、聞くこと|What to ask when you hear "we will consider it"
+最初に会う会社を、どこで見つけるか|Where to find the first companies to meet
+段ごとに、日本語の資料を1つ渡す|Hand over one Japanese document per stage
+困りごとのページ|A page about the problem
+値段と事例|Price and case studies
+話す|Talk
+話す内容の一覧|List of topics
+合格の基準|Pass criteria
+承認を取る|Win approval
+社内で使う1枚|One page for inside use
+契約する|Sign
+始める日の予定|Plan to the start date
+今の商談が、どの段かを書く|Write down which stage your current deal is at
+相手がしていること|What the buyer is doing
+1. 知る|1. Learn of you
+記事、セミナー、展示会で名前を見る|See your name in an article, seminar or trade show
+困りごとから始まる、日本語のページ|A Japanese page that starts from their problem
+2. 調べる|2. Look into it
+候補を並べ、値段と実績を見る|List candidates, check price and track record
+値段の幅、導入事例、会社の説明|Price range, case studies, company profile
+3. 話す|3. Talk
+自社に合うかを確かめる|Check whether it fits their company
+商談の前に送る、話す内容の一覧|A list of topics, sent before the meeting
+4. 試す|4. Try
+小さく使って、確かめる|Use it on a small scale and check
+試す期間、合格の基準、担当の名前|Trial period, pass criteria, name of contact
+5. 承認を取る|5. Win approval
+書類を回し、上の人の質問に答える|Pass the document round and answer questions from above
+社内で使える1枚の資料と、見積書|One page for inside use, and a written quote
+6. 契約する|6. Sign
+条件と、始める日を決める|Settle the terms and the start date
+契約書、始める日までの予定|Contract and a schedule to the start date
+この分け方は、このメディアの考えです。|This breakdown is our own view.
+候補を探すときは、セミナーと資料が使われる|Buyers use seminars and documents to find candidates
+セミナー|Seminars
+売る会社の資料|Seller's documents
+AIの答え|AI answers
+3つのうち1つを、先に日本語でつくる|Make one of the three in Japanese first
+300万円以上の買い物に関わった307人への調査（IDEATECH、2026年3月）から作成。|From a survey of 307 people involved in purchases of ¥3 million or more (IDEATECH, March 2026).
+300万円以上の買い物に関わった307人への調査では、70.4％が、売る会社と本格的に話す前に、困りごとの整理をほとんど終えていました。最初に話した会社が、そのまま選ばれた割合は9.8％です。|In a survey of 307 people involved in purchases of ¥3 million or more, 70.4% had mostly sorted out their problem before talking seriously with a seller. Only 9.8% chose the first company they spoke to.
+候補を探すときに使われたのは、売る会社のセミナーが42.3％、資料が41.0％、導入事例が33.9％でした。連絡を待つ前に、この3つのうち1つを日本語で用意します。|To find candidates, 42.3% used sellers' seminars, 41.0% documents and 33.9% case studies. Rather than waiting for contact, prepare one of these three in Japanese.
+300万円以上の購買の調査（Web担当者Forum）|Survey on purchases of ¥3 million or more (Web担当者Forum, in Japanese)
+同じ調査で、選んだ会社を候補に入れた理由は、似た大きさの会社の事例が44.3％、必要な機能に合うことが40.3％、業界での実績が29.5％でした。|In the same survey, the reasons for shortlisting the chosen company were a case from a similar-sized company (44.3%), the right functions (40.3%) and a track record in the industry (29.5%).
+日本の事例がないときは、自分の国の事例で始めます。会社の大きさ、業種、直す前の困りごと、直した結果を、日本語で1枚にします。|If you have no case in Japan, start with one from home. Put company size, industry, the problem before and the result after on one page in Japanese.
+担当の人の仕事は、社内で説明すること|Your contact's job is to explain it inside the company
+担当の人|Your contact
+承認する人|Approvers
+書類をつくる|Writes the document
+理由と値段|Reason and price
+質問する|Ask questions
+心配なこと|Worries
+答えを足す|Adds the answers
+売る会社に聞く|Asks the seller
+承認する|Approve
+順番に確かめる|Check one after another
+契約に進む|Moves to contract
+始める日を決める|Sets the start date
+担当の人に渡す資料を、承認する人の目で読む|Read your documents through the eyes of the approver
+稟議（りんぎ）は、担当の人が書類をつくり、関係する人が順番に確かめて承認する方法です。会議で社長が1人で決める会社もありますが、金額が大きくなるほど、書類を通す会社が多くなります。|In "ringi", the person in charge writes a document, and the people concerned check and approve it in turn. Some companies let the president decide alone in a meeting, but the larger the sum, the more companies use a document.
+気にすること|What they care about
+先に渡す答え|Answer to hand over first
+使う部署の上の人|Head of the department that will use it
+仕事が本当に楽になるか|Will work really get easier?
+使う前と後の、時間や件数の比べ方|How to compare hours or volume before and after
+お金を見る人|People who watch the money
+総額と、支払いの日|Total cost and payment date
+日本円の見積書、税、やめるときの費用|Quote in yen, tax, cost of leaving
+情報を守る人|People who protect data
+データの置き場所|Where the data is kept
+保存する国と、守り方を書いた紙|A sheet stating the country of storage and how it is protected
+法律を見る人|People who check the law
+契約の言葉|Wording of the contract
+日本語の訳と、変えられる所|A Japanese translation, and which parts can change
+社長、役員|President, directors
+会社の信用|Can the company be trusted?
+設立の年、社員の数、日本での連絡先|Year founded, number of staff, contact in Japan
+承認の順番や人は、会社ごとにちがいます。表はよくある形を、このメディアでまとめたものです。|The order and the people differ by company. The table is a common pattern put together by this site.
+いちばん信用されるのは、はっきりした値段と条件|Most trusted of all: a clear price and clear terms
+値段と契約の条件|Price and contract terms
+営業の人の説明|What the salesperson says
+AIのまとめ|AI summaries
+値段の幅と、やめるときの条件をサイトに書く|Put your price range and terms for leaving on your site
+会社の買い物に関わった1,573人への調査（HubSpot Japan、2026年6月）から作成。|From a survey of 1,573 people involved in company purchases (HubSpot Japan, June 2026).
+1,573人への調査で、いちばん信用された情報は、はっきりした値段と契約の条件で、60.6％でした。営業の人の説明が59.8％、事例が57.0％、AIのまとめは37.8％です。|In a survey of 1,573 people, the most trusted information was a clear price and contract terms, at 60.6%. The salesperson's explanation was at 59.8%, case studies 57.0% and AI summaries 37.8%.
+一方で、AIの情報を、ほとんどそのまま稟議に使った人も24.9％いました。AIが正しく答えられるように、値段と条件をサイトに文字で書いておきます。|At the same time, 24.9% had used information from AI in a ringi document almost as it was. Write your prices and terms as text on your site so AI can answer correctly.
+BtoB購買の調査2026（Web担当者Forum）|B2B buying survey 2026 (Web担当者Forum, in Japanese)
+「社内で、どなたの承認がいりますか」|"Whose approval do you need inside the company?"
+「その方は、何をいちばん気にされますか」|"What does that person care about most?"
+「書類を出す日は、いつごろですか」|"When will you submit the document?"
+「足りない資料は、どれですか」|"Which documents are still missing?"
+「はい」は、賛成ではなく、聞いているという合図のこともあります。話の終わりに、次にすること、担当、日付の3つを読み上げて、メールでも送ります。|"Hai" (yes) can mean "I am listening", not "I agree". At the end, read out three things, the next step, who does it and the date, and send them by email too.
+会う形の好みも聞きます。2025年10月の調査では、買う側の40.4％が訪問、26.8％が訪問しない形を好み、32.8％はどちらでもよいと答えました。|Ask how they like to meet, too. In a survey from October 2025, 40.4% of buyers preferred a visit, 26.8% preferred no visit and 32.8% said either was fine.
+日本の営業に関する調査2026（HubSpot）|Survey on sales in Japan 2026 (HubSpot, in Japanese)
+実物を見せたい|You want to show the real thing
+会ったあとの連絡を、先に決めておく|Decide the follow-up before you go
+使い方の説明がいる|People need to be shown how to use it
+日本語で質問に答える人を用意する|Have someone who can answer questions in Japanese
+日本の会社の紹介|Introductions by Japanese companies
+専門の商品|Specialist products
+お礼の形と、売る地域を書いて決める|Put the reward and sales area in writing
+困りごとの言葉がはっきりしている|People have clear words for the problem
+行き先の日本語のページが先|The Japanese landing page comes first
+会期と費用は|For dates and costs, see 
+日本の展示会2027|Japan trade shows 2027
+、販売を任せる会社の選び方は|; for choosing a sales partner, see 
+相手の会社に聞く10のこと|10 questions to ask a partner company
+担当の人とだけ、何度も話す|Talking again and again only with your contact
+承認する人の質問を聞き、答えを紙で渡す|Find out the approver's questions and hand over written answers
+値段を、最後まで言わない|Not mentioning the price until the end
+最初に幅を伝え、変わる理由も書く|Give a range at the start, and say what changes it
+返事がないので、毎日メールを送る|Emailing every day because there is no reply
+書類を出す日を聞き、その前の日に1回だけ送る|Ask when the document goes in, and write once the day before
+今話している相手に「社内で、どなたの承認がいりますか」と聞く。|Ask the person you are talking to now, "Whose approval do you need inside the company?"
+承認する人、その人の質問、渡す資料を書いた表。|A table of approvers, their questions and the documents to hand over.
+訪問しないと、契約できませんか？|Can we sign a contract without visiting?
+決まった答えはありません。2025年の調査では、買う側の40.4％が訪問を好み、26.8％が訪問しない形を好みました。最初はオンラインで話し、条件を決める回だけ会う形も選べます。|There is no fixed answer. In a 2025 survey, 40.4% of buyers preferred a visit and 26.8% preferred no visit. You can talk online first and meet only when settling the terms.
+決まるまで、どのくらいかかりますか？|How long does a decision take?
+300万円以上の買い物の調査では、3か月から5か月がいちばん多く、34.9％でした。6か月以上も合わせて41.4％あります。|In a survey on purchases of ¥3 million or more, 3 to 5 months was most common, at 34.9%. Six months or more came to 41.4% in total.
+英語の契約書でもいいですか？|Is a contract in English all right?
+会社によります。日本語の訳を付けると、承認する人が読めるので、早く進みやすくなります。どちらの言葉を正しいものとするかは、弁護士に相談して決めます。|It depends on the company. A Japanese translation lets approvers read it, which tends to speed things up. Ask a lawyer when deciding which language prevails.
+海外の会社が日本で試すなら、会社をつくらずに始められる可能性があるAmazonが最初の候補です。店の見せ方とくり返しの買い物を大切にするなら楽天市場、自社の名前で長く売るならShopifyが合います。2026年9月からYahoo!ショッピングも有料になり、楽天は2027年2月に値上げします。|For an overseas company testing Japan, Amazon is the first candidate, since you may be able to start without setting up a company. Rakuten Ichiba suits shops that care about presentation and repeat purchases, and Shopify suits selling under your own name for the long run. Yahoo! Shopping also began charging in September 2026, and Rakuten raises its fees in February 2027.
+＞ 日本のネット通販の比較2027。Amazon、楽天、Yahoo!、Shopifyの費用と条件|> Selling online in Japan 2027: Amazon, Rakuten, Yahoo! and Shopify costs and terms compared
+毎月の費用|Monthly cost
+4,850円から18万1,000円|¥4,850 to ¥181,000
+市場の大きさ|Market size
+15兆8,233億円（2025年、物の通販）|¥15.8233 trillion (goods sold online, 2025)
+変わる日|Changes
+楽天 2027年2月1日、Amazon 2027年4月1日|Rakuten 1 February 2027, Amazon 1 April 2027
+日本に会社がない|We have no company in Japan
+Amazonか、楽天市場の対象の国かを先に見る|Look first at Amazon, or whether your country is on Rakuten's list
+どこに出すか決められない|We can't decide where to sell
+同じ売上で、残るお金を計算する|Work out the money left at the same sales
+モールに出したが、売れない|We opened in a mall but don't sell
+日本語の写真と説明、口コミを先に直す|Fix Japanese photos, descriptions and reviews first
+Amazon、楽天、Yahoo!、Shopifyの費用|What Amazon, Rakuten, Yahoo! and Shopify cost
+海外の会社が出せるかの条件|Whether an overseas company can sell there
+最初の1つの選び方|How to choose the first one
+日本のネット通販は15.8兆円。商品で進み方がちがう|Online sales in Japan are ¥15.8 trillion, and progress differs by product
+場所は、6つの型に分けられる|The places to sell fall into six types
+4つの場所の、費用と条件|Costs and terms of the four places
+月に50万円売れたときの、手数料の例|Example: the fees on ¥500,000 of monthly sales
+海外の会社が、出店の前に確かめること|What overseas companies should check before opening
+日本のお客さまが、買う前に見る所|What customers in Japan look at before buying
+本と家電は4割以上、食品は5％もネットで買われていない|Over 40% of books and electronics are bought online, but under 5% of food
+本、映像、音楽|Books, video, music
+家電、パソコン|Electronics, computers
+雑貨、家具|Household goods, furniture
+服、小物|Clothes, accessories
+化粧品、医薬品|Cosmetics, medicine
+食品、飲み物、お酒|Food, drinks, alcohol
+自社の商品の行を見て、店での売り方も考えるか決める|Find your product's row and decide whether to plan for shops too
+買い物全体のうち、ネットで買われた割合（2025年）。経済産業省の調査から作成。|Share of all purchases made online (2025). Made from a survey by the Ministry of Economy, Trade and Industry.
+2025年に、物を売るネット通販の市場は15兆8,233億円で、前の年より3.97％増えました。買い物全体のうち、ネットで買われた割合は9.80％です。|In 2025, goods sold online in Japan came to ¥15.8233 trillion, up 3.97% on the year before. Online made up 9.80% of all purchases.
+2025年のネット通販の市場（ネットショップ担当者フォーラム）|Japan's online retail market in 2025 (ネットショップ担当者フォーラム, in Japanese)
+23の場所も、6つの型で見れば選べる|23 places become easy to choose from as six types
+日本のECカオスマップ 2027|Japan e-commerce map 2027
+何でも売る|Sell anything
+楽天市場|Rakuten Ichiba
+Yahoo!ショッピング|Yahoo! Shopping
+au PAY マーケット|au PAY Market
+服と小物|Clothes and accessories
+マガシーク|MAGASEEK
+ロコンド|LOCONDO
+化粧品、動画|Cosmetics, video
+LIPS ショッピング|LIPS Shopping
+自社の店をつくる|Build your own shop
+メイクショップ|MakeShop
+個人に近い売り買い|Closer to person-to-person
+メルカリShops|Mercari Shops
+Yahoo!フリマ|Yahoo! Flea Market
+楽天ラクマ|Rakuten Rakuma
+スーパーデリバリー|Super Delivery
+モノタロウ|MonotaRO
+アスクル|ASKUL
+自社の商品が入る型を、1つ選ぶ|Choose the one type your product fits
+2027年1月2日に、このメディアの考えで分けた地図。全部をのせたものではない。出店の条件は場所ごとにちがう。名前は、それぞれの会社の商標。|Grouped by this site on 2 January 2027. It does not show every service. Terms for opening differ by place. Names are trademarks of each company.
+名前を全部覚える必要はありません。自社の商品が入る型を1つ選びます。|You don't need to remember every name. Choose the one type your product fits.
+売れた分の費用|Cost per sale
+海外の会社の条件|Terms for overseas companies
+4,900円（大口出品）|¥4,900 (Professional plan)
+多くの商品で8.4％から15.4％|8.4% to 15.4% for most products
+日本の会社が不要な場合がある|A Japanese company may not be needed
+2027年2月から、3万4,000円、9万円、18万1,000円|From February 2027: ¥34,000, ¥90,000 or ¥181,000
+システム利用料2.0％から7.0％と、決済、ポイントなど|System fee of 2.0% to 7.0%, plus payment, points and others
+22の国と地域の会社が申し込める|Companies from 22 countries and regions can apply
+1万円|¥10,000
+2.5％と、決済など|2.5%, plus payment and others
+公式の案内で確認できず。窓口に聞く|Not confirmed in official guidance. Ask the help desk
+4,850円から（月払いのBasic）|From ¥4,850 (Basic, paid monthly)
+カードの決済3.55％から|From 3.55% for card payments
+店は開ける。Shopify ペイメントは、法人なら日本の登記がいる|You can open a shop. For Shopify Payments, a company must be registered in Japan
+税別です。楽天市場は、最初に6万円の登録費用もかかります。2027年1月2日に確かめました。Amazonは4月1日に、一部の商品の手数料を変える予定です。|Before tax. Rakuten Ichiba also charges a ¥60,000 sign-up fee at the start. Checked on 2 January 2027. Amazon plans to change fees for some products on 1 April.
+Amazonの料金（Amazon）|Amazon pricing (Amazon, in Japanese)
+2027年2月からの出店料（楽天市場）|Shop fees from February 2027 (Rakuten Ichiba, in Japanese)
+楽天市場の費用のまとめ（STOCKCREW）|Summary of Rakuten Ichiba costs (STOCKCREW, in Japanese)
+Yahoo!ショッピングの有料化（ネットショップ担当者フォーラム）|Yahoo! Shopping starts charging (ネットショップ担当者フォーラム, in Japanese)
+Shopifyの料金（Shopify）|Shopify pricing (Shopify, in Japanese)
+手数料は安くても、人を集める費用は別|Low fees still leave the cost of bringing people in
+固定の費用|Fixed cost
+売れた分|On sales
+合計|Total
+4,900円|¥4,900
+5万2,000円|¥52,000
+5万6,900円|¥56,900
+3万4,000円|¥34,000
+約3万5,500円から5万8,000円|About ¥35,500 to ¥58,000
+約6万9,500円から9万2,000円|About ¥69,500 to ¥92,000
+1万2,500円|¥12,500
+2万2,500円と決済など|¥22,500 plus payment and others
+4,850円|¥4,850
+1万7,750円|¥17,750
+2万2,600円|¥22,600
+広告の費用を足して、もう一度比べる|Add your ad costs and compare again
+5,000円の美容の商品を100個売った例。税別。Amazonは10.4％、楽天は「がんばれ！プラン」の2027年2月からの金額、Shopifyは国内のカードの3.55％で計算。送料、広告、仕入れは入れていない。|Example: 100 beauty products at ¥5,000 each, before tax. Amazon at 10.4%; Rakuten on the "Ganbare!" plan at February 2027 rates; Shopify at 3.55% for Japanese cards. Shipping, ads and purchase cost are not included.
+5,000円の美容の商品が、1か月に100個売れたとして計算しました。送料、広告、仕入れは入れていません。|We assumed 100 beauty products at ¥5,000 each sold in a month. Shipping, ads and purchase cost are not included.
+Yahoo!ショッピングとShopifyは安く見えますが、同じ数だけ売れるとは限りません。自分で人を集める費用を足すと、順番は変わります。|Yahoo! Shopping and Shopify look cheap, but you may not sell the same number there. Add what it costs to bring people in yourself and the order changes.
+自分の国の会社で申し込めるか。楽天市場は22の国と地域に限られる|Can a company from your country apply? Rakuten Ichiba is limited to 22 countries and regions
+商品を日本に入れられるか。食品、化粧品、電気製品は先に窓口に聞く|Can the product enter Japan? For food, cosmetics and electrical goods, ask the authorities first
+輸入する人をだれにするか。日本に住所がない会社は、「税関事務管理人」を日本の中で選んで届け出る|Who is the importer? A company with no address in Japan must name an "attorney for customs procedures" in Japan and file the notice
+売上を受け取る口座と、使えるお金の種類|The account that receives your sales, and the currencies it takes
+日本語で質問と返品に答える人|Someone to answer questions and returns in Japanese
+消費税の届け出がいるか。税理士に聞く|Do you need to file for consumption tax? Ask a tax accountant
+日本で売る海外の会社向けの案内（Amazon、英語）|Guide for overseas sellers in Japan (Amazon)
+楽天市場に出店できる国と地域（ECのミカタ）|Countries and regions that can open on Rakuten Ichiba (ECのミカタ, in Japanese)
+日本でShopify ペイメントを使う条件（Shopify、英語）|Requirements for Shopify Payments in Japan (Shopify)
+税関事務管理人の制度（税関）|The attorney for customs procedures system (Japan Customs, in Japanese)
+いちばん大切なことで、最初の場所が決まる|What matters most to you decides the first place
+日本で、いちばんしたいことはどれですか|What do you most want to do in Japan?
+会社をつくらずに試す|Test without setting up a company
+何度も買ってもらう|Have people buy again and again
+自社の名前で長く売る|Sell under our own name for the long run
+残り3つは、90日たってから考える|Think about the other three after 90 days
+商品を1つにする|Choose one product
+いちばん説明しやすい商品を選びます。|Pick the one that is easiest to explain.
+残るお金を計算する|Work out the money left
+4つの場所で、手数料と送料を引いた金額を比べます。|Compare the four places after fees and shipping.
+1つの場所で90日試す|Test one place for 90 days
+写真5枚、説明、質問への答えを日本語でそろえます。|Prepare five photos, the description and answers to questions in Japanese.
+数字で次を決める|Decide the next step by numbers
+売れた数、返品、口コミを見て、広げるか直すかを決めます。|Look at units sold, returns and reviews, and decide whether to expand or fix.
+計算の表をコピー|Copy the worksheet
+cmとgで書く。手で持った写真を入れる|Use cm and g. Add a photo of the product held in a hand
+届く日|Delivery date
+発送までの日数と、土日の扱い|Days until dispatch, and what happens at weekends
+返品|Returns
+できる日数と、送料をだれが払うか|How many days they have, and who pays shipping
+口コミ|Reviews
+悪い口コミにも、日本語で返事をする|Reply in Japanese, to bad reviews too
+売っている会社|The company selling
+名前、住所、連絡先|Name, address, contact
+動画で売る方法は|For selling with video, see 
+、輸入の窓口は|; for who to ask about imports, see 
+毎月の費用だけで選ぶ|Choosing by monthly cost alone
+同じ売上で、残るお金を比べる|Compare the money left at the same sales
+在庫を送ってから、輸入の決まりを調べる|Checking import rules after shipping the stock
+送る前に、窓口と輸入する人を決める|Decide where to ask and who imports before you ship
+機械の翻訳のまま、商品を並べる|Listing products with raw machine translation
+題名、大きさ、返品の文だけでも、日本の人に読んでもらう|Have someone in Japan read at least the title, size and return text
+売りたい商品1つの、値段、仕入れ、送料を書き出す。|Write down the price, purchase cost and shipping of one product you want to sell.
+4つの場所で、手元に残るお金を比べた表。|A table comparing the money left in the four places.
+日本の会社がなくても、売れますか？|Can we sell without a company in Japan?
+Amazonは、日本の会社が不要な場合があると案内しています。楽天市場は、22の国と地域の会社が申し込めます。どちらも審査や、輸入の手続きは別にいります。|Amazon says a Japanese company is not needed in some cases. Companies from 22 countries and regions can apply to Rakuten Ichiba. Both have a review, and import procedures are separate.
+最初から全部に出した方がいいですか？|Should we open everywhere from the start?
+在庫の数と値段を合わせる仕事が増えます。1つで月に30件ほど売れ、返事と発送が回ってから、次を考えます。30件は、このメディアの目安です。|That adds work to keep stock and prices in line. Once one place sells about 30 orders a month and replies and dispatch run smoothly, think about the next. The 30 is our own guide.
+自社の店だけで始められますか？|Can we start with only our own shop?
+できます。ただし、来る人を自分で集める必要があります。広告やSNSの費用を、手数料の代わりに計算へ入れます。|Yes, but you have to bring people in yourself. Put the cost of ads and social media into the sum in place of marketplace fees.
+日本の展示会は、会社の担当者とまとめて会える場所です。2月と3月に、食品、化粧品、雑貨、店づくりの大きな展示会が続きます。はじめての会社は、今年の春は見に行き、秋か来年に出すのが安全です。費用は、いちばん小さい場所でも、合わせて60万円から90万円が目安です。|Trade shows in Japan let you meet many company buyers in one place. February and March bring a run of large shows for food, cosmetics, gifts and shop fittings. If it is your first time, it is safer to visit this spring and exhibit in autumn or next year. Even for the smallest space, expect ¥600,000 to ¥900,000 in total.
+＞ 日本の展示会2027。業種別の会期と、出展の費用|> Japan trade shows 2027: dates by industry and what a booth costs
+多い時期|Busiest months
+2月と3月|February and March
+いちばん小さい場所で60万円から90万円|¥600,000 to ¥900,000 for the smallest space
+申し込み|Application
+半年以上前|At least six months ahead
+どの展示会がいいか分からない|We don't know which show is right
+出す前に、1回見に行く|Visit once before you exhibit
+ブースの代金の2倍から3倍で予算を見る|Budget two to three times the booth fee
+名刺は集まったが、仕事にならない|We collected cards, but no business came of it
+当日のうちに、連絡する順番を決める|Decide the order of contact the same day
+2027年のおもな展示会と、会期|Main trade shows in 2027 and their dates
+出展にかかる費用の目安|Roughly what it costs to exhibit
+当日と、そのあとにすること|What to do on the day and after
+2027年のおもな展示会|Main trade shows in 2027
+大きさと、海外の会社の多さで選ぶ|Choose by size and by how many overseas companies take part
+費用は、場所の代金だけでは終わらない|The cost does not end with the space
+日本の展示会は、契約より「次に会う約束」|At a Japanese trade show, aim for the next meeting, not a contract
+半年前から、当日のあとまで|From six months before to after the show
+食品と化粧品は2月と3月、機械は6月|Food and cosmetics in February and March, machinery in June
+2月|February
+食品、化粧品、雑貨|Food, cosmetics, gifts
+3月|March
+食品、店づくり|Food, shop fittings
+4月、5月|April, May
+IT、医療|IT, medical
+6月|June
+機械と部品|Machinery and parts
+10月|October
+電機、デジタル|Electronics, digital
+自社の業種の月を、1つ選ぶ|Pick the month for your industry
+2027年のおもな展示会。秋にも、ほかの展示会がある。|Main shows in 2027. There are other shows in autumn too.
+会期|Dates
+会場|Venue
+2月17日から19日|17 to 19 February
+スーパーマーケット・トレードショー|Supermarket Trade Show
+幕張メッセ|Makuhari Messe
+食品、店の設備|Food, shop equipment
+COSME Week 東京|COSME Week Tokyo
+東京ビッグサイト|Tokyo Big Sight
+化粧品、美容|Cosmetics, beauty
+2月24日から26日|24 to 26 February
+東京インターナショナル・ギフト・ショー春|Tokyo International Gift Show Spring
+雑貨、ギフト|Household goods, gifts
+3月2日から5日|2 to 5 March
+日経メッセ 東京|NIKKEI MESSE Tokyo
+店づくり、建材、店のIT|Shop fittings, building materials, shop IT
+3月9日から12日|9 to 12 March
+食品、飲料|Food, drinks
+4月7日から|From 7 April
+Japan IT Week 春|Japan IT Week Spring
+会社向けのIT|IT for companies
+5月26日から28日|26 to 28 May
+メディカル ジャパン 東京|Medical Japan Tokyo
+医療、介護|Medical, care
+6月16日から18日|16 to 18 June
+ものづくり ワールド 東京|Manufacturing World Tokyo
+機械、部品、製造|Machinery, parts, manufacturing
+10月19日から22日|19 to 22 October
+公式の発表を見る|See the official announcement
+2027年1月2日に、主催者や役所の案内で確かめました。変わることがあるので、申し込む前に公式のページを見ます。Japan IT Weekは、始まる日だけを確認できました。|Checked on 2 January 2027 with organisers and public offices. Details can change, so look at the official page before you apply. For Japan IT Week, we could confirm only the opening day.
+COSME Week（英語）|COSME Week
+ギフト・ショー|Gift Show (in Japanese)
+日経メッセ（英語）|NIKKEI MESSE
+Japan IT Week（英語）|Japan IT Week
+メディカル ジャパン（英語）|Medical Japan
+ものづくり ワールド（英語）|Manufacturing World
+FOODEXの2027年は、80の国と地域から約3,300社が出て、約9万人が来る見込みです。スーパーマーケット・トレードショーは、2026年に80,922人が登録しました。|FOODEX 2027 expects about 3,300 exhibitors from 80 countries and regions and about 90,000 visitors. The Supermarket Trade Show had 80,922 registrations in 2026.
+大きい展示会ほどよい、とは限りません。工場の機械なら、名古屋や大阪の会場の方が、近くの会社と話しやすいことがあります。ものづくり ワールドは、名古屋、大阪、福岡でも開かれます。|Bigger is not always better. For factory machines, venues in Nagoya or Osaka can make it easier to talk with companies nearby. Manufacturing World is also held in Nagoya, Osaka and Fukuoka.
+FOODEX（英語）|FOODEX
+スーパーマーケット・トレードショー2027 出展の案内|Supermarket Trade Show 2027 exhibitor guide (in Japanese)
+場所の代金に、工事と人の費用を足す|Add building work and people to the space fee
+かざりと工事|Decoration and building
+人と物|People and goods
+全部の費用|Total cost
+40万円|¥400,000
+30万円|¥300,000
+110万円|¥1,100,000
+見積もりは、3つに分けて出してもらう|Ask for quotes split into these three
+海外の会社で足すもの|Extra for overseas companies
+場所の代金|Space
+1つ分で40万円前後。小さい形は20万円台から|About ¥400,000 for one booth. Small ones from the ¥200,000s
+申し込みは半年以上前|Apply at least six months ahead
+30万円から50万円|¥300,000 to ¥500,000
+日本語の看板、電気の工事|Signs in Japanese, electrical work
+応援の人は1日ごとの費用|Helpers are paid by the day
+通訳、飛行機、ホテル|Interpreter, flights, hotel
+物|Goods
+見本と資料の印刷|Samples and printed documents
+輸入の手続き、持ち帰る費用|Import procedures, cost of taking things home
+場所の代金は、スーパーマーケット・トレードショーの基本の形が39万6,000円、ギフト・ショーの札幌ブースが47万3,000円でした。どちらも税込みです。|As for space, the standard booth at the Supermarket Trade Show was ¥396,000, and the Sapporo booth at the Gift Show was ¥473,000. Both include tax.
+ギフト・ショー春2027 札幌ブースの募集|Call for the Sapporo booth, Gift Show Spring 2027 (in Japanese)
+展示会の費用の目安（アイミツ）|Guide to trade show costs (アイミツ, in Japanese)
+目標を変えると、当日の動きが変わる|Change the goal and the day changes
+海外の展示会と同じ|Same as shows abroad
+日本に合わせる|Adjusted to Japan
+その場の契約|A contract on the spot
+次に会う約束|A promise to meet again
+話すこと|What you talk about
+商品の説明|Your product
+数えること|What you count
+名刺の数|Number of cards
+約束した会社の数|Companies with a meeting booked
+ブースの裏に、今日の目標を1つ貼る|Put one goal for the day on the back wall of the booth
+経済産業省の調査は、日本の会社は、その場の契約より、関係づくり、情報集め、名前を知ってもらうことを大切にする場合が多いとまとめています。海外の展示会と同じ目標を立てると、結果が悪く見えます。|A survey by the Ministry of Economy, Trade and Industry says Japanese companies often value building relations, gathering information and becoming known over a contract on the spot. If you set the same goal as for shows abroad, the result will look poor.
+数えるのは、名刺の数ではなく、次に会う日が決まった会社の数です。|Count not the cards but the companies with a date for the next meeting.
+展示会産業の国際化の調査（経済産業省、2026年3月）|Survey on the internationalisation of trade shows (METI, March 2026, in Japanese)
+準備は、半年前から始める|Start preparing six months ahead
+申し込む|Apply
+6か月前|6 months before
+資料と輸入|Documents and imports
+3か月前|3 months before
+案内を送る|Send invitations
+1か月前|1 month before
+3つ聞く|Ask 3 things
+3日後まで|Within 3 days
+会期から、半年前の日を数える|Count back six months from the show dates
+見学した展示会から1つ選び、申し込みます。|Choose one of the shows you visited and apply.
+日本語の1枚の資料、名刺、値段の表をつくります。輸入の手続きも始めます。|Make a one-page document, business cards and a price list in Japanese. Start import procedures too.
+会いたい会社に、日本語で案内を送ります。|Write in Japanese to the companies you want to meet.
+聞くことを3つに決め、話した内容をその場で書きます。|Settle on three questions, and write down what was said on the spot.
+翌日から3日後|1 to 3 days after
+会った会社を3つに分け、すぐ会う会社から連絡します。|Sort the companies into three groups and contact the "meet soon" group first.
+名刺を分ける方法と連絡文は|For sorting cards and messages to send, go on to 
+展示会のあと、名刺をどう追う？|how to follow up after a trade show
+、そのあとの商談は|; for the talks after that, see 
+で続きます。|.
+見たことがない展示会に、いきなり出す|Exhibiting right away at a show you have never seen
+1回見学し、来ている人の名札を見る|Visit once and look at the visitors' name badges
+英語の資料だけを並べる|Laying out documents only in English
+日本語の1枚を、いちばん前に置く|Put the one page in Japanese at the very front
+国に帰ってから、お礼を送る|Sending thanks after you get home
+会場かホテルで、その日のうちに送る|Send it the same day, from the venue or hotel
+行きたい展示会を1つ選び、見学の登録をする。|Choose one show you want to see and register as a visitor.
+会場で話した会社と、次にすることの表。|A table of the companies you talked to and the next steps.
+2027年の展示会に、今から出られますか？|Can we still exhibit at a show in 2027?
+2月と3月の展示会は、募集が終わっているものが多くあります。今は見学の登録をして、秋か2028年の出展を準備します。空きが出ることもあるので、主催者に聞いてみます。|Many of the February and March shows have closed applications. Register to visit now, and prepare to exhibit in autumn or 2028. Places sometimes open up, so ask the organiser.
+通訳は必要ですか？|Do we need an interpreter?
+日本語で商品を説明できる人がいないなら、用意します。同じ通訳の人に、前の日に商品の説明を読んでもらうと、当日の話がずれません。|Yes, if no one on your team can explain the product in Japanese. Have the same interpreter read about the product the day before, and the talks will stay on track.
+その場で契約できますか？|Can we sign contracts on the spot?
+日本の展示会では、その場の契約より、関係づくりや情報集めを大切にする会社が多いと、経済産業省の調査にまとめられています。次に会う日を決めることを、当日の目標にします。|A survey by the Ministry of Economy, Trade and Industry says many companies at Japanese shows value building relations and gathering information over a contract on the spot. Make the date of the next meeting your goal for the day.

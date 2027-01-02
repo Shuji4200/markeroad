@@ -6909,3 +6909,580 @@ AIのルール|Quy tắc dùng AI
 成功事例|Câu chuyện thành công
 株式会社MICHINARIの道筋事業部が運営しています。|Trang này do bộ phận Michisuji của MICHINARI Inc. vận hành.
 AI検索対策|Tối ưu tìm kiếm AI
+日本の展示会2027。業種別の会期と、出展の費用|Triển lãm Nhật Bản 2027: lịch theo ngành và chi phí gian hàng
+海外の会社の準備と、当日の動き方つき|Kèm cách chuẩn bị cho công ty nước ngoài và việc cần làm trong ngày
+日本のBtoB営業の進め方。最初の連絡から契約までの6つの段|Bán hàng B2B tại Nhật: 6 giai đoạn từ liên hệ đầu tiên đến hợp đồng
+稟議で見られることと、渡す資料の一覧つき|Kèm những điều người duyệt "ringi" xem xét và danh sách tài liệu cần đưa
+日本のデジタルマーケティング。よく使われる媒体と、最初の90日|Digital marketing tại Nhật: các kênh được dùng nhiều và 90 ngày đầu tiên
+検索、SNS、広告の数字と、海外の会社が直す所の表つき|Kèm số liệu về tìm kiếm, mạng xã hội, quảng cáo và bảng những điểm công ty nước ngoài cần sửa
+日本のネット通販の比較2027。Amazon、楽天、Yahoo!、Shopifyの費用と条件|Bán hàng online tại Nhật 2027: so sánh chi phí và điều kiện của Amazon, Rakuten, Yahoo!, Shopify
+海外の会社が出せるかの条件と、ECの地図つき|Kèm điều kiện mở gian hàng cho công ty nước ngoài và bản đồ thương mại điện tử
+日本で始める90日の計画|Kế hoạch 90 ngày để bắt đầu tại Nhật
+【売りたい相手】⏎・業種、年代、地域：⏎・困っていること：⏎・日本語で検索しそうな言葉（3つ）：⏎⏎【使う場所】⏎・検索（1つ）：⏎・SNS（1つ）：⏎・行き先のページ：⏎⏎【1日目から30日目】⏎・日本語のページを直す人：⏎・読んでもらう日本の人：⏎⏎【31日目から60日目】⏎・1日の広告の予算：　　　円⏎・見る数字（問い合わせの数など）：⏎⏎【61日目から90日目】⏎・続ける、直す、やめるを決める日：⏎・決める基準：|[Bạn muốn bán cho ai]⏎- Ngành, độ tuổi, khu vực:⏎- Họ đang gặp khó khăn gì:⏎- Từ họ có thể tìm bằng tiếng Nhật (3 từ):⏎⏎[Kênh sử dụng]⏎- Tìm kiếm (1):⏎- Mạng xã hội (1):⏎- Trang dẫn đến:⏎⏎[Ngày 1 đến 30]⏎- Người sửa trang tiếng Nhật:⏎- Người Nhật đọc thử giúp bạn:⏎⏎[Ngày 31 đến 60]⏎- Ngân sách quảng cáo mỗi ngày:          yên⏎- Con số cần xem (số lượt hỏi, v.v.):⏎⏎[Ngày 61 đến 90]⏎- Ngày quyết định tiếp tục, sửa hay dừng:⏎- Tiêu chí quyết định:
+社内の承認で使ってもらう1枚|Một trang dùng để xin duyệt nội bộ
+件名：〇〇の導入について⏎⏎【1. 困っていること】⏎・⏎⏎【2. 入れるもの】⏎・商品の名前：⏎・できること（3つまで）：⏎⏎【3. お金】⏎・最初の費用：　　　円（税別）⏎・毎月の費用：　　　円（税別）⏎・契約の期間と、やめるときの条件：⏎⏎【4. ほかと比べた結果】⏎・比べた商品：⏎・選んだ理由：⏎⏎【5. 心配なことと、答え】⏎・会社の信用（設立の年、社員の数、取引先）：⏎・日本語での連絡の方法と、返事までの時間：⏎・情報の守り方：⏎⏎【6. 始める日と、担当】⏎・始める日：⏎・売る側の担当：|Tiêu đề: Đề xuất sử dụng [sản phẩm]⏎⏎[1. Vấn đề đang gặp]⏎-⏎⏎[2. Sản phẩm sẽ dùng]⏎- Tên sản phẩm:⏎- Làm được gì (tối đa 3):⏎⏎[3. Chi phí]⏎- Chi phí ban đầu:          yên (chưa thuế)⏎- Chi phí hằng tháng:          yên (chưa thuế)⏎- Thời hạn hợp đồng và điều kiện chấm dứt:⏎⏎[4. Kết quả so sánh]⏎- Sản phẩm đã so sánh:⏎- Lý do chọn:⏎⏎[5. Điều lo lắng và câu trả lời]⏎- Uy tín công ty (năm thành lập, số nhân viên, khách hàng):⏎- Cách liên lạc bằng tiếng Nhật và thời gian trả lời:⏎- Cách bảo vệ thông tin:⏎⏎[6. Ngày bắt đầu và người phụ trách]⏎- Ngày bắt đầu:⏎- Người phụ trách bên bán:
+4つの場所を比べる計算の表|Bảng tính so sánh 4 nơi bán
+【商品】⏎・名前：⏎・売る値段（税別）：　　　円⏎・仕入れと輸入の費用：　　　円⏎・日本の中の送料：　　　円⏎⏎【1か月に売る数】　　　個⏎⏎【場所ごとの費用】⏎・毎月の固定の費用：　　　円⏎・売れた分の手数料：　　　％⏎・決済の手数料：　　　％⏎・広告の費用：　　　円⏎⏎【残るお金】⏎・（売る値段 − 仕入れ − 送料 − 手数料）× 売る数 − 固定の費用 − 広告：　　　円⏎⏎【決めたこと】⏎・最初に出す場所：⏎・理由：⏎・次を考える条件：|[Sản phẩm]⏎- Tên:⏎- Giá bán (chưa thuế):          yên⏎- Chi phí nhập hàng và nhập khẩu:          yên⏎- Phí giao hàng trong Nhật:          yên⏎⏎[Số lượng bán mỗi tháng]⏎⏎[Chi phí từng nơi]⏎- Phí cố định mỗi tháng:          yên⏎- Phí trên doanh số:          %⏎- Phí thanh toán:          %⏎- Chi phí quảng cáo:          yên⏎⏎[Số tiền còn lại]⏎- (Giá bán − nhập hàng − giao hàng − phí) × số lượng − phí cố định − quảng cáo:          yên⏎⏎[Quyết định]⏎- Nơi bán đầu tiên:⏎- Lý do:⏎- Khi nào nghĩ đến nơi tiếp theo:
+展示会の準備と、会った会社の表|Chuẩn bị triển lãm và bảng các công ty đã gặp
+【展示会】⏎・名前と会期：⏎・目標（次に会う約束の数）：　　　社⏎⏎【持っていくもの】⏎・日本語の1枚の資料：⏎・日本語の名刺：⏎・値段の表（日本円）：⏎・見本：⏎⏎【会った会社】⏎・会社の名前と担当：⏎・困っていること：⏎・次にすること：⏎・連絡する日：⏎・A（すぐ会う）、B（資料を送る）、C（お礼だけ）：|[Triển lãm]⏎- Tên và ngày:⏎- Mục tiêu (số công ty hẹn gặp lại):⏎⏎[Cần mang theo]⏎- Tài liệu 1 trang bằng tiếng Nhật:⏎- Danh thiếp tiếng Nhật:⏎- Bảng giá (yên):⏎- Hàng mẫu:⏎⏎[Công ty đã gặp]⏎- Tên công ty và người phụ trách:⏎- Vấn đề của họ:⏎- Việc tiếp theo:⏎- Ngày liên hệ:⏎- A (gặp ngay), B (gửi tài liệu), C (chỉ cảm ơn):
+Amazonの販売手数料と、倉庫の料金が一部変わる|Amazon thay đổi một phần phí bán hàng và phí kho
+売っている商品の、新しい料率を管理画面で見る|Xem mức phí mới của sản phẩm trong trang quản lý
+楽天市場の毎月の出店料が上がる|Rakuten Ichiba tăng phí gian hàng hằng tháng
+月の売上から、続けるプランを計算し直す|Tính lại gói nên dùng theo doanh số tháng
+デジタルマーケティング|Digital marketing
+BtoB営業|Bán hàng B2B
+ネット通販|Bán hàng online
+日本で最初に使うのは、検索1つとSNS1つで十分です。検索はGoogleが約67％ですが、Bingも約25％あります。SNSではLINEが92.9％、YouTubeが81.5％の人に使われています。大切なのは媒体の数より、会社の信用と値段が分かる日本語のページです。|Khi bắt đầu tại Nhật, một công cụ tìm kiếm và một mạng xã hội là đủ. Google chiếm khoảng 67% lượt tìm kiếm, nhưng Bing cũng có khoảng 25%. Về mạng xã hội, 92,9% người dùng LINE và 81,5% dùng YouTube. Quan trọng hơn số lượng kênh là một trang tiếng Nhật cho thấy rõ uy tín công ty và giá cả.
+＞ 日本のデジタルマーケティング。よく使われる媒体と、最初の90日|> Digital marketing tại Nhật: các kênh được dùng nhiều và 90 ngày đầu tiên
+2027.01.02 更新|Cập nhật 2027.01.02
+検索の割合|Thị phần tìm kiếm
+Google 67.05％、Bing 24.98％（2026年12月）|Google 67,05%, Bing 24,98% (tháng 12/2026)
+最初に使う数|Số kênh ban đầu
+検索1つ、SNS1つ|1 công cụ tìm kiếm, 1 mạng xã hội
+試す期間|Thời gian thử
+90日|90 ngày
+英語のサイトしかない|Chỉ có trang web tiếng Anh
+日本語のページを1枚だけつくる|Chỉ làm một trang tiếng Nhật
+どの媒体に出すか迷っている|Không biết nên chọn kênh nào
+検索を1つ、SNSを1つにしぼる|Thu hẹp còn 1 kênh tìm kiếm và 1 mạng xã hội
+広告は出したが、問い合わせがない|Đã chạy quảng cáo nhưng không có ai hỏi
+会社の説明と、値段の書き方を直す|Sửa phần giới thiệu công ty và cách ghi giá
+日本で人が見ている媒体と、その割合|Các kênh người Nhật xem và tỷ lệ
+自分の国のやり方を、変える所と変えない所|Điều cần thay đổi và điều giữ nguyên so với cách làm ở nước bạn
+最初の90日の進め方|Cách triển khai 90 ngày đầu
+日本の広告は、半分以上がインターネット|Hơn một nửa chi phí quảng cáo ở Nhật là trên internet
+検索は、GoogleだけでなくBingも見る|Với tìm kiếm, hãy xem cả Bing, không chỉ Google
+SNSは、役割で選ぶ|Chọn mạng xã hội theo vai trò
+自分の国のページを訳しただけでは、足りない所|Chỗ còn thiếu khi chỉ dịch trang từ nước mình
+90日で、続けるかを決める|Quyết định có tiếp tục hay không sau 90 ngày
+広告の前に、日本の決まりを1つずつ見る|Trước khi quảng cáo, xem từng quy định của Nhật
+2025年、日本の広告費のうち50.2％がインターネットでした。このうち、媒体に払われた広告費は3兆3,093億円です。検索に出る広告が38.7％、動画の広告が1兆275億円、SNSなどの広告が1兆3,067億円でした。SNSと動画は重なる部分があります。|Năm 2025, 50,2% chi phí quảng cáo ở Nhật dành cho internet. Trong đó, số tiền trả cho các kênh là 3.309,3 tỷ yên. Quảng cáo tìm kiếm chiếm 38,7%, quảng cáo video là 1.027,5 tỷ yên, quảng cáo mạng xã hội là 1.306,7 tỷ yên. Mạng xã hội và video có phần trùng nhau.
+2025年のインターネット広告媒体費（Web担当者Forum）|Chi phí quảng cáo internet 2025 (Web担当者Forum, tiếng Nhật)
+Bingが、4回に1回使われている|Cứ 4 lượt tìm kiếm thì có 1 lượt trên Bing
+自社の名前を、GoogleとBingの両方で検索する|Tìm tên công ty bạn trên cả Google và Bing
+日本の検索エンジンの割合。2026年12月、StatCounterの数字から作成。|Thị phần công cụ tìm kiếm tại Nhật, tháng 12/2026. Lập từ số liệu của StatCounter.
+2026年12月の割合は、Googleが67.05％、Bingが24.98％、Yahoo!が6.33％でした。会社のパソコンで調べる人に売るなら、Bingでも自社が出るかを確かめます。|Tháng 12/2026, Google chiếm 67,05%, Bing 24,98% và Yahoo! 6,33%. Nếu bán cho người tìm bằng máy tính công ty, hãy kiểm tra xem công ty bạn có hiện trên Bing không.
+この数字は、StatCounterが見ているサイトへの訪問から計算したものです。調べ方がちがうと、割合も変わります。|Số liệu này tính từ lượt truy cập các trang mà StatCounter theo dõi. Cách khảo sát khác sẽ cho tỷ lệ khác.
+日本の検索エンジンの割合（StatCounter、英語）|Thị phần công cụ tìm kiếm tại Nhật (StatCounter, tiếng Anh)
+検索、SNS、連絡の3つで1本の道になる|Tìm kiếm, mạng xã hội và liên lạc nối thành một con đường
+日本のお客さま|Khách hàng Nhật
+探してもらう|Được tìm thấy
+今ある媒体を、3つの役割に分ける|Chia các kênh đang có thành 3 vai trò
+使う人の割合|Tỷ lệ người dùng
+日本での使われ方|Cách dùng ở Nhật
+海外の会社の始め方|Cách công ty nước ngoài bắt đầu
+家族、友だち、店との連絡|Liên lạc với gia đình, bạn bè, cửa hàng
+はじめての人には届きにくい。買った人とつながるときに使う|Khó tiếp cận người mới. Dùng để giữ liên lạc với người đã mua
+使い方や比べ方を見る|Xem cách dùng và so sánh
+今ある動画に、日本語の字幕と題名を付ける|Thêm phụ đề và tiêu đề tiếng Nhật cho video đang có
+商品や店を探す|Tìm sản phẩm và cửa hàng
+日本で使う場面の写真を足す|Thêm ảnh sản phẩm được dùng trong bối cảnh Nhật
+今の話題を知る、感想を書く|Theo dõi chủ đề đang nóng, viết cảm nhận
+自社の名前を検索して、何を言われているかを読む|Tìm tên công ty mình và đọc xem mọi người nói gì
+短い動画を楽しむ|Xem video ngắn
+日本語の文字を入れた短い動画を、5本試す|Thử 5 video ngắn có chữ tiếng Nhật
+仕事の知り合いとつながる|Kết nối với người quen trong công việc
+会社向けの案内や、セミナーの告知に使う|Dùng để giới thiệu với doanh nghiệp và thông báo hội thảo
+割合は総務省の調査、始め方はこのメディアの考えです。年代ごとの割合は|Tỷ lệ lấy từ khảo sát của Bộ Nội vụ và Truyền thông Nhật, cách bắt đầu là ý kiến của chúng tôi. Tỷ lệ theo độ tuổi xem tại 
+訳す前に、信用と値段の書き方を変える|Trước khi dịch, hãy đổi cách thể hiện uy tín và giá
+訳しただけ|Chỉ dịch
+日本の人に合わせる|Điều chỉnh cho người Nhật
+歴史と考え方|Lịch sử và triết lý
+住所、代表、取引先の表|Bảng địa chỉ, người đại diện, khách hàng
+値段|Giá
+問い合わせてください|Vui lòng liên hệ
+日本円の幅を書く|Ghi khoảng giá bằng yên
+連絡|Liên hệ
+英語のフォーム|Biểu mẫu tiếng Anh
+日本語と、返事の時間|Tiếng Nhật, kèm thời gian trả lời
+自社のページで、左の形になっている所を数える|Đếm xem trang của bạn có bao nhiêu chỗ giống cột trái
+日本で見られる所|Điều người Nhật xem
+よくある形|Dạng thường gặp
+直し方|Cách sửa
+会社の説明|Giới thiệu công ty
+会社の歴史だけが書いてある|Chỉ viết lịch sử công ty
+代表の名前、住所、設立の年、取引先を表にする|Lập bảng gồm tên người đại diện, địa chỉ, năm thành lập, khách hàng
+「お問い合わせください」だけ|Chỉ ghi "Vui lòng liên hệ"
+日本円で、税込みか税別かを書く。幅でもよい|Ghi bằng yên, nói rõ đã gồm thuế hay chưa. Ghi khoảng giá cũng được
+連絡の方法|Cách liên hệ
+英語のフォームだけ|Chỉ có biểu mẫu tiếng Anh
+日本語のフォームと、返事をする時間を書く|Biểu mẫu tiếng Nhật và thời gian trả lời
+実績|Thành tích
+有名な会社のロゴが並ぶ|Xếp logo các công ty nổi tiếng
+似た大きさの会社が、何を直したかを書く|Viết một công ty cùng quy mô đã cải thiện điều gì
+写真|Ảnh
+自分の国の人と部屋だけ|Chỉ có người và phòng ở nước bạn
+日本の家、店、道具に合う写真を足す|Thêm ảnh phù hợp với nhà, cửa hàng và dụng cụ ở Nhật
+BtoBのサービスに問い合わせた221人への調査では、サイトで確かめた情報の1位は値段で、54.4％でした。|Theo khảo sát 221 người từng hỏi về dịch vụ B2B, thông tin được xem nhiều nhất trên trang web là giá, với 54,4%.
+BtoBサイトで見られた情報の調査（Web担当者Forum）|Khảo sát thông tin được xem trên trang B2B (Web担当者Forum, tiếng Nhật)
+日本語のページ|Trang tiếng Nhật
+1枚だけ|Chỉ 1 trang
+1日目から|Từ ngày 1
+検索の広告|Quảng cáo tìm kiếm
+少ない予算|Ngân sách nhỏ
+31日目から|Từ ngày 31
+SNSか記事を足す|Thêm mạng xã hội hoặc bài viết
+1つだけ|Chỉ 1 thứ
+61日目から|Từ ngày 61
+90日目|Ngày 90
+決める日を、先にカレンダーに入れる|Ghi trước ngày quyết định vào lịch
+1日目から30日目|Ngày 1 đến ngày 30
+日本語のページを1枚つくり、日本の人に読んでもらいます。問い合わせを数えられるようにします。|Làm một trang tiếng Nhật và nhờ người Nhật đọc. Thiết lập để đếm được số lượt hỏi.
+31日目から60日目|Ngày 31 đến ngày 60
+検索の広告を1つ、少ない予算で出します。来た人が、どの言葉で探したかを見ます。|Chạy một quảng cáo tìm kiếm với ngân sách nhỏ. Xem người ta đến bằng từ khóa nào.
+61日目から90日目|Ngày 61 đến ngày 90
+反応があった言葉で、SNSか記事を1つ足します。最後に、続ける、直す、やめるを決めます。|Với những từ có phản hồi, thêm một nội dung mạng xã hội hoặc bài viết. Cuối cùng quyết định tiếp tục, sửa hay dừng.
+計画をコピー|Sao chép kế hoạch
+お金や商品を渡して紹介してもらうときは、広告だと分かる表示を入れる|Khi trả tiền hoặc tặng sản phẩm để được giới thiệu, phải ghi rõ đó là quảng cáo
+「日本一」「必ず」は、根拠を示せないなら書かない|Không viết "số 1 Nhật Bản" hay "chắc chắn" nếu không có bằng chứng
+ネットで個人に売るなら、会社の名前、住所、返品の条件を書く|Nếu bán online cho cá nhân, ghi tên công ty, địa chỉ và điều kiện trả hàng
+化粧品、健康食品、医療の商品は、言える効き目が決まっている|Với mỹ phẩm, thực phẩm chức năng và sản phẩm y tế, công dụng được phép nêu đã có quy định
+くわしい窓口は、|Nơi hỏi chi tiết xem tại 
+会社に売る方は|Nếu bán cho doanh nghiệp, xem 
+日本のBtoB営業の進め方|cách bán hàng B2B tại Nhật
+、個人に売る方は|; nếu bán cho cá nhân, xem 
+日本のネット通販の比較|so sánh bán hàng online tại Nhật
+サイトを全部訳してから、広告を考える|Dịch toàn bộ trang web rồi mới nghĩ đến quảng cáo
+商品、値段、会社の3ページだけを先に直す|Sửa trước 3 trang: sản phẩm, giá, công ty
+SNSを5つ同時に始める|Bắt đầu 5 mạng xã hội cùng lúc
+検索1つと、SNS1つで90日試す|Thử 1 kênh tìm kiếm và 1 mạng xã hội trong 90 ngày
+自分の国の目標の数字を、そのまま使う|Dùng nguyên mục tiêu ở nước mình
+日本の最初の30日の数字を、もとの数字にする|Lấy số liệu 30 ngày đầu tại Nhật làm mốc
+自社の商品を、日本語で検索して、上に出る3社のページを見る。|Tìm sản phẩm của bạn bằng tiếng Nhật và xem trang của 3 công ty đứng đầu.
+日本語のページに入れる言葉と、使う媒体2つの表。|Bảng từ ngữ cho trang tiếng Nhật và 2 kênh sẽ dùng.
+日本に会社がなくても、広告を出せますか？|Không có công ty ở Nhật thì có chạy quảng cáo được không?
+Google、Meta、TikTokの広告は、国ごとに使えるアカウントの条件がちがいます。自分の国のアカウントで、配信先を日本にできるかを、各社の管理画面で先に確かめます。|Với quảng cáo Google, Meta, TikTok, điều kiện tài khoản khác nhau theo nước. Hãy kiểm tra trước trong trang quản lý xem tài khoản nước bạn có nhắm tới Nhật được không.
+英語のままで、問い合わせは来ますか？|Chỉ dùng tiếng Anh thì có ai hỏi không?
+英語で仕事をする会社からは来ることがあります。ただし、比べる段階で外されやすくなります。全部を訳す前に、商品、値段、会社の説明の3つを日本語にします。|Những công ty làm việc bằng tiếng Anh có thể sẽ hỏi. Nhưng bạn dễ bị loại ở bước so sánh. Trước khi dịch hết, hãy viết 3 phần bằng tiếng Nhật: sản phẩm, giá, giới thiệu công ty.
+自動の翻訳で足りますか？|Dịch tự động có đủ không?
+下書きには使えます。見出し、値段、約束の文は、日本で仕事をしたことがある人に読んでもらいます。言葉が不自然だと、会社そのものを疑われることがあるためです。|Dùng làm bản nháp thì được. Tiêu đề, giá và lời cam kết nên nhờ người từng làm việc ở Nhật đọc lại. Câu chữ không tự nhiên có thể khiến người ta nghi ngờ cả công ty.
+出典（2027年1月2日に確認）|Nguồn (kiểm tra ngày 2/1/2027)
+日本の会社への営業は、担当の人に好かれるだけでは終わりません。担当の人が、社内で承認をもらえる材料を渡す仕事です。最初の連絡から契約まで6つの段に分け、段ごとに日本語の資料を1つ渡します。|Bán hàng cho công ty Nhật không dừng ở việc được người phụ trách quý mến. Việc của bạn là đưa cho họ tài liệu để xin được phê duyệt nội bộ. Chúng tôi chia chặng đường từ liên hệ đầu tiên đến hợp đồng thành 6 giai đoạn, mỗi giai đoạn đưa 1 tài liệu tiếng Nhật.
+＞ 日本のBtoB営業の進め方。最初の連絡から契約までの6つの段|> Bán hàng B2B tại Nhật: 6 giai đoạn từ liên hệ đầu tiên đến hợp đồng
+3か月から5か月がいちばん多い（300万円以上）|Nhiều nhất là 3 đến 5 tháng (từ 3 triệu yên)
+買う側が見る情報|Thông tin bên mua xem
+値段、困りごとの答え、事例|Giá, lời giải cho vấn đề, ví dụ thực tế
+渡すもの|Thứ cần đưa
+社内の承認で使える1枚|Một trang dùng được để xin duyệt nội bộ
+「検討します」のあと、返事がない|Sau câu "chúng tôi sẽ xem xét" thì không có hồi âm
+社内で回せる1枚の資料を渡す|Đưa một trang có thể chuyển tay trong công ty
+担当の人は前向きなのに、決まらない|Người phụ trách rất muốn nhưng mãi chưa quyết
+だれが承認するかを聞き、その人の質問に答える|Hỏi ai là người duyệt và trả lời câu hỏi của người đó
+日本での実績がない|Chưa có thành tích tại Nhật
+自分の国の、似た大きさの会社の事例を日本語にする|Dịch sang tiếng Nhật ví dụ của một công ty cùng quy mô ở nước bạn
+日本の会社が買うまでの流れ|Quá trình công ty Nhật đi đến mua hàng
+社内の承認「稟議」で見られること|Điều được xem xét trong "ringi", quy trình duyệt nội bộ
+最初の連絡から契約までの、渡すもの|Thứ cần đưa từ liên hệ đầu tiên đến hợp đồng
+契約までは、6つの段がある|Có 6 giai đoạn trước khi ký hợp đồng
+会う前に、比べる作業は進んでいる|Việc so sánh đã diễn ra trước khi gặp nhau
+あとから選ばれた理由の1位は、似た大きさの会社の事例|Lý do số 1 để vào danh sách chọn: ví dụ từ công ty cùng quy mô
+「稟議」は、書類で承認をもらう仕組み|"Ringi" là cách xin duyệt bằng văn bản
+値段と契約の条件を、先に見せる|Cho xem giá và điều khoản hợp đồng trước
+「検討します」と言われたら、聞くこと|Nên hỏi gì khi nghe "chúng tôi sẽ xem xét"
+最初に会う会社を、どこで見つけるか|Tìm những công ty đầu tiên để gặp ở đâu
+段ごとに、日本語の資料を1つ渡す|Mỗi giai đoạn đưa 1 tài liệu tiếng Nhật
+困りごとのページ|Trang về vấn đề
+値段と事例|Giá và ví dụ
+話す|Trao đổi
+話す内容の一覧|Danh sách nội dung
+合格の基準|Tiêu chí đạt
+承認を取る|Được duyệt
+社内で使う1枚|Một trang dùng nội bộ
+契約する|Ký hợp đồng
+始める日の予定|Lịch đến ngày bắt đầu
+今の商談が、どの段かを書く|Ghi lại thương vụ hiện tại đang ở giai đoạn nào
+相手がしていること|Bên mua đang làm gì
+1. 知る|1. Biết đến
+記事、セミナー、展示会で名前を見る|Thấy tên bạn trong bài viết, hội thảo, triển lãm
+困りごとから始まる、日本語のページ|Trang tiếng Nhật bắt đầu từ vấn đề của họ
+2. 調べる|2. Tìm hiểu
+候補を並べ、値段と実績を見る|Lập danh sách, xem giá và thành tích
+値段の幅、導入事例、会社の説明|Khoảng giá, ví dụ thực tế, giới thiệu công ty
+3. 話す|3. Trao đổi
+自社に合うかを確かめる|Xem có phù hợp với công ty họ không
+商談の前に送る、話す内容の一覧|Danh sách nội dung gửi trước buổi gặp
+4. 試す|4. Dùng thử
+小さく使って、確かめる|Dùng ở quy mô nhỏ để kiểm tra
+試す期間、合格の基準、担当の名前|Thời gian thử, tiêu chí đạt, tên người phụ trách
+5. 承認を取る|5. Xin duyệt
+書類を回し、上の人の質問に答える|Chuyển văn bản và trả lời câu hỏi của cấp trên
+社内で使える1枚の資料と、見積書|Một trang dùng nội bộ và báo giá
+6. 契約する|6. Ký hợp đồng
+条件と、始める日を決める|Chốt điều khoản và ngày bắt đầu
+契約書、始める日までの予定|Hợp đồng, lịch đến ngày bắt đầu
+この分け方は、このメディアの考えです。|Cách chia này là ý kiến của chúng tôi.
+候補を探すときは、セミナーと資料が使われる|Khi tìm ứng viên, bên mua dùng hội thảo và tài liệu
+セミナー|Hội thảo
+売る会社の資料|Tài liệu của bên bán
+AIの答え|Câu trả lời của AI
+3つのうち1つを、先に日本語でつくる|Làm trước 1 trong 3 thứ bằng tiếng Nhật
+300万円以上の買い物に関わった307人への調査（IDEATECH、2026年3月）から作成。|Lập từ khảo sát 307 người tham gia mua hàng từ 3 triệu yên (IDEATECH, tháng 3/2026).
+300万円以上の買い物に関わった307人への調査では、70.4％が、売る会社と本格的に話す前に、困りごとの整理をほとんど終えていました。最初に話した会社が、そのまま選ばれた割合は9.8％です。|Theo khảo sát 307 người tham gia mua hàng từ 3 triệu yên, 70,4% gần như đã xác định xong vấn đề trước khi trao đổi nghiêm túc với bên bán. Chỉ 9,8% chọn luôn công ty đầu tiên họ nói chuyện.
+候補を探すときに使われたのは、売る会社のセミナーが42.3％、資料が41.0％、導入事例が33.9％でした。連絡を待つ前に、この3つのうち1つを日本語で用意します。|Để tìm ứng viên, 42,3% dùng hội thảo của bên bán, 41,0% dùng tài liệu và 33,9% xem ví dụ thực tế. Trước khi chờ liên hệ, hãy chuẩn bị 1 trong 3 thứ này bằng tiếng Nhật.
+300万円以上の購買の調査（Web担当者Forum）|Khảo sát mua hàng từ 3 triệu yên (Web担当者Forum, tiếng Nhật)
+同じ調査で、選んだ会社を候補に入れた理由は、似た大きさの会社の事例が44.3％、必要な機能に合うことが40.3％、業界での実績が29.5％でした。|Cũng khảo sát này, lý do đưa công ty được chọn vào danh sách là: có ví dụ từ công ty cùng quy mô 44,3%, đúng chức năng cần 40,3%, có thành tích trong ngành 29,5%.
+日本の事例がないときは、自分の国の事例で始めます。会社の大きさ、業種、直す前の困りごと、直した結果を、日本語で1枚にします。|Nếu chưa có ví dụ ở Nhật, hãy bắt đầu bằng ví dụ ở nước bạn. Viết trên 1 trang tiếng Nhật: quy mô, ngành, vấn đề trước đó và kết quả sau khi cải thiện.
+担当の人の仕事は、社内で説明すること|Việc của người phụ trách là giải thích trong công ty
+担当の人|Người phụ trách
+承認する人|Người duyệt
+書類をつくる|Viết văn bản
+理由と値段|Lý do và giá
+質問する|Đặt câu hỏi
+心配なこと|Điều lo lắng
+答えを足す|Bổ sung câu trả lời
+売る会社に聞く|Hỏi bên bán
+承認する|Phê duyệt
+順番に確かめる|Lần lượt kiểm tra
+契約に進む|Tiến tới hợp đồng
+始める日を決める|Chốt ngày bắt đầu
+担当の人に渡す資料を、承認する人の目で読む|Đọc tài liệu bằng con mắt của người duyệt
+稟議（りんぎ）は、担当の人が書類をつくり、関係する人が順番に確かめて承認する方法です。会議で社長が1人で決める会社もありますが、金額が大きくなるほど、書類を通す会社が多くなります。|"Ringi" là cách người phụ trách viết văn bản, rồi những người liên quan lần lượt kiểm tra và duyệt. Cũng có công ty do giám đốc quyết định một mình trong cuộc họp, nhưng số tiền càng lớn thì càng nhiều công ty dùng văn bản.
+気にすること|Điều họ quan tâm
+先に渡す答え|Câu trả lời nên đưa trước
+使う部署の上の人|Cấp trên của bộ phận sử dụng
+仕事が本当に楽になるか|Công việc có thật sự nhẹ hơn không
+使う前と後の、時間や件数の比べ方|Cách so sánh thời gian hoặc số lượng trước và sau khi dùng
+お金を見る人|Người quản lý tiền
+総額と、支払いの日|Tổng chi phí và ngày thanh toán
+日本円の見積書、税、やめるときの費用|Báo giá bằng yên, thuế, chi phí khi chấm dứt
+情報を守る人|Người bảo vệ thông tin
+データの置き場所|Nơi lưu dữ liệu
+保存する国と、守り方を書いた紙|Văn bản ghi nước lưu trữ và cách bảo vệ
+法律を見る人|Người xem xét pháp lý
+契約の言葉|Câu chữ hợp đồng
+日本語の訳と、変えられる所|Bản dịch tiếng Nhật và chỗ có thể thay đổi
+社長、役員|Giám đốc, ban lãnh đạo
+会社の信用|Uy tín công ty
+設立の年、社員の数、日本での連絡先|Năm thành lập, số nhân viên, liên hệ tại Nhật
+承認の順番や人は、会社ごとにちがいます。表はよくある形を、このメディアでまとめたものです。|Thứ tự và người duyệt khác nhau ở mỗi công ty. Bảng này do chúng tôi tổng hợp theo dạng thường gặp.
+いちばん信用されるのは、はっきりした値段と条件|Được tin nhất là giá và điều kiện rõ ràng
+値段と契約の条件|Giá và điều khoản hợp đồng
+営業の人の説明|Lời giải thích của nhân viên bán hàng
+AIのまとめ|Tóm tắt của AI
+値段の幅と、やめるときの条件をサイトに書く|Ghi khoảng giá và điều kiện chấm dứt trên trang web
+会社の買い物に関わった1,573人への調査（HubSpot Japan、2026年6月）から作成。|Lập từ khảo sát 1.573 người tham gia mua hàng cho công ty (HubSpot Japan, tháng 6/2026).
+1,573人への調査で、いちばん信用された情報は、はっきりした値段と契約の条件で、60.6％でした。営業の人の説明が59.8％、事例が57.0％、AIのまとめは37.8％です。|Trong khảo sát 1.573 người, thông tin được tin nhất là giá và điều khoản hợp đồng rõ ràng, 60,6%. Lời giải thích của nhân viên bán hàng là 59,8%, ví dụ thực tế 57,0%, tóm tắt của AI 37,8%.
+一方で、AIの情報を、ほとんどそのまま稟議に使った人も24.9％いました。AIが正しく答えられるように、値段と条件をサイトに文字で書いておきます。|Mặt khác, 24,9% đã dùng gần như nguyên thông tin từ AI trong văn bản ringi. Hãy ghi giá và điều kiện bằng chữ trên trang web để AI trả lời đúng.
+BtoB購買の調査2026（Web担当者Forum）|Khảo sát mua hàng B2B 2026 (Web担当者Forum, tiếng Nhật)
+「社内で、どなたの承認がいりますか」|"Trong công ty cần ai phê duyệt ạ?"
+「その方は、何をいちばん気にされますか」|"Người đó quan tâm nhất điều gì ạ?"
+「書類を出す日は、いつごろですか」|"Khoảng khi nào anh/chị nộp văn bản ạ?"
+「足りない資料は、どれですか」|"Còn thiếu tài liệu nào ạ?"
+「はい」は、賛成ではなく、聞いているという合図のこともあります。話の終わりに、次にすること、担当、日付の3つを読み上げて、メールでも送ります。|"Hai" (vâng) đôi khi không phải là đồng ý mà chỉ báo là đang nghe. Cuối buổi, hãy đọc lại 3 điều: việc tiếp theo, người làm, ngày, và gửi cả qua email.
+会う形の好みも聞きます。2025年10月の調査では、買う側の40.4％が訪問、26.8％が訪問しない形を好み、32.8％はどちらでもよいと答えました。|Hãy hỏi cả hình thức gặp họ thích. Khảo sát tháng 10/2025 cho thấy 40,4% bên mua thích gặp trực tiếp, 26,8% thích không gặp trực tiếp, 32,8% thấy cách nào cũng được.
+日本の営業に関する調査2026（HubSpot）|Khảo sát về bán hàng tại Nhật 2026 (HubSpot, tiếng Nhật)
+実物を見せたい|Muốn cho xem hàng thật
+会ったあとの連絡を、先に決めておく|Quyết định trước cách liên hệ sau khi gặp
+使い方の説明がいる|Cần giải thích cách dùng
+日本語で質問に答える人を用意する|Có người trả lời câu hỏi bằng tiếng Nhật
+日本の会社の紹介|Công ty Nhật giới thiệu
+専門の商品|Sản phẩm chuyên ngành
+お礼の形と、売る地域を書いて決める|Ghi rõ bằng văn bản cách trả ơn và khu vực bán
+困りごとの言葉がはっきりしている|Vấn đề có từ ngữ rõ ràng
+行き先の日本語のページが先|Trang đích tiếng Nhật phải có trước
+会期と費用は|Về lịch và chi phí, xem 
+日本の展示会2027|Triển lãm Nhật Bản 2027
+、販売を任せる会社の選び方は|; về cách chọn công ty phân phối, xem 
+相手の会社に聞く10のこと|10 điều cần hỏi công ty đối tác
+担当の人とだけ、何度も話す|Chỉ nói chuyện nhiều lần với người phụ trách
+承認する人の質問を聞き、答えを紙で渡す|Hỏi thắc mắc của người duyệt và đưa câu trả lời bằng văn bản
+値段を、最後まで言わない|Đến cuối cùng mới nói giá
+最初に幅を伝え、変わる理由も書く|Nói khoảng giá ngay từ đầu và ghi lý do thay đổi
+返事がないので、毎日メールを送る|Không có hồi âm nên gửi email mỗi ngày
+書類を出す日を聞き、その前の日に1回だけ送る|Hỏi ngày nộp văn bản và chỉ gửi 1 lần vào hôm trước
+今話している相手に「社内で、どなたの承認がいりますか」と聞く。|Hỏi người bạn đang trao đổi: "Trong công ty cần ai phê duyệt ạ?"
+承認する人、その人の質問、渡す資料を書いた表。|Bảng ghi người duyệt, câu hỏi của họ và tài liệu cần đưa.
+訪問しないと、契約できませんか？|Không đến gặp trực tiếp thì có ký được hợp đồng không?
+決まった答えはありません。2025年の調査では、買う側の40.4％が訪問を好み、26.8％が訪問しない形を好みました。最初はオンラインで話し、条件を決める回だけ会う形も選べます。|Không có câu trả lời cố định. Khảo sát 2025 cho thấy 40,4% bên mua thích gặp trực tiếp, 26,8% thích không gặp. Bạn có thể trao đổi online trước và chỉ gặp khi chốt điều khoản.
+決まるまで、どのくらいかかりますか？|Mất bao lâu để quyết định?
+300万円以上の買い物の調査では、3か月から5か月がいちばん多く、34.9％でした。6か月以上も合わせて41.4％あります。|Theo khảo sát mua hàng từ 3 triệu yên, nhiều nhất là 3 đến 5 tháng, 34,9%. Từ 6 tháng trở lên cộng lại là 41,4%.
+英語の契約書でもいいですか？|Hợp đồng tiếng Anh có được không?
+会社によります。日本語の訳を付けると、承認する人が読めるので、早く進みやすくなります。どちらの言葉を正しいものとするかは、弁護士に相談して決めます。|Tùy công ty. Kèm bản dịch tiếng Nhật thì người duyệt đọc được nên thường nhanh hơn. Việc lấy ngôn ngữ nào làm chuẩn nên hỏi luật sư.
+海外の会社が日本で試すなら、会社をつくらずに始められる可能性があるAmazonが最初の候補です。店の見せ方とくり返しの買い物を大切にするなら楽天市場、自社の名前で長く売るならShopifyが合います。2026年9月からYahoo!ショッピングも有料になり、楽天は2027年2月に値上げします。|Nếu công ty nước ngoài muốn thử thị trường Nhật, Amazon là lựa chọn đầu tiên vì có thể bắt đầu mà không cần lập công ty. Nếu coi trọng cách trình bày gian hàng và khách mua lại, Rakuten Ichiba phù hợp; nếu muốn bán lâu dài dưới tên riêng, Shopify phù hợp. Từ tháng 9/2026 Yahoo! Shopping cũng thu phí, và Rakuten tăng phí từ tháng 2/2027.
+＞ 日本のネット通販の比較2027。Amazon、楽天、Yahoo!、Shopifyの費用と条件|> Bán hàng online tại Nhật 2027: so sánh chi phí và điều kiện của Amazon, Rakuten, Yahoo!, Shopify
+毎月の費用|Chi phí hằng tháng
+4,850円から18万1,000円|4.850 đến 181.000 yên
+市場の大きさ|Quy mô thị trường
+15兆8,233億円（2025年、物の通販）|15.823,3 tỷ yên (hàng hóa bán online, 2025)
+変わる日|Ngày thay đổi
+楽天 2027年2月1日、Amazon 2027年4月1日|Rakuten 1/2/2027, Amazon 1/4/2027
+日本に会社がない|Chưa có công ty ở Nhật
+Amazonか、楽天市場の対象の国かを先に見る|Xem trước Amazon, hoặc nước bạn có trong danh sách của Rakuten không
+どこに出すか決められない|Chưa quyết được bán ở đâu
+同じ売上で、残るお金を計算する|Tính số tiền còn lại với cùng doanh số
+モールに出したが、売れない|Đã mở gian hàng trên sàn nhưng không bán được
+日本語の写真と説明、口コミを先に直す|Sửa trước ảnh, mô tả tiếng Nhật và đánh giá
+Amazon、楽天、Yahoo!、Shopifyの費用|Chi phí của Amazon, Rakuten, Yahoo!, Shopify
+海外の会社が出せるかの条件|Điều kiện để công ty nước ngoài mở gian hàng
+最初の1つの選び方|Cách chọn nơi đầu tiên
+日本のネット通販は15.8兆円。商品で進み方がちがう|Bán hàng online ở Nhật đạt 15.800 tỷ yên, mỗi loại hàng mỗi khác
+場所は、6つの型に分けられる|Nơi bán có thể chia thành 6 loại
+4つの場所の、費用と条件|Chi phí và điều kiện của 4 nơi
+月に50万円売れたときの、手数料の例|Ví dụ phí khi bán 500.000 yên mỗi tháng
+海外の会社が、出店の前に確かめること|Điều công ty nước ngoài cần kiểm tra trước khi mở
+日本のお客さまが、買う前に見る所|Điều khách Nhật xem trước khi mua
+本と家電は4割以上、食品は5％もネットで買われていない|Sách và đồ điện tử trên 40% mua online, thực phẩm chưa đến 5%
+本、映像、音楽|Sách, phim, nhạc
+家電、パソコン|Điện máy, máy tính
+雑貨、家具|Đồ gia dụng, nội thất
+服、小物|Quần áo, phụ kiện
+化粧品、医薬品|Mỹ phẩm, thuốc
+食品、飲み物、お酒|Thực phẩm, đồ uống, rượu
+自社の商品の行を見て、店での売り方も考えるか決める|Xem dòng của sản phẩm bạn rồi quyết định có tính cả bán ở cửa hàng không
+買い物全体のうち、ネットで買われた割合（2025年）。経済産業省の調査から作成。|Tỷ lệ mua online trên tổng mua sắm (2025). Lập từ khảo sát của Bộ Kinh tế, Thương mại và Công nghiệp Nhật.
+2025年に、物を売るネット通販の市場は15兆8,233億円で、前の年より3.97％増えました。買い物全体のうち、ネットで買われた割合は9.80％です。|Năm 2025, hàng hóa bán online tại Nhật đạt 15.823,3 tỷ yên, tăng 3,97% so với năm trước. Mua online chiếm 9,80% tổng mua sắm.
+2025年のネット通販の市場（ネットショップ担当者フォーラム）|Thị trường bán hàng online 2025 (ネットショップ担当者フォーラム, tiếng Nhật)
+23の場所も、6つの型で見れば選べる|23 nơi bán, chia 6 loại thì dễ chọn
+日本のECカオスマップ 2027|Bản đồ thương mại điện tử Nhật Bản 2027
+何でも売る|Bán mọi thứ
+楽天市場|Rakuten Ichiba
+Yahoo!ショッピング|Yahoo! Shopping
+au PAY マーケット|au PAY Market
+服と小物|Quần áo và phụ kiện
+マガシーク|MAGASEEK
+ロコンド|LOCONDO
+化粧品、動画|Mỹ phẩm, video
+LIPS ショッピング|LIPS Shopping
+自社の店をつくる|Tự mở cửa hàng
+メイクショップ|MakeShop
+個人に近い売り買い|Gần với mua bán cá nhân
+メルカリShops|Mercari Shops
+Yahoo!フリマ|Yahoo! Flea Market
+楽天ラクマ|Rakuten Rakuma
+スーパーデリバリー|Super Delivery
+モノタロウ|MonotaRO
+アスクル|ASKUL
+自社の商品が入る型を、1つ選ぶ|Chọn 1 loại phù hợp với sản phẩm của bạn
+2027年1月2日に、このメディアの考えで分けた地図。全部をのせたものではない。出店の条件は場所ごとにちがう。名前は、それぞれの会社の商標。|Bản đồ do chúng tôi phân loại ngày 2/1/2027, không gồm tất cả. Điều kiện mở gian hàng khác nhau ở mỗi nơi. Tên là nhãn hiệu của từng công ty.
+名前を全部覚える必要はありません。自社の商品が入る型を1つ選びます。|Không cần nhớ hết tên. Chỉ cần chọn 1 loại phù hợp với sản phẩm của bạn.
+売れた分の費用|Phí trên mỗi lần bán
+海外の会社の条件|Điều kiện cho công ty nước ngoài
+4,900円（大口出品）|4.900 yên (gói Chuyên nghiệp)
+多くの商品で8.4％から15.4％|8,4% đến 15,4% với đa số sản phẩm
+日本の会社が不要な場合がある|Có thể không cần công ty Nhật
+2027年2月から、3万4,000円、9万円、18万1,000円|Từ tháng 2/2027: 34.000, 90.000 hoặc 181.000 yên
+システム利用料2.0％から7.0％と、決済、ポイントなど|Phí hệ thống 2,0% đến 7,0%, cộng thanh toán, điểm thưởng, v.v.
+22の国と地域の会社が申し込める|Công ty từ 22 quốc gia và vùng lãnh thổ có thể đăng ký
+1万円|10.000 yên
+2.5％と、決済など|2,5%, cộng thanh toán, v.v.
+公式の案内で確認できず。窓口に聞く|Chưa xác nhận được trong hướng dẫn chính thức. Hãy hỏi bộ phận hỗ trợ
+4,850円から（月払いのBasic）|Từ 4.850 yên (Basic, trả theo tháng)
+カードの決済3.55％から|Từ 3,55% với thanh toán thẻ
+店は開ける。Shopify ペイメントは、法人なら日本の登記がいる|Mở cửa hàng được. Với Shopify Payments, pháp nhân phải đăng ký tại Nhật
+税別です。楽天市場は、最初に6万円の登録費用もかかります。2027年1月2日に確かめました。Amazonは4月1日に、一部の商品の手数料を変える予定です。|Chưa gồm thuế. Rakuten Ichiba còn thu phí đăng ký ban đầu 60.000 yên. Kiểm tra ngày 2/1/2027. Amazon dự kiến đổi phí một số sản phẩm vào ngày 1/4.
+Amazonの料金（Amazon）|Bảng phí Amazon (Amazon, tiếng Nhật)
+2027年2月からの出店料（楽天市場）|Phí gian hàng từ tháng 2/2027 (Rakuten Ichiba, tiếng Nhật)
+楽天市場の費用のまとめ（STOCKCREW）|Tổng hợp chi phí Rakuten Ichiba (STOCKCREW, tiếng Nhật)
+Yahoo!ショッピングの有料化（ネットショップ担当者フォーラム）|Yahoo! Shopping bắt đầu thu phí (ネットショップ担当者フォーラム, tiếng Nhật)
+Shopifyの料金（Shopify）|Bảng giá Shopify (Shopify, tiếng Nhật)
+手数料は安くても、人を集める費用は別|Phí thấp nhưng chi phí thu hút khách là khoản riêng
+固定の費用|Phí cố định
+売れた分|Theo doanh số
+合計|Tổng
+4,900円|4.900 yên
+5万2,000円|52.000 yên
+5万6,900円|56.900 yên
+3万4,000円|34.000 yên
+約3万5,500円から5万8,000円|Khoảng 35.500 đến 58.000 yên
+約6万9,500円から9万2,000円|Khoảng 69.500 đến 92.000 yên
+1万2,500円|12.500 yên
+2万2,500円と決済など|22.500 yên, cộng thanh toán, v.v.
+4,850円|4.850 yên
+1万7,750円|17.750 yên
+2万2,600円|22.600 yên
+広告の費用を足して、もう一度比べる|Cộng chi phí quảng cáo rồi so sánh lại
+5,000円の美容の商品を100個売った例。税別。Amazonは10.4％、楽天は「がんばれ！プラン」の2027年2月からの金額、Shopifyは国内のカードの3.55％で計算。送料、広告、仕入れは入れていない。|Ví dụ bán 100 sản phẩm làm đẹp giá 5.000 yên, chưa thuế. Amazon tính 10,4%; Rakuten theo gói "Ganbare!" từ tháng 2/2027; Shopify tính 3,55% với thẻ phát hành tại Nhật. Chưa gồm giao hàng, quảng cáo, nhập hàng.
+5,000円の美容の商品が、1か月に100個売れたとして計算しました。送料、広告、仕入れは入れていません。|Chúng tôi giả định mỗi tháng bán 100 sản phẩm làm đẹp giá 5.000 yên. Chưa gồm giao hàng, quảng cáo, nhập hàng.
+Yahoo!ショッピングとShopifyは安く見えますが、同じ数だけ売れるとは限りません。自分で人を集める費用を足すと、順番は変わります。|Yahoo! Shopping và Shopify trông rẻ hơn, nhưng chưa chắc bán được số lượng như nhau. Cộng thêm chi phí tự thu hút khách, thứ tự sẽ thay đổi.
+自分の国の会社で申し込めるか。楽天市場は22の国と地域に限られる|Công ty nước bạn có đăng ký được không. Rakuten Ichiba chỉ nhận 22 quốc gia và vùng lãnh thổ
+商品を日本に入れられるか。食品、化粧品、電気製品は先に窓口に聞く|Sản phẩm có được nhập vào Nhật không. Với thực phẩm, mỹ phẩm, đồ điện, hãy hỏi cơ quan phụ trách trước
+輸入する人をだれにするか。日本に住所がない会社は、「税関事務管理人」を日本の中で選んで届け出る|Ai là người nhập khẩu. Công ty không có địa chỉ ở Nhật phải chọn "người quản lý thủ tục hải quan" tại Nhật và khai báo
+売上を受け取る口座と、使えるお金の種類|Tài khoản nhận tiền bán hàng và loại tiền dùng được
+日本語で質問と返品に答える人|Người trả lời câu hỏi và xử lý trả hàng bằng tiếng Nhật
+消費税の届け出がいるか。税理士に聞く|Có phải khai thuế tiêu dùng không. Hãy hỏi chuyên gia thuế
+日本で売る海外の会社向けの案内（Amazon、英語）|Hướng dẫn cho công ty nước ngoài bán tại Nhật (Amazon, tiếng Anh)
+楽天市場に出店できる国と地域（ECのミカタ）|Quốc gia và vùng có thể mở gian hàng trên Rakuten Ichiba (ECのミカタ, tiếng Nhật)
+日本でShopify ペイメントを使う条件（Shopify、英語）|Điều kiện dùng Shopify Payments tại Nhật (Shopify, tiếng Anh)
+税関事務管理人の制度（税関）|Chế độ người quản lý thủ tục hải quan (Hải quan Nhật Bản, tiếng Nhật)
+いちばん大切なことで、最初の場所が決まる|Điều quan trọng nhất với bạn quyết định nơi đầu tiên
+日本で、いちばんしたいことはどれですか|Bạn muốn làm điều gì nhất tại Nhật?
+会社をつくらずに試す|Thử mà không lập công ty
+何度も買ってもらう|Khách mua lại nhiều lần
+自社の名前で長く売る|Bán lâu dài dưới tên riêng
+残り3つは、90日たってから考える|3 nơi còn lại để sau 90 ngày
+商品を1つにする|Chọn 1 sản phẩm
+いちばん説明しやすい商品を選びます。|Chọn sản phẩm dễ giải thích nhất.
+残るお金を計算する|Tính số tiền còn lại
+4つの場所で、手数料と送料を引いた金額を比べます。|So sánh số tiền ở 4 nơi sau khi trừ phí và giao hàng.
+1つの場所で90日試す|Thử 1 nơi trong 90 ngày
+写真5枚、説明、質問への答えを日本語でそろえます。|Chuẩn bị 5 ảnh, mô tả và câu trả lời bằng tiếng Nhật.
+数字で次を決める|Quyết định bước tiếp theo bằng số liệu
+売れた数、返品、口コミを見て、広げるか直すかを決めます。|Xem số lượng bán, trả hàng, đánh giá rồi quyết định mở rộng hay sửa.
+計算の表をコピー|Sao chép bảng tính
+cmとgで書く。手で持った写真を入れる|Ghi bằng cm và g. Thêm ảnh cầm sản phẩm trên tay
+届く日|Ngày giao
+発送までの日数と、土日の扱い|Số ngày đến khi gửi hàng và lịch cuối tuần
+返品|Trả hàng
+できる日数と、送料をだれが払うか|Được trả trong mấy ngày và ai trả phí giao hàng
+口コミ|Đánh giá
+悪い口コミにも、日本語で返事をする|Trả lời bằng tiếng Nhật, kể cả đánh giá xấu
+売っている会社|Công ty bán hàng
+名前、住所、連絡先|Tên, địa chỉ, liên hệ
+動画で売る方法は|Về cách bán bằng video, xem 
+、輸入の窓口は|; về nơi hỏi thủ tục nhập khẩu, xem 
+毎月の費用だけで選ぶ|Chỉ chọn theo chi phí hằng tháng
+同じ売上で、残るお金を比べる|So sánh số tiền còn lại với cùng doanh số
+在庫を送ってから、輸入の決まりを調べる|Gửi hàng rồi mới tìm hiểu quy định nhập khẩu
+送る前に、窓口と輸入する人を決める|Trước khi gửi, xác định nơi hỏi và người nhập khẩu
+機械の翻訳のまま、商品を並べる|Đăng sản phẩm bằng bản dịch máy nguyên xi
+題名、大きさ、返品の文だけでも、日本の人に読んでもらう|Ít nhất nhờ người Nhật đọc tiêu đề, kích thước và phần trả hàng
+売りたい商品1つの、値段、仕入れ、送料を書き出す。|Viết ra giá, chi phí nhập và phí giao hàng của 1 sản phẩm muốn bán.
+4つの場所で、手元に残るお金を比べた表。|Bảng so sánh số tiền còn lại ở 4 nơi.
+日本の会社がなくても、売れますか？|Không có công ty ở Nhật thì có bán được không?
+Amazonは、日本の会社が不要な場合があると案内しています。楽天市場は、22の国と地域の会社が申し込めます。どちらも審査や、輸入の手続きは別にいります。|Amazon cho biết có trường hợp không cần công ty Nhật. Rakuten Ichiba nhận công ty từ 22 quốc gia và vùng lãnh thổ. Cả hai đều có xét duyệt, và thủ tục nhập khẩu làm riêng.
+最初から全部に出した方がいいですか？|Có nên mở ở mọi nơi ngay từ đầu không?
+在庫の数と値段を合わせる仕事が増えます。1つで月に30件ほど売れ、返事と発送が回ってから、次を考えます。30件は、このメディアの目安です。|Việc khớp tồn kho và giá sẽ tăng lên. Khi 1 nơi bán được khoảng 30 đơn mỗi tháng, trả lời và gửi hàng trôi chảy, hãy nghĩ đến nơi tiếp theo. Con số 30 là mốc tham khảo của chúng tôi.
+自社の店だけで始められますか？|Chỉ bắt đầu bằng cửa hàng riêng có được không?
+できます。ただし、来る人を自分で集める必要があります。広告やSNSの費用を、手数料の代わりに計算へ入れます。|Được, nhưng bạn phải tự thu hút khách. Hãy tính chi phí quảng cáo và mạng xã hội thay cho phí sàn.
+日本の展示会は、会社の担当者とまとめて会える場所です。2月と3月に、食品、化粧品、雑貨、店づくりの大きな展示会が続きます。はじめての会社は、今年の春は見に行き、秋か来年に出すのが安全です。費用は、いちばん小さい場所でも、合わせて60万円から90万円が目安です。|Triển lãm ở Nhật là nơi gặp được nhiều người phụ trách của các công ty cùng lúc. Tháng 2 và 3 liên tiếp có các triển lãm lớn về thực phẩm, mỹ phẩm, quà tặng và trang bị cửa hàng. Nếu là lần đầu, an toàn hơn là mùa xuân này đến xem, mùa thu hoặc năm sau mới tham gia. Chi phí cho gian nhỏ nhất cũng khoảng 600.000 đến 900.000 yên tổng cộng.
+＞ 日本の展示会2027。業種別の会期と、出展の費用|> Triển lãm Nhật Bản 2027: lịch theo ngành và chi phí gian hàng
+多い時期|Thời điểm nhiều nhất
+2月と3月|Tháng 2 và tháng 3
+いちばん小さい場所で60万円から90万円|600.000 đến 900.000 yên cho gian nhỏ nhất
+申し込み|Đăng ký
+半年以上前|Trước ít nhất nửa năm
+どの展示会がいいか分からない|Không biết triển lãm nào phù hợp
+出す前に、1回見に行く|Đến xem 1 lần trước khi tham gia
+ブースの代金の2倍から3倍で予算を見る|Dự trù ngân sách gấp 2 đến 3 lần tiền gian hàng
+名刺は集まったが、仕事にならない|Thu được danh thiếp nhưng không ra hợp đồng
+当日のうちに、連絡する順番を決める|Quyết định thứ tự liên hệ ngay trong ngày
+2027年のおもな展示会と、会期|Các triển lãm chính năm 2027 và lịch
+出展にかかる費用の目安|Chi phí tham gia ước tính
+当日と、そのあとにすること|Việc cần làm trong ngày và sau đó
+2027年のおもな展示会|Các triển lãm chính năm 2027
+大きさと、海外の会社の多さで選ぶ|Chọn theo quy mô và số công ty nước ngoài
+費用は、場所の代金だけでは終わらない|Chi phí không chỉ là tiền mặt bằng
+日本の展示会は、契約より「次に会う約束」|Ở triển lãm Nhật, mục tiêu là hẹn gặp lại chứ không phải hợp đồng
+半年前から、当日のあとまで|Từ nửa năm trước đến sau triển lãm
+食品と化粧品は2月と3月、機械は6月|Thực phẩm và mỹ phẩm vào tháng 2, 3; máy móc vào tháng 6
+2月|Tháng 2
+食品、化粧品、雑貨|Thực phẩm, mỹ phẩm, quà tặng
+3月|Tháng 3
+食品、店づくり|Thực phẩm, trang bị cửa hàng
+4月、5月|Tháng 4, tháng 5
+IT、医療|IT, y tế
+6月|Tháng 6
+機械と部品|Máy móc và linh kiện
+10月|Tháng 10
+電機、デジタル|Điện tử, kỹ thuật số
+自社の業種の月を、1つ選ぶ|Chọn tháng của ngành bạn
+2027年のおもな展示会。秋にも、ほかの展示会がある。|Các triển lãm chính năm 2027. Mùa thu cũng có các triển lãm khác.
+会期|Ngày
+会場|Địa điểm
+2月17日から19日|17 đến 19/2
+スーパーマーケット・トレードショー|Supermarket Trade Show
+幕張メッセ|Makuhari Messe
+食品、店の設備|Thực phẩm, thiết bị cửa hàng
+COSME Week 東京|COSME Week Tokyo
+東京ビッグサイト|Tokyo Big Sight
+化粧品、美容|Mỹ phẩm, làm đẹp
+2月24日から26日|24 đến 26/2
+東京インターナショナル・ギフト・ショー春|Tokyo International Gift Show mùa xuân
+雑貨、ギフト|Đồ gia dụng, quà tặng
+3月2日から5日|2 đến 5/3
+日経メッセ 東京|NIKKEI MESSE Tokyo
+店づくり、建材、店のIT|Trang bị cửa hàng, vật liệu xây dựng, IT cửa hàng
+3月9日から12日|9 đến 12/3
+食品、飲料|Thực phẩm, đồ uống
+4月7日から|Từ 7/4
+Japan IT Week 春|Japan IT Week mùa xuân
+会社向けのIT|IT cho doanh nghiệp
+5月26日から28日|26 đến 28/5
+メディカル ジャパン 東京|Medical Japan Tokyo
+医療、介護|Y tế, chăm sóc
+6月16日から18日|16 đến 18/6
+ものづくり ワールド 東京|Manufacturing World Tokyo
+機械、部品、製造|Máy móc, linh kiện, sản xuất
+10月19日から22日|19 đến 22/10
+公式の発表を見る|Xem thông báo chính thức
+2027年1月2日に、主催者や役所の案内で確かめました。変わることがあるので、申し込む前に公式のページを見ます。Japan IT Weekは、始まる日だけを確認できました。|Kiểm tra ngày 2/1/2027 theo thông tin của ban tổ chức và cơ quan nhà nước. Có thể thay đổi, nên hãy xem trang chính thức trước khi đăng ký. Với Japan IT Week, chúng tôi chỉ xác nhận được ngày khai mạc.
+COSME Week（英語）|COSME Week (tiếng Anh)
+ギフト・ショー|Gift Show (tiếng Nhật)
+日経メッセ（英語）|NIKKEI MESSE (tiếng Anh)
+Japan IT Week（英語）|Japan IT Week (tiếng Anh)
+メディカル ジャパン（英語）|Medical Japan (tiếng Anh)
+ものづくり ワールド（英語）|Manufacturing World (tiếng Anh)
+FOODEXの2027年は、80の国と地域から約3,300社が出て、約9万人が来る見込みです。スーパーマーケット・トレードショーは、2026年に80,922人が登録しました。|FOODEX 2027 dự kiến có khoảng 3.300 công ty từ 80 quốc gia và vùng lãnh thổ, khoảng 90.000 khách. Supermarket Trade Show có 80.922 người đăng ký năm 2026.
+大きい展示会ほどよい、とは限りません。工場の機械なら、名古屋や大阪の会場の方が、近くの会社と話しやすいことがあります。ものづくり ワールドは、名古屋、大阪、福岡でも開かれます。|Triển lãm lớn chưa chắc đã tốt hơn. Với máy móc nhà xưởng, địa điểm ở Nagoya hay Osaka có khi dễ nói chuyện với công ty gần đó hơn. Manufacturing World cũng tổ chức ở Nagoya, Osaka và Fukuoka.
+FOODEX（英語）|FOODEX (tiếng Anh)
+スーパーマーケット・トレードショー2027 出展の案内|Hướng dẫn tham gia Supermarket Trade Show 2027 (tiếng Nhật)
+場所の代金に、工事と人の費用を足す|Cộng chi phí thi công và nhân sự vào tiền mặt bằng
+かざりと工事|Trang trí và thi công
+人と物|Người và vật dụng
+全部の費用|Tổng chi phí
+40万円|400.000 yên
+30万円|300.000 yên
+110万円|1.100.000 yên
+見積もりは、3つに分けて出してもらう|Yêu cầu báo giá tách thành 3 phần
+海外の会社で足すもの|Khoản thêm với công ty nước ngoài
+場所の代金|Tiền mặt bằng
+1つ分で40万円前後。小さい形は20万円台から|Khoảng 400.000 yên một gian. Gian nhỏ từ hơn 200.000 yên
+申し込みは半年以上前|Đăng ký trước ít nhất nửa năm
+30万円から50万円|300.000 đến 500.000 yên
+日本語の看板、電気の工事|Bảng hiệu tiếng Nhật, thi công điện
+応援の人は1日ごとの費用|Người hỗ trợ tính theo ngày
+通訳、飛行機、ホテル|Phiên dịch, vé máy bay, khách sạn
+物|Vật dụng
+見本と資料の印刷|Hàng mẫu và in tài liệu
+輸入の手続き、持ち帰る費用|Thủ tục nhập khẩu, chi phí mang về
+場所の代金は、スーパーマーケット・トレードショーの基本の形が39万6,000円、ギフト・ショーの札幌ブースが47万3,000円でした。どちらも税込みです。|Về tiền mặt bằng, gian cơ bản của Supermarket Trade Show là 396.000 yên, gian Sapporo của Gift Show là 473.000 yên. Cả hai đã gồm thuế.
+ギフト・ショー春2027 札幌ブースの募集|Thông báo gian Sapporo, Gift Show xuân 2027 (tiếng Nhật)
+展示会の費用の目安（アイミツ）|Chi phí triển lãm tham khảo (アイミツ, tiếng Nhật)
+目標を変えると、当日の動きが変わる|Đổi mục tiêu thì cách làm trong ngày cũng đổi
+海外の展示会と同じ|Giống triển lãm ở nước ngoài
+日本に合わせる|Điều chỉnh cho Nhật
+その場の契約|Ký hợp đồng tại chỗ
+次に会う約束|Hẹn gặp lại
+話すこと|Nội dung nói chuyện
+商品の説明|Giới thiệu sản phẩm
+数えること|Điều cần đếm
+名刺の数|Số danh thiếp
+約束した会社の数|Số công ty đã hẹn
+ブースの裏に、今日の目標を1つ貼る|Dán 1 mục tiêu của ngày ở mặt sau gian hàng
+経済産業省の調査は、日本の会社は、その場の契約より、関係づくり、情報集め、名前を知ってもらうことを大切にする場合が多いとまとめています。海外の展示会と同じ目標を立てると、結果が悪く見えます。|Khảo sát của Bộ Kinh tế, Thương mại và Công nghiệp cho biết công ty Nhật thường coi trọng xây dựng quan hệ, thu thập thông tin và được biết đến hơn là ký hợp đồng tại chỗ. Nếu đặt mục tiêu như triển lãm nước ngoài, kết quả sẽ có vẻ kém.
+数えるのは、名刺の数ではなく、次に会う日が決まった会社の数です。|Đừng đếm danh thiếp mà hãy đếm số công ty đã chốt ngày gặp lại.
+展示会産業の国際化の調査（経済産業省、2026年3月）|Khảo sát quốc tế hóa ngành triển lãm (METI, tháng 3/2026, tiếng Nhật)
+準備は、半年前から始める|Bắt đầu chuẩn bị từ nửa năm trước
+申し込む|Đăng ký
+6か月前|Trước 6 tháng
+資料と輸入|Tài liệu và nhập khẩu
+3か月前|Trước 3 tháng
+案内を送る|Gửi lời mời
+1か月前|Trước 1 tháng
+3つ聞く|Hỏi 3 điều
+3日後まで|Trong 3 ngày sau
+会期から、半年前の日を数える|Đếm ngược nửa năm từ ngày triển lãm
+見学した展示会から1つ選び、申し込みます。|Chọn 1 triển lãm đã đến xem và đăng ký.
+日本語の1枚の資料、名刺、値段の表をつくります。輸入の手続きも始めます。|Làm tài liệu 1 trang, danh thiếp, bảng giá bằng tiếng Nhật. Bắt đầu cả thủ tục nhập khẩu.
+会いたい会社に、日本語で案内を送ります。|Gửi lời mời bằng tiếng Nhật đến công ty muốn gặp.
+聞くことを3つに決め、話した内容をその場で書きます。|Chốt 3 câu hỏi và ghi lại nội dung ngay tại chỗ.
+翌日から3日後|1 đến 3 ngày sau
+会った会社を3つに分け、すぐ会う会社から連絡します。|Chia các công ty đã gặp thành 3 nhóm, liên hệ nhóm "gặp ngay" trước.
+名刺を分ける方法と連絡文は|Về cách phân loại danh thiếp và mẫu tin nhắn, xem 
+展示会のあと、名刺をどう追う？|cách theo dõi danh thiếp sau triển lãm
+、そのあとの商談は|; về các buổi trao đổi sau đó, xem 
+で続きます。|.
+見たことがない展示会に、いきなり出す|Tham gia ngay một triển lãm chưa từng xem
+1回見学し、来ている人の名札を見る|Đến xem 1 lần và nhìn bảng tên của khách
+英語の資料だけを並べる|Chỉ bày tài liệu tiếng Anh
+日本語の1枚を、いちばん前に置く|Đặt trang tiếng Nhật ở phía trước nhất
+国に帰ってから、お礼を送る|Về nước rồi mới gửi lời cảm ơn
+会場かホテルで、その日のうちに送る|Gửi ngay trong ngày, tại hội trường hoặc khách sạn
+行きたい展示会を1つ選び、見学の登録をする。|Chọn 1 triển lãm muốn đến và đăng ký tham quan.
+会場で話した会社と、次にすることの表。|Bảng các công ty đã nói chuyện và việc tiếp theo.
+2027年の展示会に、今から出られますか？|Bây giờ còn kịp tham gia triển lãm năm 2027 không?
+2月と3月の展示会は、募集が終わっているものが多くあります。今は見学の登録をして、秋か2028年の出展を準備します。空きが出ることもあるので、主催者に聞いてみます。|Nhiều triển lãm tháng 2 và 3 đã hết hạn đăng ký. Bây giờ hãy đăng ký tham quan và chuẩn bị cho mùa thu hoặc năm 2028. Đôi khi có chỗ trống nên hãy hỏi ban tổ chức.
+通訳は必要ですか？|Có cần phiên dịch không?
+日本語で商品を説明できる人がいないなら、用意します。同じ通訳の人に、前の日に商品の説明を読んでもらうと、当日の話がずれません。|Cần, nếu không có ai giải thích được sản phẩm bằng tiếng Nhật. Nhờ người phiên dịch đó đọc phần giới thiệu sản phẩm từ hôm trước thì buổi nói chuyện sẽ không bị lệch.
+その場で契約できますか？|Có ký được hợp đồng ngay tại chỗ không?
+日本の展示会では、その場の契約より、関係づくりや情報集めを大切にする会社が多いと、経済産業省の調査にまとめられています。次に会う日を決めることを、当日の目標にします。|Khảo sát của Bộ Kinh tế, Thương mại và Công nghiệp cho biết ở triển lãm Nhật, nhiều công ty coi trọng xây dựng quan hệ và thu thập thông tin hơn là ký ngay. Hãy lấy việc chốt ngày gặp lại làm mục tiêu trong ngày.

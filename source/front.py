@@ -7,7 +7,7 @@ WD=dict(ads=[('Google広告','google-ads'),('Meta広告','meta-ads'),('TikTok広
  marketing=[('マーケティングとは','marketing-toha'),('代理店','where-to-ask'),('引き継ぎ','handover'),('用語集','glossary')],
  ai=[('AI検索対策','geo-llmo'),('ChatGPT','ai-search'),('返信','ai-reply'),('AIのルール','ai-shikumi')],
  fdm=[('FDE','fdm-fde'),('成功事例','genba-cases'),('FDMの求人','fdm-jobs')],
- japan=[('会社設立','company-setup'),('在留資格','startup-visa'),('輸入の決まり','japan-rules'),('協業','collaboration'),('アライアンス','alliance'),('M&A','business-ma')])  # 箱の中の行（言葉、記事）
+ japan=[('デジタルマーケティング','japan-digital'),('BtoB営業','japan-btob'),('ネット通販','japan-ec'),('展示会','japan-expo'),('会社設立','company-setup'),('在留資格','startup-visa'),('輸入の決まり','japan-rules'),('協業','collaboration'),('アライアンス','alliance'),('M&A','business-ma')])  # 箱の中の行（言葉、記事）
 TEN=['marketing-toha','digital-marketing','first-30-days','where-to-ask','sns-users','google-ads','geo-llmo','ai-shikumi','ads-numbers','lead-leak']
 KT=['手順','解説','比較']
 own=lambda ab:[r for r in ALL if r[5] is card] if ab else ALL

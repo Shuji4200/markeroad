@@ -1,11 +1,11 @@
 """日本で商売を始める6つの順番と、記事の頭の早見表。トップの6つの入口、外国語版のメニュー、go-〇〇 のページ、記事の「次に読む」はここから作る"""
 # id: メニューの短い名前, 入口の名前, 絵, ひとこと, 前書き, すること3つ, 記事（読む順）
 S={
-'go-test':('まず試す','売れるか試す','search','小さく試して、反応を見る','会社をつくる前に、買う人がいるかを小さく確かめます。',['だれの、どんな困りごとを助けるかを1文にする','日本語のページを1枚つくり、反応を見る','進む、直す、やめるを、先に決めた件数で決める'],['japan-test','customer-interview']),
+'go-test':('まず試す','売れるか試す','search','小さく試して、反応を見る','会社をつくる前に、買う人がいるかを小さく確かめます。',['だれの、どんな困りごとを助けるかを1文にする','日本語のページを1枚つくり、反応を見る','進む、直す、やめるを、先に決めた件数で決める'],['japan-test','japan-expo','customer-interview']),
 'go-rules':('日本の決まり','決まりを確かめる','doc','許可、輸入、表示、在留資格','商品と売り方で、いる許可や表示が変わります。在庫を用意する前に確かめます。',['商品に許可がいるかを、窓口に聞く','日本語の表示と、通販の表示を確かめる','日本で働く人の在留資格を確かめる'],['japan-rules','startup-visa']),
-'go-partner':('相手探し','組む相手を探す','team','協業、アライアンス、M&A','日本の会社と組むと、早く始められることがあります。小さな仕事から試します。',['相手が得をすることを1文で書く','30日で終わる小さな仕事から始める','続けるときの形を、契約で決める'],['distributor-questions','collaboration','alliance','business-ma']),
+'go-partner':('相手探し','組む相手を探す','team','協業、アライアンス、M&A','日本の会社と組むと、早く始められることがあります。小さな仕事から試します。',['相手が得をすることを1文で書く','30日で終わる小さな仕事から始める','続けるときの形を、契約で決める'],['japan-btob','distributor-questions','collaboration','alliance','business-ma']),
 'go-setup':('会社設立','会社をつくる','house','形の選び方、順番、税金','日本で続けると決めたら、会社の形を選んで登記します。',['株式会社か、合同会社かを選ぶ','資本金、代表者、住所を決める','登記と、税金の届け出をする'],['company-setup','llc-kk']),
-'go-customers':('集客','お客さまを集める','mega','検索、SNS、LINE、ネットの店','買う人が今どこを見ているかで、使う媒体を選びます。',['媒体を1つか2つにしぼる','問い合わせや注文を数えられるようにする','1か月続けて、次にすることを決める'],['online-marketing','google-business','google-ads','meta-ads','tiktok-ads','x-ads','tiktok-shop','influencer-marketing','geo-llmo']),
+'go-customers':('集客','お客さまを集める','mega','検索、SNS、LINE、ネットの店','買う人が今どこを見ているかで、使う媒体を選びます。',['媒体を1つか2つにしぼる','問い合わせや注文を数えられるようにする','1か月続けて、次にすることを決める'],['japan-digital','japan-ec','online-marketing','google-business','google-ads','meta-ads','tiktok-ads','x-ads','tiktok-shop','influencer-marketing','geo-llmo']),
 'go-hire':('人を採る','日本で人を採る','job','求人の書き方と、応募への返し方','来てほしい人を決め、仕事の中身を伝え、応募に早く返します。',['今活躍している人の、入る前の仕事と理由を書く','1日の流れ、給料、休みを具体的に書く','応募が来たら、24時間以内に連絡する'],['hiring-japan']),
 }
 K=list(S);OF={a:k for k in reversed(K) for a in S[k][6]}
@@ -28,12 +28,16 @@ E11,E12,E13=('Types of operation in Japan (JETRO)',JE+'section1/page1.html'),('C
 MJK=('Procedures for establishing a stock company (Ministry of Justice)','https://www.moj.go.jp/EN/MINJI/m_minji06_00001.html')
 FEF=('Overview of the amended FEFTA (Ministry of Finance)','https://www.mof.go.jp/policy/international_policy/gaitame_kawase/fdi/260916_koukaiyou_gaiyou_eigo.pdf')
 JFT=('Guidelines on distribution systems and business practices (JFTC)','https://www.jftc.go.jp/en/legislation_gls/210122.pdf')
-EN={'company-setup':[E11,E12,E13,MJK],'llc-kk':[E12,E13,MJK],'startup-visa':[('Promoting acceptance of foreign entrepreneurs (JETRO)',JE+'section2/page12.html')],
+EN={'japan-digital':[('Setting up business in Japan (JETRO)','https://www.jetro.go.jp/en/invest/setting_up/')],'japan-ec':[('Selling in Japan (Amazon)','https://sell.amazon.com/global-selling/japan')],'japan-expo':[('Online Trade Fair Database (JETRO)','https://www.jetro.go.jp/en/database/j-messe/')],'company-setup':[E11,E12,E13,MJK],'llc-kk':[E12,E13,MJK],'startup-visa':[('Promoting acceptance of foreign entrepreneurs (JETRO)',JE+'section2/page12.html')],
 'japan-rules':[FEF,('Imported food safety (Ministry of Health, Labour and Welfare)','https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/yunyu_kanshi/index_00017.html'),('Product safety rules for overseas sellers (METI)','https://www.meti.go.jp/policy/consumer/seian/shouan/contents/tokuteiyunyu_kaisei_English.pdf')],
 'collaboration':[JFT],'alliance':[JFT,FEF],'business-ma':[FEF],
 'hiring-japan':[('Recruitment (JETRO)',JE+'section4/page2.html'),('Labor contracts (JETRO)',JE+'section4/page3.html'),('Japan’s social security system (JETRO)',JE+'section4/page9.html')]}
 # 記事の頭の早見表。数字は、その記事の本文にあるものだけを使う
 Q={
+'japan-digital':[('検索の割合','Google 67.05％、Bing 24.98％（2026年12月）'),('最初に使う数','検索1つ、SNS1つ'),('試す期間','90日')],
+'japan-btob':[('決まるまで','3か月から5か月がいちばん多い（300万円以上）'),('買う側が見る情報','値段、困りごとの答え、事例'),('渡すもの','社内の承認で使える1枚')],
+'japan-ec':[('毎月の費用','4,850円から18万1,000円'),('市場の大きさ','15兆8,233億円（2025年、物の通販）'),('変わる日','楽天 2027年2月1日、Amazon 2027年4月1日')],
+'japan-expo':[('多い時期','2月と3月'),('費用の目安','いちばん小さい場所で60万円から90万円'),('申し込み','半年以上前')],
 'sns-users':[('調べた人','13歳から79歳の1,800人'),('調べた時期','2025年12月1日から7日'),('公表','2026年6月26日、総務省')],
 'sns-map':[('のせた数','32のサービス、8つのグループ'),('選んだ基準','日本の会社が集客や採用で使うもの')],
 'influencer-tiers':[('比べた会社','日本語の記事5社、英語の記事1社'),('分け方','フォロワーの数で5つ'),('守ること','広告だと分かる表示を入れる')],

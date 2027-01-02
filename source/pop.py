@@ -306,6 +306,10 @@ Z={k[2:]:v for k,v in list(globals().items()) if k.startswith('s_')}
 # 記事: 場面 | 言葉 | 背景(形 色 色) | P主色 S画面や副色 D机 L袖 M | 肌 | 絵 | そのほか
 SC={}
 D_='''
+japan-digital|map|DIGITAL JAPAN|dots l b|r b o n r|0|find chat play yen star|
+japan-btob|baton|B2B IN JAPAN|dots y s|b r n o r|3||
+japan-ec|laptop|ONLINE SHOPS|dots p c|r b o n r|2|cart tag yen box star heart|
+japan-expo|badge|EXPO 2027|rays l b|r y o n r|1|star chat pin|
 sns-users|dash|WHO IS WHERE?|dots s y|r b o n r|2||
 sns-map|panels|SNS MAP||b r o n r|0|chat heart play|q=ysp
 influencer-tiers|phone|NANO TO MEGA|dots p c|r y o b r|3|star heart mega|u=feed
