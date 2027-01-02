@@ -311,7 +311,7 @@ def frame(f,l,i,*a):
 FAM=lambda l:('family=Zen+Kaku+Gothic+New:wght@500;700;900&' if l.ja else f'family=Noto+Sans+{l.font}:wght@500;700;900&') if l.font else ''
 def font(*ls): return '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;600;700;900&'+'family=Archivo:wdth,wght@112,850&'+J(map(FAM,ls))+'display=swap">'
 ICON='<link rel="icon" href="favicon.ico" sizes="32x32"><link rel="icon" href="img/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="img/apple-touch-icon.png"><meta name="theme-color" content="#0b1423">'  # 元の絵は icon.py
-css,js=open('style.css').read()+open('look.css').read()+open('front.css').read(),open('site.js').read().replace('/*I18N*/{}',json.dumps({l.x:l.ui() for l in L_.ALL},ensure_ascii=False)).replace('/*LANGS*/{}',json.dumps({l.code:l.tag for l in L_.ALL}))
+css,js=open('style.css').read()+open('look.css').read()+open('front.css').read()+open('th.css').read(),open('site.js').read().replace('/*I18N*/{}',json.dumps({l.x:l.ui() for l in L_.ALL},ensure_ascii=False)).replace('/*LANGS*/{}',json.dumps({l.code:l.tag for l in L_.ALL}))
 shutil.rmtree(OUT,ignore_errors=True);os.makedirs(OUT+'/photo');os.makedirs(OUT+'/img')
 for f in set(re.findall(r'src="((?:img|photo)/[^"]+)"',J(p[2] for p in P.values())+ends()))|({'img/og.png','img/og-en.png'} if BASE else set())|set(re.findall(r'url\((img/[^)]+)\)',css)): shutil.copy(f,f'{OUT}/{f}')  # 使う画像だけ
 for f in ('logo-white.svg','logo-japan-white.svg','icon.svg','apple-touch-icon.png','logo.svg','logo-japan.svg'): shutil.copy('img/'+f,OUT+'/img/'+f)

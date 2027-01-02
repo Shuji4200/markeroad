@@ -1,7 +1,7 @@
 """記事の表紙（アイキャッチ）と、下の階層の頭。表紙は pop.py のアメリカンポップの絵だけ（題名と分野は、すぐ下にそれぞれの言葉で出る）。
 表紙の題名は T に「行/行」で書く（2行。1行は11文字までがきれい）。訳は lang/*.txt の 〔 〕 の行。"""
 import re,html
-from pop import SC
+import th as TH
 T={'line-official':'LINE公式アカウント/料金と作り方',
 'ai-tools':'ChatGPT、Claude、/Geminiの選び方',
 'press-release':'プレスリリース/書き方と料金',
@@ -109,17 +109,26 @@ T={'line-official':'LINE公式アカウント/料金と作り方',
 PL=lambda c='',st='':f'<svg class="pl{c}" viewBox="0 0 100 100" aria-hidden="true"{st}><path d="M22 12 88 50 22 88Z"/></svg>'
 LAB={}  # 表紙の札。build.py が分野と種類を入れる
 def ec(i,v=None):
-    return f'<span class="ec" aria-hidden="true"><img src="img/cv-{i}.svg" alt="" width="800" height="500" loading=lazy></span>'
+    """大きな題名は文字、絵は img/th-*.svg（th.py）。行ごとに大きさを変え、大事な行に印（k）を付ける"""
+    t,p,k,g=TH.IT[i][:4];a=TH.C_[p]
+    return f'<span class="ec th t{t} k{k}" aria-hidden="true" style="--d:{a[0]};--m:{a[1]};--h:{a[1] if a[2]==TH.YE else '#e0531a' if p=='pur' else a[2]}"><img src="img/th-{i}.svg" alt="" width="800" height="450" loading=lazy><span class="ew"><span class="tg">{g}</span><span class="et">〔{T[i]}〕</span></span></span>'
 def pc(p,v): return f'<span class="ec" aria-hidden="true"><img src="img/pp-{p}.svg" alt="" width="800" height="500" loading=lazy></span>'  # 事例の絵（pop.py の PP_）
 wid=lambda s:sum(1.04 if ord(c)>0x2e80 else .34 if c in " Iil1'.-" else .76 if c.isupper() else .66 for c in s)
 # 下の階層の頭に出す英語（見出しは、そのすぐ下に各言語で出る）
 EN={'記事を探す':'Articles','ひな形':'Templates','60秒診断':'Check','社長の話':'Interview','できること':'Service','資料':'Document','勉強会':'Events','運営と記事の約束':'About','相談と問い合わせ':'Contact','FDM':'FDM','広告運用':'Ads','BtoBマーケ':'BtoB','マーケティング':'Marketing','日本市場参入':'Japan'}
 big=lambda e:f'<span class="en" aria-hidden="true" data-a="{e[0]}" data-b="{e[1:]}"></span>'
+def brk(x,mx=10.5):
+    """長い外国語の行を、言葉の切れ目で、同じくらいの長さに分ける"""
+    n=-(-wid(x)//mx);w=x.split(' ')
+    if wid(x)<=12 or len(w)<2 or re.search(r'[ぁ-んァ-ヶ一-龥]',x): return [x]
+    import itertools
+    n=int(min(n,len(w),3))
+    cut=min(itertools.combinations(range(1,len(w)),n-1),key=lambda c:max(wid(' '.join(w[a:b])) for a,b in zip((0,)+c,c+(len(w),))))
+    return [' '.join(w[a:b]) for a,b in zip((0,)+cut,cut+(len(w),))]
 def fit(h):
-    """訳したあとの表紙の言葉を、枠に合う大きさにする"""
-    def cover(m):
-        l=[x.strip() for x in html.unescape(m[1]).split('/')]
-        cj=any(ord(c)>0x2e80 for c in m[1]);jn=lambda q:('' if cj and not re.search('[가-힣]',m[1]) else ' ').join(q)
-        if len(l)>2: k=min(range(1,len(l)),key=lambda k:max(wid(jn(l[:k])),wid(jn(l[k:]))));l=[jn(l[:k]),jn(l[k:])]  # 3行の言葉は2行にまとめる
-        return f'<span class="et" style="--n:{max(5,*map(wid,l)):.2f}">'+''.join(f'<span>{html.escape(x)}</span>' for x in l)+'</span>'
-    return re.sub(r'<span class="et">〔?([^<]*?)〕?</span>',cover,h)
+    """訳したあとの表紙の言葉を、行ごとに枠に合う大きさにする"""
+    def one(m):
+        k=int(m[1]);l=[x.strip() for x in html.unescape(m[3]).split('/')];k=min(k,len(l)-1)
+        r=[(j==k,y) for j,x in enumerate(l) for y in brk(x)];c=f' l{len(r)}' if len(r)>2 else ''
+        return m[0][:m.start(2)-m.start()]+m[2]+f'<span class="et{c}">'+''.join(f'<span{" class=k" if q else ""} style="--n:{max(3,wid(x)):.2f}">{html.escape(x)}</span>' for q,x in r)+'</span>'
+    return re.sub(r'<span class="ec th t\w k(\d)"(.*?)<span class="et">〔?([^<]*?)〕?</span>',lambda m:one(m),h)

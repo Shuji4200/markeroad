@@ -8244,3 +8244,80 @@ FDMは、営業の人と受注の割合を出し、広告費を決める人が�
 お金はかからない|Free of charge
 無料の場所|Free places
 出す方法|Way to recruit
+少ないお金で|On a small budget
+業種ごとに分かる|Listed by industry
+〔日本の/展示会2027〕|〔Trade shows/in Japan 2027〕
+質問10こつき|With 10 questions
+売る前に読む|Read before you sell
+順番を確かめる|Check the order
+海外の会社へ|For overseas companies
+〔日本の/BtoB営業の進め方〕|〔B2B sales/in Japan〕
+契約の前に読む|Read before you sign
+始める前に読む|Read before you start
+はじめての人へ|For beginners
+順番と費用|Steps and costs
+どちらを選ぶ？|Which one?
+〔日本の/デジタルマーケティング〕|〔Digital marketing/in Japan〕
+4つの売り場|4 places to sell
+〔日本の/ネット通販の比較2027〕|〔Online selling/in Japan 2027〕
+入口から受注まで|From first visit to order
+お店の方へ|For shops
+いまさら聞けない|The basics, simply
+〔LINE公式アカウント/料金と作り方〕|〔LINE for business/Fees and setup〕
+結局どれがいい？|So which one is best?
+〔ChatGPT、Claude、/Geminiの選び方〕|〔ChatGPT, Claude/or Gemini?〕
+審査で止まらない|Pass the review
+〔プレスリリース/書き方と料金〕|〔Press releases/Writing and fees〕
+どこに出せばいい？|Where should you post?
+〔求人媒体の/選び方〕|〔How to choose/job sites〕
+ひな形つき|With a template
+〔LPの作り方/8つの部品〕|〔Landing pages/8 parts to build〕
+いくら使えばいい？|How much should you spend?
+〔広告費の相場と/予算の決め方〕|〔Typical ad costs/Set your budget〕
+数字で分かる|See it in numbers
+〔SNSの/媒体別ユーザー〕|〔Social media/users by platform〕
+32サービス|32 services
+〔SNS/カオスマップ2027〕|〔Social media/map 2027〕
+人数で分ける|Sorted by followers
+〔インフルエンサー/5つの呼び名〕|〔Influencers/5 tiers by size〕
+中小企業の方へ|For small companies
+チェック表つき|With a checklist
+パスワードは渡さない|Never share passwords
+画面の順に分かる|Screen by screen
+社内で続く|Make it last
+あわてる前に読む|Read before you panic
+どこで止まる？|Where does it stop?
+求人を分析|Job ads analysed
+本当にあった話|True stories
+最新の情報|The latest
+計算の表つき|With a worksheet
+当日に決める|Decide on the day
+迷ったら読む|Read if unsure
+文のひな形つき|With email templates
+あわてなくて大丈夫|No need to rush
+現場で見ること|What they look at
+社長の方へ|For company owners
+頼む前に読む|Read before you hire
+なぜ？|Why?
+引き継ぎの表つき|With a handover sheet
+次につなげる|Make the next one better
+実際の数字|Real numbers
+順番に進める|Step by step
+だれに頼む？|Who should you ask?
+社内で進める|Run it in-house
+返事は早いほどいい|Faster is better
+思いつきで終わらない|More than an idea
+全部を比べる|Compare them all
+任せきりにしない|Stay in control
+時間をつくる|Save time
+自社に合うのは？|Which one fits you?
+整備工場の方へ|For car repair shops
+そのまま使える|Ready to use
+製造業の方へ|For manufacturers
+順番が大事|The order matters
+人材会社の方へ|For staffing agencies
+決める前に読む|Read before you decide
+2026年の調べ|2026 survey
+1日の仕事が分かる|A day at work
+3分で分かる|Read in 3 minutes
+無料で読める|Free to read
