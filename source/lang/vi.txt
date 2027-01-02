@@ -8407,3 +8407,7 @@ FDMは、営業の人と受注の割合を出し、広告費を決める人が�
 1日の仕事が分かる|Một ngày làm việc
 3分で分かる|Hiểu trong 3 phút
 無料で読める|Đọc miễn phí
+
+# アクセス解析の説明
+アクセス解析|Phân tích truy cập
+サイトを直すために、Googleアナリティクスを使います。Cookieを使って、見たページ、端末の種類、おおよその地域を集めます。名前やメールは集めません。止めたいときは、ブラウザの設定でCookieを無効にしてください。|Chúng tôi dùng Google Analytics để cải thiện trang web. Công cụ này dùng cookie để thu thập các trang đã xem, loại thiết bị và khu vực gần đúng. Chúng tôi không thu thập tên hay email. Để dừng, hãy tắt cookie trong cài đặt trình duyệt.

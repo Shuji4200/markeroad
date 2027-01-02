@@ -54,3 +54,6 @@ const shut=t=>all(':is(.lg,.gd)[open]',d=>{if(!t||!d.contains(t)||t.closest('a')
 // 1ファイル版だけの画面の切りかえ
 if(SINGLE){document.addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;const f=SET[a.getAttribute('href').slice(1)];if(f)f(a.dataset.f||'q:')});
 const go=first=>{let v=location.hash.slice(1)||'top';if(!G('p-'+v))v='top';const s=G('p-'+v),c=s.dataset.c,b=c==='ja'?v:v.slice(3)||'top';all('main>section',x=>x.hidden=x!==s);all('.mn a,.bar a',a=>a.dataset.f?0:a.getAttribute('href')==='#'+(s.dataset.nav||v)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));document.documentElement.lang=s.lang;all('.L',x=>x.hidden=x.dataset.c!==c);all('a[data-l]',a=>{const k=a.dataset.l;a.setAttribute('href','#'+(k==='ja'?b:b==='top'?k:k+'-'+b))});if(first!==true)scrollTo({top:0,behavior:'instant'})};addEventListener('hashchange',go);go(true)}}
+
+/* アクセス解析（GA4）。相談とLINEのボタンが押された数 */
+document.addEventListener('click',e=>{const a=e.target.closest('a');if(!a||typeof gtag!=='function')return;const h=a.href;if(/lin\.ee/.test(h))gtag('event','line_click');else if(/michinari-inc\.jp\/(contact|en\/contact|japan\/contact)/.test(h))gtag('event','contact_click');else if(/contact\.html/.test(h))gtag('event','cta_click')});
