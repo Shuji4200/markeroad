@@ -111,7 +111,7 @@ LAB={}  # 表紙の札。build.py が分野と種類を入れる
 def ec(i,v=None):
     """大きな題名は文字、絵は img/th-*.svg（th.py）。行ごとに大きさを変え、大事な行に印（k）を付ける"""
     t,p,k,g=TH.IT[i][:4];a=TH.C_[p]
-    return f'<span class="ec th t{t} k{k}" aria-hidden="true" style="--d:{a[0]};--m:{a[1]};--h:{a[1] if a[2]==TH.YE else '#e0531a' if p=='pur' else a[2]}"><img src="img/th-{i}.svg" alt="" width="800" height="450" loading=lazy><span class="ew"><span class="tg">{g}</span><span class="et">〔{T[i]}〕</span></span></span>'
+    return f'<span class="ec th t{t} k{k}" aria-hidden="true" style="--d:{a[0]};--m:{a[1]};--h:{a[1] if a[2]==TH.YE else '#e0531a' if p=='pur' else a[2]}"><img src="img/th-{i}.webp" alt="" width="800" height="450" loading=lazy><span class="ew"><span class="tg">{g}</span><span class="et">〔{T[i]}〕</span></span></span>'
 def pc(p,v): return f'<span class="ec" aria-hidden="true"><img src="img/pp-{p}.svg" alt="" width="800" height="500" loading=lazy></span>'  # 事例の絵（pop.py の PP_）
 wid=lambda s:sum(1.04 if ord(c)>0x2e80 else .34 if c in " Iil1'.-" else .76 if c.isupper() else .66 for c in s)
 # 下の階層の頭に出す英語（見出しは、そのすぐ下に各言語で出る）
