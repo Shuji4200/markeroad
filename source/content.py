@@ -177,3 +177,6 @@ X.update(DA_.X);NEWT.update(DA_.NEWT);NEWB.update(DA_.NEWB);NEWTT=NEWTT+DA_.NEWT
 import content_japan as JP_
 X.update(JP_.X);NEWT.update(JP_.NEWT);NEWB.update(JP_.NEWB);NEWTT=NEWTT+JP_.NEWTT;ORDER=ORDER[:2]+JP_.ORDER+ORDER[2:]
 for k in JP_.ORDER: X[k]['dt']=JP_.DT
+import content_six as SX_
+X.update(SX_.X);NEWT.update(SX_.NEWT);NEWB.update(SX_.NEWB);NEWTT=NEWTT+SX_.NEWTT;ORDER=ORDER[:2]+SX_.ORDER+ORDER[2:]
+for k in SX_.ORDER: X[k]['dt']=SX_.DT

@@ -7486,3 +7486,847 @@ FOODEX（英語）|FOODEX (tiếng Anh)
 日本語で商品を説明できる人がいないなら、用意します。同じ通訳の人に、前の日に商品の説明を読んでもらうと、当日の話がずれません。|Cần, nếu không có ai giải thích được sản phẩm bằng tiếng Nhật. Nhờ người phiên dịch đó đọc phần giới thiệu sản phẩm từ hôm trước thì buổi nói chuyện sẽ không bị lệch.
 その場で契約できますか？|Có ký được hợp đồng ngay tại chỗ không?
 日本の展示会では、その場の契約より、関係づくりや情報集めを大切にする会社が多いと、経済産業省の調査にまとめられています。次に会う日を決めることを、当日の目標にします。|Khảo sát của Bộ Kinh tế, Thương mại và Công nghiệp cho biết ở triển lãm Nhật, nhiều công ty coi trọng xây dựng quan hệ và thu thập thông tin hơn là ký ngay. Hãy lấy việc chốt ngày gặp lại làm mục tiêu trong ngày.
+LINE公式アカウントとは？料金、作り方、最初に送る文のひな形|LINE Official Account là gì? Chi phí, cách tạo và mẫu tin nhắn đầu tiên
+3つのプランの計算と、ブロックを減らす送り方つき|Kèm cách tính 3 gói và cách gửi để ít bị chặn
+ChatGPT、Claude、Geminiの選び方。任せる仕事と、会社の料金で比べる|Chọn ChatGPT, Claude hay Gemini: so theo công việc và giá cho công ty
+会話を学習に使わせない設定と、試し方つき|Kèm cài đặt để hội thoại không bị dùng huấn luyện và cách thử
+プレスリリースの書き方と、PR TIMESの料金。審査で止まらないひな形|Cách viết thông cáo báo chí ở Nhật và giá PR TIMES
+だめな例と直した例、ほかの3社の料金つき|Kèm ví dụ trước và sau khi sửa, giá của 3 dịch vụ khác
+求人媒体の選び方。採りたい人と、費用の形で比べる|Cách chọn kênh tuyển dụng ở Nhật: so theo người cần tuyển và cách trả tiền
+7つの出し方と、1人を採る費用の計算つき|Kèm 7 cách đăng tuyển và cách tính chi phí mỗi người
+LPの作り方。8つの部品の順番と、そのまま使えるひな形|Cách làm trang đích: thứ tự 8 phần và mẫu dùng ngay
+費用の目安と、公開したあとに直す所つき|Kèm chi phí tham khảo và chỗ cần sửa sau khi đăng
+広告費の相場と、予算の決め方。1件に使えるお金から計算する|Mức chi quảng cáo và cách đặt ngân sách: tính từ số tiền cho mỗi lượt hỏi
+業種別の割合と、月5万円、20万円、50万円の分け方つき|Kèm tỷ lệ theo ngành và cách chia 50.000, 200.000, 500.000 yên mỗi tháng
+最初に送る文と、月の予定|Tin nhắn đầu tiên và kế hoạch tháng
+【あいさつの文】⏎〇〇です。友だち登録、ありがとうございます。⏎このアカウントでは、次の3つをお届けします。⏎・⏎・⏎・⏎送るのは、月に2回までです。⏎ご質問は、このままメッセージでお送りください。返事は、平日の〇時から〇時です。⏎⏎【1回目の配信（登録した月）】⏎〇〇でよく聞かれる質問に、お答えします。⏎「　　　　　　　　」⏎答え：⏎くわしくはこちら：（ページの住所）⏎⏎【月の予定】⏎・1回目：役に立つ話⏎・2回目：お知らせか、使えるクーポン⏎⏎【毎月見る数字】⏎・友だちの数：⏎・ブロックした人の数：⏎・予約や問い合わせの数：|[Lời chào]⏎Chúng tôi là XX. Cảm ơn bạn đã kết bạn.⏎Tài khoản này sẽ gửi cho bạn 3 nội dung sau.⏎・⏎・⏎・⏎Chúng tôi gửi tối đa 2 lần mỗi tháng.⏎Nếu có câu hỏi, hãy nhắn ngay tại đây. Chúng tôi trả lời từ XX giờ đến XX giờ ngày thường.⏎⏎[Tin thứ 1 (tháng kết bạn)]⏎Trả lời câu hỏi hay gặp ở XX.⏎"                "⏎Trả lời:⏎Xem thêm: (địa chỉ trang)⏎⏎[Kế hoạch tháng]⏎・Lần 1: nội dung hữu ích⏎・Lần 2: thông báo hoặc phiếu giảm giá⏎⏎[Số liệu xem mỗi tháng]⏎・Số bạn bè:⏎・Số người chặn:⏎・Số lượt đặt chỗ và hỏi:
+AIを試す表|Bảng thử AI
+【試す仕事】⏎・毎週している仕事：⏎・今かかっている時間：　　　分⏎⏎【3つに同じ頼み方をする】⏎あなたは、〇〇の会社の担当者です。⏎下の材料だけを使って、〇〇をつくってください。⏎分からないことは、書かずに質問してください。⏎材料：⏎⏎【比べる（ChatGPT、Claude、Gemini）】⏎・直した所の数：⏎・まちがいの数：⏎・かかった時間：⏎⏎【決めたこと】⏎・使うAIと、プラン：⏎・任せる仕事：⏎・入れてはいけない情報：⏎・出す前に確かめる人：|[Việc đem thử]⏎・Việc làm mỗi tuần:⏎・Thời gian hiện tại:       phút⏎⏎[Hỏi cả 3 theo cùng một cách]⏎Bạn là người phụ trách ở công ty XX.⏎Chỉ dùng tài liệu dưới đây, hãy làm XX.⏎Chỗ nào không rõ thì đừng viết, hãy hỏi lại tôi.⏎Tài liệu:⏎⏎[So sánh (ChatGPT, Claude, Gemini)]⏎・Số chỗ đã sửa:⏎・Số lỗi sai:⏎・Thời gian mất:⏎⏎[Điều đã quyết định]⏎・AI và gói sử dụng:⏎・Việc giao cho AI:⏎・Thông tin không được nhập:⏎・Người kiểm tra trước khi gửi đi:
+プレスリリースのひな形|Mẫu thông cáo báo chí
+【題名】（50字から65字）⏎〇〇が、〇〇の人に向けた「〇〇」を〇月〇日に始めます⏎⏎【最初の文】⏎株式会社〇〇（本社：〇〇、代表：〇〇）は、〇月〇日から、〇〇を始めます。〇〇に困っている〇〇の人が、〇〇できるようになります。⏎⏎【始める理由】⏎・どんな困りごとがあるか：⏎・それを示す数字と、調べた人、調べた日：⏎⏎【内容】⏎・名前：⏎・始める日：⏎・値段（税込みか税別か）：⏎・場所、申し込みの方法：⏎⏎【これから】⏎・⏎⏎【会社の説明】⏎・会社の名前、住所、代表、仕事の内容、サイト：⏎⏎【記者の方の連絡先】⏎・担当：⏎・電話、メール：⏎⏎【写真】（3枚から）⏎・商品の全体、使っている所、数字の図|[Tiêu đề] (50 đến 65 chữ tiếng Nhật)⏎XX ra mắt "XX" dành cho XX vào ngày XX⏎⏎[Câu đầu tiên]⏎Công ty XX (trụ sở: XX, đại diện: XX) bắt đầu XX từ ngày XX. Những người ở XX đang gặp khó với XX sẽ có thể XX.⏎⏎[Lý do bắt đầu]⏎・Khó khăn là gì:⏎・Con số cho thấy điều đó, ai điều tra, ngày điều tra:⏎⏎[Nội dung]⏎・Tên:⏎・Ngày bắt đầu:⏎・Giá (gồm thuế hay chưa):⏎・Địa điểm, cách đăng ký:⏎⏎[Sắp tới]⏎・⏎⏎[Giới thiệu công ty]⏎・Tên, địa chỉ, đại diện, lĩnh vực, trang web:⏎⏎[Liên hệ cho báo chí]⏎・Người phụ trách:⏎・Điện thoại, email:⏎⏎[Ảnh] (từ 3 tấm)⏎・Toàn bộ sản phẩm, lúc đang dùng, biểu đồ số liệu
+出した場所ごとの結果の表|Bảng kết quả theo nơi đăng
+【採りたい人】⏎・まかせる仕事：⏎・今、仕事を探しているか（探している、よい所があれば、探していない）：⏎・住んでいる所：⏎⏎【出す場所】⏎・無料で出す所（2つ）：⏎・お金を払う所（1つまで）：⏎・やめるか決める日：⏎⏎【結果】（場所ごとに書く）⏎・払ったお金：　　　円⏎・応募：　　　人⏎・面接：　　　人⏎・採った人：　　　人⏎・1人を採るのにかかったお金（払ったお金 ÷ 採った人）：　　　円⏎⏎【次に直すこと】⏎・|[Người muốn tuyển]⏎・Việc sẽ giao:⏎・Hiện có tìm việc không (đang tìm, có chỗ tốt thì đổi, không tìm):⏎・Nơi ở:⏎⏎[Nơi đăng]⏎・Nơi miễn phí (2 nơi):⏎・Nơi trả tiền (tối đa 1 nơi):⏎・Ngày quyết định có dừng không:⏎⏎[Kết quả] (ghi cho từng nơi)⏎・Tiền đã trả:       yên⏎・Ứng viên:       người⏎・Phỏng vấn:       người⏎・Đã tuyển:       người⏎・Chi phí mỗi người (tiền đã trả ÷ số người tuyển):       yên⏎⏎[Việc cần sửa tiếp]⏎・
+LPに書くことのひな形|Mẫu nội dung trang đích
+【1. 最初の画面】⏎・だれの、どんな困りごとを助けるか（1文）：⏎・押してほしいボタンの言葉：⏎⏎【2. 困りごと】⏎・お客さまが実際に言った言葉（3つ）：⏎⏎【3. できること】⏎・使ったあと、何がどう変わるか（3つ）：⏎⏎【4. 理由】⏎・なぜできるのか：⏎⏎【5. 証拠】⏎・事例、数字、写真（本人の許可をもらったもの）：⏎⏎【6. 値段】⏎・金額（税込みか税別か）と、入っているもの：⏎⏎【7. 質問と答え】⏎・よく聞かれること（5つ）：⏎⏎【8. 申し込み】⏎・書いてもらう項目（5つまで）：⏎・返事をするまでの時間：|[1. Màn hình đầu]⏎・Giúp ai, việc gì (1 câu):⏎・Chữ trên nút muốn khách bấm:⏎⏎[2. Khó khăn]⏎・Lời khách đã thật sự nói (3 câu):⏎⏎[3. Làm được gì]⏎・Sau khi dùng, điều gì thay đổi (3 điều):⏎⏎[4. Lý do]⏎・Vì sao làm được:⏎⏎[5. Bằng chứng]⏎・Ví dụ, con số, ảnh (đã được phép):⏎⏎[6. Giá]⏎・Số tiền (gồm thuế hay chưa) và những gì có trong đó:⏎⏎[7. Hỏi và đáp]⏎・Câu hay hỏi (5 câu):⏎⏎[8. Đăng ký]⏎・Mục cần điền (tối đa 5):⏎・Bao lâu sẽ trả lời:
+広告の予算を決める計算の表|Bảng tính ngân sách quảng cáo
+【1件に使えるお金】⏎・1件の受注で残る粗利：　　　円⏎・問い合わせから受注になる割合：　　　％⏎・粗利のうち、広告に使う割合：　　　％⏎・1件の問い合わせに使えるお金（3つをかける）：　　　円⏎⏎【月の予算】⏎・ほしい問い合わせの数：　　　件⏎・月の予算（1件に使えるお金 × 件数）：　　　円⏎・1日の予算（月の予算 ÷ 30.4）：　　　円⏎⏎【分け方】⏎・広告の媒体に払うお金：　　　円⏎・ページや画像をつくるお金：　　　円⏎・頼む会社の手数料：　　　円⏎⏎【やめる数字】⏎・　　　円使って、問い合わせが　　　件より少なければ止める⏎・決める日：|[Số tiền cho mỗi lượt hỏi]⏎・Lãi gộp còn lại từ 1 đơn:       yên⏎・Tỷ lệ lượt hỏi thành đơn:       %⏎・Phần lãi gộp dùng cho quảng cáo:       %⏎・Số tiền cho mỗi lượt hỏi (nhân 3 số):       yên⏎⏎[Ngân sách tháng]⏎・Số lượt hỏi muốn có:⏎・Ngân sách tháng (tiền mỗi lượt hỏi × số lượt):       yên⏎・Ngân sách ngày (ngân sách tháng ÷ 30,4):       yên⏎⏎[Cách chia]⏎・Trả cho nền tảng quảng cáo:       yên⏎・Làm trang và hình:       yên⏎・Phí đại lý:       yên⏎⏎[Con số để dừng]⏎・Dừng nếu đã tiêu       yên mà có ít hơn       lượt hỏi⏎・Ngày quyết định:
+LINE公式アカウントの追加メッセージが、月20万通まで1通3円になった|Tin nhắn thêm của LINE Official Account thành 3 yên mỗi tin, tới 200.000 tin mỗi tháng
+先月の通数を見て、送る相手を分ける|Xem số tin tháng trước và chia nhóm người nhận
+広告費|Chi phí quảng cáo
+求人媒体|Kênh tuyển dụng
+AIの選び方|Chọn AI
+LINE公式アカウントは、登録してくれたお客さまに、会社や店からメッセージを送れるサービスです。無料で始められ、月に200通まで送れます。向いているのは、新しい人を探すことより、一度会った人にもう一度来てもらうことです。|LINE Official Account là dịch vụ để công ty hoặc cửa hàng gửi tin nhắn cho khách đã kết bạn. Bắt đầu miễn phí, gửi được tới 200 tin mỗi tháng. Nó hợp để mời khách cũ quay lại hơn là tìm khách mới.
+＞ LINE公式アカウントとは？料金、作り方、最初に送る文のひな形|> LINE Official Account là gì? Chi phí, cách tạo và mẫu tin nhắn đầu tiên
+無料で送れる数|Số tin miễn phí
+月200通|200 tin mỗi tháng
+有料のプラン|Gói trả phí
+5,000円、15,000円（税別、毎月）|5.000 yên, 15.000 yên (chưa thuế, mỗi tháng)
+送る回数|Số lần gửi
+月に2回から|Bắt đầu 2 lần mỗi tháng
+友だちが増えず、何を送ればよいか分からない|Ít người kết bạn, không biết gửi gì
+登録する理由を1つ決め、最初の文で渡す|Chọn một lý do để kết bạn và nói trong tin đầu tiên
+送るたびにブロックされる|Cứ gửi là bị chặn
+月に2回までにし、相手に関係ある話だけを送る|Gửi tối đa 2 lần mỗi tháng, chỉ gửi điều liên quan đến họ
+無料のままで足りるか知りたい|Muốn biết gói miễn phí có đủ không
+友だちの数と、送る回数をかけて計算する|Nhân số bạn bè với số lần gửi
+3つのプランの料金と、選び方の計算|Giá 3 gói và cách tính để chọn
+始めるまでの5つの順番|5 bước để bắt đầu
+最初に送る文のひな形|Mẫu tin nhắn đầu tiên
+LINEは、会ったあとにつながる場所|LINE là nơi giữ liên lạc sau khi gặp
+料金は、友だちの数と回数のかけ算で決まる|Giá là số bạn bè nhân số lần gửi
+認証済アカウントは、名前で探される店に役立つ|Tài khoản xác thực có ích cho cửa hàng được tìm theo tên
+ブロックされる理由の1位は、送る回数|Lý do bị chặn nhiều nhất là gửi quá dày
+友だちは、会ったその場で増やす|Mời kết bạn ngay lúc gặp
+新しい人を探すより、会った人とつながる|Giữ liên lạc với người đã gặp trước khi tìm người mới
+もう一度来てもらう|Mời khách quay lại
+予約|Đặt chỗ
+空いた日を知らせる|Báo ngày còn trống
+質問|Câu hỏi
+その場で答える|Trả lời ngay
+お知らせ|Thông báo
+月に2回まで|Tối đa 2 lần mỗi tháng
+今のお客さまに、次に何を知らせたいかを1つ書く|Viết một điều bạn muốn báo cho khách hiện tại
+総務省の調査では、LINEを使う人は92.9％で、60代でも92.0％が使っています。メールより気づいてもらいやすい反面、いらないと思われるとすぐにブロックされます。|Theo khảo sát của Bộ Nội vụ và Truyền thông Nhật, 92,9% người dùng LINE, ở độ tuổi 60 là 92,0%. Tin dễ được thấy hơn email, nhưng nếu thấy không cần, họ chặn ngay.
+向いていないこと|Không hợp với
+店、サロン、飲食店|Cửa hàng, salon, quán ăn
+次の予約、空いた時間のお知らせ|Đặt lịch lần sau, báo giờ trống
+店を知らない人を集める|Thu hút người chưa biết quán
+工事、修理、士業|Xây dựng, sửa chữa, văn phòng chuyên môn
+点検の時期、質問の受けつけ|Nhắc lịch kiểm tra, nhận câu hỏi
+急いで契約を取る|Lấy hợp đồng gấp
+会社に売る仕事|Bán cho doanh nghiệp
+セミナーの案内、資料の配布|Mời hội thảo, gửi tài liệu
+社内の承認がいる話を進める|Thúc đẩy việc cần duyệt nội bộ
+面接の日の連絡、よくある質問|Liên lạc ngày phỏng vấn, câu hỏi thường gặp
+仕事を探していない人に知らせる|Báo cho người không tìm việc
+向き不向きは、このメディアの考えです。|Hợp hay không là quan điểm của trang này.
+友だちの数と回数をかけると、プランが決まる|Nhân số bạn bè với số lần gửi là biết gói
+友だち|Bạn bè
+月の回数|Số lần mỗi tháng
+送る数|Số tin gửi
+100人|100 người
+2回|2 lần
+200通|200 tin
+0円|0 yên
+ライト|Light
+500人|500 người
+1,000通|1.000 tin
+スタンダード|Standard
+5,000人|5.000 người
+10,000通|10.000 tin
+15,000円|15.000 yên
+半年後の友だちの数でも計算する|Tính cả với số bạn bè sau nửa năm
+料金は税別。2027年1月2日に確かめた。|Giá chưa thuế. Kiểm tra ngày 2/1/2027.
+プラン|Gói
+毎月の料金（税別）|Giá tháng (chưa thuế)
+送れる数|Số tin gửi được
+足りないとき|Khi không đủ
+コミュニケーション|Communication (miễn phí)
+増やせない。翌月まで待つ|Không thêm được. Chờ sang tháng sau
+5,000通|5.000 tin
+増やせない。上のプランに変える|Không thêm được. Lên gói cao hơn
+30,000通|30.000 tin
+1通3円で足せる。月20万通をこえた分は2.5円|Thêm với giá 3 yên mỗi tin. Phần trên 200.000 tin mỗi tháng là 2,5 yên
+数え方は「送った人数 × 送った回数」です。1回に3つの吹き出しまで入れられます。あいさつの文、自動の返事、1対1のチャットは数えません。|Cách tính là "số người nhận × số lần gửi". Mỗi lần chứa được tối đa 3 bong bóng. Lời chào, trả lời tự động và chat 1-1 không tính.
+たとえば、友だちが100人で月に2回なら200通なので、無料で足ります。500人に月に2回なら1,000通で、ライトが合います。足したときの料金は、2026年10月1日からの金額です。|Ví dụ, 100 bạn bè, 2 lần mỗi tháng là 200 tin, gói miễn phí là đủ. 500 người, 2 lần là 1.000 tin, hợp gói Light. Giá tin thêm là giá áp dụng từ 1/10/2026.
+料金プラン（LINEヤフー）|Bảng giá (LY Corporation, tiếng Nhật)
+2026年10月からの追加メッセージの料金（LINEヤフー）|Giá tin nhắn thêm từ tháng 10/2026 (LY Corporation, tiếng Nhật)
+数えるメッセージの種類（LINEヤフー）|Loại tin nhắn được tính (LY Corporation, tiếng Nhật)
+使い始める前に、自分のスマホで見る|Xem trên điện thoại của mình trước khi dùng
+つくる|Tạo
+名前をそろえる|Thống nhất tên
+登録してみる|Tự kết bạn thử
+お客さまの画面で見る|Xem như khách
+あいさつの文|Lời chào
+届くことを書く|Ghi sẽ nhận được gì
+ボタンを置く|Đặt nút
+予約、場所、質問|Đặt chỗ, địa điểm, câu hỏi
+テストする|Thử
+社内に送る|Gửi cho nội bộ
+今日は、2つ目の段まで進める|Hôm nay làm đến bước 2
+アカウントをつくる|Tạo tài khoản
+公式のページから、LINEかメールアドレスで登録します。電話かSMSの確認があります。会社の名前は、お客さまが呼ぶ名前にそろえます。|Đăng ký trên trang chính thức bằng LINE hoặc email. Có bước xác nhận qua điện thoại hoặc SMS. Dùng đúng tên khách hay gọi.
+自分のスマホで登録してみる|Kết bạn thử bằng điện thoại của mình
+お客さまの画面で、名前、写真、説明を見ます。|Xem tên, ảnh, mô tả trên màn hình của khách.
+あいさつの文を決める|Quyết định lời chào
+何が届くか、月に何回かを書きます。下のひな形を使えます。|Ghi sẽ nhận gì, mấy lần mỗi tháng. Có thể dùng mẫu bên dưới.
+よく使うボタンを置く|Đặt các nút hay dùng
+画面の下のメニューに、予約、場所、質問の3つを入れます。|Đặt 3 mục đặt chỗ, địa điểm, câu hỏi vào menu phía dưới.
+テストを送ってから始める|Gửi thử rồi mới bắt đầu
+社内の人に送り、リンクと文字を確かめます。|Gửi cho đồng nghiệp, kiểm tra liên kết và chữ.
+会社でつくるときは、担当の人が変わっても使えるように、2人以上を管理者にします。|Với tài khoản công ty, hãy đặt ít nhất 2 quản trị viên để đổi người vẫn dùng được.
+開設の手順（LINEヤフー）|Các bước mở tài khoản (LY Corporation, tiếng Nhật)
+最初の文をコピー|Sao chép tin đầu tiên
+未認証|Chưa xác thực
+認証済|Đã xác thực
+つくり方|Cách tạo
+すぐに使える|Dùng được ngay
+審査がある。費用はかからない|Có xét duyệt. Không mất phí
+LINEの中の検索|Tìm kiếm trong LINE
+出ない|Không hiện
+出る|Có hiện
+友だちを増やす広告|Quảng cáo tăng bạn bè
+使えない|Không dùng được
+使える。使えない業種もある|Dùng được, trừ một số ngành
+カード|Thẻ
+カードか請求書|Thẻ hoặc hóa đơn
+毎月の料金と、送れる数は同じです。審査には会社の確認があるので、電話とメールに出られるようにしておきます。|Giá tháng và số tin gửi như nhau. Khi xét duyệt có xác minh công ty, nên hãy sẵn sàng nghe điện thoại và nhận email.
+認証済アカウントのちがい（LINEヤフー）|Khác biệt của tài khoản xác thực (LY Corporation, tiếng Nhật)
+ブロックの理由は、回数と内容|Lý do chặn là tần suất và nội dung
+頻度が多い|Gửi quá dày
+自分に関係ない|Không liên quan
+先月送った回数を数える|Đếm số lần đã gửi tháng trước
+ブロックしたことがある人の答え。500人への調査（Liny、2026年8月）から作成。|Câu trả lời của người từng chặn. Theo khảo sát 500 người (Liny, tháng 8/2026).
+500人への調査では、ブロックした人の77.6％が「メッセージの頻度が多い」、48.7％が「自分に関係ない内容が多い」と答えました。ちょうどよい回数は「月に2回から3回」がいちばん多く、33.4％です。|Trong khảo sát 500 người, 77,6% người từng chặn nói tin quá dày, 48,7% nói nhiều nội dung không liên quan. Tần suất vừa phải được chọn nhiều nhất là 2 đến 3 lần mỗi tháng, 33,4%.
+配信についての500人の調査（Liny、2026年8月）|Khảo sát 500 người về tin gửi (Liny, tháng 8/2026, tiếng Nhật)
+送るのは、月に2回から始める|Bắt đầu gửi 2 lần mỗi tháng
+買ったもの、来た時期で人を分け、関係ある人だけに送る|Chia nhóm theo món đã mua và thời điểm đến, chỉ gửi cho người liên quan
+1回に伝えることを1つにする|Mỗi lần chỉ nói một điều
+ブロックの数が増えた回の、文と時間を見直す|Lần nào bị chặn nhiều, xem lại câu chữ và giờ gửi
+会計のとき|Khi thanh toán
+「次の予約をLINEでもできます」と言い、QRコードを見せる|Nói "Lần sau có thể đặt qua LINE" và đưa mã QR
+名刺、チラシ|Danh thiếp, tờ rơi
+登録すると何が届くかを、QRコードの横に書く|Ghi cạnh mã QR sẽ nhận được gì
+問い合わせのボタンの下に置く|Đặt dưới nút liên hệ
+資料をLINEで受け取れるようにする|Cho khách nhận tài liệu qua LINE
+FDMは、だれに何を送るかを店や営業の人と決め、返事の当番までつくります。 FDMは、会社の中に入り、やり方を一緒につくって引き渡す仕事です。くわしくは|Cùng cửa hàng hoặc nhân viên bán hàng quyết định gửi gì cho ai và phân công người trả lời. FDM vào trong công ty, cùng xây cách làm rồi bàn giao. Chi tiết xem_
+LINEのほかのSNSとのちがいは、|LINE khác các mạng xã hội khác thế nào, xem_
+登録した人全員に、毎週送る|Gửi cho tất cả mỗi tuần
+月に2回までにし、関係ある人だけに送る|Tối đa 2 lần mỗi tháng, chỉ cho người liên quan
+「登録お願いします」とだけ書く|Chỉ ghi "Hãy kết bạn"
+登録すると何が届くかを書く|Ghi rõ sẽ nhận được gì
+返事をする人が決まっていない|Chưa rõ ai trả lời
+返事の時間を、あいさつの文に書く|Ghi giờ trả lời trong lời chào
+友だちの数（予定）と、月に送る回数をかけて、必要な通数を出す。|Nhân số bạn bè dự kiến với số lần gửi mỗi tháng để ra số tin cần.
+最初に送る文、月の予定、ブロックされた数を書いた表。|Bảng ghi tin đầu tiên, kế hoạch tháng và số lượt chặn.
+個人の店でも始められますか？|Cửa hàng cá nhân có dùng được không?
+始められます。無料のプランなら、月に200通まで送れます。まずは店に来た人だけに案内し、使い方に慣れます。|Được. Gói miễn phí gửi tới 200 tin mỗi tháng. Trước hết chỉ mời khách đến quán để quen cách dùng.
+認証済アカウントは、必ず取った方がいいですか？|Có nhất thiết phải xác thực tài khoản không?
+審査は無料です。通ると、LINEの中の検索に名前が出て、友だちを増やす広告も使えます。お客さまが名前で探す店なら、早めに申し込みます。|Xét duyệt miễn phí. Khi được duyệt, tên sẽ hiện trong tìm kiếm của LINE và dùng được quảng cáo tăng bạn bè. Nếu khách tìm quán theo tên, hãy đăng ký sớm.
+海外の会社でも、つくれますか？|Công ty nước ngoài có tạo được không?
+海外の会社が使える条件は、公式のページで確認できませんでした。始める前に、LINEヤフーの窓口に、会社のある国を伝えて聞きます。|Chúng tôi chưa xác nhận được điều kiện cho công ty nước ngoài trên trang chính thức. Trước khi bắt đầu, hãy hỏi LY Corporation và cho biết công ty ở nước nào.
+会社で使うAIは、性能の順位ではなく「任せる仕事」と「今使っている道具」で選びます。Googleの道具を使う会社はGeminiから、長い文書や文章の仕事が多い会社はClaudeから、いろいろな仕事を広く試したい会社はChatGPTから試すと、始めやすくなります。個人でよく使うプランは、どれも月3,000円前後です。|Chọn AI cho công ty theo việc muốn giao và công cụ đang dùng, không theo bảng xếp hạng. Dùng công cụ Google thì bắt đầu với Gemini, nhiều tài liệu dài và viết lách thì Claude, muốn thử nhiều loại việc thì ChatGPT. Gói cá nhân hay dùng của cả ba đều khoảng 3.000 yên mỗi tháng.
+＞ ChatGPT、Claude、Geminiの選び方。任せる仕事と、会社の料金で比べる|> Chọn ChatGPT, Claude hay Gemini: so theo công việc và giá cho công ty
+個人の料金|Giá cá nhân
+Plus 3,000円、Pro 20ドル、AI Pro 2,900円|Plus 3.000 yên, Pro 20 USD, AI Pro 2.900 yên
+会社の料金|Giá công ty
+1人、月1,900円から25ドル（税別）|1.900 yên đến 25 USD mỗi người mỗi tháng (chưa thuế)
+決めるまで|Thời gian quyết định
+1週間|1 tuần
+どれも同じに見えて、選べない|Cái nào cũng giống nhau, không chọn được
+自社の仕事を1つ選び、3つで同じことを試す|Chọn một việc của công ty và thử trên cả 3
+社員が、別々のAIを勝手に使っている|Nhân viên tự ý dùng mỗi người một AI
+使う1つと、入れてはいけない情報を先に決める|Chọn một cái và thông tin không được nhập trước
+有料にする意味があるか分からない|Không biết có đáng trả tiền không
+1か月だけ払い、減った時間を数える|Trả 1 tháng rồi đếm thời gian tiết kiệm
+3つのAIの、個人と会社の料金|Giá cá nhân và công ty của 3 AI
+任せる仕事から選ぶ方法|Cách chọn theo việc muốn giao
+会話を学習に使わせない設定|Cài đặt để hội thoại không bị dùng huấn luyện
+会社で使われているのは、3つから4つ|Công ty chủ yếu dùng 3 đến 4 AI
+任せる仕事から、最初に試す1つを選ぶ|Chọn AI thử đầu tiên theo công việc
+料金は、個人と会社で見る所がちがう|Giá cá nhân và công ty xem ở chỗ khác nhau
+お客さまの情報を入れる前に、設定を1つ見る|Xem một cài đặt trước khi nhập thông tin khách
+AIに入れない情報を、先に決める|Quyết định trước điều không đưa vào AI
+1週間で、1つに決める|Chốt một cái trong 1 tuần
+会社では、3つのAIが半分より多くで使われている|3 AI được hơn một nửa công ty sử dụng
+今、社内のだれが何を使っているかを聞く|Hỏi xem trong công ty ai đang dùng gì
+AIを使っている会社の人の答え。364人への調査（キーマンズネット、2026年4月）から作成。いくつも選べる質問。|Câu trả lời của người ở công ty có dùng AI. Theo khảo sát 364 người (Keyman’s Net, tháng 4/2026). Được chọn nhiều đáp án.
+2026年4月の364人への調査では、会社で使っているAIは、ChatGPTが66.1％、Microsoft 365 Copilotが65.4％、Geminiが55.1％でした。使い道は、文書づくりが78.7％、調べものが74.3％、要約が72.3％です。|Trong khảo sát 364 người tháng 4/2026, AI dùng ở công ty là ChatGPT 66,1%, Microsoft 365 Copilot 65,4% và Gemini 55,1%. Mục đích: soạn tài liệu 78,7%, tìm thông tin 74,3%, tóm tắt 72,3%.
+会社で使うAIの調査（キーマンズネット、2026年5月）|Khảo sát AI dùng ở công ty (Keyman’s Net, tháng 5/2026, tiếng Nhật)
+今の仕事の場所で、最初の1つを選ぶ|Chọn cái đầu tiên theo nơi đang làm việc
+いちばん多い仕事は、どれですか|Việc nào bạn làm nhiều nhất?
+Googleの道具を使う|Dùng công cụ Google
+長い資料と文章|Tài liệu dài và viết
+広くいろいろ試す|Thử nhiều thứ
+WordとExcelを使う|Dùng Word và Excel
+選んだ1つを、1週間だけ試す|Chỉ thử cái đã chọn trong 1 tuần
+最初に試すもの|Thử trước
+Gmail、スプレッドシートの仕事|Việc trên Gmail, Sheets
+Googleの道具の中で、そのまま使える|Dùng ngay trong công cụ Google
+長い資料を読む、文章を直す|Đọc tài liệu dài, sửa câu chữ
+資料をまとめて渡し、文書や表をつくれる|Đưa cả bộ tài liệu để làm văn bản và bảng
+調べもの、画像、いろいろな相談|Tìm thông tin, hình ảnh, hỏi đủ thứ
+使う人が多く、使い方の情報を見つけやすい|Nhiều người dùng nên dễ tìm cách dùng
+Word、Excel、Teamsの仕事|Việc trên Word, Excel, Teams
+いつもの画面の中で使える|Dùng ngay trong màn hình quen thuộc
+この分け方は、このメディアの考えです。どれも、文章、調べもの、画像を読む仕事はできます。新しい機能が毎月のように出るので、ちがいは小さくなっていきます。|Cách chia này là quan điểm của trang. Cả ba đều viết, tìm thông tin và đọc ảnh được. Gần như tháng nào cũng có tính năng mới nên khác biệt ngày càng nhỏ.
+個人の有料プラン|Gói cá nhân trả phí
+会社のプラン（1人、毎月払い）|Gói công ty (mỗi người, trả theo tháng)
+ある。広告が出る|Có, kèm quảng cáo
+Go 1,400円、Plus 3,000円（税込み）|Go 1.400 yên, Plus 3.000 yên (gồm thuế)
+Business 3,850円（税別）|Business 3.850 yên (chưa thuế)
+Pro 20ドル（税別）|Pro 20 USD (chưa thuế)
+Team 25ドル（税別）。2人から|Team 25 USD (chưa thuế), từ 2 người
+Google AI Plus 725円、Pro 2,900円|Google AI Plus 725 yên, Pro 2.900 yên
+Google Workspace Business Standard 1,900円（税別）|Google Workspace Business Standard 1.900 yên (chưa thuế)
+2027年1月2日に確かめました。年払いにすると、安くなるものがあります。Claudeはドルの表示なので、円の金額は日によって変わります。申し込む画面で、もう一度見ます。|Kiểm tra ngày 2/1/2027. Một số gói rẻ hơn nếu trả theo năm. Claude tính bằng USD nên số tiền yên đổi theo ngày. Hãy xem lại trên màn hình đăng ký.
+ChatGPTの円の料金を画面で確かめた記事（AI PICKS、2026年12月）|Bài kiểm tra giá yên của ChatGPT trên màn hình (AI PICKS, tháng 12/2026, tiếng Nhật)
+Claudeの料金（Anthropic）|Giá Claude (Anthropic)
+Geminiの料金をまとめた記事（ひとくちAI、2026年12月）|Bài tổng hợp giá Gemini (Hitokuchi AI, tháng 12/2026, tiếng Nhật)
+Google Workspaceの料金（ソフトバンク）|Giá Google Workspace (SoftBank, tiếng Nhật)
+会社のプランは、はじめから学習に使われない|Gói công ty không bị dùng huấn luyện ngay từ đầu
+個人のプラン|Gói cá nhân
+会社のプラン|Gói công ty
+学習|Huấn luyện
+自分で止める|Tự tắt
+はじめから使われない|Không dùng ngay từ đầu
+1人ずつ|Từng người
+会社がまとめて見る|Công ty xem chung
+やめた人|Người nghỉ việc
+会話が本人に残る|Hội thoại ở lại với họ
+会社が止められる|Công ty chặn được
+社内の人が使っているプランを聞く|Hỏi nhân viên đang dùng gói nào
+はじめは学習に使われる。「データ管理」で止める|Mặc định dùng để huấn luyện. Tắt trong "Kiểm soát dữ liệu"
+自分で選ぶ。「プライバシー」で止める|Tự chọn. Tắt trong "Quyền riêng tư"
+はじめは学習に使われる。「Geminiの履歴」で止める|Mặc định dùng để huấn luyện. Tắt trong "Hoạt động trên Gemini"
+Google Workspaceの中のGeminiは使われない|Gemini trong Google Workspace không bị dùng
+個人のプランは、お金を払っていても、自分で設定を変えます。よい、悪いの評価を押すと、その会話が使われることがあります。|Với gói cá nhân, dù trả tiền vẫn phải tự đổi cài đặt. Nếu bấm đánh giá tốt hoặc xấu, hội thoại đó có thể được dùng.
+会話を学習に使わせない設定（Uravation、2026年12月）|Cách để hội thoại không bị dùng huấn luyện (Uravation, tháng 12/2026, tiếng Nhật)
+お客さまの名前、住所、電話、メール|Tên, địa chỉ, điện thoại, email của khách
+パスワード、カードの番号|Mật khẩu, số thẻ
+まだ発表していない契約や値段|Hợp đồng và giá chưa công bố
+人の評価、病気のこと、給料|Đánh giá nhân sự, bệnh tật, lương
+どうしても使うときは、名前を「A社」「Bさん」に置きかえます。社内の決まりのつくり方は|Nếu buộc phải dùng, hãy thay tên bằng "Công ty A", "Anh B". Cách đặt quy định nội bộ, xem_
+AIを会社の仕組みにする方法|cách đưa AI thành quy trình của công ty
+仕事を選ぶ|Chọn việc
+1日目|Ngày 1
+3つに聞く|Hỏi cả 3
+2日目|Ngày 2
+直した所を数える|Đếm chỗ đã sửa
+4日目|Ngày 4
+1つを選ぶ|Chọn 1
+5日目|Ngày 5
+続けるか決める|Quyết định tiếp hay không
+1か月後|Sau 1 tháng
+毎週している仕事を、1つ書く|Viết một việc làm mỗi tuần
+毎週していて、30分より長くかかる仕事にします。|Chọn việc làm hằng tuần, mất hơn 30 phút.
+同じ頼み方で、3つに聞く|Hỏi cả 3 theo cùng một cách
+材料も同じものを渡します。お客さまの情報は入れません。|Đưa cùng tài liệu. Không nhập thông tin khách.
+まちがい、足りないこと、言い方の3つに分けて数えます。|Đếm theo 3 nhóm: sai, thiếu, cách nói.
+1か月だけ払う|Chỉ trả 1 tháng
+直す所がいちばん少なかったものを、担当の1人から始めます。|Lấy cái ít phải sửa nhất, bắt đầu với một người phụ trách.
+減った時間を見て決める|Quyết định theo thời gian tiết kiệm
+月の料金より、減った時間の方が大きければ続けます。|Nếu thời gian tiết kiệm đáng giá hơn phí tháng thì tiếp tục.
+試す表をコピー|Sao chép bảng thử
+FDMは、今の仕事の中からAIに任せる所を選び、確かめる人と決まりまで一緒につくります。 FDMは、会社の中に入り、やり方を一緒につくって引き渡す仕事です。くわしくは|Chọn phần việc giao cho AI, cùng đặt quy định và người kiểm tra. FDM vào trong công ty, cùng xây cách làm rồi bàn giao. Chi tiết xem_
+AIの答えに自社の名前を出す方法は、|Cách để tên công ty xuất hiện trong câu trả lời của AI, xem_
+点数の高い順に選ぶ|Chọn theo điểm số
+自社の仕事を、同じ頼み方で試す|Thử việc của công ty với cùng cách hỏi
+全員に、すぐ契約する|Đăng ký ngay cho tất cả
+担当の1人から、1か月だけ始める|Bắt đầu với 1 người trong 1 tháng
+答えを、そのままお客さまに送る|Gửi thẳng câu trả lời cho khách
+数字と約束の文を、人が確かめる|Người kiểm tra con số và lời hứa
+毎週している仕事を1つ選び、同じ頼み方で3つのAIに聞く。|Chọn một việc hằng tuần, hỏi 3 AI theo cùng một cách.
+使うAI、任せる仕事、入れてはいけない情報を書いた1枚。|Một trang ghi AI đang dùng, việc giao và thông tin không được nhập.
+いちばん頭がいいのは、どれですか？|Cái nào thông minh nhất?
+順番は、新しいモデルが出るたびに変わります。点数の表より、自社の仕事で試した結果で選びます。同じ頼み方で3つに聞き、直した所の数を比べます。|Thứ tự thay đổi mỗi khi có mô hình mới. Hãy chọn theo kết quả thử trên việc của mình, không theo bảng điểm. Hỏi cả 3 cùng một cách và so số chỗ phải sửa.
+無料のままでは、だめですか？|Chỉ dùng bản miễn phí được không?
+試すだけなら、無料で足ります。お客さまの情報や社内の資料を使うなら、会話が学習に使われない会社向けのプランを選びます。|Để thử thì miễn phí là đủ. Nếu dùng thông tin khách hoặc tài liệu nội bộ, hãy chọn gói công ty, nơi hội thoại không bị dùng huấn luyện.
+3つとも契約した方がいいですか？|Có nên đăng ký cả 3 không?
+最初は1つにします。使う人が増え、足りないことがはっきりしてから、2つ目を考えます。|Ban đầu chọn một. Khi nhiều người dùng hơn và biết rõ còn thiếu gì, hãy nghĩ tới cái thứ hai.
+プレスリリースは、会社の新しい事実を、記者に伝える文書です。PR TIMESなら、1回3万円（税別）で配信できます。大切なのは文のうまさより、新しいこと、数字の根拠、使える写真の3つです。|Thông cáo báo chí là văn bản báo cho phóng viên một sự thật mới về công ty. Trên PR TIMES, mỗi lần đăng 30.000 yên (chưa thuế). Quan trọng không phải văn hay mà là 3 điều: điều mới, căn cứ cho con số và ảnh dùng được.
+＞ プレスリリースの書き方と、PR TIMESの料金。審査で止まらないひな形|> Cách viết thông cáo báo chí ở Nhật và giá PR TIMES
+PR TIMESの料金|Giá PR TIMES
+1回3万円（税別）|30.000 yên mỗi lần (chưa thuế)
+登録の審査|Xét duyệt đăng ký
+約1営業日|Khoảng 1 ngày làm việc
+題名の長さ|Độ dài tiêu đề
+50字から65字|50 đến 65 chữ tiếng Nhật
+ニュースになる話がない|Không có chuyện gì đáng thành tin
+「はじめて」「数字」「地域」の3つで探す|Tìm theo 3 hướng: lần đầu, con số, địa phương
+配信したのに、どこにものらない|Đã đăng nhưng không báo nào đưa
+記者が使う写真と、数字の出どころを足す|Thêm ảnh phóng viên dùng được và nguồn của con số
+審査で止まらないか心配|Lo bị dừng ở khâu xét duyệt
+「日本初」「No.1」は、根拠と調べた日を書く|Với "đầu tiên ở Nhật", "No.1", hãy ghi căn cứ và ngày kiểm tra
+PR TIMESの料金と、ほかの会社とのちがい|Giá PR TIMES và khác biệt với dịch vụ khác
+審査で止まる理由と、直し方|Lý do bị dừng và cách sửa
+そのまま使える文のひな形|Mẫu văn bản dùng ngay
+ニュースになる話は、3つの質問で見つかる|Tìm tin bằng 3 câu hỏi
+審査で止まる理由の1位は、「No.1」の根拠|Lý do bị dừng nhiều nhất là thiếu căn cứ cho "No.1"
+文は、大切なことから順番に書く|Viết theo thứ tự quan trọng
+料金は、1回ずつか、毎月か|Trả theo lần hay theo tháng
+配信する日と、そのあと|Ngày đăng và sau đó
+3つが重なる話は、ニュースになりやすい|Chuyện hội đủ 3 điều dễ thành tin
+新しい|Mới
+関係がある|Liên quan
+数字がある|Có con số
+ニュースになる話|Chuyện thành tin
+はじめて、変わった|Lần đầu, thay đổi
+だれが助かるか|Giúp được ai
+調べた結果|Kết quả khảo sát
+この3か月の出来事を、3つの質問で見る|Xem lại 3 tháng qua bằng 3 câu hỏi
+ならないもの|Không thành tin
+何が新しいか|Điều gì mới
+新しい商品、場所、しくみ、人|Sản phẩm, địa điểm, cơ chế, con người mới
+前からある商品の紹介|Giới thiệu sản phẩm đã có từ trước
+だれに関係あるか|Liên quan đến ai
+地域の人、同じ仕事の人、親|Người địa phương, người cùng nghề, cha mẹ
+自社の社員だけの話|Chuyện chỉ của nhân viên công ty
+数字で言えるか|Có nói được bằng con số không
+調べた結果、減った時間、参加した人の数|Kết quả khảo sát, thời gian giảm, số người tham gia
+「大好評」「多くの方に」|"Rất được yêu thích", "nhiều người"
+「No.1」の根拠が足りないと、止まりやすい|Thiếu căn cứ cho "No.1" thì dễ bị dừng
+No.1などの根拠|Căn cứ cho "No.1"…
+前からある話|Chuyện đã cũ
+同じ話の配信|Đăng lại chuyện cũ
+題名の中の「初」「No.1」を探す|Tìm "đầu tiên", "No.1" trong tiêu đề
+審査の連絡の理由。2026年1月から10月、PR TIMESの発表から作成。|Lý do bộ phận xét duyệt liên hệ. Từ tháng 1 đến 10/2026, theo số liệu PR TIMES.
+PR TIMESで2026年1月から10月に配信された425,252件のうち、7,817件に審査の連絡がありました。このうち2,519件は、取り下げになりました。理由でいちばん多いのは「No.1」「日本初」などの根拠が足りないことで、26.1％です。|Trong 425.252 thông cáo trên PR TIMES từ tháng 1 đến 10/2026, có 7.817 bản bị liên hệ xét duyệt, 2.519 bản bị rút. Lý do nhiều nhất là thiếu căn cứ cho "No.1", "đầu tiên ở Nhật", chiếm 26,1%.
+2026年の審査の結果（Web担当者Forum）|Kết quả xét duyệt 2026 (Web Tantosha Forum, tiếng Nhật)
+止まる書き方|Cách viết bị dừng
+「業界No.1のサービス」|"Dịch vụ No.1 trong ngành"
+調べた会社、時期、範囲を書く。なければ消す|Ghi ai điều tra, khi nào, phạm vi nào. Không có thì bỏ
+「〇〇のサービスを紹介します」|"Giới thiệu dịch vụ XX"
+新しく変わったこと、始まる日を書く|Ghi điều mới thay đổi và ngày bắt đầu
+「残り3日です」|"Chỉ còn 3 ngày"
+同じ話の配信はしない。新しい内容を足す|Không đăng lại chuyện cũ. Thêm nội dung mới
+「テレビで紹介されます」|"Chúng tôi sẽ lên TV"
+新しい商品の話を中心にし、紹介されたことは最後に書く|Nói về sản phẩm mới là chính, việc lên báo ghi cuối cùng
+「肩こりが治る」|"Chữa khỏi đau vai"
+薬のように読める言葉を使わない|Không dùng lời nghe như thuốc
+始めた日から1か月をすぎた話も、配信できません。|Chuyện đã bắt đầu quá 1 tháng cũng không đăng được.
+配信できない内容（PR TIMES）|Nội dung không được đăng (PR TIMES, tiếng Nhật)
+審査で指摘される原因（PR TIMES）|Nguyên nhân bị nhắc khi xét duyệt (PR TIMES, tiếng Nhật)
+大切なことから、順番に書く|Viết lần lượt từ điều quan trọng nhất
+だれに、何が新しいか|Điều gì mới, cho ai
+最初の文|Câu đầu tiên
+いつ、だれが、何を|Khi nào, ai, làm gì
+困りごとと数字|Khó khăn và con số
+値段、場所、方法|Giá, địa điểm, cách làm
+連絡先|Liên hệ
+すぐに出られる番号|Số có người nghe ngay
+題名と最初の文だけを、先に社外の人に見せる|Cho người ngoài công ty xem riêng tiêu đề và câu đầu trước
+だれに向けた、何が新しいかを書きます。PR TIMESの手引きでは、50字から65字が目安です。|Ghi dành cho ai và điều gì mới. Hướng dẫn của PR TIMES khuyên 50 đến 65 chữ tiếng Nhật.
+いつ、だれが、何を始めるかを、ここだけで分かるように書きます。|Chỉ đọc chỗ này cũng hiểu ai bắt đầu gì, khi nào.
+どんな困りごとがあるかを、数字と調べた日で示します。|Cho thấy khó khăn bằng con số và ngày điều tra.
+名前、値段、場所、申し込みの方法を表にします。|Lập bảng tên, giá, địa điểm, cách đăng ký.
+会社の説明と連絡先|Giới thiệu công ty và liên hệ
+記者がすぐに電話できる番号を書きます。|Ghi số điện thoại phóng viên gọi được ngay.
+直す前|Trước khi sửa
+直したあと|Sau khi sửa
+新サービス開始のお知らせ|Thông báo bắt đầu dịch vụ mới
+町の工務店向けに、見積もりの返事を当日にする「〇〇」を4月1日に始めます|Ngày 1/4 ra mắt "XX" giúp thợ xây địa phương trả lời báo giá trong ngày
+このたび弊社は、皆さまのご要望にお応えし|Đáp lại mong muốn của quý vị, công ty chúng tôi
+株式会社〇〇は、4月1日から、工務店が見積もりの返事を当日に送れるサービスを始めます|Từ 1/4, công ty XX bắt đầu dịch vụ giúp thợ xây gửi báo giá ngay trong ngày
+例は、書き方を見せるためにつくったものです。|Ví dụ được tạo ra để minh họa cách viết.
+書き方の手引き（PR TIMES）|Hướng dẫn cách viết (PR TIMES, tiếng Nhật)
+1回の料金|Giá mỗi lần
+毎月の料金|Giá theo tháng
+3万円|30.000 yên
+8万円（1か月だけ）、7万円（1年の契約）。月30件まで|80.000 yên (1 tháng), 70.000 yên (hợp đồng 1 năm). Tối đa 30 bài mỗi tháng
+2万5,000円から|Từ 25.000 yên
+5万円から|Từ 50.000 yên
+バリュープレス|ValuePress
+3万5,000円から|Từ 35.000 yên
+共同通信PRワイヤー|Kyodo News PR Wire
+7万8,000円|78.000 yên
+税別です。@Pressのいちばん安いプランは、税の表示を確認できませんでした。PR TIMES以外は、2026年11月に調べた記事の金額です。月に3回以上配信するなら、毎月の契約の方が安くなります。|Giá chưa thuế. Với gói rẻ nhất của @Press, chúng tôi chưa xác nhận được đã gồm thuế hay chưa. Giá ngoài PR TIMES lấy từ bài viết khảo sát tháng 11/2026. Nếu đăng từ 3 lần mỗi tháng, hợp đồng tháng rẻ hơn.
+料金プラン（PR TIMES）|Bảng giá (PR TIMES, tiếng Nhật)
+4社の料金の比較（2026年11月）|So sánh giá 4 dịch vụ (tháng 11/2026, tiếng Nhật)
+配信の1週間前から準備する|Chuẩn bị từ 1 tuần trước
+登録する|Đăng ký
+審査がある|Có xét duyệt
+文と写真をつくる|Làm bài và ảnh
+数字を確かめる|Kiểm tra con số
+配信する|Đăng
+記者に連絡する|Liên hệ phóng viên
+次の日|Hôm sau
+配信したい日から、1週間前の日を数える|Tính ngược 1 tuần từ ngày muốn đăng
+登録の審査は、約1営業日が目安。1週間前に申し込む|Xét duyệt đăng ký mất khoảng 1 ngày làm việc. Đăng ký trước 1 tuần
+火曜日から木曜日の、10時から15時が選びやすい|Nên chọn thứ Ba đến thứ Năm, từ 10 đến 15 giờ
+写真は3枚から。商品の全体、使っている所、数字の図|Từ 3 ảnh: toàn bộ sản phẩm, lúc đang dùng, biểu đồ số liệu
+配信した日に、自社のサイト、SNS、LINEでも知らせる|Ngày đăng, báo luôn trên trang web, mạng xã hội và LINE
+のってほしい記者には、読んだ記事の感想をそえて、別にメールを送る|Với phóng viên bạn mong đưa tin, gửi email riêng kèm cảm nhận về bài của họ bạn đã đọc
+登録と審査（PR TIMES）|Đăng ký và xét duyệt (PR TIMES, tiếng Nhật)
+数えるのは、のった記事の数だけではありません。会社の名前で検索された数、サイトに来た人、問い合わせを、配信の前と後で比べます。|Đừng chỉ đếm số bài được đưa. Hãy so lượt tìm tên công ty, khách vào trang và lượt hỏi trước và sau khi đăng.
+FDMは、現場の話を聞いてニュースになる事実を見つけ、社内で書ける型を残します。 FDMは、会社の中に入り、やり方を一緒につくって引き渡す仕事です。くわしくは|Nghe chuyện tại nơi làm việc, tìm ra sự thật đáng thành tin và để lại mẫu cho nhân viên tự viết. FDM vào trong công ty, cùng xây cách làm rồi bàn giao. Chi tiết xem_
+インフルエンサーに頼む方法は、|Cách làm việc với người có ảnh hưởng, xem_
+「お知らせ」とだけ題名に書く|Tiêu đề chỉ ghi "Thông báo"
+だれに、何が新しいかを書く|Ghi điều gì mới, cho ai
+会社のほめ言葉をならべる|Kể một loạt lời khen công ty
+数字と、調べた日を書く|Ghi con số và ngày điều tra
+配信して終わりにする|Đăng xong là thôi
+のってほしい記者に、別に連絡する|Liên hệ riêng phóng viên mong đưa tin
+下の3つの質問で、この3か月の出来事から1つ選ぶ。|Dùng 3 câu hỏi để chọn một việc trong 3 tháng qua.
+配信した日、のった媒体、サイトに来た人の数の表。|Bảng ngày đăng, báo đã đưa và số khách vào trang.
+1回だけ配信できますか？|Có đăng một lần thôi được không?
+できます。PR TIMESなら、1回3万円（税別）です。登録には審査があり、目安は約1営業日です。配信したい日の1週間前には申し込みます。|Được. PR TIMES là 30.000 yên mỗi lần (chưa thuế). Đăng ký có xét duyệt, khoảng 1 ngày làm việc. Hãy đăng ký trước ngày muốn đăng ít nhất 1 tuần.
+配信すれば、必ず記事になりますか？|Đăng rồi có chắc thành bài báo không?
+なりません。プレスリリースは、記者に材料を渡すものです。記事にするかは、相手が決めます。会いたい記者には、別に連絡します。|Không. Thông cáo chỉ là tư liệu cho phóng viên. Có viết hay không là do họ. Với phóng viên muốn gặp, hãy liên hệ riêng.
+海外の会社でも配信できますか？|Công ty nước ngoài có đăng được không?
+PR TIMESは、海外の会社の登録も受けつけています。文は日本語で書きます。|PR TIMES cũng nhận đăng ký từ công ty nước ngoài. Bài viết bằng tiếng Nhật.
+求人の出し方は、採りたい人が「今、仕事を探しているか」で選びます。探している人には、ハローワークと求人サイト。よい所があれば動く人には、スカウトと人材紹介。まだ探していない人には、社員の紹介とSNSが合います。まず無料の2つに出し、足りない分だけお金を払います。|Chọn nơi đăng tuyển theo việc người bạn cần có đang tìm việc hay không. Người đang tìm: Hello Work và trang tuyển dụng. Người sẽ đổi nếu có chỗ tốt: nhắn mời trực tiếp và công ty giới thiệu. Người chưa tìm: nhân viên giới thiệu và mạng xã hội. Trước hết đăng ở 2 nơi miễn phí, chỉ trả tiền cho phần còn thiếu.
+＞ 求人媒体の選び方。採りたい人と、費用の形で比べる|> Cách chọn kênh tuyển dụng ở Nhật: so theo người cần tuyển và cách trả tiền
+無料で出せる所|Nơi đăng miễn phí
+ハローワーク、Indeed、自社のページ|Hello Work, Indeed, trang của công ty
+転職サイト|Trang tuyển dụng
+4週間で25万円前後から|Từ khoảng 250.000 yên cho 4 tuần
+人材紹介|Công ty giới thiệu
+年収の約30％|Khoảng 30% lương năm
+種類が多くて、どこに出すか決められない|Quá nhiều loại, không biết đăng ở đâu
+採りたい人が、今仕事を探しているかで分ける|Phân theo việc người đó có đang tìm việc không
+お金を払ったのに、応募が来ない|Đã trả tiền mà không ai ứng tuyển
+出す場所を変える前に、仕事の中身の文を直す|Trước khi đổi nơi đăng, sửa phần mô tả công việc
+応募は来るが、合う人がいない|Có người ứng tuyển nhưng không ai hợp
+「向いていない人」も、求人に書く|Ghi cả "người không phù hợp" trong tin tuyển
+求人の出し方7つの、費用の形|7 cách đăng tuyển và cách trả tiền
+採りたい人から選ぶ方法|Cách chọn theo người cần tuyển
+1人を採るのにかかったお金の出し方|Cách tính chi phí mỗi người tuyển
+会社が使っている方法は、1つではない|Công ty dùng nhiều cách cùng lúc
+7つの出し方を、費用の形で比べる|So sánh 7 cách theo cách trả tiền
+採りたい人から選ぶ|Chọn theo người cần tuyển
+中途採用の費用は、1社で平均609.9万円|Chi phí tuyển người có kinh nghiệm trung bình 6,099 triệu yên mỗi công ty
+お金を足す前に、求人の文を直す|Sửa nội dung tin trước khi chi thêm
+2週間ごとに、どこで止まったかを見る|Cứ 2 tuần xem người ta dừng ở đâu
+転職サイトと検索サイトが、半分近くで使われている|Gần một nửa dùng trang tuyển dụng và trang tìm việc
+求人の検索サイト|Trang tìm việc
+自社のホームページ|Trang web công ty
+スカウト|Nhắn mời trực tiếp
+社員の紹介|Nhân viên giới thiệu
+去年使った方法に、印をつける|Đánh dấu cách đã dùng năm ngoái
+2025年に使った方法。企業1,500社の担当者への調査（マイナビ、2026年3月）から作成。|Cách dùng trong năm 2025. Theo khảo sát người phụ trách ở 1.500 công ty (Mynavi, tháng 3/2026).
+2025年に中途採用をした会社の調査では、転職サイトが47.1％、求人の検索サイトが44.2％、自社のホームページが43.6％でした。多くの会社が、いくつかを組み合わせています。|Trong khảo sát các công ty tuyển người có kinh nghiệm năm 2025, 47,1% dùng trang tuyển dụng, 44,2% trang tìm việc, 43,6% trang web công ty. Nhiều nơi kết hợp vài cách.
+中途採用状況調査2026年版（マイナビ）|Khảo sát tuyển người có kinh nghiệm 2026 (Mynavi, tiếng Nhật)
+お金を払うときが、4つに分かれる|Có 4 thời điểm trả tiền
+いつ払うか|Khi nào trả
+採れなかったとき|Khi không tuyển được
+払わない|Không trả
+期間で払う|Trả theo thời gian
+出す前|Trước khi đăng
+全部払う|Trả toàn bộ
+回数で払う|Trả theo lượt
+見られるたび|Mỗi lần được xem
+見られた分だけ|Chỉ phần được xem
+採用で払う|Trả khi tuyển được
+採用が決まったとき|Khi chốt tuyển
+0円が多い|Thường là 0 yên
+採れなかったときに、いくら払うかを見る|Xem phải trả bao nhiêu nếu không tuyển được
+費用の形|Cách trả tiền
+近くに住む人。どの仕事でも|Người sống gần. Việc gì cũng được
+受けつけた次の次の月の終わりまで。切れたら出し直す|Hiệu lực đến cuối tháng thứ hai sau tháng tiếp nhận. Hết hạn thì đăng lại
+求人の検索サイト（Indeedなど）|Trang tìm việc (như Indeed)
+無料でも出せる。有料は、見られた回数で払う|Đăng miễn phí được. Bản trả phí tính theo lượt xem
+仕事の名前で探す人|Người tìm theo tên công việc
+1か月の上限を決めておく|Đặt mức trần mỗi tháng
+出している期間で払う。4週間で25万円前後から|Trả theo thời gian đăng. Từ khoảng 250.000 yên cho 4 tuần
+同じ仕事の経験がある人|Người có kinh nghiệm cùng việc
+採れなくても返らない|Không tuyển được cũng không hoàn tiền
+使う料金と、採用が決まったときの料金|Phí sử dụng và phí khi chốt tuyển
+よい所があれば動く人|Người sẽ đổi nếu có chỗ tốt
+1人ずつ文を変える時間がいる|Cần thời gian viết riêng cho từng người
+採用が決まったときに、年収の約30％|Khoảng 30% lương năm khi chốt tuyển
+急いでいる、経験や資格がいる|Cần gấp, cần kinh nghiệm hoặc chứng chỉ
+早くやめたときの決まりを見る|Xem quy định khi nghỉ sớm
+お礼を出す場合は、社内の決まりをつくる|Nếu có thưởng, đặt quy định nội bộ
+会社に合う人|Người hợp với công ty
+断るときの伝え方を決めておく|Định sẵn cách từ chối
+つくる時間|Thời gian làm
+応募を受ける場所を、別に用意する|Chuẩn bị nơi nhận hồ sơ riêng
+転職サイトの金額は、dodaとエン転職のいちばん小さいプランの、2026年12月の金額をもとにしました。税別です。|Giá trang tuyển dụng dựa trên gói nhỏ nhất của doda và En Tenshoku, tháng 12/2026, chưa thuế.
+媒体別の料金の調べ（2026年12月）|Khảo sát giá theo kênh (tháng 12/2026, tiếng Nhật)
+料金のしくみ（Indeed）|Cách tính phí (Indeed, tiếng Nhật)
+探している人と、探していない人で変える|Đổi cách theo người đang tìm và chưa tìm
+今、探している|Đang tìm
+ハローワーク、求人サイト|Hello Work, trang tuyển dụng
+よい所があれば|Có chỗ tốt thì đổi
+スカウト、人材紹介|Nhắn mời, công ty giới thiệu
+探していない|Chưa tìm
+社員の紹介、SNS|Giới thiệu, mạng xã hội
+採りたい人が、どの列に入るかを決める|Xác định người cần tuyển thuộc nhóm nào
+採りたい人|Người cần tuyển
+最初の2つ|Hai nơi đầu tiên
+足すなら|Nếu thêm
+近くに住むパートの人|Người làm bán thời gian ở gần
+ハローワーク、Indeed|Hello Work, Indeed
+店の入り口の紙とQRコード|Giấy dán và mã QR ở cửa quán
+経験のある営業、事務|Nhân viên bán hàng, văn phòng có kinh nghiệm
+Indeed、自社のページ|Indeed, trang của công ty
+エンジニア、専門の人|Kỹ sư, chuyên gia
+社員の紹介、スカウト|Nhân viên giới thiệu, nhắn mời
+若い人、学生|Người trẻ, sinh viên
+学校、合同の説明会|Trường học, hội chợ việc làm
+外国語を話す人|Người nói ngoại ngữ
+自社のページの英語版、ハローワーク|Bản tiếng Anh của trang công ty, Hello Work
+外国語の人に強い人材紹介|Công ty giới thiệu mạnh về người biết ngoại ngữ
+組み合わせは、このメディアの考えです。|Cách kết hợp là quan điểm của trang này.
+応募の数より、1人を採るお金で比べる|So theo chi phí mỗi người tuyển, không theo số hồ sơ
+払ったお金|Tiền đã trả
+採った人|Số người tuyển
+1人のお金|Chi phí mỗi người
+場所A|Nơi A
+25万円|250.000 yên
+応募20人|20 hồ sơ
+場所B|Nơi B
+応募5人|5 hồ sơ
+2人|2 người
+15万円|150.000 yên
+去年の求人で、同じ計算をする|Tính tương tự với tin tuyển năm ngoái
+マイナビの調査では、2025年の中途採用の費用は、1社の平均が609.9万円でした。使った会社の平均は、人材紹介が375.5万円、スカウトが173.9万円、転職サイトが111.8万円です。大きい会社も入った平均なので、自社の予算の目標にはしません。|Theo khảo sát của Mynavi, chi phí tuyển người có kinh nghiệm năm 2025 trung bình 6,099 triệu yên mỗi công ty. Tính trên công ty đã dùng: công ty giới thiệu 3,755 triệu yên, nhắn mời 1,739 triệu yên, trang tuyển dụng 1,118 triệu yên. Con số gồm cả công ty lớn nên đừng lấy làm mục tiêu.
+比べるときは、場所ごとに「払ったお金 ÷ 採った人の数」を出します。応募の数だけで比べると、合わない人が多い場所を選んでしまいます。|Khi so sánh, tính "tiền đã trả ÷ số người tuyển" cho từng nơi. Nếu chỉ nhìn số hồ sơ, bạn sẽ chọn nơi có nhiều người không hợp.
+結果の表をコピー|Sao chép bảng kết quả
+アットホームな職場です|Nơi làm việc ấm cúng như gia đình
+6人の事務所です。お昼は、半分の人が席で食べます|Văn phòng 6 người. Bữa trưa, một nửa ăn tại bàn
+やる気のある人|Người có nhiệt huyết
+入って3か月は、先輩と2人でお客さまを回ります|3 tháng đầu, bạn đi gặp khách cùng một đồng nghiệp lâu năm
+給料は能力による|Lương theo năng lực
+月25万円から30万円。経験3年の人で28万円の例があります|250.000 đến 300.000 yên mỗi tháng. Ví dụ người 3 năm kinh nghiệm nhận 280.000 yên
+例は、書き方を見せるためにつくったものです。仕事の内容、場所、時間、給料などは、求人に書くことが法律で決まっています。くわしくは|Ví dụ được tạo ra để minh họa. Theo luật Nhật, tin tuyển phải ghi công việc, địa điểm, giờ làm, lương… Chi tiết xem_
+日本で人を採る方法|cách tuyển người ở Nhật
+仕事の名前を、探す人が使う言葉にする|Đổi tên công việc thành từ người tìm hay dùng
+見られるが、応募がない|Có người xem nhưng không ứng tuyển
+給料、1日の流れ、写真を足す|Thêm lương, một ngày làm việc và ảnh
+応募はあるが、面接に来ない|Có hồ sơ nhưng không đến phỏng vấn
+その日のうちに返事をし、日にちを3つ出す|Trả lời trong ngày và đưa ra 3 ngày
+断られる|Bị từ chối
+断った理由を聞き、条件か説明を直す|Hỏi lý do rồi sửa điều kiện hoặc cách giải thích
+FDMは、応募が来てからの返事と、面接までの流れを、採用の担当の人と一緒につくります。 FDMは、会社の中に入り、やり方を一緒につくって引き渡す仕事です。くわしくは|Cùng người phụ trách tuyển dụng xây các bước từ trả lời hồ sơ đến phỏng vấn. FDM vào trong công ty, cùng xây cách làm rồi bàn giao. Chi tiết xem_
+前と同じ所に、同じ文で出す|Đăng lại cùng nội dung ở cùng chỗ
+採った人に、何を見て応募したかを聞く|Hỏi người đã tuyển xem họ thấy gì mà ứng tuyển
+応募の数だけで、よい媒体と決める|Chỉ dựa vào số hồ sơ để đánh giá kênh
+1人を採るのにかかったお金で比べる|So theo chi phí mỗi người tuyển
+一度に5つの場所に出す|Đăng 5 nơi cùng lúc
+無料の2つから始め、2週間で見直す|Bắt đầu với 2 nơi miễn phí, sau 2 tuần xem lại
+採りたい人を1人思いうかべ、今どこで仕事を探しているかを書く。|Hình dung một người muốn tuyển, ghi họ đang tìm việc ở đâu.
+出した場所、払ったお金、応募、面接、採った人の数の表。|Bảng nơi đăng, tiền đã trả, số hồ sơ, phỏng vấn, người tuyển.
+無料の求人だけで採れますか？|Chỉ đăng miễn phí có tuyển được không?
+仕事の種類と地域によります。まず無料の2つに出し、2週間たったら応募の数を見ます。3件に届かないときは、文を直してから、お金を払う形を考えます。2週間と3件は、このメディアの目安です。|Tùy công việc và khu vực. Trước hết đăng 2 nơi miễn phí, sau 2 tuần xem số hồ sơ. Nếu chưa đến 3, hãy sửa nội dung rồi mới nghĩ đến trả tiền. 2 tuần và 3 hồ sơ là mức tham khảo của trang này.
+人材紹介の費用は、いつ払いますか？|Khi nào trả phí cho công ty giới thiệu?
+採用が決まったときに払う形が多く、年収の約30％が目安です。早くやめたときに返るお金の決まりも、契約の前に確かめます。|Thường trả khi chốt tuyển, khoảng 30% lương năm. Trước khi ký, hãy xem cả quy định hoàn tiền nếu người đó nghỉ sớm.
+SNSで人を採れますか？|Có tuyển được qua mạng xã hội không?
+会社の様子を見せるのには向いています。応募を受ける場所は別に用意し、投稿からそこへ案内します。|Nó hợp để cho thấy công ty ra sao. Hãy chuẩn bị nơi nhận hồ sơ riêng và dẫn từ bài đăng sang đó.
+LPは、広告や検索から来た人に、1つの行動をしてもらうためのページです。最初の画面で「だれの、何を助けるか」を伝え、困りごと、できること、証拠、値段、質問の順に並べます。つくる費用は、真ん中の金額で40万円ほどです。|Trang đích là trang mời người đến từ quảng cáo hoặc tìm kiếm làm một việc. Màn hình đầu nói giúp ai, việc gì, sau đó lần lượt là khó khăn, làm được gì, bằng chứng, giá và câu hỏi. Chi phí làm ở mức giữa khoảng 400.000 yên.
+＞ LPの作り方。8つの部品の順番と、そのまま使えるひな形|> Cách làm trang đích: thứ tự 8 phần và mẫu dùng ngay
+部品|Số phần
+8つ|8
+真ん中の金額は40万円|Mức giữa là 400.000 yên
+書いてもらう項目|Mục cần điền
+広告は見られるのに、問い合わせがない|Quảng cáo có người xem mà không ai hỏi
+広告の言葉と、ページの最初の言葉をそろえる|Cho lời quảng cáo và lời đầu trang khớp nhau
+下のひな形を、上から順番にうめる|Điền mẫu bên dưới từ trên xuống
+つくる費用が高いのか分からない|Không biết chi phí làm có đắt không
+「文を書く仕事」が入っているかで見積もりを比べる|So báo giá theo việc có gồm phần viết nội dung không
+LPの8つの部品と、並べる順番|8 phần của trang đích và thứ tự
+費用の目安と、頼み方|Chi phí tham khảo và cách đặt làm
+公開したあとに直す順番|Thứ tự sửa sau khi đăng
+8つの部品を、読む人の質問の順に並べる|Xếp 8 phần theo thứ tự câu hỏi của người đọc
+広告の言葉と、最初の画面をそろえる|Cho quảng cáo và màn hình đầu khớp nhau
+やさしい言葉のページの方が、申し込まれている|Trang viết dễ hiểu được đăng ký nhiều hơn
+費用は、「文を書く仕事」が入るかで変わる|Chi phí tùy có gồm phần viết hay không
+AIには、材料を渡してから頼む|Đưa tài liệu cho AI rồi mới nhờ
+公開したあとは、上から順番に直す|Sau khi đăng, sửa lần lượt từ trên xuống
+読む人の質問に、順番に答える|Lần lượt trả lời câu hỏi của người đọc
+自分のことか|Có phải nói về mình?
+最初の画面|Màn hình đầu
+分かってくれるか|Họ có hiểu không?
+困りごと、できること|Khó khăn, làm được gì
+本当か|Có thật không?
+理由、証拠|Lý do, bằng chứng
+いくらか|Bao nhiêu tiền?
+値段、質問と答え|Giá, hỏi đáp
+次に何をする|Làm gì tiếp?
+今のページで、答えがない質問に印をつける|Đánh dấu câu hỏi mà trang hiện tại chưa trả lời
+読む人の質問|Câu hỏi của người đọc
+1. 最初の画面|1. Màn hình đầu
+自分のことか？|Có phải dành cho mình không?
+だれの、何を助けるか。ボタンは1つ|Giúp ai, việc gì. Một nút
+2. 困りごと|2. Khó khăn
+分かってくれるか？|Họ có hiểu mình không?
+お客さまが実際に言った言葉|Lời khách đã thật sự nói
+3. できること|3. Làm được gì
+どう変わるのか？|Sẽ thay đổi ra sao?
+使う前と後のちがいを3つ|3 khác biệt trước và sau khi dùng
+4. 理由|4. Lý do
+なぜできるのか？|Vì sao làm được?
+しくみ、材料、担当する人|Cơ chế, vật liệu, người phụ trách
+5. 証拠|5. Bằng chứng
+本当か？|Có thật không?
+事例、数字、写真|Ví dụ, con số, ảnh
+6. 値段|6. Giá
+いくらか？|Bao nhiêu tiền?
+金額と、入っているもの|Số tiền và những gì có trong đó
+7. 質問と答え|7. Hỏi và đáp
+困ったときは？|Khi gặp vấn đề thì sao?
+断り方、時間、準備するもの|Cách hủy, thời gian, thứ cần chuẩn bị
+8. 申し込み|8. Đăng ký
+次に何をする？|Tiếp theo làm gì?
+書く項目は5つまで。返事の時間|Tối đa 5 mục, và khi nào trả lời
+部品の数と順番は、このメディアの考えです。全部を入れることより、質問に答えていることを大切にします。|Số phần và thứ tự là quan điểm của trang này. Trả lời được câu hỏi quan trọng hơn là có đủ mọi phần.
+広告の言葉が、そのままページにある|Lời trong quảng cáo có nguyên trên trang
+当日の見積もり|Báo giá trong ngày
+雨もりで困っている人へ|Cho người bị dột mái
+最初の画面に同じ言葉|Cùng lời ở màn hình đầu
+直した屋根の写真|Ảnh mái đã sửa
+証拠を見せる|Đưa bằng chứng
+無料で頼む|Nhờ miễn phí
+ボタンは1つ|Chỉ một nút
+広告とページを、並べて見る|Đặt quảng cáo và trang cạnh nhau để xem
+Google広告は、クリックされやすさ、広告と検索した言葉の近さ、ページが役に立つかの3つで、広告の品質を見ています。広告に「当日の見積もり」と書いたら、ページの最初にも「当日の見積もり」と書きます。|Google Ads xét chất lượng theo 3 điều: khả năng được nhấp, quảng cáo sát với từ tìm kiếm, trang có ích. Nếu quảng cáo ghi "báo giá trong ngày", đầu trang cũng ghi "báo giá trong ngày".
+品質スコアの3つの要素（Google）|3 yếu tố của Điểm chất lượng (Google)
+最初の言葉|Lời đầu tiên
+地域でいちばんのリフォーム会社|Công ty sửa nhà số một trong vùng
+雨もりの見積もりを、当日にお出しします|Báo giá sửa mái dột ngay trong ngày
+ボタン|Nút
+送信|Gửi
+無料で見積もりを頼む|Nhận báo giá miễn phí
+会社の建物|Tòa nhà công ty
+直す前と、直したあとの屋根|Mái nhà trước và sau khi sửa
+やさしい文のページは、2倍申し込まれていた|Trang viết dễ hiểu có đăng ký gấp 2 lần
+小学生から中学生で読める文|Văn học sinh 10 đến 13 tuổi đọc được
+専門家向けの文|Văn cho chuyên gia
+むずかしい言葉を、3つ言いかえる|Thay 3 từ khó bằng từ dễ
+申し込みの割合。41,000より多いLPの調査（Unbounce、英語のページが中心）から作成。|Tỷ lệ đăng ký. Theo nghiên cứu hơn 41.000 trang đích (Unbounce, chủ yếu tiếng Anh).
+41,000より多いLPを調べた海外の調査では、申し込みの割合の真ん中は6.6％でした。小学校5年生から中学1年生で読める文のページは11.1％、専門家向けの文のページは5.3％です。見た人の83％は、スマホからでした。|Trong nghiên cứu nước ngoài với hơn 41.000 trang đích, tỷ lệ đăng ký ở mức giữa là 6,6%. Trang mà học sinh lớp 5 đến lớp 7 đọc được đạt 11,1%, trang dùng lời chuyên môn 5,3%. 83% người xem dùng điện thoại.
+41,000のページの調査（Unbounce、英語）|Nghiên cứu 41.000 trang (Unbounce, tiếng Anh)
+英語のページが中心の調査なので、日本の目標の数字にはしません。スマホで読み、むずかしい言葉を減らすという向きは、参考になります。|Nghiên cứu chủ yếu về trang tiếng Anh nên đừng lấy làm mục tiêu ở Nhật. Hướng đi thì tham khảo được: người ta đọc trên điện thoại, nên bớt từ khó.
+金額が上がると、自社の仕事がへる|Trả càng nhiều, việc của mình càng ít
+型を使う|Dùng mẫu sẵn
+文は自社|Tự viết nội dung
+10万円まで|Đến 100.000 yên
+構成とデザイン|Bố cục và thiết kế
+30万円まで|Đến 300.000 yên
+文も頼む|Nhờ cả phần viết
+60万円まで|Đến 600.000 yên
+売り方から頼む|Nhờ từ cách bán
+100万円まで|Đến 1 triệu yên
+文を書く人がいるかを、先に決める|Xác định trước có người viết hay không
+金額|Số tiền
+してもらえること|Họ làm gì
+自社ですること|Mình làm gì
+1万円から10万円|10.000 đến 100.000 yên
+型を使ったデザイン|Thiết kế theo mẫu sẵn
+構成、文、写真の全部|Toàn bộ bố cục, nội dung, ảnh
+構成と、オリジナルのデザイン|Bố cục và thiết kế riêng
+文を書く、写真を用意する|Viết nội dung, chuẩn bị ảnh
+30万円から60万円|300.000 đến 600.000 yên
+調べること、構成、文、デザイン|Tìm hiểu, bố cục, nội dung, thiết kế
+話を聞かせる、確かめる|Trả lời phỏng vấn, kiểm tra
+60万円から100万円|600.000 đến 1 triệu yên
+何を売るかの整理から、公開したあとの直しまで|Từ xác định bán gì đến sửa sau khi đăng
+決める人が話し合いに出る|Người quyết định tham gia họp
+166件の注文を調べた結果では、平均は55.4万円、真ん中は40万円でした。2022年1月から2023年12月の注文です。|Khảo sát 166 đơn hàng cho thấy trung bình 554.000 yên, mức giữa 400.000 yên. Các đơn từ tháng 1/2022 đến tháng 12/2023.
+LPの費用の調査（Web担当者Forum）|Khảo sát chi phí trang đích (Web Tantosha Forum, tiếng Nhật)
+LPの費用の目安（アイミツ、2026年6月）|Chi phí trang đích tham khảo (Aimitsu, tháng 6/2026, tiếng Nhật)
+お客さまの言葉を集める|Gom lời của khách
+メール、電話、口コミから、質問と不満を20個書き出します。名前は消します。|Ghi ra 20 câu hỏi và điều chưa hài lòng từ email, điện thoại, đánh giá. Xóa tên.
+ひな形をうめる|Điền mẫu
+分かる所だけを、短い言葉で書きます。|Chỉ viết chỗ mình biết, bằng lời ngắn.
+AIに下書きを頼む|Nhờ AI viết nháp
+「材料にないことは書かない」と伝えます。|Dặn "không viết điều không có trong tài liệu".
+人が3つを確かめる|Người kiểm tra 3 điều
+数字、できない約束、法律で言えない言葉を見ます。|Xem con số, lời hứa không làm được, từ ngữ luật không cho phép.
+お客さまに近い人に読んでもらう|Nhờ người giống khách hàng đọc
+分からない所に線を引いてもらいます。|Nhờ họ gạch chân chỗ không hiểu.
+AIの選び方は|Cách chọn AI, xem_
+ChatGPT、Claude、Geminiの選び方|cách chọn ChatGPT, Claude hay Gemini
+悪いときに直す所|Chỗ cần sửa khi xấu
+すぐに帰った人|Người rời đi ngay
+ページの速さと、最初の画面|Tốc độ trang và màn hình đầu
+途中で止まった人|Người dừng giữa chừng
+止まった所の文と写真|Nội dung và ảnh ở chỗ họ dừng
+ボタンを押した人|Người bấm nút
+ボタンの言葉と、置く場所|Chữ và vị trí của nút
+送り終わった人|Người gửi xong
+書く項目の数と、エラーの出方|Số mục cần điền và cách báo lỗi
+Googleは、スマホのページが開くまで3秒より長くかかると、半分より多くの人が帰ると説明しています。最初に、写真の大きさを小さくします。|Google cho biết hơn một nửa người dùng rời đi nếu trang mở trên điện thoại quá 3 giây. Trước hết hãy giảm dung lượng ảnh.
+広告のページの速さ（Google）|Tốc độ trang quảng cáo (Google)
+FDMは、営業の人が聞いた質問をページに入れ、問い合わせのあとの返事まで整えます。 FDMは、会社の中に入り、やり方を一緒につくって引き渡す仕事です。くわしくは|Đưa câu hỏi nhân viên bán hàng nghe được vào trang và sắp xếp cả việc trả lời sau khi có lượt hỏi. FDM vào trong công ty, cùng xây cách làm rồi bàn giao. Chi tiết xem_
+広告にいくら使うかは、|Để tính nên chi bao nhiêu cho quảng cáo, xem_
+広告費の相場と、予算の決め方|cách đặt ngân sách quảng cáo
+会社の紹介から始める|Bắt đầu bằng giới thiệu công ty
+読む人の困りごとから始める|Bắt đầu từ khó khăn của người đọc
+ボタンを4種類も置く|Đặt tới 4 loại nút
+してほしいことを1つにしぼる|Chỉ mời làm một việc
+公開したまま、1年直さない|Đăng rồi cả năm không sửa
+月に1回、上から順番に見る|Mỗi tháng xem một lần từ trên xuống
+今のページの最初の画面だけを見て、「だれの、何を助けるか」が3秒で分かるかを、社外の人に聞く。|Chỉ cho người ngoài xem màn hình đầu, hỏi trong 3 giây họ có hiểu trang giúp ai, việc gì không.
+お客さまの質問と答えの一覧。ページを直した日と、問い合わせの数。|Danh sách hỏi đáp của khách, ngày sửa trang và số lượt hỏi.
+LPは、ホームページとどうちがいますか？|Trang đích khác trang web thế nào?
+ホームページは会社の全部を見せる場所です。LPは、1つの商品を、1つの行動につなげるためのページです。広告を出すときは、LPに案内します。|Trang web cho thấy toàn bộ công ty. Trang đích nối một sản phẩm với một hành động. Khi chạy quảng cáo, hãy dẫn khách về trang đích.
+長いページと短いページは、どちらがいいですか？|Trang dài hay trang ngắn tốt hơn?
+値段が高く、はじめて見る商品ほど、説明がいるので長くなります。長さより、読む人の質問に順番に答えているかを見ます。|Sản phẩm càng đắt, càng lạ thì càng cần giải thích nên trang dài hơn. Quan trọng không phải độ dài mà là lần lượt trả lời câu hỏi của người đọc.
+AIだけでつくれますか？|Chỉ dùng AI có làm được không?
+下書きはつくれます。お客さまの言葉、実際の数字、写真は、自社にしかありません。その3つを先に集めてから、AIに渡します。|AI viết nháp được. Lời khách, con số thật và ảnh thì chỉ công ty bạn có. Hãy gom 3 thứ đó trước rồi đưa cho AI.
+広告の予算は、相場ではなく「1件の問い合わせに使えるお金 × ほしい件数」で決めます。粗利30万円、受注の割合20％、粗利の3分の1を使うなら、1件に使えるのは2万円です。月に10件ほしいなら、予算は20万円になります。|Đặt ngân sách quảng cáo không theo mặt bằng chung mà theo "số tiền cho mỗi lượt hỏi × số lượt muốn có". Lãi gộp 300.000 yên, 20% lượt hỏi thành đơn, dùng một phần ba lãi gộp thì mỗi lượt hỏi chi được 20.000 yên. Muốn 10 lượt mỗi tháng thì ngân sách là 200.000 yên.
+＞ 広告費の相場と、予算の決め方。1件に使えるお金から計算する|> Mức chi quảng cáo và cách đặt ngân sách: tính từ số tiền cho mỗi lượt hỏi
+1件に使えるお金 × ほしい件数|Tiền mỗi lượt hỏi × số lượt muốn có
+中小企業の平均|Trung bình doanh nghiệp nhỏ
+売上の約0.5％|Khoảng 0,5% doanh thu
+代理店の手数料|Phí đại lý
+広告費の20％が目安|Khoảng 20% chi phí quảng cáo
+いくら使えばよいか、だれも決められない|Không ai quyết được nên chi bao nhiêu
+1件の問い合わせに使えるお金を、先に計算する|Tính trước số tiền cho mỗi lượt hỏi
+月5万円で意味があるか知りたい|50.000 yên mỗi tháng có đáng không
+媒体を1つ、地域も1つにしぼる|Gom vào một nền tảng, một khu vực
+やめる時期が分からない|Không biết khi nào nên dừng
+始める前に、やめる数字を書いておく|Ghi con số để dừng trước khi bắt đầu
+1件に使えるお金から、予算を出す計算|Cách tính ngân sách từ tiền mỗi lượt hỏi
+業種別の、売上に対する広告費の割合|Tỷ lệ quảng cáo trên doanh thu theo ngành
+少ない予算で始めるときの分け方|Cách chia khi bắt đầu với ngân sách nhỏ
+予算は、3つの数字をかけて出す|Nhân 3 con số để ra ngân sách
+売上に対する割合は、業種で10倍ちがう|Tỷ lệ trên doanh thu chênh 10 lần giữa các ngành
+始められる金額は、媒体でちがう|Số tiền tối thiểu tùy nền tảng
+計算が合うかを、クリックの数で確かめる|Kiểm tra phép tính bằng số lượt nhấp
+月5万円、20万円、50万円の分け方|Cách chia 50.000, 200.000, 500.000 yên mỗi tháng
+始める前に、やめる数字を書く|Trước khi bắt đầu, ghi con số để dừng
+1件に使えるお金は、3つの数字で決まる|3 con số quyết định tiền cho mỗi lượt hỏi
+粗利|Lãi gộp
+受注の割合|Tỷ lệ thành đơn
+使う割合|Phần dùng cho quảng cáo
+1件に使えるお金|Tiền mỗi lượt hỏi
+3分の1|Một phần ba
+2万円|20.000 yên
+自社の3つの数字を入れる|Điền 3 con số của công ty bạn
+1件の受注で残る粗利を書く|Ghi lãi gộp còn lại từ 1 đơn
+売上から、材料や仕入れを引いた金額です。|Là doanh thu trừ nguyên liệu và hàng nhập.
+問い合わせから受注になる割合を書く|Ghi tỷ lệ lượt hỏi thành đơn
+この3か月の、問い合わせと受注の数で計算します。|Tính bằng số lượt hỏi và đơn trong 3 tháng qua.
+広告に使ってよい割合を決める|Quyết định phần được dùng cho quảng cáo
+はじめは3分の1までにします。|Ban đầu tối đa một phần ba.
+3つをかける|Nhân 3 số
+1件の問い合わせに使えるお金が出ます。|Ra số tiền cho mỗi lượt hỏi.
+ほしい件数をかける|Nhân với số lượt muốn có
+月の予算が出ます。1日の予算は、30.4で割ります。|Ra ngân sách tháng. Chia cho 30,4 để có ngân sách ngày.
+3分の1は、このメディアの目安です。くり返し買ってもらえる仕事なら、1年分の粗利で計算します。Google広告は、1日の予算に30.4をかけた金額が、1か月の上限になります。|Một phần ba là mức tham khảo của trang này. Nếu khách mua nhiều lần, tính theo lãi gộp cả năm. Với Google Ads, ngân sách ngày nhân 30,4 là mức tối đa trong tháng.
+1日の予算と1か月の上限（Google）|Ngân sách ngày và trần tháng (Google)
+通信販売は、飲食店の約5倍をかけている|Bán hàng từ xa chi gấp khoảng 5 lần quán ăn
+通信販売など|Bán hàng từ xa, online
+服の店|Cửa hàng quần áo
+美容、クリーニング、銭湯|Làm đẹp, giặt là, nhà tắm
+食品の店|Cửa hàng thực phẩm
+中小企業の全体|Toàn bộ doanh nghiệp nhỏ
+自社に近い業種の割合を見る|Xem tỷ lệ của ngành gần với mình
+売上に対する広告費の割合。中小企業庁の2025年の調査から計算した記事をもとに作成。|Tỷ lệ quảng cáo trên doanh thu. Theo bài viết tính từ khảo sát 2025 của Cơ quan Doanh nghiệp vừa và nhỏ Nhật Bản.
+国の中小企業の調査から計算すると、売上に対する広告費は、全体で約0.5％です。通信販売などは約5.6％、飲食店は約1.2％でした。店に来てもらう仕事と、ネットだけで売る仕事では、かけ方がちがいます。|Tính từ khảo sát doanh nghiệp vừa và nhỏ của Nhật, quảng cáo chiếm khoảng 0,5% doanh thu. Bán hàng từ xa và online khoảng 5,6%, quán ăn khoảng 1,2%. Nơi cần khách đến và nơi chỉ bán trên mạng chi khác nhau.
+中小企業の広告費の比率（2025年の国の調査から計算した記事）|Tỷ lệ quảng cáo của doanh nghiệp nhỏ (bài tính từ khảo sát nhà nước 2025, tiếng Nhật)
+上場している会社では、もっと高くなります。業種ごとの真ん中は、化粧品が11.91％、教育が3.52％、外食が1.96％、住宅が1.33％です。会社の大きさがちがうので、そのまま目標にはしません。|Công ty niêm yết chi cao hơn. Mức giữa theo ngành: mỹ phẩm 11,91%, giáo dục 3,52%, ăn uống 1,96%, nhà ở 1,33%. Quy mô khác nhau nên đừng lấy làm mục tiêu.
+上場企業の広告費の比率（ルミエール、2026年9月）|Tỷ lệ quảng cáo của công ty niêm yết (Lumiere, tháng 9/2026, tiếng Nhật)
+媒体|Nền tảng
+最低の金額|Mức tối thiểu
+払う形|Trả tiền cho
+決まりなし|Không quy định
+クリックされたとき。10円から数千円|Mỗi lượt nhấp, từ 10 yên đến vài nghìn yên
+1日数百円から|Từ vài trăm yên mỗi ngày
+見られた回数、クリック|Lượt xem, lượt nhấp
+LINEヤフー広告 ディスプレイ広告|Quảng cáo LINE Yahoo, hiển thị
+広告セットは1日20ドル、キャンペーンは1日50ドル|Nhóm quảng cáo 20 USD mỗi ngày, chiến dịch 50 USD mỗi ngày
+見られた回数、クリック、動画の再生|Lượt xem, lượt nhấp, lượt phát video
+見られた回数、クリックなど|Lượt xem, lượt nhấp…
+2026年12月に確かめられた金額です。出せることと、結果が分かることは別です。1か月に1件も問い合わせがない予算では、よかったのか悪かったのかを決められません。|Số tiền xác nhận tháng 12/2026. Chạy được không có nghĩa là biết được kết quả. Nếu ngân sách không đem lại nổi một lượt hỏi mỗi tháng, bạn không thể biết là tốt hay xấu.
+最低の予算（TikTok）|Ngân sách tối thiểu (TikTok)
+種類別の単価と最低額のまとめ（WHITE DISH、2026年12月）|Đơn giá và mức tối thiểu theo loại (WHITE DISH, tháng 12/2026, tiếng Nhật)
+1クリック200円、ページで申し込む人が100人に2人なら、1件に1万円かかります。1件に使えるお金が2万円なら、始められます。5,000円しか使えないなら、先にページを直すか、紹介やSNSを使います。|Nếu mỗi lượt nhấp 200 yên và cứ 100 người có 2 người đăng ký, mỗi lượt tốn 10.000 yên. Nếu chi được 20.000 yên thì bắt đầu được. Nếu chỉ chi được 5.000 yên, hãy sửa trang trước, hoặc dùng giới thiệu và mạng xã hội.
+200円と2％は、計算のための例です。アメリカの検索広告の調査では、申し込みの割合の真ん中は8.18％でした。国も業種もちがうので、自社の最初の1か月の数字を、もとの数字にします。|200 yên và 2% là ví dụ để tính. Trong khảo sát quảng cáo tìm kiếm ở Mỹ, tỷ lệ đăng ký ở mức giữa là 8,18%. Nước và ngành đều khác, nên lấy số của chính mình trong tháng đầu làm gốc.
+アメリカの検索広告の平均（WordStream、2026年、英語）|Trung bình quảng cáo tìm kiếm ở Mỹ (WordStream, 2026, tiếng Anh)
+少ないほど、1つの媒体に集める|Ngân sách càng nhỏ càng gom vào một nền tảng
+画像とページ|Hình và trang
+5万円|50.000 yên
+20万円|200.000 yên
+50万円|500.000 yên
+今の広告費を、3つに分けて書く|Chia chi phí quảng cáo hiện tại thành 3 phần
+分け方の割合（％）。このメディアの考え。|Tỷ lệ chia (%). Quan điểm của trang này.
+月の予算|Ngân sách tháng
+使い方|Cách dùng
+しないこと|Việc không làm
+検索広告を1つ。地域と言葉をしぼる|Một quảng cáo tìm kiếm. Thu hẹp khu vực và từ khóa
+2つ目の媒体を足す|Thêm nền tảng thứ hai
+検索広告に15万円、ページの直しに5万円|150.000 yên cho quảng cáo tìm kiếm, 50.000 yên sửa trang
+毎週、設定を大きく変える|Thay đổi lớn cài đặt mỗi tuần
+検索広告に30万円、SNS広告に10万円、画像とページに10万円|300.000 yên cho tìm kiếm, 100.000 yên cho mạng xã hội, 100.000 yên cho hình và trang
+同じ画像を3か月使い続ける|Dùng một hình suốt 3 tháng
+分け方は、このメディアの考えです。代理店に頼むときは、広告費の20％ほどの手数料がかかります。月5万円から10万円の最低額がある会社も多いので、予算が20万円より少ないうちは、自社で始めて、相談だけを頼む形も考えます。|Cách chia là quan điểm của trang này. Thuê đại lý tốn khoảng 20% chi phí quảng cáo. Nhiều nơi có mức tối thiểu 50.000 đến 100.000 yên mỗi tháng, nên khi ngân sách dưới 200.000 yên, có thể tự chạy và chỉ nhờ tư vấn.
+数字で、続けるかを決める|Để con số quyết định có tiếp tục không
+1件に使えるお金の3倍を使ったあと、問い合わせは何件ですか|Sau khi chi gấp 3 lần số tiền mỗi lượt hỏi, bạn có bao nhiêu lượt hỏi?
+0件|0 lượt
+止めて、ページを直す|Dừng và sửa trang
+1件か2件|1 đến 2 lượt
+言葉を直して続ける|Sửa lời rồi tiếp tục
+3件以上|Từ 3 lượt
+同じ形で続ける|Tiếp tục như cũ
+やめる金額を、先にカレンダーに書く|Ghi trước số tiền dừng vào lịch
+1件に使えるお金の3倍を使って、問い合わせが0件なら止める|Dừng nếu chi gấp 3 lần số tiền mỗi lượt hỏi mà không có lượt nào
+止めたら、言葉、ページ、返事の速さの順に見直す|Khi đã dừng, xem lại lời quảng cáo, trang, tốc độ trả lời theo thứ tự
+1か月に1回、受注になった数まで見て決める|Mỗi tháng một lần, xem đến số đơn rồi quyết định
+3倍は、このメディアの目安です。数字の見方は|3 lần là mức tham khảo của trang này. Cách đọc con số, xem_
+広告の数字が悪いとき、どこを直す？|sửa ở đâu khi số liệu quảng cáo xấu
+、目標の金額の決め方は|; cách đặt chi phí mục tiêu, xem_
+FDMは、営業の人と受注の割合を出し、広告費を決める人が毎月見る1枚をつくります。 FDMは、会社の中に入り、やり方を一緒につくって引き渡す仕事です。くわしくは|Cùng nhân viên bán hàng tính tỷ lệ thành đơn và làm một trang để người quyết định chi phí xem mỗi tháng. FDM vào trong công ty, cùng xây cách làm rồi bàn giao. Chi tiết xem_
+ほかの会社と同じ金額にする|Chi bằng công ty khác
+自社の粗利と、受注の割合で計算する|Tính từ lãi gộp và tỷ lệ thành đơn của mình
+5つの媒体に、少しずつ分ける|Rải mỗi nơi một ít ở 5 nền tảng
+1つの媒体で、問い合わせの数を見る|Dùng một nền tảng và xem số lượt hỏi
+問い合わせの数だけで、よかったと決める|Chỉ nhìn số lượt hỏi mà cho là tốt
+受注になった数まで見る|Xem cả số thành đơn
+自社の粗利と、問い合わせから受注になる割合を書き出す。|Ghi lãi gộp và tỷ lệ lượt hỏi thành đơn của công ty.
+1件に使えるお金、月の予算、やめる数字を書いた1枚。|Một trang ghi tiền mỗi lượt hỏi, ngân sách tháng và con số để dừng.
+売上の何％を、広告に使うのがふつうですか？|Thông thường chi bao nhiêu % doanh thu cho quảng cáo?
+業種で大きくちがいます。中小企業の全体では約0.5％、飲食店は約1.2％、通信販売などは約5.6％です。平均をまねるより、1件に使えるお金から計算します。|Rất khác nhau theo ngành. Doanh nghiệp nhỏ nói chung khoảng 0,5%, quán ăn khoảng 1,2%, bán hàng từ xa và online khoảng 5,6%. Thay vì theo mức trung bình, hãy tính từ số tiền cho mỗi lượt hỏi.
+代理店の手数料は、いくらですか？|Phí đại lý là bao nhiêu?
+広告費の20％が目安で、月5万円から10万円の最低額がある会社も多いです。予算が少ないほど、手数料の割合が大きくなります。|Khoảng 20% chi phí quảng cáo, nhiều nơi có mức tối thiểu 50.000 đến 100.000 yên mỗi tháng. Ngân sách càng nhỏ, phần phí càng lớn.
+すぐに増やしてもいいですか？|Tăng ngay có được không?
+1件の費用が、決めた金額に2週間おさまってからにします。増やすときは、1回に2割までにし、数字が変わらないかを見ます。2週間と2割は、このメディアの目安です。|Chờ đến khi chi phí mỗi lượt hỏi nằm trong mức đã đặt suốt 2 tuần. Mỗi lần tăng tối đa 20% và xem con số có đổi không. 2 tuần và 20% là mức tham khảo của trang này.
+声のかけ方|Cách mời
+無料版|Bản miễn phí
+問い合わせて確認|Hỏi trực tiếp
+お金はかからない|Miễn phí
+無料の場所|Nơi miễn phí
+出す方法|Cách tuyển

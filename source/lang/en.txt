@@ -1948,7 +1948,7 @@ AIが下書きする|AI writes a draft
 増えた予約|Extra bookings
 12件|12
 1件あたり|Per booking
-5,000円|5,000 yen
+5,000円|¥5,000
 2026年11月27日〜12月26日。MICHINARIのサイトの、Search Consoleの数字です。|27 November to 26 December 2026. Search Console figures for MICHINARI's own site.
 仕入れる前に決める3つ|Three things to settle before you import
 日本で売る権利|The right to sell in Japan
@@ -7400,3 +7400,847 @@ FOODEX（英語）|FOODEX
 日本語で商品を説明できる人がいないなら、用意します。同じ通訳の人に、前の日に商品の説明を読んでもらうと、当日の話がずれません。|Yes, if no one on your team can explain the product in Japanese. Have the same interpreter read about the product the day before, and the talks will stay on track.
 その場で契約できますか？|Can we sign contracts on the spot?
 日本の展示会では、その場の契約より、関係づくりや情報集めを大切にする会社が多いと、経済産業省の調査にまとめられています。次に会う日を決めることを、当日の目標にします。|A survey by the Ministry of Economy, Trade and Industry says many companies at Japanese shows value building relations and gathering information over a contract on the spot. Make the date of the next meeting your goal for the day.
+LINE公式アカウントとは？料金、作り方、最初に送る文のひな形|What is a LINE Official Account? Cost, setup and a first-message template
+3つのプランの計算と、ブロックを減らす送り方つき|With the sums for 3 plans and ways to send without being blocked
+ChatGPT、Claude、Geminiの選び方。任せる仕事と、会社の料金で比べる|ChatGPT, Claude or Gemini? Choose by task and by company price
+会話を学習に使わせない設定と、試し方つき|With the settings that keep your chats out of training, and how to test
+プレスリリースの書き方と、PR TIMESの料金。審査で止まらないひな形|How to write a press release in Japan, and what PR TIMES costs
+だめな例と直した例、ほかの3社の料金つき|With before-and-after examples and prices at 3 other services
+求人媒体の選び方。採りたい人と、費用の形で比べる|How to choose job media in Japan: compare by who you want and how you pay
+7つの出し方と、1人を採る費用の計算つき|With 7 ways to post a job and the sum for cost per hire
+LPの作り方。8つの部品の順番と、そのまま使えるひな形|How to build a landing page: the order of 8 parts and a ready-to-use template
+費用の目安と、公開したあとに直す所つき|With typical costs and what to fix after launch
+広告費の相場と、予算の決め方。1件に使えるお金から計算する|How much to spend on ads in Japan: work it out from what one enquiry is worth
+業種別の割合と、月5万円、20万円、50万円の分け方つき|With shares by industry and how to split ¥50,000, ¥200,000 and ¥500,000 a month
+最初に送る文と、月の予定|First message and monthly plan
+【あいさつの文】⏎〇〇です。友だち登録、ありがとうございます。⏎このアカウントでは、次の3つをお届けします。⏎・⏎・⏎・⏎送るのは、月に2回までです。⏎ご質問は、このままメッセージでお送りください。返事は、平日の〇時から〇時です。⏎⏎【1回目の配信（登録した月）】⏎〇〇でよく聞かれる質問に、お答えします。⏎「　　　　　　　　」⏎答え：⏎くわしくはこちら：（ページの住所）⏎⏎【月の予定】⏎・1回目：役に立つ話⏎・2回目：お知らせか、使えるクーポン⏎⏎【毎月見る数字】⏎・友だちの数：⏎・ブロックした人の数：⏎・予約や問い合わせの数：|[Welcome message]⏎This is XX. Thank you for adding us.⏎On this account we will send you these 3 things.⏎・⏎・⏎・⏎We send up to 2 messages a month.⏎If you have a question, just reply here. We answer on weekdays from XX to XX.⏎⏎[1st message (month they joined)]⏎Here is our answer to a question we often hear at XX.⏎"                "⏎Answer:⏎Read more: (page address)⏎⏎[Monthly plan]⏎・1st: something useful⏎・2nd: news or a coupon⏎⏎[Numbers to check each month]⏎・Friends:⏎・People who blocked us:⏎・Bookings and enquiries:
+AIを試す表|Sheet for testing AI
+【試す仕事】⏎・毎週している仕事：⏎・今かかっている時間：　　　分⏎⏎【3つに同じ頼み方をする】⏎あなたは、〇〇の会社の担当者です。⏎下の材料だけを使って、〇〇をつくってください。⏎分からないことは、書かずに質問してください。⏎材料：⏎⏎【比べる（ChatGPT、Claude、Gemini）】⏎・直した所の数：⏎・まちがいの数：⏎・かかった時間：⏎⏎【決めたこと】⏎・使うAIと、プラン：⏎・任せる仕事：⏎・入れてはいけない情報：⏎・出す前に確かめる人：|[Task to test]⏎・A task you do every week:⏎・Time it takes now:       min⏎⏎[Ask all 3 in the same way]⏎You are the person in charge at XX.⏎Using only the material below, please make XX.⏎If something is unclear, do not write it. Ask me.⏎Material:⏎⏎[Compare (ChatGPT, Claude, Gemini)]⏎・Places you corrected:⏎・Mistakes:⏎・Time taken:⏎⏎[What you decided]⏎・AI and plan to use:⏎・Tasks to hand over:⏎・Information never to enter:⏎・Person who checks before it goes out:
+プレスリリースのひな形|Press release template
+【題名】（50字から65字）⏎〇〇が、〇〇の人に向けた「〇〇」を〇月〇日に始めます⏎⏎【最初の文】⏎株式会社〇〇（本社：〇〇、代表：〇〇）は、〇月〇日から、〇〇を始めます。〇〇に困っている〇〇の人が、〇〇できるようになります。⏎⏎【始める理由】⏎・どんな困りごとがあるか：⏎・それを示す数字と、調べた人、調べた日：⏎⏎【内容】⏎・名前：⏎・始める日：⏎・値段（税込みか税別か）：⏎・場所、申し込みの方法：⏎⏎【これから】⏎・⏎⏎【会社の説明】⏎・会社の名前、住所、代表、仕事の内容、サイト：⏎⏎【記者の方の連絡先】⏎・担当：⏎・電話、メール：⏎⏎【写真】（3枚から）⏎・商品の全体、使っている所、数字の図|[Headline] (50 to 65 characters in Japanese)⏎XX launches "XX" for XX on [date]⏎⏎[First sentence]⏎XX Inc. (head office: XX, CEO: XX) will start XX on [date]. People in XX who struggle with XX will be able to XX.⏎⏎[Why we are starting]⏎・The problem people have:⏎・A number that shows it, who researched it and when:⏎⏎[Details]⏎・Name:⏎・Start date:⏎・Price (with or without tax):⏎・Place and how to apply:⏎⏎[What comes next]⏎・⏎⏎[About the company]⏎・Name, address, CEO, business and website:⏎⏎[Press contact]⏎・Person in charge:⏎・Phone and email:⏎⏎[Photos] (at least 3)⏎・The whole product, the product in use, a chart of the numbers
+出した場所ごとの結果の表|Results table by place posted
+【採りたい人】⏎・まかせる仕事：⏎・今、仕事を探しているか（探している、よい所があれば、探していない）：⏎・住んでいる所：⏎⏎【出す場所】⏎・無料で出す所（2つ）：⏎・お金を払う所（1つまで）：⏎・やめるか決める日：⏎⏎【結果】（場所ごとに書く）⏎・払ったお金：　　　円⏎・応募：　　　人⏎・面接：　　　人⏎・採った人：　　　人⏎・1人を採るのにかかったお金（払ったお金 ÷ 採った人）：　　　円⏎⏎【次に直すこと】⏎・|[Who you want to hire]⏎・Work they will do:⏎・Are they looking now (looking, open to offers, not looking):⏎・Where they live:⏎⏎[Where to post]⏎・Free places (2):⏎・Paid place (1 at most):⏎・Date to decide whether to stop:⏎⏎[Results] (one set per place)⏎・Money paid: ¥⏎・Applicants:⏎・Interviews:⏎・Hires:⏎・Cost per hire (money paid ÷ hires): ¥⏎⏎[What to fix next]⏎・
+LPに書くことのひな形|Landing page template
+【1. 最初の画面】⏎・だれの、どんな困りごとを助けるか（1文）：⏎・押してほしいボタンの言葉：⏎⏎【2. 困りごと】⏎・お客さまが実際に言った言葉（3つ）：⏎⏎【3. できること】⏎・使ったあと、何がどう変わるか（3つ）：⏎⏎【4. 理由】⏎・なぜできるのか：⏎⏎【5. 証拠】⏎・事例、数字、写真（本人の許可をもらったもの）：⏎⏎【6. 値段】⏎・金額（税込みか税別か）と、入っているもの：⏎⏎【7. 質問と答え】⏎・よく聞かれること（5つ）：⏎⏎【8. 申し込み】⏎・書いてもらう項目（5つまで）：⏎・返事をするまでの時間：|[1. First screen]⏎・Who you help and with what (1 sentence):⏎・Words on the button:⏎⏎[2. Problem]⏎・Words customers really said (3):⏎⏎[3. What you can do]⏎・What changes after using it (3):⏎⏎[4. Reason]⏎・Why you can do it:⏎⏎[5. Proof]⏎・Cases, numbers, photos (with the person's permission):⏎⏎[6. Price]⏎・Amount (with or without tax) and what is included:⏎⏎[7. Questions and answers]⏎・Common questions (5):⏎⏎[8. Application]⏎・Fields to fill in (5 at most):⏎・How soon you reply:
+広告の予算を決める計算の表|Ad budget worksheet
+【1件に使えるお金】⏎・1件の受注で残る粗利：　　　円⏎・問い合わせから受注になる割合：　　　％⏎・粗利のうち、広告に使う割合：　　　％⏎・1件の問い合わせに使えるお金（3つをかける）：　　　円⏎⏎【月の予算】⏎・ほしい問い合わせの数：　　　件⏎・月の予算（1件に使えるお金 × 件数）：　　　円⏎・1日の予算（月の予算 ÷ 30.4）：　　　円⏎⏎【分け方】⏎・広告の媒体に払うお金：　　　円⏎・ページや画像をつくるお金：　　　円⏎・頼む会社の手数料：　　　円⏎⏎【やめる数字】⏎・　　　円使って、問い合わせが　　　件より少なければ止める⏎・決める日：|[What you can spend per enquiry]⏎・Gross profit left from 1 order: ¥⏎・Share of enquiries that become orders:       %⏎・Share of gross profit to spend on ads:       %⏎・What you can spend per enquiry (multiply the 3): ¥⏎⏎[Monthly budget]⏎・Enquiries you want:⏎・Monthly budget (spend per enquiry × number): ¥⏎・Daily budget (monthly budget ÷ 30.4): ¥⏎⏎[Split]⏎・Paid to the ad platform: ¥⏎・Making pages and images: ¥⏎・Agency fee: ¥⏎⏎[Stopping point]⏎・Stop if we spend ¥       and get fewer than       enquiries⏎・Date to decide:
+LINE公式アカウントの追加メッセージが、月20万通まで1通3円になった|Extra messages on LINE Official Accounts now cost ¥3 each up to 200,000 a month
+先月の通数を見て、送る相手を分ける|Check last month’s message count and send to smaller groups
+広告費|Ad costs
+求人媒体|Job media
+AIの選び方|Choosing an AI
+LINE公式アカウントは、登録してくれたお客さまに、会社や店からメッセージを送れるサービスです。無料で始められ、月に200通まで送れます。向いているのは、新しい人を探すことより、一度会った人にもう一度来てもらうことです。|A LINE Official Account lets a company or shop send messages to customers who have added it. It is free to start, with up to 200 messages a month. It is better at bringing back people you have met once than at finding new ones.
+＞ LINE公式アカウントとは？料金、作り方、最初に送る文のひな形|> What is a LINE Official Account? Cost, setup and a first-message template
+無料で送れる数|Free messages
+月200通|200 a month
+有料のプラン|Paid plans
+5,000円、15,000円（税別、毎月）|¥5,000 or ¥15,000 (before tax, per month)
+送る回数|How often to send
+月に2回から|Start with twice a month
+友だちが増えず、何を送ればよいか分からない|Few people add us, and I do not know what to send
+登録する理由を1つ決め、最初の文で渡す|Pick one reason to join and say it in the first message
+送るたびにブロックされる|People block us each time we send
+月に2回までにし、相手に関係ある話だけを送る|Send twice a month at most, and only what matters to them
+無料のままで足りるか知りたい|I want to know if the free plan is enough
+友だちの数と、送る回数をかけて計算する|Multiply your friends by the times you send
+3つのプランの料金と、選び方の計算|Prices of the 3 plans and how to choose
+始めるまでの5つの順番|The 5 steps to get started
+最初に送る文のひな形|A template for your first message
+LINEは、会ったあとにつながる場所|LINE is where you stay in touch after meeting
+料金は、友だちの数と回数のかけ算で決まる|The price is friends times messages
+認証済アカウントは、名前で探される店に役立つ|A verified account helps shops people search by name
+ブロックされる理由の1位は、送る回数|The top reason for blocking is sending too often
+友だちは、会ったその場で増やす|Gain friends on the spot, when you meet
+新しい人を探すより、会った人とつながる|Keep in touch with people you have met, before looking for new ones
+もう一度来てもらう|Bring them back
+予約|Booking
+空いた日を知らせる|Tell them open dates
+質問|Questions
+その場で答える|Answer on the spot
+お知らせ|News
+月に2回まで|Up to twice a month
+今のお客さまに、次に何を知らせたいかを1つ書く|Write one thing you want today’s customers to know next
+総務省の調査では、LINEを使う人は92.9％で、60代でも92.0％が使っています。メールより気づいてもらいやすい反面、いらないと思われるとすぐにブロックされます。|In a survey by Japan’s Ministry of Internal Affairs, 92.9% of people use LINE, and 92.0% of people in their 60s do. It gets noticed more than email, but people block you at once if they feel they do not need it.
+向いていないこと|Not suited to
+店、サロン、飲食店|Shops, salons, restaurants
+次の予約、空いた時間のお知らせ|Next booking, notice of open slots
+店を知らない人を集める|Gathering people who do not know the shop
+工事、修理、士業|Building, repairs, licensed professionals
+点検の時期、質問の受けつけ|Reminding of check-ups, taking questions
+急いで契約を取る|Getting a contract in a hurry
+会社に売る仕事|Selling to companies
+セミナーの案内、資料の配布|Seminar invitations, sending documents
+社内の承認がいる話を進める|Moving forward deals that need internal approval
+面接の日の連絡、よくある質問|Interview-day messages, common questions
+仕事を探していない人に知らせる|Reaching people who are not job hunting
+向き不向きは、このメディアの考えです。|What suits and what does not is this site’s own view.
+友だちの数と回数をかけると、プランが決まる|Friends times messages tells you the plan
+友だち|Friends
+月の回数|Times a month
+送る数|Messages
+100人|100
+2回|2 times
+200通|200
+0円|¥0
+ライト|Light
+500人|500
+1,000通|1,000
+スタンダード|Standard
+5,000人|5,000
+10,000通|10,000
+15,000円|¥15,000
+半年後の友だちの数でも計算する|Also work it out with the friends you expect in 6 months
+料金は税別。2027年1月2日に確かめた。|Prices before tax, checked on 2 January 2027.
+プラン|Plan
+毎月の料金（税別）|Monthly price (before tax)
+送れる数|Messages included
+足りないとき|If you need more
+コミュニケーション|Communication (free)
+増やせない。翌月まで待つ|Cannot add more. Wait until next month
+5,000通|5,000
+増やせない。上のプランに変える|Cannot add more. Move up a plan
+30,000通|30,000
+1通3円で足せる。月20万通をこえた分は2.5円|Add more at ¥3 each, or ¥2.5 for those above 200,000 a month
+数え方は「送った人数 × 送った回数」です。1回に3つの吹き出しまで入れられます。あいさつの文、自動の返事、1対1のチャットは数えません。|The count is people sent to × times sent. One message can hold up to 3 speech bubbles. Welcome messages, auto-replies and one-to-one chats are not counted.
+たとえば、友だちが100人で月に2回なら200通なので、無料で足ります。500人に月に2回なら1,000通で、ライトが合います。足したときの料金は、2026年10月1日からの金額です。|For example, 100 friends twice a month is 200 messages, so the free plan is enough. 500 friends twice a month is 1,000, which fits Light. The price for extra messages is the one in force since 1 October 2026.
+料金プラン（LINEヤフー）|Plans and prices (LY Corporation, in Japanese)
+2026年10月からの追加メッセージの料金（LINEヤフー）|Extra message prices from October 2026 (LY Corporation, in Japanese)
+数えるメッセージの種類（LINEヤフー）|Which messages are counted (LY Corporation, in Japanese)
+使い始める前に、自分のスマホで見る|See it on your own phone before you start
+つくる|Create
+名前をそろえる|Match the name
+登録してみる|Add it yourself
+お客さまの画面で見る|See what customers see
+あいさつの文|Welcome message
+届くことを書く|Say what they will get
+ボタンを置く|Add buttons
+予約、場所、質問|Booking, map, questions
+テストする|Test
+社内に送る|Send it to your team
+今日は、2つ目の段まで進める|Get to step 2 today
+アカウントをつくる|Create the account
+公式のページから、LINEかメールアドレスで登録します。電話かSMSの確認があります。会社の名前は、お客さまが呼ぶ名前にそろえます。|Sign up on the official page with LINE or an email address. There is a check by phone or SMS. Use the name your customers call you.
+自分のスマホで登録してみる|Add it on your own phone
+お客さまの画面で、名前、写真、説明を見ます。|Look at the name, photo and description as a customer would.
+あいさつの文を決める|Decide the welcome message
+何が届くか、月に何回かを書きます。下のひな形を使えます。|Say what they will get and how many times a month. You can use the template below.
+よく使うボタンを置く|Add the buttons people use most
+画面の下のメニューに、予約、場所、質問の3つを入れます。|Put booking, map and questions in the menu at the bottom.
+テストを送ってから始める|Send a test before you start
+社内の人に送り、リンクと文字を確かめます。|Send it to your team and check the links and text.
+会社でつくるときは、担当の人が変わっても使えるように、2人以上を管理者にします。|For a company account, make at least 2 people administrators, so it still works when someone leaves.
+開設の手順（LINEヤフー）|How to open an account (LY Corporation, in Japanese)
+最初の文をコピー|Copy the first message
+未認証|Unverified
+認証済|Verified
+つくり方|Setup
+すぐに使える|Ready at once
+審査がある。費用はかからない|Reviewed first. No fee
+LINEの中の検索|Search inside LINE
+出ない|Does not appear
+出る|Appears
+友だちを増やす広告|Ads to gain friends
+使えない|Not available
+使える。使えない業種もある|Available, except for some industries
+カード|Card
+カードか請求書|Card or invoice
+毎月の料金と、送れる数は同じです。審査には会社の確認があるので、電話とメールに出られるようにしておきます。|The monthly price and message limit are the same. The review includes a check of your company, so be ready to answer calls and email.
+認証済アカウントのちがい（LINEヤフー）|Verified and unverified accounts (LY Corporation, in Japanese)
+ブロックの理由は、回数と内容|People block for frequency and content
+頻度が多い|Too frequent
+自分に関係ない|Not relevant to me
+先月送った回数を数える|Count how many times you sent last month
+ブロックしたことがある人の答え。500人への調査（Liny、2026年8月）から作成。|Answers from people who have blocked an account. Based on a survey of 500 people (Liny, August 2026).
+500人への調査では、ブロックした人の77.6％が「メッセージの頻度が多い」、48.7％が「自分に関係ない内容が多い」と答えました。ちょうどよい回数は「月に2回から3回」がいちばん多く、33.4％です。|In a survey of 500 people, 77.6% of those who had blocked an account said messages were too frequent, and 48.7% said too much was not relevant to them. The most popular pace was 2 to 3 times a month, at 33.4%.
+配信についての500人の調査（Liny、2026年8月）|Survey of 500 people on messages (Liny, August 2026, in Japanese)
+送るのは、月に2回から始める|Start with two messages a month
+買ったもの、来た時期で人を分け、関係ある人だけに送る|Group people by what they bought and when they came, and send only to those concerned
+1回に伝えることを1つにする|Say one thing per message
+ブロックの数が増えた回の、文と時間を見直す|Where blocks rose, review the wording and time of that message
+会計のとき|At the till
+「次の予約をLINEでもできます」と言い、QRコードを見せる|Say "You can book next time on LINE" and show the QR code
+名刺、チラシ|Business cards, flyers
+登録すると何が届くかを、QRコードの横に書く|Write what they will get next to the QR code
+問い合わせのボタンの下に置く|Place it under the enquiry button
+資料をLINEで受け取れるようにする|Let visitors receive your documents on LINE
+FDMは、だれに何を送るかを店や営業の人と決め、返事の当番までつくります。 FDMは、会社の中に入り、やり方を一緒につくって引き渡す仕事です。くわしくは|We decide with your shop or sales staff who gets what, and set up who replies and when. An FDM joins your company, builds the way of working with you and hands it over. For details, see_
+LINEのほかのSNSとのちがいは、|To see how LINE differs from other social media, see_
+登録した人全員に、毎週送る|Messaging everyone every week
+月に2回までにし、関係ある人だけに送る|Twice a month at most, only to those concerned
+「登録お願いします」とだけ書く|Writing only "Please add us"
+登録すると何が届くかを書く|Write what they will get
+返事をする人が決まっていない|Nobody is in charge of replies
+返事の時間を、あいさつの文に書く|Put your reply hours in the welcome message
+友だちの数（予定）と、月に送る回数をかけて、必要な通数を出す。|Multiply the friends you expect by messages a month to get the number you need.
+最初に送る文、月の予定、ブロックされた数を書いた表。|A sheet with your first message, monthly plan and number of blocks.
+個人の店でも始められますか？|Can a one-person shop start?
+始められます。無料のプランなら、月に200通まで送れます。まずは店に来た人だけに案内し、使い方に慣れます。|Yes. The free plan sends up to 200 messages a month. Start by inviting only people who visit, and get used to it.
+認証済アカウントは、必ず取った方がいいですか？|Should I always get a verified account?
+審査は無料です。通ると、LINEの中の検索に名前が出て、友だちを増やす広告も使えます。お客さまが名前で探す店なら、早めに申し込みます。|The review is free. Once approved, your name appears in LINE search and you can run ads to gain friends. If people look for your shop by name, apply early.
+海外の会社でも、つくれますか？|Can an overseas company open one?
+海外の会社が使える条件は、公式のページで確認できませんでした。始める前に、LINEヤフーの窓口に、会社のある国を伝えて聞きます。|We could not confirm the conditions for overseas companies on the official pages. Before you start, contact LY Corporation and tell them which country your company is in.
+会社で使うAIは、性能の順位ではなく「任せる仕事」と「今使っている道具」で選びます。Googleの道具を使う会社はGeminiから、長い文書や文章の仕事が多い会社はClaudeから、いろいろな仕事を広く試したい会社はChatGPTから試すと、始めやすくなります。個人でよく使うプランは、どれも月3,000円前後です。|Choose a work AI by the task you hand over and the tools you already use, not by rankings. Start with Gemini if you use Google’s tools, Claude if you handle long documents and writing, and ChatGPT if you want to try many kinds of work. The popular personal plan of each costs around ¥3,000 a month.
+＞ ChatGPT、Claude、Geminiの選び方。任せる仕事と、会社の料金で比べる|> ChatGPT, Claude or Gemini? Choose by task and by company price
+個人の料金|Personal price
+Plus 3,000円、Pro 20ドル、AI Pro 2,900円|Plus ¥3,000, Pro $20, AI Pro ¥2,900
+会社の料金|Company price
+1人、月1,900円から25ドル（税別）|From ¥1,900 to $25 per person a month (before tax)
+決めるまで|Time to decide
+1週間|1 week
+どれも同じに見えて、選べない|They all look the same and I cannot choose
+自社の仕事を1つ選び、3つで同じことを試す|Pick one of your own tasks and try it on all 3
+社員が、別々のAIを勝手に使っている|Staff are each using a different AI without asking
+使う1つと、入れてはいけない情報を先に決める|First decide on one, and what must never be entered
+有料にする意味があるか分からない|I am not sure paying is worth it
+1か月だけ払い、減った時間を数える|Pay for 1 month and count the time saved
+3つのAIの、個人と会社の料金|Personal and company prices for 3 AIs
+任せる仕事から選ぶ方法|How to choose by the task you hand over
+会話を学習に使わせない設定|The settings that keep chats out of training
+会社で使われているのは、3つから4つ|Companies mostly use 3 or 4 of them
+任せる仕事から、最初に試す1つを選ぶ|Pick the first one to try by task
+料金は、個人と会社で見る所がちがう|Personal and company prices need different checks
+お客さまの情報を入れる前に、設定を1つ見る|Check one setting before entering customer information
+AIに入れない情報を、先に決める|Decide first what never goes into AI
+1週間で、1つに決める|Settle on one in a week
+会社では、3つのAIが半分より多くで使われている|More than half of companies use each of the 3
+今、社内のだれが何を使っているかを聞く|Ask who in your company is using what
+AIを使っている会社の人の答え。364人への調査（キーマンズネット、2026年4月）から作成。いくつも選べる質問。|Answers from people at companies that use AI. Based on a survey of 364 people (Keyman’s Net, April 2026). More than one answer allowed.
+2026年4月の364人への調査では、会社で使っているAIは、ChatGPTが66.1％、Microsoft 365 Copilotが65.4％、Geminiが55.1％でした。使い道は、文書づくりが78.7％、調べものが74.3％、要約が72.3％です。|In an April 2026 survey of 364 people, the AIs used at work were ChatGPT at 66.1%, Microsoft 365 Copilot at 65.4% and Gemini at 55.1%. They were used for writing documents (78.7%), research (74.3%) and summaries (72.3%).
+会社で使うAIの調査（キーマンズネット、2026年5月）|Survey on AI at work (Keyman’s Net, May 2026, in Japanese)
+今の仕事の場所で、最初の1つを選ぶ|Choose the first one by where you work now
+いちばん多い仕事は、どれですか|What kind of work do you do most?
+Googleの道具を使う|Using Google’s tools
+長い資料と文章|Long documents and writing
+広くいろいろ試す|Trying many things
+WordとExcelを使う|Using Word and Excel
+選んだ1つを、1週間だけ試す|Try just that one for a week
+最初に試すもの|Try first
+Gmail、スプレッドシートの仕事|Work in Gmail and Sheets
+Googleの道具の中で、そのまま使える|It works right inside Google’s tools
+長い資料を読む、文章を直す|Reading long material, fixing text
+資料をまとめて渡し、文書や表をつくれる|Hand over a set of files and get documents and tables
+調べもの、画像、いろいろな相談|Research, images, all kinds of questions
+使う人が多く、使い方の情報を見つけやすい|Many people use it, so tips are easy to find
+Word、Excel、Teamsの仕事|Work in Word, Excel and Teams
+いつもの画面の中で使える|You can use it in the screens you know
+この分け方は、このメディアの考えです。どれも、文章、調べもの、画像を読む仕事はできます。新しい機能が毎月のように出るので、ちがいは小さくなっていきます。|This split is our own view. Every one of them can write, research and read images. New features come almost every month, so the gaps are getting smaller.
+個人の有料プラン|Paid personal plans
+会社のプラン（1人、毎月払い）|Company plan (per person, paid monthly)
+ある。広告が出る|Yes, with ads
+Go 1,400円、Plus 3,000円（税込み）|Go ¥1,400, Plus ¥3,000 (tax included)
+Business 3,850円（税別）|Business ¥3,850 (before tax)
+Pro 20ドル（税別）|Pro $20 (before tax)
+Team 25ドル（税別）。2人から|Team $25 (before tax), from 2 people
+Google AI Plus 725円、Pro 2,900円|Google AI Plus ¥725, Pro ¥2,900
+Google Workspace Business Standard 1,900円（税別）|Google Workspace Business Standard ¥1,900 (before tax)
+2027年1月2日に確かめました。年払いにすると、安くなるものがあります。Claudeはドルの表示なので、円の金額は日によって変わります。申し込む画面で、もう一度見ます。|Checked on 2 January 2027. Some are cheaper if paid yearly. Claude is priced in dollars, so the yen amount changes daily. Check again on the sign-up page.
+ChatGPTの円の料金を画面で確かめた記事（AI PICKS、2026年12月）|Article checking ChatGPT’s yen prices on screen (AI PICKS, December 2026, in Japanese)
+Claudeの料金（Anthropic）|Claude pricing (Anthropic)
+Geminiの料金をまとめた記事（ひとくちAI、2026年12月）|Article on Gemini prices (Hitokuchi AI, December 2026, in Japanese)
+Google Workspaceの料金（ソフトバンク）|Google Workspace prices (SoftBank, in Japanese)
+会社のプランは、はじめから学習に使われない|Company plans are kept out of training from the start
+個人のプラン|Personal plan
+会社のプラン|Company plan
+学習|Training
+自分で止める|You turn it off
+はじめから使われない|Not used from the start
+1人ずつ|One by one
+会社がまとめて見る|The company sees all
+やめた人|People who leave
+会話が本人に残る|Chats stay with them
+会社が止められる|The company can stop access
+社内の人が使っているプランを聞く|Ask which plans your staff are using
+はじめは学習に使われる。「データ管理」で止める|Used for training by default. Turn off in "Data controls"
+自分で選ぶ。「プライバシー」で止める|You choose. Turn off in "Privacy"
+はじめは学習に使われる。「Geminiの履歴」で止める|Used for training by default. Turn off in "Gemini Apps Activity"
+Google Workspaceの中のGeminiは使われない|Gemini inside Google Workspace is not used
+個人のプランは、お金を払っていても、自分で設定を変えます。よい、悪いの評価を押すと、その会話が使われることがあります。|On personal plans you change the setting yourself, even if you pay. If you press good or bad on an answer, that chat may be used.
+会話を学習に使わせない設定（Uravation、2026年12月）|How to keep chats out of training (Uravation, December 2026, in Japanese)
+お客さまの名前、住所、電話、メール|Customers’ names, addresses, phone numbers and emails
+パスワード、カードの番号|Passwords and card numbers
+まだ発表していない契約や値段|Contracts and prices not yet announced
+人の評価、病気のこと、給料|Staff reviews, health matters, pay
+どうしても使うときは、名前を「A社」「Bさん」に置きかえます。社内の決まりのつくり方は|If you must use such material, replace names with "Company A" or "Mr B". For how to set company rules, see_
+AIを会社の仕組みにする方法|how to make AI part of how your company works
+仕事を選ぶ|Pick a task
+1日目|Day 1
+3つに聞く|Ask all 3
+2日目|Day 2
+直した所を数える|Count your corrections
+4日目|Day 4
+1つを選ぶ|Choose 1
+5日目|Day 5
+続けるか決める|Decide whether to go on
+1か月後|1 month later
+毎週している仕事を、1つ書く|Write one task you do every week
+毎週していて、30分より長くかかる仕事にします。|Choose one you do weekly that takes over 30 minutes.
+同じ頼み方で、3つに聞く|Ask all 3 in the same way
+材料も同じものを渡します。お客さまの情報は入れません。|Give them the same material. Leave out customer information.
+まちがい、足りないこと、言い方の3つに分けて数えます。|Count in 3 groups: mistakes, things missing and wording.
+1か月だけ払う|Pay for just 1 month
+直す所がいちばん少なかったものを、担当の1人から始めます。|Take the one that needed the fewest fixes and start with one person.
+減った時間を見て決める|Decide by the time saved
+月の料金より、減った時間の方が大きければ続けます。|Carry on if the time saved is worth more than the monthly price.
+試す表をコピー|Copy the test sheet
+FDMは、今の仕事の中からAIに任せる所を選び、確かめる人と決まりまで一緒につくります。 FDMは、会社の中に入り、やり方を一緒につくって引き渡す仕事です。くわしくは|We pick the parts of your work to hand to AI, and set the rules and the person who checks. An FDM joins your company, builds the way of working with you and hands it over. For details, see_
+AIの答えに自社の名前を出す方法は、|For how to get your company named in AI answers, see_
+点数の高い順に選ぶ|Choosing by test scores
+自社の仕事を、同じ頼み方で試す|Try your own task, asked in the same way
+全員に、すぐ契約する|Signing up everyone at once
+担当の1人から、1か月だけ始める|Start with one person for one month
+答えを、そのままお客さまに送る|Sending the answer to customers as it is
+数字と約束の文を、人が確かめる|A person checks numbers and promises
+毎週している仕事を1つ選び、同じ頼み方で3つのAIに聞く。|Pick one weekly task and ask 3 AIs in the same way.
+使うAI、任せる仕事、入れてはいけない情報を書いた1枚。|One page with the AI you use, the tasks you hand over and what must never be entered.
+いちばん頭がいいのは、どれですか？|Which one is the smartest?
+順番は、新しいモデルが出るたびに変わります。点数の表より、自社の仕事で試した結果で選びます。同じ頼み方で3つに聞き、直した所の数を比べます。|The order changes each time a new model comes out. Go by results on your own tasks, not score tables. Ask all 3 in the same way and compare how much you had to correct.
+無料のままでは、だめですか？|Is the free version enough?
+試すだけなら、無料で足ります。お客さまの情報や社内の資料を使うなら、会話が学習に使われない会社向けのプランを選びます。|It is enough for a trial. If you will use customer information or internal files, choose a company plan, where chats are not used for training.
+3つとも契約した方がいいですか？|Should we sign up for all 3?
+最初は1つにします。使う人が増え、足りないことがはっきりしてから、2つ目を考えます。|Start with one. Think about a second when more people use it and you know what is missing.
+プレスリリースは、会社の新しい事実を、記者に伝える文書です。PR TIMESなら、1回3万円（税別）で配信できます。大切なのは文のうまさより、新しいこと、数字の根拠、使える写真の3つです。|A press release is a document that tells reporters a new fact about your company. On PR TIMES, one release costs ¥30,000 (before tax). What matters is not fine writing but 3 things: something new, proof for your numbers, and photos they can use.
+＞ プレスリリースの書き方と、PR TIMESの料金。審査で止まらないひな形|> How to write a press release in Japan, and what PR TIMES costs
+PR TIMESの料金|PR TIMES price
+1回3万円（税別）|¥30,000 per release (before tax)
+登録の審査|Account review
+約1営業日|About 1 working day
+題名の長さ|Headline length
+50字から65字|50 to 65 characters in Japanese
+ニュースになる話がない|We have nothing newsworthy
+「はじめて」「数字」「地域」の3つで探す|Look for a first, a number or a local link
+配信したのに、どこにものらない|We sent a release but nobody ran it
+記者が使う写真と、数字の出どころを足す|Add photos reporters can use and sources for your numbers
+審査で止まらないか心配|I worry the review will stop it
+「日本初」「No.1」は、根拠と調べた日を書く|For "Japan’s first" or "No.1", give proof and the date checked
+PR TIMESの料金と、ほかの会社とのちがい|PR TIMES prices and how other services differ
+審査で止まる理由と、直し方|Why releases are stopped and how to fix them
+そのまま使える文のひな形|A template you can use as it is
+ニュースになる話は、3つの質問で見つかる|Find your news with 3 questions
+審査で止まる理由の1位は、「No.1」の根拠|The top reason releases are stopped is weak proof for "No.1"
+文は、大切なことから順番に書く|Write in order of importance
+料金は、1回ずつか、毎月か|Pay per release or by the month
+配信する日と、そのあと|Release day and after
+3つが重なる話は、ニュースになりやすい|Where all 3 meet, you have news
+新しい|New
+関係がある|Relevant
+数字がある|Has numbers
+ニュースになる話|News
+はじめて、変わった|First time, changed
+だれが助かるか|Who it helps
+調べた結果|Survey results
+この3か月の出来事を、3つの質問で見る|Look at your last 3 months with the 3 questions
+ならないもの|Not news
+何が新しいか|What is new?
+新しい商品、場所、しくみ、人|A new product, place, system or person
+前からある商品の紹介|Introducing a product you already had
+だれに関係あるか|Who does it matter to?
+地域の人、同じ仕事の人、親|Local people, people in the same trade, parents
+自社の社員だけの話|Something only your staff care about
+数字で言えるか|Can you say it in numbers?
+調べた結果、減った時間、参加した人の数|Survey results, time saved, number of people who joined
+「大好評」「多くの方に」|"Very popular", "many people"
+「No.1」の根拠が足りないと、止まりやすい|Weak proof for "No.1" often stops a release
+No.1などの根拠|Proof for "No.1" etc.
+前からある話|Old story
+同じ話の配信|Same story sent again
+題名の中の「初」「No.1」を探す|Look for "first" and "No.1" in your headline
+審査の連絡の理由。2026年1月から10月、PR TIMESの発表から作成。|Reasons for contact from the review team. January to October 2026, based on figures from PR TIMES.
+PR TIMESで2026年1月から10月に配信された425,252件のうち、7,817件に審査の連絡がありました。このうち2,519件は、取り下げになりました。理由でいちばん多いのは「No.1」「日本初」などの根拠が足りないことで、26.1％です。|Of the 425,252 releases sent on PR TIMES from January to October 2026, the review team contacted the sender about 7,817. Of those, 2,519 were withdrawn. The most common reason, at 26.1%, was weak proof for claims such as "No.1" or "Japan’s first".
+2026年の審査の結果（Web担当者Forum）|Review results for 2026 (Web Tantosha Forum, in Japanese)
+止まる書き方|Wording that gets stopped
+「業界No.1のサービス」|"The industry’s No.1 service"
+調べた会社、時期、範囲を書く。なければ消す|State who researched it, when and the scope. If you cannot, delete it
+「〇〇のサービスを紹介します」|"Introducing our XX service"
+新しく変わったこと、始まる日を書く|Write what has changed and the start date
+「残り3日です」|"Only 3 days left"
+同じ話の配信はしない。新しい内容を足す|Do not send the same story again. Add something new
+「テレビで紹介されます」|"We will be on TV"
+新しい商品の話を中心にし、紹介されたことは最後に書く|Lead with the new product and mention the coverage last
+「肩こりが治る」|"Cures stiff shoulders"
+薬のように読める言葉を使わない|Do not use words that read like medicine
+始めた日から1か月をすぎた話も、配信できません。|Stories more than a month past their start date cannot be sent either.
+配信できない内容（PR TIMES）|Content that cannot be sent (PR TIMES, in Japanese)
+審査で指摘される原因（PR TIMES）|Common reasons for review comments (PR TIMES, in Japanese)
+大切なことから、順番に書く|Write in order, most important first
+だれに、何が新しいか|What is new, and for whom
+最初の文|First sentence
+いつ、だれが、何を|When, who, what
+困りごとと数字|The problem, with numbers
+値段、場所、方法|Price, place, how to
+連絡先|Contact
+すぐに出られる番号|A number you can answer at once
+題名と最初の文だけを、先に社外の人に見せる|Show just the headline and first sentence to someone outside first
+だれに向けた、何が新しいかを書きます。PR TIMESの手引きでは、50字から65字が目安です。|Say who it is for and what is new. The PR TIMES guide suggests 50 to 65 characters in Japanese.
+いつ、だれが、何を始めるかを、ここだけで分かるように書きます。|Make it clear here alone who starts what, and when.
+どんな困りごとがあるかを、数字と調べた日で示します。|Show the problem with a number and the date it was checked.
+名前、値段、場所、申し込みの方法を表にします。|Put the name, price, place and how to apply in a table.
+会社の説明と連絡先|About the company, and contact
+記者がすぐに電話できる番号を書きます。|Give a number reporters can call right away.
+直す前|Before
+直したあと|After
+新サービス開始のお知らせ|Notice of our new service
+町の工務店向けに、見積もりの返事を当日にする「〇〇」を4月1日に始めます|For local builders: "XX", which gets quotes back to customers the same day, starts on 1 April
+このたび弊社は、皆さまのご要望にお応えし|In response to your kind requests, our company is pleased to
+株式会社〇〇は、4月1日から、工務店が見積もりの返事を当日に送れるサービスを始めます|From 1 April, XX Inc. starts a service that lets builders send quotes the same day
+例は、書き方を見せるためにつくったものです。|These examples were made up to show how to write.
+書き方の手引き（PR TIMES）|Writing guide (PR TIMES, in Japanese)
+1回の料金|Per release
+毎月の料金|Monthly
+3万円|¥30,000
+8万円（1か月だけ）、7万円（1年の契約）。月30件まで|¥80,000 (one month) or ¥70,000 (yearly contract). Up to 30 a month
+2万5,000円から|From ¥25,000
+5万円から|From ¥50,000
+バリュープレス|ValuePress
+3万5,000円から|From ¥35,000
+共同通信PRワイヤー|Kyodo News PR Wire
+7万8,000円|¥78,000
+税別です。@Pressのいちばん安いプランは、税の表示を確認できませんでした。PR TIMES以外は、2026年11月に調べた記事の金額です。月に3回以上配信するなら、毎月の契約の方が安くなります。|Prices are before tax. We could not confirm whether tax is included in the cheapest @Press plan. Prices other than PR TIMES come from an article checked in November 2026. If you send 3 or more a month, a monthly contract is cheaper.
+料金プラン（PR TIMES）|Plans and prices (PR TIMES, in Japanese)
+4社の料金の比較（2026年11月）|Price comparison of 4 services (November 2026, in Japanese)
+配信の1週間前から準備する|Start preparing a week before
+登録する|Register
+審査がある|There is a review
+文と写真をつくる|Prepare text and photos
+数字を確かめる|Check the numbers
+配信する|Send
+記者に連絡する|Contact reporters
+次の日|Next day
+配信したい日から、1週間前の日を数える|Count back 1 week from the day you want to send
+登録の審査は、約1営業日が目安。1週間前に申し込む|The account review takes about 1 working day. Apply a week ahead
+火曜日から木曜日の、10時から15時が選びやすい|Tuesday to Thursday, 10:00 to 15:00, is a good choice
+写真は3枚から。商品の全体、使っている所、数字の図|At least 3 photos: the whole product, in use, and a chart
+配信した日に、自社のサイト、SNS、LINEでも知らせる|On the day, also post it on your site, social media and LINE
+のってほしい記者には、読んだ記事の感想をそえて、別にメールを送る|For reporters you hope will run it, send a separate email with a comment on an article of theirs you read
+登録と審査（PR TIMES）|Registration and review (PR TIMES, in Japanese)
+数えるのは、のった記事の数だけではありません。会社の名前で検索された数、サイトに来た人、問い合わせを、配信の前と後で比べます。|Do not count only the articles that ran. Compare searches for your company name, visitors to your site and enquiries before and after.
+FDMは、現場の話を聞いてニュースになる事実を見つけ、社内で書ける型を残します。 FDMは、会社の中に入り、やり方を一緒につくって引き渡す仕事です。くわしくは|We listen to your team, find facts that can become news, and leave a template your staff can write with. An FDM joins your company, builds the way of working with you and hands it over. For details, see_
+インフルエンサーに頼む方法は、|For how to work with influencers, see_
+「お知らせ」とだけ題名に書く|Writing only "Notice" in the headline
+だれに、何が新しいかを書く|Say what is new and for whom
+会社のほめ言葉をならべる|Listing praise for your company
+数字と、調べた日を書く|Give numbers and the date checked
+配信して終わりにする|Stopping once it is sent
+のってほしい記者に、別に連絡する|Contact the reporters you hope will run it
+下の3つの質問で、この3か月の出来事から1つ選ぶ。|Use the 3 questions to pick one event from the last 3 months.
+配信した日、のった媒体、サイトに来た人の数の表。|A table of release dates, media that ran it and visitors to your site.
+1回だけ配信できますか？|Can I send just one release?
+できます。PR TIMESなら、1回3万円（税別）です。登録には審査があり、目安は約1営業日です。配信したい日の1週間前には申し込みます。|Yes. On PR TIMES it is ¥30,000 per release (before tax). Registration is reviewed, which takes about 1 working day. Apply at least a week before the day you want.
+配信すれば、必ず記事になりますか？|Will it always become an article?
+なりません。プレスリリースは、記者に材料を渡すものです。記事にするかは、相手が決めます。会いたい記者には、別に連絡します。|No. A press release gives reporters material. They decide whether to write about it. Contact the ones you want to reach separately.
+海外の会社でも配信できますか？|Can an overseas company use it?
+PR TIMESは、海外の会社の登録も受けつけています。文は日本語で書きます。|PR TIMES accepts registrations from overseas companies too. The text is written in Japanese.
+求人の出し方は、採りたい人が「今、仕事を探しているか」で選びます。探している人には、ハローワークと求人サイト。よい所があれば動く人には、スカウトと人材紹介。まだ探していない人には、社員の紹介とSNSが合います。まず無料の2つに出し、足りない分だけお金を払います。|Choose where to post a job by whether the person you want is looking for work now. For people who are looking, use Hello Work and job sites. For people open to a good offer, use scouting and recruitment agencies. For people not looking yet, use staff referrals and social media. Start with 2 free places and pay only for what is still missing.
+＞ 求人媒体の選び方。採りたい人と、費用の形で比べる|> How to choose job media in Japan: compare by who you want and how you pay
+無料で出せる所|Free places
+ハローワーク、Indeed、自社のページ|Hello Work, Indeed, your own page
+転職サイト|Job sites
+4週間で25万円前後から|From around ¥250,000 for 4 weeks
+人材紹介|Recruitment agencies
+年収の約30％|About 30% of annual salary
+種類が多くて、どこに出すか決められない|There are too many kinds to choose from
+採りたい人が、今仕事を探しているかで分ける|Sort by whether the person is looking for work now
+お金を払ったのに、応募が来ない|We paid but nobody applied
+出す場所を変える前に、仕事の中身の文を直す|Before changing places, fix how you describe the work
+応募は来るが、合う人がいない|People apply, but none are a good fit
+「向いていない人」も、求人に書く|Also write who the job does not suit
+求人の出し方7つの、費用の形|7 ways to recruit and how you pay for each
+採りたい人から選ぶ方法|How to choose by the person you want
+1人を採るのにかかったお金の出し方|How to work out your cost per hire
+会社が使っている方法は、1つではない|Companies use more than one way
+7つの出し方を、費用の形で比べる|Compare 7 ways by how you pay
+採りたい人から選ぶ|Choose by the person you want
+中途採用の費用は、1社で平均609.9万円|Mid-career hiring costs ¥6.099 million per company on average
+お金を足す前に、求人の文を直す|Fix the job text before spending more
+2週間ごとに、どこで止まったかを見る|Every 2 weeks, see where people stop
+転職サイトと検索サイトが、半分近くで使われている|Nearly half use job sites and job search engines
+求人の検索サイト|Job search engines
+自社のホームページ|Own website
+スカウト|Scouting
+社員の紹介|Staff referrals
+去年使った方法に、印をつける|Mark the ways you used last year
+2025年に使った方法。企業1,500社の担当者への調査（マイナビ、2026年3月）から作成。|Ways used in 2025. Based on a survey of hiring staff at 1,500 companies (Mynavi, March 2026).
+2025年に中途採用をした会社の調査では、転職サイトが47.1％、求人の検索サイトが44.2％、自社のホームページが43.6％でした。多くの会社が、いくつかを組み合わせています。|In a survey of companies that hired mid-career staff in 2025, 47.1% used job sites, 44.2% job search engines and 43.6% their own website. Many combined several.
+中途採用状況調査2026年版（マイナビ）|Mid-career hiring survey 2026 (Mynavi, in Japanese)
+お金を払うときが、4つに分かれる|There are 4 points at which you pay
+いつ払うか|When you pay
+採れなかったとき|If you hire nobody
+払わない|You do not pay
+期間で払う|By period
+出す前|Before posting
+全部払う|You pay it all
+回数で払う|By views
+見られるたび|Each time it is seen
+見られた分だけ|Only for views
+採用で払う|By hire
+採用が決まったとき|When someone is hired
+0円が多い|Usually ¥0
+採れなかったときに、いくら払うかを見る|Check what you pay if nobody is hired
+費用の形|How you pay
+近くに住む人。どの仕事でも|People who live nearby. Any kind of job
+受けつけた次の次の月の終わりまで。切れたら出し直す|Valid to the end of the second month after it is accepted. Post again when it runs out
+求人の検索サイト（Indeedなど）|Job search engines (such as Indeed)
+無料でも出せる。有料は、見られた回数で払う|Can be free. Paid posts are charged by views
+仕事の名前で探す人|People who search by job title
+1か月の上限を決めておく|Set a monthly limit
+出している期間で払う。4週間で25万円前後から|Paid by the period shown. From around ¥250,000 for 4 weeks
+同じ仕事の経験がある人|People with experience in the same work
+採れなくても返らない|No refund if nobody is hired
+使う料金と、採用が決まったときの料金|A usage fee plus a fee when someone is hired
+よい所があれば動く人|People open to a good offer
+1人ずつ文を変える時間がいる|You need time to write to each person
+採用が決まったときに、年収の約30％|About 30% of annual salary when hired
+急いでいる、経験や資格がいる|Urgent hires, or those needing experience or a licence
+早くやめたときの決まりを見る|Check the rule for people who quit early
+お礼を出す場合は、社内の決まりをつくる|If you pay a reward, set a company rule
+会社に合う人|People who fit the company
+断るときの伝え方を決めておく|Decide how you will say no
+つくる時間|Time to make it
+応募を受ける場所を、別に用意する|Prepare a separate place to receive applications
+転職サイトの金額は、dodaとエン転職のいちばん小さいプランの、2026年12月の金額をもとにしました。税別です。|The job site price is based on the smallest plans of doda and En Tenshoku in December 2026, before tax.
+媒体別の料金の調べ（2026年12月）|Price research by job medium (December 2026, in Japanese)
+料金のしくみ（Indeed）|How pricing works (Indeed, in Japanese)
+探している人と、探していない人で変える|Change by whether the person is looking
+今、探している|Looking now
+ハローワーク、求人サイト|Hello Work, job sites
+よい所があれば|Open to offers
+スカウト、人材紹介|Scouting, agencies
+探していない|Not looking
+社員の紹介、SNS|Referrals, social media
+採りたい人が、どの列に入るかを決める|Decide which group the person you want is in
+採りたい人|Who you want
+最初の2つ|First two
+足すなら|Then add
+近くに住むパートの人|Part-timers living nearby
+ハローワーク、Indeed|Hello Work, Indeed
+店の入り口の紙とQRコード|A poster and QR code at the shop door
+経験のある営業、事務|Experienced sales or office staff
+Indeed、自社のページ|Indeed, your own page
+エンジニア、専門の人|Engineers and specialists
+社員の紹介、スカウト|Staff referrals, scouting
+若い人、学生|Young people, students
+学校、合同の説明会|Schools, joint job fairs
+外国語を話す人|Speakers of other languages
+自社のページの英語版、ハローワーク|An English version of your page, Hello Work
+外国語の人に強い人材紹介|Agencies strong in foreign-language staff
+組み合わせは、このメディアの考えです。|These pairings are this site’s own view.
+応募の数より、1人を採るお金で比べる|Compare by cost per hire, not by applicants
+払ったお金|Money paid
+採った人|Hires
+1人のお金|Cost per hire
+場所A|Place A
+25万円|¥250,000
+応募20人|20 applicants
+場所B|Place B
+応募5人|5 applicants
+2人|2
+15万円|¥150,000
+去年の求人で、同じ計算をする|Do the same sum for last year’s postings
+マイナビの調査では、2025年の中途採用の費用は、1社の平均が609.9万円でした。使った会社の平均は、人材紹介が375.5万円、スカウトが173.9万円、転職サイトが111.8万円です。大きい会社も入った平均なので、自社の予算の目標にはしません。|In the Mynavi survey, mid-career hiring in 2025 cost ¥6.099 million per company on average. Among companies that used each, agencies averaged ¥3.755 million, scouting ¥1.739 million and job sites ¥1.118 million. Large companies are included, so do not use this as your own target.
+比べるときは、場所ごとに「払ったお金 ÷ 採った人の数」を出します。応募の数だけで比べると、合わない人が多い場所を選んでしまいます。|To compare, work out money paid ÷ people hired for each place. If you look only at applicants, you will pick places that bring many people who do not fit.
+結果の表をコピー|Copy the results table
+アットホームな職場です|A friendly, homely workplace
+6人の事務所です。お昼は、半分の人が席で食べます|An office of 6. At lunch, half of us eat at our desks
+やる気のある人|Motivated people wanted
+入って3か月は、先輩と2人でお客さまを回ります|For the first 3 months you visit customers together with a senior colleague
+給料は能力による|Pay depends on ability
+月25万円から30万円。経験3年の人で28万円の例があります|¥250,000 to ¥300,000 a month. One person with 3 years’ experience gets ¥280,000
+例は、書き方を見せるためにつくったものです。仕事の内容、場所、時間、給料などは、求人に書くことが法律で決まっています。くわしくは|These examples were made up to show how to write. By law, a job posting in Japan must state the work, place, hours, pay and more. For details, see_
+日本で人を採る方法|how to hire people in Japan
+仕事の名前を、探す人が使う言葉にする|Use the job title people search for
+見られるが、応募がない|Seen, but no applicants
+給料、1日の流れ、写真を足す|Add pay, a typical day and photos
+応募はあるが、面接に来ない|People apply but do not come to the interview
+その日のうちに返事をし、日にちを3つ出す|Reply the same day and offer 3 dates
+断られる|They turn you down
+断った理由を聞き、条件か説明を直す|Ask why, then change the terms or the explanation
+FDMは、応募が来てからの返事と、面接までの流れを、採用の担当の人と一緒につくります。 FDMは、会社の中に入り、やり方を一緒につくって引き渡す仕事です。くわしくは|We work with your hiring staff on the steps from the first reply to the interview. An FDM joins your company, builds the way of working with you and hands it over. For details, see_
+前と同じ所に、同じ文で出す|Posting the same text in the same place again
+採った人に、何を見て応募したかを聞く|Ask the people you hired what they saw before applying
+応募の数だけで、よい媒体と決める|Judging a medium only by the number of applicants
+1人を採るのにかかったお金で比べる|Compare by cost per hire
+一度に5つの場所に出す|Posting in 5 places at once
+無料の2つから始め、2週間で見直す|Start with 2 free ones and review after 2 weeks
+採りたい人を1人思いうかべ、今どこで仕事を探しているかを書く。|Picture one person you want, and write where they are looking for work now.
+出した場所、払ったお金、応募、面接、採った人の数の表。|A table of places posted, money paid, applicants, interviews and hires.
+無料の求人だけで採れますか？|Can I hire using only free postings?
+仕事の種類と地域によります。まず無料の2つに出し、2週間たったら応募の数を見ます。3件に届かないときは、文を直してから、お金を払う形を考えます。2週間と3件は、このメディアの目安です。|It depends on the job and the area. Post in 2 free places and check applicants after 2 weeks. If you have fewer than 3, fix the text first, then think about paying. The 2 weeks and 3 applicants are our own guide.
+人材紹介の費用は、いつ払いますか？|When do I pay a recruitment agency?
+採用が決まったときに払う形が多く、年収の約30％が目安です。早くやめたときに返るお金の決まりも、契約の前に確かめます。|Usually when someone is hired, at about 30% of annual salary. Before you sign, also check how much is refunded if the person quits early.
+SNSで人を採れますか？|Can I hire through social media?
+会社の様子を見せるのには向いています。応募を受ける場所は別に用意し、投稿からそこへ案内します。|It is good for showing what your company is like. Prepare a separate place to receive applications and link to it from your posts.
+LPは、広告や検索から来た人に、1つの行動をしてもらうためのページです。最初の画面で「だれの、何を助けるか」を伝え、困りごと、できること、証拠、値段、質問の順に並べます。つくる費用は、真ん中の金額で40万円ほどです。|A landing page is a page that asks people who come from ads or search to do one thing. Say who you help and with what on the first screen, then go through the problem, what you can do, proof, price and questions in that order. The middle price to have one made in Japan is about ¥400,000.
+＞ LPの作り方。8つの部品の順番と、そのまま使えるひな形|> How to build a landing page: the order of 8 parts and a ready-to-use template
+部品|Parts
+8つ|8
+真ん中の金額は40万円|The middle price is ¥400,000
+書いてもらう項目|Fields to fill in
+広告は見られるのに、問い合わせがない|People see the ad but nobody enquires
+広告の言葉と、ページの最初の言葉をそろえる|Match the words in the ad and at the top of the page
+下のひな形を、上から順番にうめる|Fill in the template below from the top
+つくる費用が高いのか分からない|I cannot tell if the price is high
+「文を書く仕事」が入っているかで見積もりを比べる|Compare quotes by whether writing is included
+LPの8つの部品と、並べる順番|The 8 parts of a landing page and their order
+費用の目安と、頼み方|Typical costs and how to order
+公開したあとに直す順番|What to fix, in order, after launch
+8つの部品を、読む人の質問の順に並べる|Put the 8 parts in the order of the reader’s questions
+広告の言葉と、最初の画面をそろえる|Match the ad and the first screen
+やさしい言葉のページの方が、申し込まれている|Pages in plain words get more sign-ups
+費用は、「文を書く仕事」が入るかで変わる|The price depends on whether writing is included
+AIには、材料を渡してから頼む|Give AI the material first, then ask
+公開したあとは、上から順番に直す|After launch, fix from the top down
+読む人の質問に、順番に答える|Answer the reader’s questions in order
+自分のことか|Is it for me?
+最初の画面|First screen
+分かってくれるか|Do they understand?
+困りごと、できること|Problem, what you can do
+本当か|Is it true?
+理由、証拠|Reason, proof
+いくらか|How much?
+値段、質問と答え|Price, Q&A
+次に何をする|What next?
+今のページで、答えがない質問に印をつける|Mark the questions your page does not answer yet
+読む人の質問|Reader’s question
+1. 最初の画面|1. First screen
+自分のことか？|Is this for me?
+だれの、何を助けるか。ボタンは1つ|Who you help and with what. One button
+2. 困りごと|2. Problem
+分かってくれるか？|Do they understand me?
+お客さまが実際に言った言葉|Words customers really said
+3. できること|3. What you can do
+どう変わるのか？|What will change?
+使う前と後のちがいを3つ|3 differences between before and after
+4. 理由|4. Reason
+なぜできるのか？|Why can you do it?
+しくみ、材料、担当する人|How it works, materials, who does it
+5. 証拠|5. Proof
+本当か？|Is it really true?
+事例、数字、写真|Cases, numbers, photos
+6. 値段|6. Price
+いくらか？|How much is it?
+金額と、入っているもの|The amount and what is included
+7. 質問と答え|7. Q&A
+困ったときは？|What if something goes wrong?
+断り方、時間、準備するもの|How to cancel, time needed, what to prepare
+8. 申し込み|8. Application
+次に何をする？|What do I do next?
+書く項目は5つまで。返事の時間|5 fields at most, and when you will reply
+部品の数と順番は、このメディアの考えです。全部を入れることより、質問に答えていることを大切にします。|The number and order of parts is our own view. Answering the questions matters more than having every part.
+広告の言葉が、そのままページにある|The words in the ad appear on the page as they are
+当日の見積もり|Same-day quote
+雨もりで困っている人へ|For people with a leaking roof
+最初の画面に同じ言葉|Same words on the first screen
+直した屋根の写真|Photo of a fixed roof
+証拠を見せる|Show proof
+無料で頼む|Ask for free
+ボタンは1つ|Just one button
+広告とページを、並べて見る|Put the ad and the page side by side
+Google広告は、クリックされやすさ、広告と検索した言葉の近さ、ページが役に立つかの3つで、広告の品質を見ています。広告に「当日の見積もり」と書いたら、ページの最初にも「当日の見積もり」と書きます。|Google Ads judges quality by 3 things: how likely people are to click, how close the ad is to the search, and how useful the page is. If the ad says "same-day quote", say "same-day quote" at the top of the page too.
+品質スコアの3つの要素（Google）|3 parts of Quality Score (Google)
+最初の言葉|First words
+地域でいちばんのリフォーム会社|The best renovation company in the area
+雨もりの見積もりを、当日にお出しします|We give you a quote for a leaking roof the same day
+ボタン|Button
+送信|Submit
+無料で見積もりを頼む|Get a free quote
+会社の建物|Your office building
+直す前と、直したあとの屋根|The roof before and after the repair
+やさしい文のページは、2倍申し込まれていた|Pages in plain words got twice the sign-ups
+小学生から中学生で読める文|Text a 10- to 13-year-old can read
+専門家向けの文|Text for specialists
+むずかしい言葉を、3つ言いかえる|Replace 3 difficult words
+申し込みの割合。41,000より多いLPの調査（Unbounce、英語のページが中心）から作成。|Share of visitors who signed up. Based on a study of over 41,000 landing pages (Unbounce, mostly in English).
+41,000より多いLPを調べた海外の調査では、申し込みの割合の真ん中は6.6％でした。小学校5年生から中学1年生で読める文のページは11.1％、専門家向けの文のページは5.3％です。見た人の83％は、スマホからでした。|In an overseas study of over 41,000 landing pages, the middle sign-up rate was 6.6%. Pages that US 5th to 7th graders can read had 11.1%, and pages in specialist language 5.3%. 83% of visitors came on a phone.
+41,000のページの調査（Unbounce、英語）|Study of 41,000 pages (Unbounce)
+英語のページが中心の調査なので、日本の目標の数字にはしません。スマホで読み、むずかしい言葉を減らすという向きは、参考になります。|Most of these pages are in English, so do not use the figures as a target for Japan. The direction is still useful: people read on phones, so cut difficult words.
+金額が上がると、自社の仕事がへる|The more you pay, the less you do yourself
+型を使う|Use a template
+文は自社|You write the text
+10万円まで|Up to ¥100,000
+構成とデザイン|Structure and design
+30万円まで|Up to ¥300,000
+文も頼む|Text included
+60万円まで|Up to ¥600,000
+売り方から頼む|Selling plan included
+100万円まで|Up to ¥1 million
+文を書く人がいるかを、先に決める|First decide whether you have someone to write
+金額|Price
+してもらえること|What they do
+自社ですること|What you do
+1万円から10万円|¥10,000 to ¥100,000
+型を使ったデザイン|Design from a template
+構成、文、写真の全部|Structure, text and photos, all of it
+構成と、オリジナルのデザイン|Structure and original design
+文を書く、写真を用意する|Write the text, prepare photos
+30万円から60万円|¥300,000 to ¥600,000
+調べること、構成、文、デザイン|Research, structure, text and design
+話を聞かせる、確かめる|Be interviewed, check the draft
+60万円から100万円|¥600,000 to ¥1 million
+何を売るかの整理から、公開したあとの直しまで|From deciding what to sell to fixing the page after launch
+決める人が話し合いに出る|The person who decides joins the meetings
+166件の注文を調べた結果では、平均は55.4万円、真ん中は40万円でした。2022年1月から2023年12月の注文です。|A study of 166 orders found an average of ¥554,000 and a middle price of ¥400,000. The orders were placed from January 2022 to December 2023.
+LPの費用の調査（Web担当者Forum）|Study of landing page costs (Web Tantosha Forum, in Japanese)
+LPの費用の目安（アイミツ、2026年6月）|Typical landing page costs (Aimitsu, June 2026, in Japanese)
+お客さまの言葉を集める|Collect customers’ words
+メール、電話、口コミから、質問と不満を20個書き出します。名前は消します。|Write out 20 questions and complaints from emails, calls and reviews. Remove the names.
+ひな形をうめる|Fill in the template
+分かる所だけを、短い言葉で書きます。|Write only what you know, in short words.
+AIに下書きを頼む|Ask AI for a draft
+「材料にないことは書かない」と伝えます。|Tell it not to write anything that is not in the material.
+人が3つを確かめる|A person checks 3 things
+数字、できない約束、法律で言えない言葉を見ます。|Check numbers, promises you cannot keep, and wording the law does not allow.
+お客さまに近い人に読んでもらう|Have someone close to your customer read it
+分からない所に線を引いてもらいます。|Ask them to underline what they do not understand.
+AIの選び方は|For choosing an AI, see_
+ChatGPT、Claude、Geminiの選び方|how to choose between ChatGPT, Claude and Gemini
+悪いときに直す所|What to fix if it is bad
+すぐに帰った人|People who left at once
+ページの速さと、最初の画面|Page speed and the first screen
+途中で止まった人|People who stopped halfway
+止まった所の文と写真|The text and photo where they stopped
+ボタンを押した人|People who pressed the button
+ボタンの言葉と、置く場所|The button’s words and position
+送り終わった人|People who finished sending
+書く項目の数と、エラーの出方|Number of fields and how errors appear
+Googleは、スマホのページが開くまで3秒より長くかかると、半分より多くの人が帰ると説明しています。最初に、写真の大きさを小さくします。|Google explains that more than half of visitors leave if a page takes over 3 seconds to open on a phone. Start by making your photos smaller.
+広告のページの速さ（Google）|Speed of ad landing pages (Google)
+FDMは、営業の人が聞いた質問をページに入れ、問い合わせのあとの返事まで整えます。 FDMは、会社の中に入り、やり方を一緒につくって引き渡す仕事です。くわしくは|We put the questions your sales staff hear onto the page, and set up replies after an enquiry. An FDM joins your company, builds the way of working with you and hands it over. For details, see_
+広告にいくら使うかは、|To work out how much to spend on ads, see_
+広告費の相場と、予算の決め方|how to set an ad budget
+会社の紹介から始める|Starting with your company profile
+読む人の困りごとから始める|Start with the reader’s problem
+ボタンを4種類も置く|Placing 4 kinds of buttons
+してほしいことを1つにしぼる|Ask for one thing only
+公開したまま、1年直さない|Leaving the page as it is for a year
+月に1回、上から順番に見る|Check it from the top once a month
+今のページの最初の画面だけを見て、「だれの、何を助けるか」が3秒で分かるかを、社外の人に聞く。|Show someone outside only your first screen and ask if they can tell in 3 seconds who you help and with what.
+お客さまの質問と答えの一覧。ページを直した日と、問い合わせの数。|A list of customer questions and answers, plus the dates you changed the page and the number of enquiries.
+LPは、ホームページとどうちがいますか？|How is a landing page different from a website?
+ホームページは会社の全部を見せる場所です。LPは、1つの商品を、1つの行動につなげるためのページです。広告を出すときは、LPに案内します。|A website shows the whole company. A landing page connects one product to one action. When you run ads, send people to a landing page.
+長いページと短いページは、どちらがいいですか？|Long page or short page: which is better?
+値段が高く、はじめて見る商品ほど、説明がいるので長くなります。長さより、読む人の質問に順番に答えているかを見ます。|The higher the price and the newer the product to people, the more explanation it needs, so the page gets longer. What counts is not length but answering the reader’s questions in order.
+AIだけでつくれますか？|Can AI make the whole page?
+下書きはつくれます。お客さまの言葉、実際の数字、写真は、自社にしかありません。その3つを先に集めてから、AIに渡します。|It can write a draft. Your customers’ words, real numbers and photos exist only in your company. Collect those 3 first, then give them to AI.
+広告の予算は、相場ではなく「1件の問い合わせに使えるお金 × ほしい件数」で決めます。粗利30万円、受注の割合20％、粗利の3分の1を使うなら、1件に使えるのは2万円です。月に10件ほしいなら、予算は20万円になります。|Set your ad budget not by the market rate but by what you can spend per enquiry × the enquiries you want. If your gross profit is ¥300,000, 20% of enquiries become orders and you use a third of the profit, you can spend ¥20,000 per enquiry. For 10 a month, the budget is ¥200,000.
+＞ 広告費の相場と、予算の決め方。1件に使えるお金から計算する|> How much to spend on ads in Japan: work it out from what one enquiry is worth
+1件に使えるお金 × ほしい件数|Spend per enquiry × enquiries you want
+中小企業の平均|Average for small companies
+売上の約0.5％|About 0.5% of sales
+代理店の手数料|Agency fee
+広告費の20％が目安|About 20% of ad spend
+いくら使えばよいか、だれも決められない|Nobody can decide how much to spend
+1件の問い合わせに使えるお金を、先に計算する|First work out what you can spend per enquiry
+月5万円で意味があるか知りたい|Is ¥50,000 a month worth it?
+媒体を1つ、地域も1つにしぼる|Keep to one platform and one area
+やめる時期が分からない|I do not know when to stop
+始める前に、やめる数字を書いておく|Write your stopping point before you start
+1件に使えるお金から、予算を出す計算|How to get a budget from what you can spend per enquiry
+業種別の、売上に対する広告費の割合|Ad costs as a share of sales, by industry
+少ない予算で始めるときの分け方|How to split a small budget at the start
+予算は、3つの数字をかけて出す|Multiply 3 numbers to get your budget
+売上に対する割合は、業種で10倍ちがう|The share of sales differs 10 times by industry
+始められる金額は、媒体でちがう|The amount you can start with depends on the platform
+計算が合うかを、クリックの数で確かめる|Check your sums with the number of clicks
+月5万円、20万円、50万円の分け方|How to split ¥50,000, ¥200,000 and ¥500,000 a month
+始める前に、やめる数字を書く|Write your stopping point before starting
+1件に使えるお金は、3つの数字で決まる|3 numbers decide what you can spend per enquiry
+粗利|Gross profit
+受注の割合|Share that become orders
+使う割合|Share to spend
+1件に使えるお金|Spend per enquiry
+3分の1|One third
+2万円|¥20,000
+自社の3つの数字を入れる|Put in your own 3 numbers
+1件の受注で残る粗利を書く|Write the gross profit left from one order
+売上から、材料や仕入れを引いた金額です。|That is sales minus materials and stock.
+問い合わせから受注になる割合を書く|Write the share of enquiries that become orders
+この3か月の、問い合わせと受注の数で計算します。|Use enquiries and orders from the last 3 months.
+広告に使ってよい割合を決める|Decide how much may go to ads
+はじめは3分の1までにします。|At first, keep it to one third.
+3つをかける|Multiply the 3
+1件の問い合わせに使えるお金が出ます。|This gives what you can spend per enquiry.
+ほしい件数をかける|Multiply by the enquiries you want
+月の予算が出ます。1日の予算は、30.4で割ります。|This gives your monthly budget. Divide by 30.4 for the daily budget.
+3分の1は、このメディアの目安です。くり返し買ってもらえる仕事なら、1年分の粗利で計算します。Google広告は、1日の予算に30.4をかけた金額が、1か月の上限になります。|One third is our own guide. If customers buy again and again, use a year’s gross profit. On Google Ads, the daily budget times 30.4 is the most you pay in a month.
+1日の予算と1か月の上限（Google）|Daily budget and monthly limit (Google)
+通信販売は、飲食店の約5倍をかけている|Mail order spends about 5 times as much as restaurants
+通信販売など|Mail order and online shops
+服の店|Clothes shops
+美容、クリーニング、銭湯|Beauty, laundry, baths
+食品の店|Food shops
+中小企業の全体|All small companies
+自社に近い業種の割合を見る|Look at the industry closest to yours
+売上に対する広告費の割合。中小企業庁の2025年の調査から計算した記事をもとに作成。|Ad costs as a share of sales. Based on an article that used the 2025 survey by Japan’s SME Agency.
+国の中小企業の調査から計算すると、売上に対する広告費は、全体で約0.5％です。通信販売などは約5.6％、飲食店は約1.2％でした。店に来てもらう仕事と、ネットだけで売る仕事では、かけ方がちがいます。|Worked out from a government survey of small companies, ad costs are about 0.5% of sales overall. Mail order and online shops spend about 5.6% and restaurants about 1.2%. A shop people visit and a business that sells only online spend differently.
+中小企業の広告費の比率（2025年の国の調査から計算した記事）|Ad cost ratios of small companies (calculated from the 2025 government survey, in Japanese)
+上場している会社では、もっと高くなります。業種ごとの真ん中は、化粧品が11.91％、教育が3.52％、外食が1.96％、住宅が1.33％です。会社の大きさがちがうので、そのまま目標にはしません。|Listed companies spend more. The middle figure is 11.91% for cosmetics, 3.52% for education, 1.96% for restaurants and 1.33% for housing. They are much larger, so do not use these as your target.
+上場企業の広告費の比率（ルミエール、2026年9月）|Ad cost ratios of listed companies (Lumiere, September 2026, in Japanese)
+媒体|Platform
+最低の金額|Minimum amount
+払う形|What you pay for
+決まりなし|None set
+クリックされたとき。10円から数千円|Clicks, from ¥10 to several thousand yen
+1日数百円から|From a few hundred yen a day
+見られた回数、クリック|Views or clicks
+LINEヤフー広告 ディスプレイ広告|LY Corporation Ads, display
+広告セットは1日20ドル、キャンペーンは1日50ドル|$20 a day per ad group, $50 a day per campaign
+見られた回数、クリック、動画の再生|Views, clicks or video plays
+見られた回数、クリックなど|Views, clicks and others
+2026年12月に確かめられた金額です。出せることと、結果が分かることは別です。1か月に1件も問い合わせがない予算では、よかったのか悪かったのかを決められません。|These amounts were confirmed in December 2026. Being able to start is not the same as learning something. If the budget does not bring even one enquiry a month, you cannot tell whether it worked.
+最低の予算（TikTok）|Minimum budget (TikTok)
+種類別の単価と最低額のまとめ（WHITE DISH、2026年12月）|Prices and minimums by ad type (WHITE DISH, December 2026, in Japanese)
+1クリック200円、ページで申し込む人が100人に2人なら、1件に1万円かかります。1件に使えるお金が2万円なら、始められます。5,000円しか使えないなら、先にページを直すか、紹介やSNSを使います。|If a click costs ¥200 and 2 in 100 visitors enquire, each enquiry costs ¥10,000. If you can spend ¥20,000, you can start. If you can spend only ¥5,000, fix the page first, or use referrals and social media.
+200円と2％は、計算のための例です。アメリカの検索広告の調査では、申し込みの割合の真ん中は8.18％でした。国も業種もちがうので、自社の最初の1か月の数字を、もとの数字にします。|¥200 and 2% are examples for the sum. In a US study of search ads, the middle sign-up rate was 8.18%. The country and industries differ, so use your own first month as the base.
+アメリカの検索広告の平均（WordStream、2026年、英語）|US search ad averages (WordStream, 2026)
+少ないほど、1つの媒体に集める|The smaller the budget, the fewer the platforms
+画像とページ|Images and pages
+5万円|¥50,000
+20万円|¥200,000
+50万円|¥500,000
+今の広告費を、3つに分けて書く|Write your current ad spend in these 3 groups
+分け方の割合（％）。このメディアの考え。|Share of the budget (%). This site’s own view.
+月の予算|Monthly budget
+使い方|How to use it
+しないこと|What not to do
+検索広告を1つ。地域と言葉をしぼる|One search ad campaign. Narrow the area and words
+2つ目の媒体を足す|Add a second platform
+検索広告に15万円、ページの直しに5万円|¥150,000 on search ads, ¥50,000 on fixing the page
+毎週、設定を大きく変える|Make big changes to settings every week
+検索広告に30万円、SNS広告に10万円、画像とページに10万円|¥300,000 on search ads, ¥100,000 on social ads, ¥100,000 on images and pages
+同じ画像を3か月使い続ける|Keep using the same image for 3 months
+分け方は、このメディアの考えです。代理店に頼むときは、広告費の20％ほどの手数料がかかります。月5万円から10万円の最低額がある会社も多いので、予算が20万円より少ないうちは、自社で始めて、相談だけを頼む形も考えます。|This split is our own view. An agency charges about 20% of ad spend, and many have a minimum of ¥50,000 to ¥100,000 a month. While your budget is under ¥200,000, one option is to run ads yourself and ask only for advice.
+数字で、続けるかを決める|Let the numbers decide whether to go on
+1件に使えるお金の3倍を使ったあと、問い合わせは何件ですか|After spending 3 times your amount per enquiry, how many enquiries do you have?
+0件|0
+止めて、ページを直す|Stop and fix the page
+1件か2件|1 or 2
+言葉を直して続ける|Change the words and go on
+3件以上|3 or more
+同じ形で続ける|Go on as you are
+やめる金額を、先にカレンダーに書く|Put your stopping amount in the calendar first
+1件に使えるお金の3倍を使って、問い合わせが0件なら止める|Stop if you spend 3 times your amount per enquiry and get none
+止めたら、言葉、ページ、返事の速さの順に見直す|Once stopped, review the words, the page and your reply speed, in that order
+1か月に1回、受注になった数まで見て決める|Once a month, decide by looking all the way to orders
+3倍は、このメディアの目安です。数字の見方は|3 times is our own guide. For how to read the numbers, see_
+広告の数字が悪いとき、どこを直す？|where to look when ad numbers are bad
+、目標の金額の決め方は|, and for setting a target cost, see_
+FDMは、営業の人と受注の割合を出し、広告費を決める人が毎月見る1枚をつくります。 FDMは、会社の中に入り、やり方を一緒につくって引き渡す仕事です。くわしくは|We work out your order rate with your sales staff and make one page that whoever decides ad spend checks each month. An FDM joins your company, builds the way of working with you and hands it over. For details, see_
+ほかの会社と同じ金額にする|Using the same amount as other companies
+自社の粗利と、受注の割合で計算する|Work it out from your own gross profit and order rate
+5つの媒体に、少しずつ分ける|Spreading a little over 5 platforms
+1つの媒体で、問い合わせの数を見る|Use one platform and watch enquiries
+問い合わせの数だけで、よかったと決める|Calling it a success by enquiries alone
+受注になった数まで見る|Check how many became orders
+自社の粗利と、問い合わせから受注になる割合を書き出す。|Write down your gross profit and the share of enquiries that become orders.
+1件に使えるお金、月の予算、やめる数字を書いた1枚。|One page with your spend per enquiry, monthly budget and stopping point.
+売上の何％を、広告に使うのがふつうですか？|What percent of sales do companies usually spend on ads?
+業種で大きくちがいます。中小企業の全体では約0.5％、飲食店は約1.2％、通信販売などは約5.6％です。平均をまねるより、1件に使えるお金から計算します。|It varies a lot by industry. Small companies overall spend about 0.5%, restaurants about 1.2% and mail order and online shops about 5.6%. Rather than copy the average, work it out from what you can spend per enquiry.
+代理店の手数料は、いくらですか？|How much do agencies charge?
+広告費の20％が目安で、月5万円から10万円の最低額がある会社も多いです。予算が少ないほど、手数料の割合が大きくなります。|About 20% of ad spend, and many have a minimum of ¥50,000 to ¥100,000 a month. The smaller your budget, the larger the share that goes to fees.
+すぐに増やしてもいいですか？|Can I raise the budget right away?
+1件の費用が、決めた金額に2週間おさまってからにします。増やすときは、1回に2割までにし、数字が変わらないかを見ます。2週間と2割は、このメディアの目安です。|Wait until the cost per enquiry has stayed within your limit for 2 weeks. Raise it by up to 20% at a time and check that the numbers hold. The 2 weeks and 20% are our own guide.
+声のかけ方|How to invite
+無料版|Free version
+問い合わせて確認|Ask for a quote
+お金はかからない|Free of charge
+無料の場所|Free places
+出す方法|Way to recruit

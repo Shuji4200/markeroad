@@ -1,11 +1,11 @@
 # トップの並び（2027-01-01）。build.py の中で読み込む。並びを変えるときは、下の top() の順番を入れかえる
 GRP=[('集客する','知ってもらい、問い合わせをもらうための方法です。',['ads','line']),('売る・人を採る','問い合わせを受注や採用につなげるための方法です。',['btob','saiyo']),('仕組みをつくる','はじめ方を決めて、社内で続けるための方法です。',['marketing','ai','fdm']),('日本で始める','海外から日本に来る会社と、日本で会社をつくる人のための方法です。',['japan'])]
-WD=dict(ads=[('Google広告','google-ads'),('Meta広告','meta-ads'),('TikTok広告','tiktok-ads'),('X広告','x-ads'),('GA4','ga4'),('Search Console','search-console'),('P-MAX','pmax-start'),('目標CPA','target-cpa')],
- line=[('SNS','sns-users'),('インフルエンサー','influencer-tiers'),('展示会','after-exhibition'),('Googleビジネスプロフィール','google-business')],
+WD=dict(ads=[('広告費','ad-budget'),('LP','lp-guide'),('Google広告','google-ads'),('Meta広告','meta-ads'),('TikTok広告','tiktok-ads'),('X広告','x-ads'),('GA4','ga4'),('Search Console','search-console'),('P-MAX','pmax-start'),('目標CPA','target-cpa')],
+ line=[('LINE公式アカウント','line-official'),('プレスリリース','press-release'),('SNS','sns-users'),('インフルエンサー','influencer-tiers'),('展示会','after-exhibition'),('Googleビジネスプロフィール','google-business')],
  btob=[('見積もり','estimate-followup'),('導入事例','case-study-making'),('顧客インタビュー','customer-interview'),('TikTok Shop','tiktok-shop')],
- saiyo=[('求人','hiring-japan'),('FDMの求人','fdm-jobs')],
+ saiyo=[('求人媒体','job-media'),('求人','hiring-japan'),('FDMの求人','fdm-jobs')],
  marketing=[('マーケティングとは','marketing-toha'),('代理店','where-to-ask'),('引き継ぎ','handover'),('用語集','glossary')],
- ai=[('AI検索対策','geo-llmo'),('ChatGPT','ai-search'),('返信','ai-reply'),('AIのルール','ai-shikumi')],
+ ai=[('AIの選び方','ai-tools'),('AI検索対策','geo-llmo'),('ChatGPT','ai-search'),('返信','ai-reply'),('AIのルール','ai-shikumi')],
  fdm=[('FDE','fdm-fde'),('成功事例','genba-cases'),('FDMの求人','fdm-jobs')],
  japan=[('デジタルマーケティング','japan-digital'),('BtoB営業','japan-btob'),('ネット通販','japan-ec'),('展示会','japan-expo'),('会社設立','company-setup'),('在留資格','startup-visa'),('輸入の決まり','japan-rules'),('協業','collaboration'),('アライアンス','alliance'),('M&A','business-ma')])  # 箱の中の行（言葉、記事）
 TEN=['marketing-toha','digital-marketing','first-30-days','where-to-ask','sns-users','google-ads','geo-llmo','ai-shikumi','ads-numbers','lead-leak']

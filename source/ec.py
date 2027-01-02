@@ -2,7 +2,13 @@
 表紙の題名は T に「行/行」で書く（2行。1行は11文字までがきれい）。訳は lang/*.txt の 〔 〕 の行。"""
 import re,html
 from pop import SC
-T={'japan-digital':'日本の/デジタルマーケティング',
+T={'line-official':'LINE公式アカウント/料金と作り方',
+'ai-tools':'ChatGPT、Claude、/Geminiの選び方',
+'press-release':'プレスリリース/書き方と料金',
+'job-media':'求人媒体の/選び方',
+'lp-guide':'LPの作り方/8つの部品',
+'ad-budget':'広告費の相場と/予算の決め方',
+'japan-digital':'日本の/デジタルマーケティング',
 'japan-btob':'日本の/BtoB営業の進め方',
 'japan-ec':'日本の/ネット通販の比較2027',
 'japan-expo':'日本の/展示会2027',
